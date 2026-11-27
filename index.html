@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sampios – practical AI tools for creators and learning teams</title>
+  <meta name="description" content="Sampios builds simple AI tools: Faceless Video for short-form creators, and MiniLearning Suite for training teams.">
+  <meta property="og:title" content="Sampios – practical AI tools for creators and learning teams">
+  <meta property="og:description" content="Faceless Video for short-form creators. MiniLearning Suite for training teams.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0f1115; --panel:#181b22; --panel-2:#20242d; --line:#2c313c; --text:#eef0f4; --muted:#9aa3b2; --accent:#ff5a36; --accent-2:#ffb020; --ok:#3ccf8e; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    a { color: var(--accent-2); }
+    header { display:flex; justify-content:space-between; align-items:center; padding:16px 28px; border-bottom:1px solid var(--line); background:#12151b; position:sticky; top:0; z-index:5; }
+    .brand { font-weight:800; font-size:20px; color:var(--text); text-decoration:none; }
+    .brand span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
+    nav a:hover { color: var(--text); }
+    main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
+    .hero { padding:70px 0 50px; text-align:center; }
+    .eyebrow { color:var(--accent-2); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:13px; margin:0 0 12px; }
+    h1 { font-size:46px; line-height:1.12; margin:0 auto 18px; max-width:820px; }
+    .lead { font-size:19px; color:var(--muted); max-width:680px; margin:0 auto 28px; }
+    .button { display:inline-block; padding:12px 20px; border-radius:9px; font-weight:600; text-decoration:none; background:var(--accent); color:#fff; border:1px solid var(--accent); }
+    .button.ghost { background:transparent; border-color:var(--line); color:var(--text); }
+    .row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    section { padding:40px 0; border-top:1px solid var(--line); }
+    h2 { font-size:28px; text-align:center; margin:0 0 8px; }
+    .sub { text-align:center; color:var(--muted); margin:0 0 26px; }
+    .products { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .product { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px; display:flex; flex-direction:column; gap:10px; }
+    .product h3 { margin:0; font-size:22px; }
+    .tag { align-self:flex-start; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--line); }
+    .tag.live { color:var(--ok); border-color:#245c45; background:#11261d; }
+    .tag.soon { color:var(--accent-2); border-color:#6b4a1f; background:#2a1d12; }
+    .product p { margin:0; color:var(--muted); }
+    .product ul { margin:4px 0 8px; padding-left:20px; color:#d6dae2; font-size:15px; }
+    .product .row { justify-content:flex-start; margin-top:auto; }
+    .values { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .values div { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; }
+    .values h3 { margin:0 0 6px; font-size:17px; }
+    .values p { margin:0; color:var(--muted); font-size:15px; }
+    .contact { text-align:center; }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:24px; border-top:1px solid var(--line); }
+    .inline-form { margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
+    .inline-form label { display:block; font-size:14px; color:var(--muted); margin-bottom:6px; }
+    .field-row { display:flex; gap:8px; }
+    input, select, textarea { width:100%; padding:11px 12px; font:inherit; color:var(--text); background:var(--panel-2); border:1px solid var(--line); border-radius:8px; margin-top:6px; }
+    .field-row input { margin-top:0; }
+    .field-row .button { white-space:nowrap; cursor:pointer; font:inherit; font-weight:600; }
+    input:focus, select:focus, textarea:focus { outline:2px solid var(--accent); border-color:transparent; }
+    .hidden-field { position:absolute; left:-9999px; }
+    .contact-form { max-width:620px; margin:0 auto; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:24px; }
+    .contact-form label { display:block; font-size:14px; color:var(--muted); margin-bottom:14px; }
+    .contact-form .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .contact-form button { cursor:pointer; font:inherit; font-weight:600; }
+    .small { font-size:13px; color:var(--muted); margin:14px 0 0; }
+    @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
+    @media (max-width:760px) { h1 { font-size:32px; } .products, .values { grid-template-columns:1fr; } nav a { margin-left:14px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Sampios<span>.</span></a>
+    <nav><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Sampios</p>
+      <h1>Practical AI tools for creators and learning teams</h1>
+      <p class="lead">Simple, focused apps that save you hours: make short videos without a camera, and run training without heavy software.</p>
+      <div class="row">
+        <a class="button" href="#products">See our products</a>
+        <a class="button ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <section id="products">
+      <h2>Our products</h2>
+      <p class="sub">Each one does one job well.</p>
+      <div class="products">
+        <div class="product">
+          <span class="tag live">Available now</span>
+          <h3>Sampios Faceless Video</h3>
+          <p>Turn any topic into a ready-to-post short video for YouTube Shorts, TikTok and Instagram Reels.</p>
+          <ul>
+            <li>Original AI scripts with a strong hook</li>
+            <li>Natural AI voices, pictures and captions</li>
+            <li>Moving and talking scenes, and your own style</li>
+          </ul>
+          <div class="row">
+            <a class="button" href="https://video.sampios.com/">Start free</a>
+            <a class="button ghost" href="https://video.sampios.com/#pricing">See prices</a>
+          </div>
+        </div>
+        <div class="product">
+          <span class="tag soon">Early access</span>
+          <h3>Sampios MiniLearning Suite</h3>
+          <p>A light learning platform for small teams and trainers: courses, learners and training records in one simple place.</p>
+          <ul>
+            <li>Course catalogues and training assignments</li>
+            <li>Quizzes and skills tracking</li>
+            <li>AI scripts and text-to-video for learning content</li>
+          </ul>
+          <div class="row">
+            <a class="button" href="https://learn.sampios.com/">Open MiniLearning Suite</a>
+          </div>
+          <form class="inline-form" name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="early-access">
+            <input type="hidden" name="product" value="MiniLearning Suite">
+            <p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
+            <label for="ea-email">Get news about new features</label>
+            <div class="field-row">
+              <input id="ea-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+              <button type="submit" class="button ghost">Keep me posted</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How we build</h2>
+      <p class="sub">The same promise in every product.</p>
+      <div class="values">
+        <div><h3>Simple</h3><p>Clear steps and plain language. No training needed to get started.</p></div>
+        <div><h3>Fair prices</h3><p>Start free, pay monthly when it is useful, cancel any time.</p></div>
+        <div><h3>Your data respected</h3><p>We keep only what we need and never sell your data.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p class="sub">Questions, ideas or partnerships? Send us a message and we will reply by email.</p>
+      <form class="contact-form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="two">
+          <label>Your name <input type="text" name="name" required autocomplete="name"></label>
+          <label>Your email <input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>About
+          <select name="topic">
+            <option>Faceless Video</option>
+            <option>MiniLearning Suite</option>
+            <option>Partnership</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message <textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+        <button type="submit" class="button">Send message</button>
+        <p class="small">Or email <a href="mailto:support@sampios.com">support@sampios.com</a>. We use your details only to reply to you. See our <a href="https://video.sampios.com/privacy.html">Privacy Policy</a>.</p>
+      </form>
+      <p class="sub" style="margin-top:22px">Sampios Freelancing · Warsaw, Poland</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="https://video.sampios.com/terms.html">Terms</a> · <a href="https://video.sampios.com/privacy.html">Privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+</body>
+</html>

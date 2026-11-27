@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you – Sampios</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Sampios builds simple AI tools: Faceless Video for short-form creators, and MiniLearning Suite for training teams.">
+  <meta property="og:title" content="Sampios – practical AI tools for creators and learning teams">
+  <meta property="og:description" content="Faceless Video for short-form creators. MiniLearning Suite for training teams.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0f1115; --panel:#181b22; --panel-2:#20242d; --line:#2c313c; --text:#eef0f4; --muted:#9aa3b2; --accent:#ff5a36; --accent-2:#ffb020; --ok:#3ccf8e; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    a { color: var(--accent-2); }
+    header { display:flex; justify-content:space-between; align-items:center; padding:16px 28px; border-bottom:1px solid var(--line); background:#12151b; position:sticky; top:0; z-index:5; }
+    .brand { font-weight:800; font-size:20px; color:var(--text); text-decoration:none; }
+    .brand span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
+    nav a:hover { color: var(--text); }
+    main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
+    .hero { padding:70px 0 50px; text-align:center; }
+    .eyebrow { color:var(--accent-2); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:13px; margin:0 0 12px; }
+    h1 { font-size:46px; line-height:1.12; margin:0 auto 18px; max-width:820px; }
+    .lead { font-size:19px; color:var(--muted); max-width:680px; margin:0 auto 28px; }
+    .button { display:inline-block; padding:12px 20px; border-radius:9px; font-weight:600; text-decoration:none; background:var(--accent); color:#fff; border:1px solid var(--accent); }
+    .button.ghost { background:transparent; border-color:var(--line); color:var(--text); }
+    .row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    section { padding:40px 0; border-top:1px solid var(--line); }
+    h2 { font-size:28px; text-align:center; margin:0 0 8px; }
+    .sub { text-align:center; color:var(--muted); margin:0 0 26px; }
+    .products { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .product { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px; display:flex; flex-direction:column; gap:10px; }
+    .product h3 { margin:0; font-size:22px; }
+    .tag { align-self:flex-start; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--line); }
+    .tag.live { color:var(--ok); border-color:#245c45; background:#11261d; }
+    .tag.soon { color:var(--accent-2); border-color:#6b4a1f; background:#2a1d12; }
+    .product p { margin:0; color:var(--muted); }
+    .product ul { margin:4px 0 8px; padding-left:20px; color:#d6dae2; font-size:15px; }
+    .product .row { justify-content:flex-start; margin-top:auto; }
+    .values { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .values div { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; }
+    .values h3 { margin:0 0 6px; font-size:17px; }
+    .values p { margin:0; color:var(--muted); font-size:15px; }
+    .contact { text-align:center; }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:24px; border-top:1px solid var(--line); }
+    .inline-form { margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
+    .inline-form label { display:block; font-size:14px; color:var(--muted); margin-bottom:6px; }
+    .field-row { display:flex; gap:8px; }
+    input, select, textarea { width:100%; padding:11px 12px; font:inherit; color:var(--text); background:var(--panel-2); border:1px solid var(--line); border-radius:8px; margin-top:6px; }
+    .field-row input { margin-top:0; }
+    .field-row .button { white-space:nowrap; cursor:pointer; font:inherit; font-weight:600; }
+    input:focus, select:focus, textarea:focus { outline:2px solid var(--accent); border-color:transparent; }
+    .hidden-field { position:absolute; left:-9999px; }
+    .contact-form { max-width:620px; margin:0 auto; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:24px; }
+    .contact-form label { display:block; font-size:14px; color:var(--muted); margin-bottom:14px; }
+    .contact-form .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .contact-form button { cursor:pointer; font:inherit; font-weight:600; }
+    .small { font-size:13px; color:var(--muted); margin:14px 0 0; }
+    @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
+    @media (max-width:760px) { h1 { font-size:32px; } .products, .values { grid-template-columns:1fr; } nav a { margin-left:14px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Sampios<span>.</span></a>
+    <nav><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Thank you</p>
+      <h1>We have your message</h1>
+      <p class="lead">We will reply by email, usually within two working days.</p>
+      <div class="row"><a class="button" href="/">Back to Sampios</a></div>
+    </div>
+  </main>
+  <footer>
+    <p><a href="https://video.sampios.com/terms.html">Terms</a> · <a href="https://video.sampios.com/privacy.html">Privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+</body>
+</html>
