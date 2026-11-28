@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sampios – practical AI tools for creators and learning teams</title>
-  <meta name="description" content="Sampios builds simple AI tools: Faceless Video for short-form creators, and MiniLearning Suite for training teams.">
-  <meta property="og:title" content="Sampios – practical AI tools for creators and learning teams">
-  <meta property="og:description" content="Faceless Video for short-form creators. MiniLearning Suite for training teams.">
+  <title>Sampios – practical AI tools for creators, trainers and learning teams</title>
+  <meta name="description" content="Sampios builds simple tools: Faceless Video for short-form creators, MiniLearning Suite for training teams, and Tutor Companion for private tutors.">
+  <meta property="og:title" content="Sampios – practical AI tools for creators, trainers and learning teams">
+  <meta property="og:description" content="Faceless Video for creators. MiniLearning Suite for training teams. Tutor Companion for private tutors.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0f1115">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -34,7 +34,7 @@
     section { padding:40px 0; border-top:1px solid var(--line); }
     h2 { font-size:28px; text-align:center; margin:0 0 8px; }
     .sub { text-align:center; color:var(--muted); margin:0 0 26px; }
-    .products { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .products { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
     .product { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px; display:flex; flex-direction:column; gap:10px; }
     .product h3 { margin:0; font-size:22px; }
     .tag { align-self:flex-start; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--line); }
@@ -48,6 +48,19 @@
     .values h3 { margin:0 0 6px; font-size:17px; }
     .values p { margin:0; color:var(--muted); font-size:15px; }
     .contact { text-align:center; }
+    .feature { display:grid; grid-template-columns:1.05fr 1fr; gap:34px; align-items:start; }
+    .feature h2 { text-align:left; font-size:32px; line-height:1.18; margin:0 0 14px; }
+    .feature .eyebrow { margin-bottom:8px; }
+    .feature p { color:var(--muted); font-size:17px; margin:0 0 14px; }
+    .feature .row { justify-content:flex-start; margin-top:20px; }
+    .checks { list-style:none; margin:0; padding:24px; background:var(--panel); border:1px solid var(--line); border-radius:14px; }
+    .checks li { position:relative; padding:0 0 12px 30px; margin:0 0 12px; border-bottom:1px solid var(--line); color:#d6dae2; font-size:16px; }
+    .checks li:last-child { border-bottom:0; margin-bottom:0; padding-bottom:0; }
+    .checks li::before { content:"\2713"; position:absolute; left:0; top:0; color:var(--ok); font-weight:800; }
+    .note { font-size:14px; color:var(--muted); margin:16px 0 0; }
+    .product .field-row { flex-direction:column; }
+    .product .field-row input { margin-top:0; }
+    .linkedin { display:inline-block; margin-top:14px; }
     footer { text-align:center; color:var(--muted); font-size:13px; padding:24px; border-top:1px solid var(--line); }
     .inline-form { margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
     .inline-form label { display:block; font-size:14px; color:var(--muted); margin-bottom:6px; }
@@ -63,20 +76,21 @@
     .contact-form button { cursor:pointer; font:inherit; font-weight:600; }
     .small { font-size:13px; color:var(--muted); margin:14px 0 0; }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
-    @media (max-width:760px) { h1 { font-size:32px; } .products, .values { grid-template-columns:1fr; } nav a { margin-left:14px; } }
+    @media (max-width:900px) { .products { grid-template-columns:1fr; } .feature { grid-template-columns:1fr; } }
+    @media (max-width:760px) { h1 { font-size:32px; } .values { grid-template-columns:1fr; } nav a { margin-left:14px; } .feature h2 { font-size:26px; } }
   </style>
 </head>
 <body>
   <header>
     <a class="brand" href="/">Sampios<span>.</span></a>
-    <nav><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#products">Products</a><a href="#minilearning">MiniLearning</a><a href="#tutor">Tutor</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main>
     <div class="hero">
       <p class="eyebrow">Sampios</p>
-      <h1>Practical AI tools for creators and learning teams</h1>
-      <p class="lead">Simple, focused apps that save you hours: make short videos without a camera, and run training without heavy software.</p>
+      <h1>Practical AI tools for creators, trainers and learning teams</h1>
+      <p class="lead">Simple, focused apps that save you hours: make short videos without a camera, run training without heavy software, and keep your tutoring business in order.</p>
       <div class="row">
         <a class="button" href="#products">See our products</a>
         <a class="button ghost" href="#contact">Get in touch</a>
@@ -104,14 +118,14 @@
         <div class="product">
           <span class="tag soon">Early access</span>
           <h3>Sampios MiniLearning Suite</h3>
-          <p>A light learning platform for small teams and trainers: courses, learners and training records in one simple place.</p>
+          <p>A simple, affordable training solution for startups, small businesses and departmental teams: courses, learners, quizzes and records in one place.</p>
           <ul>
             <li>Course catalogues and training assignments</li>
             <li>Quizzes and skills tracking</li>
             <li>AI scripts and text-to-video for learning content</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://learn.sampios.com/">Open MiniLearning Suite</a>
+            <a class="button" href="https://learn.sampios.com/">Open the app</a>
           </div>
           <form class="inline-form" name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="early-access">
@@ -123,6 +137,75 @@
               <button type="submit" class="button ghost">Keep me posted</button>
             </div>
           </form>
+        </div>
+        <div class="product">
+          <span class="tag soon">Early access</span>
+          <h3>Sampios Tutor Companion</h3>
+          <p>A calm workspace for private tutors: your students, lessons, payments and progress notes in one place, so admin stops eating your evenings.</p>
+          <ul>
+            <li>Students, weekly schedule and attendance</li>
+            <li>See who has paid at a glance</li>
+            <li>Progress notes and parent reports</li>
+          </ul>
+          <div class="row">
+            <a class="button" href="https://sampios-tutor.netlify.app/">Open Tutor Companion</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="minilearning">
+      <div class="feature">
+        <div>
+          <p class="eyebrow">Sampios MiniLearning Suite</p>
+          <h2>Introducing Sampios MiniLearning Suite</h2>
+          <p>Not every organisation needs an expensive Learning Management System (LMS: software that gives people training and records who finished it).</p>
+          <p>That is why I created Sampios MiniLearning Suite: a simple, affordable training solution for startups, small businesses and departmental teams.</p>
+          <p>Whether you are growing a small team or managing training inside a larger organisation, it can be tailored to your needs. I built it drawing on experience of managing enterprise LMS ecosystems supporting 50,000+ learners.</p>
+          <div class="row">
+            <a class="button" href="https://learn.sampios.com/">Try the app</a>
+            <a class="button ghost" href="/?topic=MiniLearning%20Suite#contact">Request a demo</a>
+          </div>
+          <a class="linkedin" href="https://www.linkedin.com/in/samuel-sule-9854906a" target="_blank" rel="noopener">Or message me on LinkedIn</a>
+        </div>
+        <div>
+          <ul class="checks">
+            <li><b>Built and tested for 2,000 learners</b>, 10,000 training assignments and 20 courses</li>
+            <li><b>Live dashboards</b> that update as you record progress: completion, overdue work and skills gaps</li>
+            <li><b>Reports for stakeholders</b>, ready to download, plus certificates for finished training</li>
+            <li><b>Make your own lessons and quizzes</b>, with AI help to draft them</li>
+            <li><b>Turn a lesson into a narrated training video</b> in English, Polish or German</li>
+            <li><b>Export to other systems</b> as SCORM (the standard package that learning systems accept) or as a web page</li>
+            <li><b>Streamline onboarding and development</b> with assignments, due dates and ready-to-send reminder emails</li>
+          </ul>
+          <p class="note">The app runs in your browser and keeps your records on your own device, with backups you control. Studio-quality video voices use your own Microsoft Azure Speech key. Not sure it fits? Ask me for a short demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tutor">
+      <div class="feature">
+        <div>
+          <p class="eyebrow">Sampios Tutor Companion</p>
+          <h2>Great tutors teach. Admin should not eat the evening.</h2>
+          <p>Sampios Tutor Companion puts everything a private tutor or small tutoring business needs in one calm place: every learner, your week, who has paid, and what to work on next.</p>
+          <p>It is made for private tutors and small tutoring businesses: quick to use between lessons, and clear enough to share with parents.</p>
+          <div class="row">
+            <a class="button" href="https://sampios-tutor.netlify.app/">Try Tutor Companion</a>
+            <a class="button ghost" href="/?topic=Tutor%20Companion#contact">Ask a question</a>
+          </div>
+        </div>
+        <div>
+          <ul class="checks">
+            <li><b>Every learner in one place</b>, with their lessons and history</li>
+            <li><b>Plan your week</b> and mark attendance fast</li>
+            <li><b>See who has paid</b> at a glance</li>
+            <li><b>Record small wins</b> in progress notes and plan what comes next</li>
+            <li><b>Send clear parent reports</b> in a click</li>
+            <li><b>A tutor toolkit</b> for everyday teaching tasks</li>
+            <li><b>Use it in English, Polish or German</b></li>
+          </ul>
+          <p class="note">Your records stay in your own browser unless you choose to connect your own cloud database. Export a backup any time. A new copy starts with a few fictional students so you can look around: clear them before you add real learners.</p>
         </div>
       </div>
     </section>
@@ -139,7 +222,7 @@
 
     <section id="contact" class="contact">
       <h2>Contact</h2>
-      <p class="sub">Questions, ideas or partnerships? Send us a message and we will reply by email.</p>
+      <p class="sub">Interested in a trial or demo? Questions, ideas or partnerships? Send a message and I will reply by email.</p>
       <form class="contact-form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
         <p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
@@ -151,13 +234,14 @@
           <select name="topic">
             <option>Faceless Video</option>
             <option>MiniLearning Suite</option>
+            <option>Tutor Companion</option>
             <option>Partnership</option>
             <option>Something else</option>
           </select>
         </label>
         <label>Message <textarea name="message" rows="5" required maxlength="3000"></textarea></label>
         <button type="submit" class="button">Send message</button>
-        <p class="small">Or email <a href="mailto:support@sampios.com">support@sampios.com</a>. We use your details only to reply to you. See our <a href="https://video.sampios.com/privacy.html">Privacy Policy</a>.</p>
+        <p class="small">Or email <a href="mailto:support@sampios.com">support@sampios.com</a>, or find me on <a href="https://www.linkedin.com/in/samuel-sule-9854906a" target="_blank" rel="noopener">LinkedIn</a>. We use your details only to reply to you. See our <a href="https://video.sampios.com/privacy.html">Privacy Policy</a>.</p>
       </form>
       <p class="sub" style="margin-top:22px">Sampios Freelancing · Warsaw, Poland</p>
     </section>
@@ -167,5 +251,12 @@
     <p><a href="https://video.sampios.com/terms.html">Terms</a> · <a href="https://video.sampios.com/privacy.html">Privacy</a></p>
     <p>© 2026 Sampios</p>
   </footer>
+  <script>
+    (function () {
+      var t = new URLSearchParams(location.search).get('topic');
+      var sel = document.querySelector('select[name="topic"]');
+      if (t && sel) { for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].text === t) { sel.selectedIndex = i; break; } } }
+    })();
+  </script>
 </body>
 </html>
