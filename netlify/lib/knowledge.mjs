@@ -13,6 +13,7 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 - Automation: choose days and a time once (every day, 3 times a week, weekdays, weekly or chosen days); new videos are made automatically and saved in "My videos" for 7 days. Automatic videos cost 2 extra credits each.
 - Credits: a Basic video (stock photos) costs 1 credit, a Standard video (AI pictures) 3 credits, each moving or talking scene 6 more. New accounts get 6 free credits. Free videos carry a small "Made with Sampios" watermark; paid plans remove it.
 - Plans (US dollars, tax included): Starter $16/month (90 credits a month), Creator $35/month (300 credits, most popular), Pro $59/month (600 credits). Yearly plans cost the same as 10 months (2 months free): $160, $350, $590; credits still arrive monthly. Unused credits carry over. Cancel any time in Billing.
+- Credit packs (one-time top-ups, no plan needed, credits never expire, watermark stays unless on a plan): 50 credits $12, 150 credits $29, 400 credits $69. Buy in Billing.
 - Refer & earn: when a friend who joined through your link makes their first payment, the friend gets 30 bonus credits and you get 50.
 
 2. Sampios MiniLearning Suite - https://learn.sampios.com (early access)
