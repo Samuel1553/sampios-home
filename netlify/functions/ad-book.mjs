@@ -21,6 +21,9 @@ export default handle(async (req, context) => {
   const base = siteUrl(req);
   const session = await stripeRequest("POST", "/v1/checkout/sessions", {
     mode: "payment",
+    // Ads are sold by Sampios directly, not through Link's Managed Payments
+    // (which only covers eligible software products and is on by default).
+    managed_payments: { enabled: false },
     customer_email: ad.email,
     client_reference_id: ad.id,
     line_items: [
