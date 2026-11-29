@@ -10,8 +10,36 @@
   var spot = document.getElementById("spotlight");
   var partners = document.getElementById("partners");
   if (!spot && !partners) return;
-  fetch("/api/ads").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-    if (!d) return;
+  // When a slot has no paid ad, show an animated "Advertise here" card instead.
+  function houseSpot() {
+    var a = el("a", "spot-card house"); a.href = "/advertise.html";
+    var art = el("div", "house-art");
+    art.appendChild(el("span", "house-mega", "Your brand here"));
+    a.appendChild(art);
+    var body = el("div", "spot-body");
+    body.appendChild(el("span", "sponsored", "Advertise on Sampios"));
+    body.appendChild(el("h3", null, "Reach creators, trainers and tutors"));
+    body.appendChild(el("p", null, "Put your product in this spot from $25 a week. Book and pay online in minutes."));
+    body.appendChild(el("span", "spot-go", "Advertise here →"));
+    a.appendChild(body);
+    spot.querySelector(".spot-slot").appendChild(a);
+    spot.hidden = false;
+  }
+  function housePartner(grid) {
+    var a = el("a", "partner house"); a.href = "/advertise.html";
+    a.appendChild(el("span", "sponsored", "Your listing here"));
+    a.appendChild(el("b", null, "Become a partner pick"));
+    a.appendChild(el("p", null, "Show your tool or service to our visitors for 30 days, from $29."));
+    a.appendChild(el("small", null, "Advertise here →"));
+    grid.appendChild(a);
+  }
+  fetch("/api/ads").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
+    d = d || { spotlight: [], listing: [] };
+    if (spot && !(d.spotlight && d.spotlight.length)) houseSpot();
+    if (partners && (!d.listing || d.listing.length < 6)) {
+      housePartner(partners.querySelector(".partner-grid"));
+      partners.hidden = false;
+    }
     if (spot && d.spotlight && d.spotlight.length) {
       var ad = d.spotlight[0];
       var a = link(ad, "spot-card");
@@ -37,5 +65,5 @@
       });
       partners.hidden = false;
     }
-  }).catch(function () {});
+  });
 })();
