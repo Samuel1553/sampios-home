@@ -37,13 +37,19 @@
   // Show text safely and turn plain web addresses into links.
   function addMsg(who, text) {
     var m = el("div", "sampi-msg " + who);
-    String(text).split(/(https?:\/\/[^\s)]+)/g).forEach(function (part, i) {
-      if (i % 2 === 1) {
-        var a = el("a", null, part.replace(/[.,]$/, ""));
-        a.href = part.replace(/[.,]$/, ""); a.target = "_blank"; a.rel = "noopener";
-        m.appendChild(a);
-        if (/[.,]$/.test(part)) m.appendChild(document.createTextNode(part.slice(-1)));
-      } else m.appendChild(document.createTextNode(part));
+    // Plain text only: **bold** becomes bold, web addresses become links, "- " lists become bullets.
+    var clean = String(text).replace(/^#{1,6}\s+/gm, "").replace(/^\s*[-*]\s+/gm, "• ");
+    clean.split(/(\*\*[^*]+\*\*)/g).forEach(function (chunk) {
+      var target = m;
+      if (/^\*\*[^*]+\*\*$/.test(chunk)) { target = el("b"); m.appendChild(target); chunk = chunk.slice(2, -2); }
+      chunk.split(/(https?:\/\/[^\s)]+)/g).forEach(function (part, i) {
+        if (i % 2 === 1) {
+          var url = part.replace(/[.,]$/, "");
+          var a = el("a", null, url); a.href = url; a.target = "_blank"; a.rel = "noopener";
+          target.appendChild(a);
+          if (url !== part) target.appendChild(document.createTextNode(part.slice(-1)));
+        } else target.appendChild(document.createTextNode(part));
+      });
     });
     log.appendChild(m); log.scrollTop = log.scrollHeight;
     return m;
