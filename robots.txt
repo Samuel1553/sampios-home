@@ -3,3 +3,5 @@ Disallow: /admin.html
 Disallow: /ad-status.html
 Disallow: /api/
 Disallow: /go/
+
+Sitemap: https://sampios.com/sitemap.xml
