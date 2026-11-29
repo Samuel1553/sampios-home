@@ -38,6 +38,7 @@ assert.equal(r.status, 200); assert.match((await r.json()).url, /^https:\/\/chec
 const sent = new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body);
 assert.equal(sent.get("line_items[0][price_data][unit_amount]"), "2500");
 assert.equal(sent.get("mode"), "payment");
+assert.equal(sent.get("managed_payments[enabled]"), "false");
 const adId = sent.get("metadata[ad_id]");
 assert.match(adId, /^[a-f0-9]{16}$/);
 // not public before payment + review
