@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /ad-status.html
+Disallow: /api/
+Disallow: /go/

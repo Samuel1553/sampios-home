@@ -1,0 +1,51 @@
+// Advertiser books an ad: checks it, saves it, and opens Stripe Checkout. POST /api/ads/book
+import { handle, json, readJson, sameOrigin, siteUrl, visitorKey, today, HttpError } from "../lib/util.mjs";
+import { bump } from "../lib/store.mjs";
+import { validateBooking, hasRoom, createAd, saveAd } from "../lib/ads.mjs";
+import { stripeRequest } from "../lib/stripe.mjs";
+
+export const config = { path: "/api/ads/book", method: ["POST"] };
+
+export default handle(async (req, context) => {
+  sameOrigin(req);
+  if ((await bump("limits", `book/${today()}/${visitorKey(req, context)}`)) > 10) {
+    throw new HttpError(429, "Too many bookings from your connection today. Please email support@sampios.com.");
+  }
+  const input = await readJson(req, 600_000);
+  if (input.website_confirm) throw new HttpError(400, "Invalid request."); // honeypot field for bots
+  const { pkg, fields, image } = validateBooking(input);
+  if (!(await hasRoom(pkg.placement, fields.start_date, pkg.days))) {
+    throw new HttpError(409, "That placement is fully booked for those dates. Please choose a later start date.");
+  }
+  const ad = await createAd(fields, image);
+  const base = siteUrl(req);
+  const session = await stripeRequest("POST", "/v1/checkout/sessions", {
+    mode: "payment",
+    customer_email: ad.email,
+    client_reference_id: ad.id,
+    line_items: [
+      {
+        quantity: 1,
+        price_data: {
+          currency: "usd",
+          unit_amount: pkg.price,
+          tax_behavior: "inclusive",
+          product_data: {
+            name: `Sampios advertising: ${pkg.name}`,
+            description: `${fields.business} - starts ${fields.start_date}`,
+            ...(process.env.STRIPE_ADS_TAX_CODE ? { tax_code: process.env.STRIPE_ADS_TAX_CODE } : {}),
+          },
+        },
+      },
+    ],
+    invoice_creation: { enabled: true },
+    metadata: { kind: "ad", ad_id: ad.id },
+    payment_intent_data: { metadata: { kind: "ad", ad_id: ad.id } },
+    success_url: `${base}/ad-status.html?id=${ad.id}&t=${ad.token}&paid=1`,
+    cancel_url: `${base}/advertise.html?cancelled=1#book`,
+    expires_at: Math.floor(Date.now() / 1000) + 60 * 60,
+  });
+  ad.session_id = session.id;
+  await saveAd(ad);
+  return json({ url: session.url });
+});

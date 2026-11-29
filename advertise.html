@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advertise on Sampios</title>
+  <meta name="description" content="Put your business in front of creators, trainers, tutors and small business owners on sampios.com. Book and pay online; every ad is reviewed by a person.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Sampios<span>.</span></a>
+    <nav><a href="/#products">Products</a><a href="#rates">Rates</a><a href="#rules">Rules</a><a href="#book">Book an ad</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>Advertise to creators, trainers and tutors</h1>
+      <p class="lead">sampios.com is home to Sampios Faceless Video, MiniLearning Suite and Tutor Companion. Our visitors are content creators, learning teams, private tutors and small business owners looking for practical tools.</p>
+      <a class="button" href="#book">Book an ad</a>
+      <a class="button ghost" href="#rates">See rates</a>
+    </div>
+
+    <section id="rates">
+      <h2>Launch rates</h2>
+      <p class="muted">Simple flat prices in US dollars, tax included. No contracts. Every ad is labelled "Sponsored" and checked by a person before it goes live. If we don't approve it, you get a full refund.</p>
+      <div class="grid3">
+        <div class="card">
+          <h3>Spotlight banner</h3>
+          <div class="price">$25 <small>/ 7 days</small></div>
+          <ul><li>Top of the home page, under the main heading</li><li>Picture, headline, short text and link</li><li>Up to 3 advertisers share it in rotation</li></ul>
+        </div>
+        <div class="card">
+          <h3>Spotlight banner</h3>
+          <div class="price">$79 <small>/ 30 days</small></div>
+          <ul><li>Same place, for a full month</li><li>About 26% cheaper per day than weekly</li><li>Best for launches and offers</li></ul>
+        </div>
+        <div class="card">
+          <h3>Partner listing</h3>
+          <div class="price">$29 <small>/ 30 days</small></div>
+          <ul><li>A card in "Partner picks" on the home page</li><li>Headline, short text and link</li><li>Up to 6 partners at a time</li></ul>
+        </div>
+      </div>
+      <p class="small">You get a private page showing your ad's views and clicks. These are launch prices: sampios.com is a young website and its traffic is still growing, so rates will be reviewed as it grows. Bookings already paid keep their price.</p>
+    </section>
+
+    <section id="rules">
+      <h2>Ad rules</h2>
+      <div class="two">
+        <div class="card">
+          <h3>We welcome</h3>
+          <ul><li>Tools, apps and services for creators, educators and small businesses</li><li>Courses, events, communities and books</li><li>Honest offers with a clear price or free trial</li></ul>
+        </div>
+        <div class="card">
+          <h3>We don't accept</h3>
+          <ul><li>Adult content, gambling, weapons, drugs, tobacco or vaping</li><li>Crypto trading, "get rich quick" or misleading health claims</li><li>Hate, harassment, scams, copied brands, or anything illegal</li></ul>
+        </div>
+      </div>
+      <p class="small">Your link must go to a working https:// website that matches the ad. We may decline any ad without giving a reason; you are then refunded in full. We can remove a live ad that breaks these rules; in that case we refund the unused days. Ads are reviewed within 1 working day, usually sooner. By booking you confirm you have the rights to the text and picture you send.</p>
+    </section>
+
+    <section id="book">
+      <h2>Book an ad</h2>
+      <div class="notice warn" id="cancelled" hidden>Payment was cancelled. Your ad was not booked, and you were not charged. You can try again below.</div>
+      <form class="form" id="adForm" novalidate>
+        <div class="two">
+          <label>Package
+            <select name="package" id="package" required>
+              <option value="spotlight7">Spotlight banner – 7 days – $25</option>
+              <option value="spotlight30">Spotlight banner – 30 days – $79</option>
+              <option value="listing30">Partner listing – 30 days – $29</option>
+            </select>
+          </label>
+          <label>Start date <input type="date" name="start_date" id="start" required></label>
+          <label>Business name <input name="business" id="business" maxlength="60" required autocomplete="organization"></label>
+          <label>Your email (for the receipt and your stats link) <input type="email" name="email" maxlength="120" required autocomplete="email"></label>
+        </div>
+        <label>Headline (up to 60 characters) <input name="headline" id="headline" maxlength="60" required></label>
+        <label>Short text (up to 140 characters) <textarea name="text" id="text" rows="2" maxlength="140" required></textarea></label>
+        <label>Website address <input type="url" name="url" maxlength="300" required placeholder="https://"></label>
+        <label id="imageWrap">Picture for the banner (PNG, JPG or WebP, under 400 KB, ideally 1200 × 750)
+          <input type="file" id="image" accept="image/png,image/jpeg,image/webp">
+        </label>
+        <p class="hp"><label>Leave this empty <input name="website_confirm" tabindex="-1" autocomplete="off"></label></p>
+        <p class="tag">Preview</p>
+        <div class="preview" id="preview">
+          <img id="pvImg" alt="" hidden>
+          <div><span class="tag" id="pvBiz">Sponsored</span><h3 id="pvHead">Your headline</h3><p id="pvText">Your short text appears here.</p></div>
+        </div>
+        <label class="check" style="margin-top:16px"><input type="checkbox" name="agree" id="agree"> <span>I accept the ad rules above and confirm I have the rights to this text and picture.</span></label>
+        <button class="button" type="submit" id="payBtn">Continue to payment</button>
+        <p class="msg" id="msg" role="status"></p>
+        <p class="small">Secure card payment by Stripe. You'll get a receipt by email and a private link to follow your ad. Questions? Email support@sampios.com or <a href="#" data-open-sampi>ask Sampi</a>.</p>
+      </form>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/advertise.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
