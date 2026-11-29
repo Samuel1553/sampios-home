@@ -1,10 +1,33 @@
 # Sampios company website (sampios.com)
 
-Plain static site, published by Netlify.
+Static pages published by Netlify, plus a few small server functions.
 
-- `index.html` – home page (products, contact form, early-access form)
-- `thanks.html` – shown after a form is sent
+- `index.html` – home page (products, sponsored ads, contact form, early-access form)
+- `advertise.html` – rates, ad rules and the booking form (pays with Stripe)
+- `ad-status.html` – advertiser's private page (status, views, clicks); link is sent after payment
+- `admin.html` – your ad review desk (approve, reject and refund, pause)
+- `website-privacy.html` – privacy notice for sampios.com
+- `sampi.js` / `sampi.css` – Sampi, the chat assistant (answers come from `netlify/functions/chat.mjs`; its knowledge is in `netlify/lib/knowledge.mjs` – update it when prices or products change)
+- `netlify/functions/` – chat, ad booking, Stripe webhook, ad images, click counter, admin, daily clean-up
 - `_redirects` – old links forwarded to video.sampios.com / learn.sampios.com
-- Files put in this folder (PDFs, images) are online at sampios.com/<file name>
 
-Forms are handled by Netlify Forms (form detection is on in the Netlify project).
+Data (ads, pictures, counters) is kept in Netlify Blobs (built into Netlify; no database needed).
+
+## Settings (Netlify → Project configuration → Environment variables)
+
+| Name | What |
+|---|---|
+| `ANTHROPIC_API_KEY` | Claude key for Sampi (secret) |
+| `STRIPE_SECRET_KEY` | Stripe key for ad payments (secret). Use a test key on deploy previews |
+| `STRIPE_WEBHOOK_SECRET` | Signing secret of the webhook `https://sampios.com/api/ads/stripe-webhook` (events: `checkout.session.completed`, `checkout.session.expired`) |
+| `ADMIN_KEY` | Long random password for admin.html (at least 24 characters, secret) |
+| `RATE_SALT` | Any long random text (secret); used to make visitor codes for rate limits |
+| `CLAUDE_MODEL` | Optional. Defaults to `claude-haiku-5-5` |
+| `CHAT_LIMIT_PER_VISITOR`, `CHAT_LIMIT_PER_DAY` | Optional. Defaults 40 and 1500 questions |
+| `STRIPE_ADS_TAX_CODE` | Optional Stripe tax code for advertising |
+
+## Prices
+
+In `netlify/lib/ads.mjs` (`PACKAGES`), on `advertise.html` and in `netlify/lib/knowledge.mjs`. Change all three together.
+
+`npm test` runs the checks in `scripts/test.mjs`.

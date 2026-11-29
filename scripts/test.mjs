@@ -1,0 +1,87 @@
+// Checks the server functions with an in-memory store and fake Stripe / Claude.
+import assert from "node:assert/strict";
+import { createHmac } from "node:crypto";
+globalThis.__MEM_STORES = {};
+Object.assign(process.env, { STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ADMIN_KEY: "a".repeat(30), ANTHROPIC_API_KEY: "k", URL: "https://sampios.com", CHAT_LIMIT_PER_VISITOR: "3" });
+
+const calls = [];
+globalThis.fetch = async (url, opts = {}) => {
+  calls.push({ url: String(url), opts });
+  if (String(url).includes("/v1/checkout/sessions")) return new Response(JSON.stringify({ id: "cs_test_1", url: "https://checkout.stripe.com/c/pay/cs_test_1" }));
+  if (String(url).includes("/v1/refunds")) return new Response(JSON.stringify({ id: "re_1" }));
+  if (String(url).includes("anthropic")) return new Response(JSON.stringify({ content: [{ type: "text", text: "Plans start at $16 a month. See https://video.sampios.com." }] }));
+  throw new Error("unexpected fetch " + url);
+};
+
+const mod = async (n) => (await import(`../netlify/functions/${n}.mjs`)).default;
+const book = await mod("ad-book"), webhook = await mod("ad-webhook"), admin = await mod("ad-admin"), ads = await mod("ads"), status = await mod("ad-status"), click = await mod("ad-click"), image = await mod("ad-image"), chat = await mod("chat");
+const post = (path, body, headers = {}) => new Request("https://sampios.com" + path, { method: "POST", headers: { "content-type": "application/json", origin: "https://sampios.com", ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) });
+const get = (path, headers = {}) => new Request("https://sampios.com" + path, { headers });
+const ctx = { ip: "1.2.3.4" };
+const PNG = "data:image/png;base64," + Buffer.concat([Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]), Buffer.alloc(100)]).toString("base64");
+const today = new Date().toISOString().slice(0, 10);
+const good = { package: "spotlight7", business: "Acme Tools", email: "Ann@Acme.com", headline: "Edit videos 2x faster", text: "Acme helps creators cut and caption clips in minutes.", url: "https://acme.example.com/promo", start_date: today, agree: true, image: PNG };
+
+// 1. Validation
+let r = await book(post("/api/ads/book", { ...good, url: "http://acme.com" }), ctx);
+assert.equal(r.status, 400); assert.match((await r.json()).error, /https/);
+r = await book(post("/api/ads/book", { ...good, image: "data:image/png;base64," + Buffer.from("<svg onload=alert(1)>").toString("base64") }), ctx);
+assert.equal(r.status, 400); assert.match((await r.json()).error, /picture/);
+r = await book(post("/api/ads/book", { ...good, agree: false }), ctx); assert.equal(r.status, 400);
+r = await book(post("/api/ads/book", good, { origin: "https://evil.example" }), ctx); assert.equal(r.status, 403);
+r = await book(post("/api/ads/book", { ...good, website_confirm: "x" }), ctx); assert.equal(r.status, 400);
+r = await book(post("/api/ads/book", { ...good, headline: "<b>Hi</b>‮evil" }), ctx);
+assert.equal(r.status, 200, "booking with odd chars still works (text is stored as plain text)");
+// 2. Booking
+r = await book(post("/api/ads/book", good), ctx);
+assert.equal(r.status, 200); assert.match((await r.json()).url, /^https:\/\/checkout\.stripe\.com/);
+const sent = new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body);
+assert.equal(sent.get("line_items[0][price_data][unit_amount]"), "2500");
+assert.equal(sent.get("mode"), "payment");
+const adId = sent.get("metadata[ad_id]");
+assert.match(adId, /^[a-f0-9]{16}$/);
+// not public before payment + review
+assert.equal((await (await ads(get("/api/ads"))).json()).spotlight.length, 0);
+// 3. Webhook: bad signature refused, good one marks paid
+const event = JSON.stringify({ type: "checkout.session.completed", data: { object: { payment_status: "paid", amount_total: 2500, payment_intent: "pi_1", metadata: { kind: "ad", ad_id: adId } } } });
+r = await webhook(post("/api/ads/stripe-webhook", event, { "stripe-signature": "t=1,v1=bad" })); assert.equal(r.status, 400);
+const t = Math.floor(Date.now() / 1000), sig = createHmac("sha256", "whsec_test").update(`${t}.${event}`).digest("hex");
+r = await webhook(post("/api/ads/stripe-webhook", event, { "stripe-signature": `t=${t},v1=${sig}` })); assert.equal(r.status, 200);
+// 4. Admin: wrong key refused, list, approve
+r = await admin(get("/api/ads/admin", { "x-admin-key": "wrong" }), ctx); assert.equal(r.status, 401);
+r = await admin(get("/api/ads/admin", { "x-admin-key": "a".repeat(30) }), ctx);
+const list = (await r.json()).ads; const mine = list.find((a) => a.id === adId);
+assert.equal(mine.status, "in_review"); assert.equal(mine.token, undefined, "token never sent to admin list"); assert.match(mine.image, /^data:image\/png;base64,/);
+r = await admin(post("/api/ads/admin", { action: "approve", id: adId }, { "x-admin-key": "a".repeat(30) }), ctx);
+assert.equal((await r.json()).status, "live");
+// 5. Public list, image, click
+const pub = await (await ads(get("/api/ads", { "user-agent": "Mozilla" }))).json();
+assert.equal(pub.spotlight.length, 1); assert.equal(pub.spotlight[0].link, `/go/ad/${adId}`);
+assert.equal(pub.spotlight[0].email, undefined, "advertiser email not public");
+r = await image(get(`/api/ads/image/${adId}`), { params: { id: adId } }); assert.equal(r.status, 200); assert.equal(r.headers.get("content-type"), "image/png");
+r = await click(get(`/go/ad/${adId}`, { "user-agent": "Mozilla" }), { params: { id: adId } }); assert.equal(r.status, 302); assert.equal(r.headers.get("location"), "https://acme.example.com/promo");
+// 6. Status page needs the token
+const ad = JSON.parse(await globalThis.__MEM_STORES.ads.get(`ad/${adId}`).data);
+r = await status(get(`/api/ads/status?id=${adId}&t=nope`)); assert.equal(r.status, 404);
+const st = await (await status(get(`/api/ads/status?id=${adId}&t=${ad.token}`))).json();
+assert.equal(st.status, "live"); assert.equal(st.stats.views, 1); assert.equal(st.stats.clicks, 1);
+// 7. Capacity: 3 spotlight max; reject refunds
+for (let i = 0; i < 2; i++) await book(post("/api/ads/book", good), { ip: "9.9.9." + i }); // the odd-chars booking, the live ad and these fill 3+ places
+r = await book(post("/api/ads/book", good), { ip: "8.8.8.8" });
+assert.equal(r.status, 409, "4th overlapping spotlight booking refused");
+r = await admin(post("/api/ads/admin", { action: "reject", id: adId, reason: "Link broken" }, { "x-admin-key": "a".repeat(30) }), ctx);
+assert.equal((await r.json()).refunded, true);
+assert.ok(calls.some((c) => c.url.includes("/v1/refunds") && String(c.opts.body).includes("payment_intent=pi_1")));
+r = await image(get(`/api/ads/image/${adId}`), { params: { id: adId } }); assert.equal(r.status, 404, "picture deleted after reject");
+// 8. Chat
+r = await chat(post("/api/chat", { messages: [{ role: "user", content: "How much?" }] }), ctx);
+assert.match((await r.json()).reply, /\$16/);
+const sentChat = JSON.parse(calls.filter((c) => c.url.includes("anthropic")).pop().opts.body);
+assert.match(sentChat.system, /You are Sampi/); assert.equal(sentChat.max_tokens, 450);
+r = await chat(post("/api/chat", { messages: [{ role: "assistant", content: "x" }] }), ctx); assert.equal(r.status, 400);
+await chat(post("/api/chat", { messages: [{ role: "user", content: "a" }] }), ctx);
+await chat(post("/api/chat", { messages: [{ role: "user", content: "b" }] }), ctx);
+r = await chat(post("/api/chat", { messages: [{ role: "user", content: "c" }] }), ctx);
+assert.match((await r.json()).reply, /limit/, "per-visitor limit");
+r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }, { origin: "https://evil.example" }), ctx); assert.equal(r.status, 403);
+console.log("All checks passed.");

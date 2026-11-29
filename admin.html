@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ad review – Sampios</title>
+  <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css">
+  <style>.ad{margin:14px 0}.ad .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#2c313c}.pill.in_review{background:#6b4a1f;color:#ffd9a0}.pill.live{background:#245c45;color:#c8f5df}.pill.rejected{background:#5c2424;color:#ffd0d0}</style>
+</head>
+<body>
+  <header><a class="brand" href="/">Sampios<span>.</span></a><nav><a href="#" id="signout">Sign out</a></nav></header>
+  <main>
+    <div class="hero">
+      <h1>Ad review</h1>
+      <form class="form" id="login">
+        <label>Admin key <input type="password" id="key" autocomplete="current-password" required></label>
+        <button class="button" type="submit">Open</button>
+        <p class="small">The key is the ADMIN_KEY value in Netlify. It stays in this browser tab only and is cleared when you close it.</p>
+      </form>
+      <p class="msg" id="msg" role="status"></p>
+      <div id="list"></div>
+    </div>
+  </main>
+  <script src="/admin.js" defer></script>
+</body>
+</html>

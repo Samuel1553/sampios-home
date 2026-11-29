@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/sampi.css">
   <style>
     :root { --bg:#0f1115; --panel:#181b22; --panel-2:#20242d; --line:#2c313c; --text:#eef0f4; --muted:#9aa3b2; --accent:#ff5a36; --accent-2:#ffb020; --ok:#3ccf8e; }
     * { box-sizing: border-box; }
@@ -75,6 +76,23 @@
     .contact-form .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
     .contact-form button { cursor:pointer; font:inherit; font-weight:600; }
     .small { font-size:13px; color:var(--muted); margin:14px 0 0; }
+    .sponsored { display:inline-block; font-size:12px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+    #spotlight { padding:0 0 40px; border-top:0; }
+    .spot-card { display:grid; grid-template-columns:minmax(0,260px) minmax(0,1fr); gap:22px; align-items:center; background:linear-gradient(135deg,#1f1a18,#181b22); border:1px solid var(--line); border-radius:16px; padding:18px; text-decoration:none; color:var(--text); }
+    .spot-card:hover { border-color:#4a3a33; }
+    .spot-card img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; background:#0b0d10; }
+    .spot-card h3 { margin:6px 0 6px; font-size:22px; }
+    .spot-card p { margin:0 0 10px; color:var(--muted); }
+    .spot-go { color:var(--accent-2); font-weight:600; }
+    .spot-card:not(:has(img)) { grid-template-columns:1fr; }
+    .partner-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+    .partner { display:flex; flex-direction:column; gap:6px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; text-decoration:none; color:var(--text); }
+    .partner:hover { border-color:#4a3a33; }
+    .partner p { margin:0; color:var(--muted); font-size:14px; }
+    .partner small { color:var(--accent-2); margin-top:auto; }
+    .adv-cta { text-align:center; margin-top:18px; font-size:14px; color:var(--muted); }
+    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; overflow-x:auto; white-space:nowrap; } nav a:first-child { margin-left:0; } }
+    @media (max-width:760px) { .spot-card { grid-template-columns:1fr; } .partner-grid { grid-template-columns:1fr; } }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
     @media (max-width:900px) { .products { grid-template-columns:1fr; } .feature { grid-template-columns:1fr; } }
     @media (max-width:760px) { h1 { font-size:32px; } .values { grid-template-columns:1fr; } nav a { margin-left:14px; } .feature h2 { font-size:26px; } }
@@ -83,7 +101,7 @@
 <body>
   <header>
     <a class="brand" href="/">Sampios<span>.</span></a>
-    <nav><a href="#products">Products</a><a href="#minilearning">MiniLearning</a><a href="#tutor">Tutor</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#products">Products</a><a href="#minilearning">MiniLearning</a><a href="#tutor">Tutor</a><a href="/advertise.html">Advertise</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main>
@@ -96,6 +114,10 @@
         <a class="button ghost" href="#contact">Get in touch</a>
       </div>
     </div>
+
+    <section id="spotlight" hidden aria-label="Sponsored">
+      <div class="spot-slot"></div>
+    </section>
 
     <section id="products">
       <h2>Our products</h2>
@@ -220,6 +242,13 @@
       </div>
     </section>
 
+    <section id="partners" hidden aria-label="Sponsored partner picks">
+      <h2>Partner picks</h2>
+      <p class="sub">Tools and services from businesses that support Sampios.</p>
+      <div class="partner-grid"></div>
+      <p class="adv-cta">Want to reach creators, trainers and tutors? <a href="/advertise.html">Advertise here</a></p>
+    </section>
+
     <section id="contact" class="contact">
       <h2>Contact</h2>
       <p class="sub">Interested in a trial or demo? Questions, ideas or partnerships? Send a message and I will reply by email.</p>
@@ -241,22 +270,17 @@
         </label>
         <label>Message <textarea name="message" rows="5" required maxlength="3000"></textarea></label>
         <button type="submit" class="button">Send message</button>
-        <p class="small">Or email <a href="mailto:support@sampios.com">support@sampios.com</a>, or find me on <a href="https://www.linkedin.com/in/samuel-sule-9854906a" target="_blank" rel="noopener">LinkedIn</a>. We use your details only to reply to you. See our <a href="https://video.sampios.com/privacy.html">Privacy Policy</a>.</p>
+        <p class="small">Quick question? <a href="#" data-open-sampi>Ask Sampi</a>, our assistant. Or email <a href="mailto:support@sampios.com">support@sampios.com</a>, or find me on <a href="https://www.linkedin.com/in/samuel-sule-9854906a" target="_blank" rel="noopener">LinkedIn</a>. We use your details only to reply to you. See our <a href="https://video.sampios.com/privacy.html">Privacy Policy</a>.</p>
       </form>
       <p class="sub" style="margin-top:22px">Sampios Freelancing · Warsaw, Poland</p>
     </section>
   </main>
 
   <footer>
-    <p><a href="https://video.sampios.com/terms.html">Terms</a> · <a href="https://video.sampios.com/privacy.html">Privacy</a></p>
+    <p><a href="/advertise.html">Advertise</a> · <a href="https://video.sampios.com/terms.html">Terms</a> · <a href="/website-privacy.html">Website privacy</a> · <a href="https://video.sampios.com/privacy.html">App privacy</a></p>
     <p>© 2026 Sampios</p>
   </footer>
-  <script>
-    (function () {
-      var t = new URLSearchParams(location.search).get('topic');
-      var sel = document.querySelector('select[name="topic"]');
-      if (t && sel) { for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].text === t) { sel.selectedIndex = i; break; } } }
-    })();
-  </script>
+  <script src="/site.js" defer></script>
+  <script src="/sampi.js" defer></script>
 </body>
 </html>
