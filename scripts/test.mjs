@@ -85,4 +85,18 @@ await chat(post("/api/chat", { messages: [{ role: "user", content: "b" }] }), ct
 r = await chat(post("/api/chat", { messages: [{ role: "user", content: "c" }] }), ctx);
 assert.match((await r.json()).reply, /limit/, "per-visitor limit");
 r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }, { origin: "https://evil.example" }), ctx); assert.equal(r.status, 403);
+// 8. Search and sharing tags
+{
+  const { readFileSync, existsSync } = await import("node:fs");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  for (const tag of ['property="og:image"', 'property="og:url"', 'name="twitter:card"', 'rel="canonical"', 'name="description"']) assert.ok(home.includes(tag), "home page has " + tag);
+  const ld = home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  assert.ok(ld, "home page has structured data");
+  const graph = JSON.parse(ld[1])["@graph"];
+  assert.ok(graph.some((n) => n["@type"] === "Organization"), "structured data names the organisation");
+  assert.equal(graph.filter((n) => n["@type"] === "SoftwareApplication").length, 3, "three products described");
+  assert.ok(existsSync(new URL("../og-image.png", import.meta.url)), "share picture exists");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  assert.ok(map.includes("<loc>https://sampios.com/</loc>"), "sitemap lists the home page");
+}
 console.log("All checks passed.");
