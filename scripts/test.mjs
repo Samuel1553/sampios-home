@@ -99,4 +99,24 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   assert.ok(map.includes("<loc>https://sampios.com/</loc>"), "sitemap lists the home page");
 }
+// 9. Guides: every page has its tags, its language twin and a sitemap entry
+{
+  const { readFileSync, readdirSync } = await import("node:fs");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  for (const [dir, lang] of [["guides", "en"], ["pl/poradniki", "pl"]]) {
+    for (const f of readdirSync(new URL(`../${dir}/`, import.meta.url))) {
+      const page = readFileSync(new URL(`../${dir}/${f}`, import.meta.url), "utf8");
+      const loc = `https://sampios.com/${dir}/${f === "index.html" ? "" : f}`;
+      assert.ok(page.includes(`<html lang="${lang}">`), `${f} language`);
+      assert.ok(page.includes(`<link rel="canonical" href="${loc}">`), `${f} canonical`);
+      assert.ok(page.includes('hreflang="en"') && page.includes('hreflang="pl"'), `${f} language links`);
+      assert.ok(map.includes(`<loc>${loc}</loc>`), `${f} in sitemap`);
+      const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      assert.ok(ld && JSON.parse(ld[1]), `${f} structured data`);
+      for (const twin of page.matchAll(/hreflang="(en|pl)" href="https:\/\/sampios\.com\/([^"]+)"/g)) {
+        readFileSync(new URL(`../${twin[2].endsWith("/") ? twin[2] + "index.html" : twin[2]}`, import.meta.url)); // twin page exists
+      }
+    }
+  }
+}
 console.log("All checks passed.");

@@ -10,6 +10,7 @@ Static pages published by Netlify, plus a few small server functions.
 - `sampi.js` / `sampi.css` – Sampi, the chat assistant (answers come from `netlify/functions/chat.mjs`; its knowledge is in `netlify/lib/knowledge.mjs` – update it when prices or products change)
 - `netlify/functions/` – chat, ad booking, Stripe webhook, ad images, click counter, admin, daily clean-up
 - `og-image.png` – the picture shown when a sampios.com link is shared (LinkedIn, Facebook, X, WhatsApp). Home page also carries structured data (a hidden description of Sampios and its 3 products for Google) – update it in `index.html` when prices or products change
+- `guides/` and `pl/poradniki/` – free guides in English and Polish. Each English guide has a Polish twin (linked with hreflang tags). Add new guides to the sitemap
 - `sitemap.xml` / `robots.txt` – page list for search engines; add new pages to the sitemap
 - `_redirects` – old links forwarded to video.sampios.com / learn.sampios.com / tutor.sampios.com
 
