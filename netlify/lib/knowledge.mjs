@@ -20,7 +20,7 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 - A simple, affordable training app for startups, small businesses and departmental teams: course catalogues, training assignments with due dates and reminders, quizzes and skills tracking, live dashboards, stakeholder reports, certificates, AI help to draft lessons, narrated training videos in English, Polish or German, export as SCORM (the standard package learning systems accept).
 - Built and tested for 2,000 learners, 10,000 assignments and 20 courses. Records stay on the user's own device with backups they control. Demos on request via the contact form.
 
-3. Sampios Tutor Companion - https://sampios-tutor.netlify.app (early access)
+3. Sampios Tutor Companion - https://tutor.sampios.com (early access)
 - For private tutors and small tutoring businesses: students, weekly schedule and attendance, who has paid, progress notes, parent reports, a tutor toolkit; English, Polish or German. Records stay in the user's browser unless they connect their own cloud database.
 
 4. Advertising on sampios.com - https://sampios.com/advertise.html
