@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to track employee training in Excel, and when to move to an app | Sampios</title>
+  <meta name="description" content="Build a clear training tracker in Excel with a few formulas: status, overdue warnings, renewal dates and a summary. Plus the signs it is time to move to a training app.">
+  <link rel="canonical" href="https://sampios.com/guides/track-employee-training-excel.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/track-employee-training-excel.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/track-employee-training-excel.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/guides/track-employee-training-excel.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="How to track employee training in Excel, and when to move to an app | Sampios">
+  <meta property="og:description" content="Build a clear training tracker in Excel with a few formulas: status, overdue warnings, renewal dates and a summary. Plus the signs it is time to move to a training app.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to track employee training in Excel, and when to move to an app",
+      "description": "Build a clear training tracker in Excel with a few formulas: status, overdue warnings, renewal dates and a summary. Plus the signs it is time to move to a training app.",
+      "inLanguage": "en",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "image": "https://sampios.com/og-image.png",
+      "mainEntityOfPage": "https://sampios.com/guides/track-employee-training-excel.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sampios.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to track employee training in Excel, and when to move to an app",
+          "item": "https://sampios.com/guides/track-employee-training-excel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Sampios<span>.</span></a>
+    <nav><a href="/#products">Products</a><a href="/guides/">Guides</a><a href="/#contact">Contact</a><a href="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html" hreflang="pl" lang="pl">PL</a></nav>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></p>
+    <article>
+      <h1>How to track employee training in Excel, and when to move to an app</h1>
+      <p class="meta">By Samuel Sule · Updated <time datetime="2026-11-30">30 November 2026</time> · <a href="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html" hreflang="pl" lang="pl">Czytaj po polsku</a></p>
+      <p class="lead">Excel is a perfectly good place to start tracking training. With one tidy table and four formulas you can see who is done, who is late and what expires soon.</p>
+<h2>Step 1: One table, one row per assignment</h2>
+<p>Do not build a grid with people down the side and courses across the top. It looks neat but is hard to filter and count. Instead, use one row for each person-and-course pair, with these columns:</p>
+<table>
+<tr><th>Column</th><th>What goes in it</th></tr>
+<tr><td>Employee</td><td>Full name</td></tr>
+<tr><td>Team</td><td>Department or team</td></tr>
+<tr><td>Course</td><td>Course name, always spelled the same way</td></tr>
+<tr><td>Assigned</td><td>Date the course was given</td></tr>
+<tr><td>Due</td><td>Deadline</td></tr>
+<tr><td>Completed</td><td>Date finished (empty if not yet)</td></tr>
+<tr><td>Status</td><td>Formula (step 3)</td></tr>
+<tr><td>Renew by</td><td>Formula (step 4)</td></tr>
+</table>
+<p>Select the data and press <b>Ctrl + T</b> to turn it into an Excel table. Call the table <b>Training</b> (Table Design → Table Name). Tables grow automatically and keep formulas consistent.</p>
+
+<h2>Step 2: Stop typing mistakes</h2>
+<p>Put your list of course names on a second sheet. Then select the Course column and use <b>Data → Data Validation → List</b> pointing to that list. Do the same for Team. Consistent names are what make counting work later.</p>
+
+<h2>Step 3: Status that updates itself</h2>
+<p>In the Status column, enter:</p>
+<pre><code>=IF([@Completed]&lt;&gt;"", "Done", IF(TODAY()&gt;[@Due], "Overdue", "Open"))</code></pre>
+<p>Every morning Excel re-checks the date, so "Open" turns into "Overdue" on its own.</p>
+
+<h2>Step 4: Renewal dates</h2>
+<p>Some training must be repeated, for example every 12 months. In Renew by, enter:</p>
+<pre><code>=IF([@Completed]="", "", EDATE([@Completed], 12))</code></pre>
+<p>Change 12 to the number of months your course is valid for.</p>
+
+<h2>Step 5: Make problems visible</h2>
+<p>Select the Status column, then <b>Home → Conditional Formatting → Highlight Cells Rules → Text that Contains</b>: "Overdue" in red, "Done" in green. For Renew by, use <b>A Date Occurring → Next month</b> to highlight renewals that are coming up.</p>
+
+<h2>Step 6: A one-glance summary</h2>
+<p>On a summary sheet, list each course and count with COUNTIFS:</p>
+<pre><code>=COUNTIFS(Training[Course], A2, Training[Status], "Done")
+=COUNTIFS(Training[Course], A2, Training[Status], "Overdue")</code></pre>
+<p>Divide "Done" by the total for that course to get a completion rate. For a bigger view, insert a PivotTable from the Training table with Team in rows and Status in columns.</p>
+
+<h2>When Excel stops being enough</h2>
+<p>A spreadsheet works well while one person owns it. Consider a training app when:</p>
+<ul>
+<li>several people edit the file and versions start to clash;</li>
+<li>you send reminders by hand every week;</li>
+<li>people need to take the course and quiz online, not just be recorded;</li>
+<li>you need certificates, audit trails or reports for managers on demand;</li>
+<li>keeping names and courses tidy takes more time than the training itself.</li>
+</ul>
+<p>When you move, the table you built is not wasted: it is exactly the list of people, courses and dates you will import.</p>
+      <aside class="cta">
+        <h2>When the spreadsheet gets heavy</h2>
+        <p>Sampios MiniLearning Suite keeps the same idea, people, courses and due dates, but adds online courses and quizzes, automatic reminders, live dashboards, reports and certificates. It is built for small businesses and departmental teams and is currently in early access.</p>
+        <p><a class="button" href="https://learn.sampios.com/">See MiniLearning Suite</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>More guides</h2>
+      <ul>
+      <li><a href="/guides/faceless-youtube-shorts.html">How to make faceless YouTube Shorts without showing your face</a></li>
+      <li><a href="/guides/simple-lms-small-team.html">A simple LMS for a small team: what you really need</a></li>
+      <li><a href="/guides/private-tutor-admin.html">Admin tips for private tutors: scheduling, payments and parent reports</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

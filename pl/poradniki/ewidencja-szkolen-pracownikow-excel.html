@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację | Sampios</title>
+  <meta name="description" content="Zbuduj w Excelu czytelny rejestr szkoleń z kilkoma formułami: status, ostrzeżenia o zaległościach, daty odnowienia i podsumowanie. Plus sygnały, że pora na aplikację.">
+  <link rel="canonical" href="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/track-employee-training-excel.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/track-employee-training-excel.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację | Sampios">
+  <meta property="og:description" content="Zbuduj w Excelu czytelny rejestr szkoleń z kilkoma formułami: status, ostrzeżenia o zaległościach, daty odnowienia i podsumowanie. Plus sygnały, że pora na aplikację.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację",
+      "description": "Zbuduj w Excelu czytelny rejestr szkoleń z kilkoma formułami: status, ostrzeżenia o zaległościach, daty odnowienia i podsumowanie. Plus sygnały, że pora na aplikację.",
+      "inLanguage": "pl",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "image": "https://sampios.com/og-image.png",
+      "mainEntityOfPage": "https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Strona główna",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poradniki",
+          "item": "https://sampios.com/pl/poradniki/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację",
+          "item": "https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Sampios<span>.</span></a>
+    <nav><a href="/#products">Produkty</a><a href="/pl/poradniki/">Poradniki</a><a href="/#contact">Kontakt</a><a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en">EN</a></nav>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Strona główna</a> › <a href="/pl/poradniki/">Poradniki</a></p>
+    <article>
+      <h1>Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację</h1>
+      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-11-30">30 listopada 2026</time> · <a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en">Read in English</a></p>
+      <p class="lead">Excel to dobre miejsce na start. Jedna uporządkowana tabela i cztery formuły wystarczą, by widzieć, kto ukończył szkolenie, kto jest spóźniony i co wkrótce wygasa.</p>
+<p class="small">Formuły podajemy w polskiej wersji Excela (separator: średnik). W angielskiej wersji funkcje nazywają się IF, TODAY, EDATE i COUNTIFS, a separatorem jest przecinek.</p>
+
+<h2>Krok 1: Jedna tabela, jeden wiersz na przydział</h2>
+<p>Nie buduj siatki z pracownikami w wierszach i kursami w kolumnach. Wygląda schludnie, ale trudno ją filtrować i liczyć. Zamiast tego użyj jednego wiersza dla każdej pary osoba–kurs, z takimi kolumnami:</p>
+<table>
+<tr><th>Kolumna</th><th>Co wpisać</th></tr>
+<tr><td>Pracownik</td><td>Imię i nazwisko</td></tr>
+<tr><td>Zespół</td><td>Dział lub zespół</td></tr>
+<tr><td>Kurs</td><td>Nazwa kursu, zawsze zapisana tak samo</td></tr>
+<tr><td>Przydzielono</td><td>Data przydzielenia</td></tr>
+<tr><td>Termin</td><td>Ostateczny termin</td></tr>
+<tr><td>Ukończono</td><td>Data ukończenia (puste, jeśli jeszcze nie)</td></tr>
+<tr><td>Status</td><td>Formuła (krok 3)</td></tr>
+<tr><td>Odnowić do</td><td>Formuła (krok 4)</td></tr>
+</table>
+<p>Zaznacz dane i naciśnij <b>Ctrl + T</b>, aby utworzyć tabelę Excela. Nazwij ją <b>Szkolenia</b> (Projekt tabeli → Nazwa tabeli). Tabele same się powiększają i pilnują spójności formuł.</p>
+
+<h2>Krok 2: Koniec z literówkami</h2>
+<p>Listę nazw kursów umieść na drugim arkuszu. Następnie zaznacz kolumnę Kurs i użyj <b>Dane → Poprawność danych → Lista</b>, wskazując tę listę. To samo zrób dla kolumny Zespół. Spójne nazwy sprawiają, że później wszystko da się policzyć.</p>
+
+<h2>Krok 3: Status, który aktualizuje się sam</h2>
+<p>W kolumnie Status wpisz:</p>
+<pre><code>=JEŻELI([@Ukończono]&lt;&gt;""; "Ukończone"; JEŻELI(DZIŚ()&gt;[@Termin]; "Zaległe"; "W toku"))</code></pre>
+<p>Excel codziennie sprawdza datę, więc „W toku” samo zmieni się w „Zaległe”.</p>
+
+<h2>Krok 4: Daty odnowienia</h2>
+<p>Niektóre szkolenia trzeba powtarzać, na przykład co 12 miesięcy. W kolumnie Odnowić do wpisz:</p>
+<pre><code>=JEŻELI([@Ukończono]=""; ""; NR.SER.DATY([@Ukończono]; 12))</code></pre>
+<p>Zmień 12 na liczbę miesięcy ważności danego kursu.</p>
+
+<h2>Krok 5: Niech problemy rzucają się w oczy</h2>
+<p>Zaznacz kolumnę Status i wybierz <b>Narzędzia główne → Formatowanie warunkowe → Reguły wyróżniania komórek → Tekst zawierający</b>: „Zaległe” na czerwono, „Ukończone” na zielono. Dla kolumny Odnowić do użyj w tym samym menu reguły dla dat z opcją <b>W przyszłym miesiącu</b>, aby wyróżnić zbliżające się odnowienia.</p>
+
+<h2>Krok 6: Podsumowanie na jeden rzut oka</h2>
+<p>Na arkuszu podsumowania wypisz kursy i policz je funkcją LICZ.WARUNKI:</p>
+<pre><code>=LICZ.WARUNKI(Szkolenia[Kurs]; A2; Szkolenia[Status]; "Ukończone")
+=LICZ.WARUNKI(Szkolenia[Kurs]; A2; Szkolenia[Status]; "Zaległe")</code></pre>
+<p>Podziel „Ukończone” przez łączną liczbę przydziałów danego kursu, aby otrzymać odsetek ukończeń. Szerszy obraz da tabela przestawna utworzona z tabeli Szkolenia: Zespół w wierszach, Status w kolumnach.</p>
+
+<h2>Kiedy Excel przestaje wystarczać</h2>
+<p>Arkusz działa dobrze, dopóki ma jednego właściciela. Rozważ aplikację szkoleniową, gdy:</p>
+<ul>
+<li>plik edytuje kilka osób i wersje zaczynają się rozjeżdżać;</li>
+<li>co tydzień ręcznie wysyłasz przypomnienia;</li>
+<li>ludzie mają przechodzić kurs i quiz online, a nie tylko być odnotowani;</li>
+<li>potrzebujesz certyfikatów, historii zmian lub raportów dla kierowników na żądanie;</li>
+<li>pilnowanie porządku w nazwach zajmuje więcej czasu niż samo szkolenie.</li>
+</ul>
+<p>Przejście na aplikację nie marnuje twojej pracy: tabela, którą zbudowałeś, to dokładnie lista osób, kursów i dat do zaimportowania.</p>
+      <aside class="cta">
+        <h2>Gdy arkusz robi się za ciężki</h2>
+        <p>Sampios MiniLearning Suite zachowuje ten sam pomysł, czyli osoby, kursy i terminy, ale dodaje kursy i quizy online, automatyczne przypomnienia, pulpity na żywo, raporty i certyfikaty. Powstał z myślą o małych firmach i działach; obecnie jest we wczesnym dostępie.</p>
+        <p><a class="button" href="https://learn.sampios.com/">Zobacz MiniLearning Suite</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Więcej poradników</h2>
+      <ul>
+      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html">Jak tworzyć filmy YouTube Shorts bez pokazywania twarzy</a></li>
+      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html">Proste LMS dla małego zespołu: czego naprawdę potrzebujesz</a></li>
+      <li><a href="/pl/poradniki/administracja-korepetytora.html">Porady dla korepetytorów: grafik, płatności i raporty dla rodziców</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Strona główna</a> · <a href="/pl/poradniki/">Poradniki</a> · <a href="/website-privacy.html">Prywatność strony</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
