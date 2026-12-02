@@ -303,9 +303,9 @@
   "pl": "Kim jesteśmy",
   "de": "Wer wir sind"
  },
- "Sampios is a small independent company based in Warsaw, Poland, run by Dr Samuel Sule (Sampios Freelancing). We build simple, practical tools for creators, trainers and tutors, and we coach Excel, Articulate Storyline, English and Mathematics online and on site.": {
-  "pl": "Sampios to mała, niezależna firma z siedzibą w Warszawie, prowadzona przez dr. Samuela Sule (Sampios Freelancing). Tworzymy proste, praktyczne narzędzia dla twórców, trenerów i korepetytorów oraz prowadzimy zajęcia z Excela, Articulate Storyline, języka angielskiego i matematyki online i stacjonarnie.",
-  "de": "Sampios ist ein kleines, unabhängiges Unternehmen mit Sitz in Warschau, Polen, geführt von Dr. Samuel Sule (Sampios Freelancing). Wir entwickeln einfache, praktische Werkzeuge für Kreative, Trainer und Nachhilfelehrkräfte und bieten Coaching in Excel, Articulate Storyline, Englisch und Mathematik an, online und vor Ort."
+ "Sampios is a small independent company based in Warsaw, Poland, run by Dr Samuel Sule (Sampios Freelancing). We build simple, practical tools for creators, trainers and tutors, and we coach Excel, Articulate Storyline, English, Mathematics and Physics online and on site.": {
+  "pl": "Sampios to mała, niezależna firma z siedzibą w Warszawie, prowadzona przez dr. Samuela Sule (Sampios Freelancing). Tworzymy proste, praktyczne narzędzia dla twórców, trenerów i korepetytorów oraz prowadzimy zajęcia z Excela, Articulate Storyline, języka angielskiego, matematyki i fizyki online i stacjonarnie.",
+  "de": "Sampios ist ein kleines, unabhängiges Unternehmen mit Sitz in Warschau, Polen, geführt von Dr. Samuel Sule (Sampios Freelancing). Wir entwickeln einfache, praktische Werkzeuge für Kreative, Trainer und Nachhilfelehrkräfte und bieten Coaching in Excel, Articulate Storyline, Englisch, Mathematik und Physik an, online und vor Ort."
  },
  "Our products grow out of real work. Samuel has spent years in learning and development, including managing enterprise LMS ecosystems supporting 50,000+ learners, and builds each tool to solve a problem he has seen first-hand.": {
   "pl": "Nasze produkty wyrastają z prawdziwej pracy. Samuel od lat zajmuje się szkoleniami i rozwojem, w tym zarządzaniem korporacyjnymi ekosystemami LMS obsługującymi ponad 50 000 uczestników, i tworzy każde narzędzie, by rozwiązać problem, który widział na własne oczy.",
