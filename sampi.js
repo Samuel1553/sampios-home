@@ -2,6 +2,9 @@
 (function () {
   var history = [];
   var busy = false;
+  function T(s) { return window.sampiosT ? window.sampiosT(s) : s; }
+  function tr(e, attrs) { e.setAttribute("data-t", ""); return e; }
+  function ta(e, names) { e.setAttribute("data-ta", names); return e; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
   var btn = el("button", "sampi-btn");
@@ -9,30 +12,31 @@
   btn.setAttribute("aria-expanded", "false");
   btn.setAttribute("aria-controls", "sampi-panel");
   btn.appendChild(el("span", "sampi-face", "S"));
-  btn.appendChild(el("span", "t", "Ask Sampi"));
+  btn.appendChild(tr(el("span", "t", "Ask Sampi")));
 
   var panel = el("div", "sampi-panel");
   panel.id = "sampi-panel";
   panel.setAttribute("role", "dialog");
-  panel.setAttribute("aria-label", "Sampi, the Sampios assistant");
+  panel.setAttribute("aria-label", "Sampi, the Sampios assistant"); ta(panel, "aria-label");
   var head = el("div", "sampi-head");
   head.appendChild(el("span", "sampi-face", "S"));
-  var title = el("div"); title.appendChild(el("b", null, "Sampi")); title.appendChild(el("small", null, "Sampios assistant · usually answers in seconds"));
+  var title = el("div"); title.appendChild(el("b", null, "Sampi")); title.appendChild(tr(el("small", null, "Sampios assistant · usually answers in seconds")));
   head.appendChild(title);
-  var close = el("button", "x", "×"); close.type = "button"; close.setAttribute("aria-label", "Close chat");
+  var close = el("button", "x", "×"); close.type = "button"; close.setAttribute("aria-label", "Close chat"); ta(close, "aria-label");
   head.appendChild(close);
   var log = el("div", "sampi-log"); log.setAttribute("aria-live", "polite");
   var chips = el("div", "sampi-chips");
   ["What can Faceless Video do?", "How much are the plans?", "How do I advertise here?", "Tell me about MiniLearning Suite"].forEach(function (q) {
-    var c = el("button", null, q); c.type = "button"; c.onclick = function () { send(q); }; chips.appendChild(c);
+    var c = tr(el("button", null, q)); c.type = "button"; c.onclick = function () { send(c.textContent); }; chips.appendChild(c);
   });
   var form = el("form", "sampi-form");
-  var box = el("textarea"); box.maxLength = 600; box.placeholder = "Type your question…"; box.setAttribute("aria-label", "Your question");
-  var go = el("button", null, "Send"); go.type = "submit";
+  var box = el("textarea"); box.maxLength = 600; box.placeholder = "Type your question…"; box.setAttribute("aria-label", "Your question"); ta(box, "placeholder,aria-label");
+  var go = tr(el("button", null, "Send")); go.type = "submit";
   form.appendChild(box); form.appendChild(go);
-  var note = el("p", "sampi-note", "Sampi is an AI assistant and can make mistakes. Don't share personal details. Your questions are sent to our AI provider to create the answer and are not saved by us.");
+  var note = tr(el("p", "sampi-note", "Sampi is an AI assistant and can make mistakes. Don't share personal details. Your questions are sent to our AI provider to create the answer and are not saved by us."));
   panel.appendChild(head); panel.appendChild(log); panel.appendChild(chips); panel.appendChild(form); panel.appendChild(note);
   document.body.appendChild(panel); document.body.appendChild(btn);
+  if (window.sampiosApply) window.sampiosApply();
 
   // Show text safely and turn plain web addresses into links.
   function addMsg(who, text) {
@@ -60,7 +64,7 @@
     panel.classList.toggle("open", on);
     btn.setAttribute("aria-expanded", on ? "true" : "false");
     if (on) {
-      if (!log.childNodes.length) addMsg("bot", "Hi, I'm Sampi! I can tell you about Sampios Faceless Video, MiniLearning Suite, Tutor Companion and advertising on sampios.com. What would you like to know?");
+      if (!log.childNodes.length) addMsg("bot", T("Hi, I'm Sampi! I can tell you about Sampios Faceless Video, MiniLearning Suite, Tutor Companion and advertising on sampios.com. What would you like to know?"));
       box.focus();
     }
   }
@@ -75,11 +79,11 @@
     fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ messages: history.slice(-10) }) })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (x) {
-        var reply = x.ok ? x.d.reply : (x.d.error || "Sorry, something went wrong.");
+        var reply = x.ok ? x.d.reply : (x.d.error || T("Sorry, something went wrong."));
         wait.remove(); addMsg("bot", reply);
         if (x.ok) history.push({ role: "assistant", content: reply });
       })
-      .catch(function () { wait.remove(); addMsg("bot", "I couldn't connect. Please check your internet and try again."); })
+      .catch(function () { wait.remove(); addMsg("bot", T("I couldn't connect. Please check your internet and try again.")); })
       .then(function () { busy = false; go.disabled = false; box.value = ""; box.focus(); });
   }
 
@@ -88,5 +92,5 @@
   form.onsubmit = function (e) { e.preventDefault(); send(box.value); };
   box.onkeydown = function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(box.value); } };
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && panel.classList.contains("open")) { open(false); btn.focus(); } });
-  document.querySelectorAll("[data-open-sampi]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); open(true); }); });
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-open-sampi]"); if (a) { e.preventDefault(); open(true); } });
 })();

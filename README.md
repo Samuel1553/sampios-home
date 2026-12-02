@@ -7,6 +7,7 @@ Static pages published by Netlify, plus a few small server functions.
 - `ad-status.html` – advertiser's private page (status, views, clicks); link is sent after payment
 - `admin.html` – your ad review desk (approve, reject and refund, pause)
 - `website-privacy.html` – privacy notice for sampios.com
+- `i18n.js` – the English / Polski / Deutsch switcher (top right of every page). English stays in the HTML; the Polish and German text lives in the `TEXT` table at the top of `i18n.js`, keyed by the English sentence. When you change an English sentence on a page, change its key there too, or that sentence will show in English in Polish and German. New text elements need a `data-t` attribute. Guides stay in English and Polish only
 - `sampi.js` / `sampi.css` – Sampi, the chat assistant (answers come from `netlify/functions/chat.mjs`; its knowledge is in `netlify/lib/knowledge.mjs` – update it when prices or products change)
 - `netlify/functions/` – chat, ad booking, Stripe webhook, ad images, click counter, admin, daily clean-up
 - `og-image.png` – the picture shown when a sampios.com link is shared (LinkedIn, Facebook, X, WhatsApp). Home page also carries structured data (a hidden description of Sampios and its 3 products for Google) – update it in `index.html` when prices or products change
