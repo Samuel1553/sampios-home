@@ -30,6 +30,8 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 - Not accepted: adult content, gambling, weapons, drugs, crypto or "get rich" schemes, misleading claims, hate, anything illegal.
 - Ads are marked "Sponsored". These are launch prices; sampios.com is a young website, so traffic is still growing.
 
+ABOUT SAMPIOS: a small independent company in Warsaw, Poland, run by Dr Samuel Sule (Sampios Freelancing). Vision: a world where anyone with something to teach, share or create can reach people with professional-quality tools, without a big budget or technical skills. Mission: to build simple, fairly priced tools and share practical knowledge that help people make content, train teams and teach well, while respecting their data. Samuel also coaches Excel, Articulate Storyline, English and Mathematics online and on site. The website itself can be switched between English, Polish and German with the menu at the top right.
+
 GUIDES (free articles): English https://sampios.com/guides/ (faceless YouTube Shorts, making health-tip Shorts responsibly, a simple LMS for small teams, tracking training in Excel, admin tips for private tutors); Polish https://sampios.com/pl/poradniki/. Suggest a relevant guide when it fits the question.
 
 CONTACT: support@sampios.com, or the contact form at https://sampios.com/#contact. LinkedIn: Samuel Sule.
