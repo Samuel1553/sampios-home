@@ -9,6 +9,7 @@ globalThis.fetch = async (url, opts = {}) => {
   calls.push({ url: String(url), opts });
   if (String(url).includes("/v1/checkout/sessions")) return new Response(JSON.stringify({ id: "cs_test_1", url: "https://checkout.stripe.com/c/pay/cs_test_1" }));
   if (String(url).includes("/v1/promotion_codes")) return new Response(JSON.stringify({ data: String(url).includes("SAMPIONS80") ? [{ id: "promo_80" }] : [] }));
+  if (String(url).includes("/v1/refunds") && String(opts.body || "").includes("pi_manual")) return new Response(JSON.stringify({ error: { message: "Charge ch_x has already been refunded." } }), { status: 400 });
   if (String(url).includes("/v1/refunds")) return new Response(JSON.stringify({ id: "re_1" }));
   if (String(url).includes("anthropic")) return new Response(JSON.stringify({ content: [{ type: "text", text: "Plans start at $16 a month. See https://video.sampios.com." }] }));
   throw new Error("unexpected fetch " + url);
@@ -82,6 +83,14 @@ assert.equal(sentOffer.get("discounts[0][promotion_code]"), "promo_80"); assert.
 r = await book(post("/api/ads/book", { ...good, package: "listing30", offer: "NOPE" }), { ip: "6.6.6.5" }); assert.equal(r.status, 400);
 r = await book(post("/api/ads/book", { ...good, package: "listing30" }), { ip: "6.6.6.4" }); assert.equal(r.status, 200);
 assert.equal(new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body).get("allow_promotion_codes"), "true");
+// 7b. Reject still works when the owner already refunded the payment by hand in Stripe
+r = await book(post("/api/ads/book", { ...good, package: "listing30" }, { }), { ip: "7.7.7.7" }); assert.equal(r.status, 200);
+const adId2 = new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body).get("metadata[ad_id]");
+const event2 = JSON.stringify({ type: "checkout.session.completed", data: { object: { payment_status: "paid", amount_total: 2900, payment_intent: "pi_manual", metadata: { kind: "ad", ad_id: adId2 } } } });
+const t2 = Math.floor(Date.now() / 1000), sig2 = createHmac("sha256", "whsec_test").update(`${t2}.${event2}`).digest("hex");
+r = await webhook(post("/api/ads/stripe-webhook", event2, { "stripe-signature": `t=${t2},v1=${sig2}` })); assert.equal(r.status, 200);
+r = await admin(post("/api/ads/admin", { action: "reject", id: adId2, reason: "Test" }, { "x-admin-key": "a".repeat(30) }), ctx);
+assert.equal(r.status, 200, "reject works when Stripe says already refunded"); assert.equal((await r.json()).status, "rejected");
 // 8. Chat
 r = await chat(post("/api/chat", { messages: [{ role: "user", content: "How much?" }] }), ctx);
 assert.match((await r.json()).reply, /\$16/);

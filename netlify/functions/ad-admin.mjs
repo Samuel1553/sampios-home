@@ -52,8 +52,14 @@ export default handle(async (req, context) => {
   } else if (action === "reject") {
     if (!["in_review", "live", "paused"].includes(ad.status)) throw new HttpError(400, "This ad cannot be rejected.");
     if (ad.payment_intent && !ad.refund_id) {
-      const refund = await stripeRequest("POST", "/v1/refunds", { payment_intent: ad.payment_intent, metadata: { ad_id: ad.id } });
-      ad.refund_id = refund.id;
+      try {
+        const refund = await stripeRequest("POST", "/v1/refunds", { payment_intent: ad.payment_intent, metadata: { ad_id: ad.id } });
+        ad.refund_id = refund.id;
+      } catch (err) {
+        // The owner already refunded this payment by hand in Stripe: reject the ad anyway.
+        if (!/already been refunded/i.test(String(err?.message))) throw err;
+        ad.refund_id = "refunded_in_stripe";
+      }
     }
     ad.status = "rejected";
     ad.reject_reason = String(reason || "").slice(0, 300);
