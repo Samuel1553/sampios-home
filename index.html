@@ -96,6 +96,7 @@
     .brand { font-weight:800; font-size:20px; color:var(--text); text-decoration:none; }
     .brand span { color: var(--accent); }
     .brand img{display:block;height:32px;width:auto}
+    .offer{background:rgba(255,176,32,.12);border-bottom:1px solid #4a3a1a;color:#eef0f4;text-align:center;padding:10px 16px;font-size:15px}.offer[hidden]{display:none}.offer p{margin:0}.offer b{color:#ffb020}.offer a{color:#ffb020;font-weight:700;margin-left:6px;white-space:nowrap}
     nav a { color: var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
     nav a:hover { color: var(--text); }
     main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
@@ -202,6 +203,9 @@
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-wordmark-dark.svg" alt="Sampios Studio" width="113" height="32"></a>
     <nav><a href="#products" data-t>Products</a><a href="#minilearning" data-t>MiniLearning</a><a href="#tutor" data-t>Tutor</a><a href="#about" data-t>About</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-t>Guides</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
   </header>
+  <aside class="offer" id="offer" data-ends="2027-01-03T22:59:00Z" hidden>
+    <p><b data-t>Year-End Sale until 3 January</b> · <span data-t>80% off advertising with code <b>SAMPIONS80</b></span> · <span data-t>50% off your first Faceless Video App payment with code <b>SAMPIONS50</b></span> <a href="/advertise.html#book" data-t>Book an ad →</a></p>
+  </aside>
 
   <main>
     <div class="hero">
@@ -401,6 +405,7 @@
   </footer>
   <script src="/i18n.js" defer></script>
   <script src="/site.js" defer></script>
+  <script src="/offer.js" defer></script>
   <script src="/sampi.js" defer></script>
 </body>
 </html>
