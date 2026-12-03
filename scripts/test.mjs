@@ -8,6 +8,7 @@ const calls = [];
 globalThis.fetch = async (url, opts = {}) => {
   calls.push({ url: String(url), opts });
   if (String(url).includes("/v1/checkout/sessions")) return new Response(JSON.stringify({ id: "cs_test_1", url: "https://checkout.stripe.com/c/pay/cs_test_1" }));
+  if (String(url).includes("/v1/promotion_codes")) return new Response(JSON.stringify({ data: String(url).includes("SAMPIONS80") ? [{ id: "promo_80" }] : [] }));
   if (String(url).includes("/v1/refunds")) return new Response(JSON.stringify({ id: "re_1" }));
   if (String(url).includes("anthropic")) return new Response(JSON.stringify({ content: [{ type: "text", text: "Plans start at $16 a month. See https://video.sampios.com." }] }));
   throw new Error("unexpected fetch " + url);
@@ -74,6 +75,13 @@ r = await admin(post("/api/ads/admin", { action: "reject", id: adId, reason: "Li
 assert.equal((await r.json()).refunded, true);
 assert.ok(calls.some((c) => c.url.includes("/v1/refunds") && String(c.opts.body).includes("payment_intent=pi_1")));
 r = await image(get(`/api/ads/image/${adId}`), { params: { id: adId } }); assert.equal(r.status, 404, "picture deleted after reject");
+// 7c. Discount picked in the form: applied as a Stripe discount, no code box; unknown codes refused
+r = await book(post("/api/ads/book", { ...good, package: "listing30", offer: "SAMPIONS80" }), { ip: "6.6.6.6" }); assert.equal(r.status, 200);
+const sentOffer = new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body);
+assert.equal(sentOffer.get("discounts[0][promotion_code]"), "promo_80"); assert.equal(sentOffer.get("allow_promotion_codes"), null);
+r = await book(post("/api/ads/book", { ...good, package: "listing30", offer: "NOPE" }), { ip: "6.6.6.5" }); assert.equal(r.status, 400);
+r = await book(post("/api/ads/book", { ...good, package: "listing30" }), { ip: "6.6.6.4" }); assert.equal(r.status, 200);
+assert.equal(new URLSearchParams(calls.filter((c) => c.url.includes("checkout/sessions")).pop().opts.body).get("allow_promotion_codes"), "true");
 // 8. Chat
 r = await chat(post("/api/chat", { messages: [{ role: "user", content: "How much?" }] }), ctx);
 assert.match((await r.json()).reply, /\$16/);
