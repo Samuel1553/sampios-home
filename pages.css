@@ -3,7 +3,7 @@
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
 a{color:var(--accent-2)}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 28px;border-bottom:1px solid var(--line);background:#12151b;position:sticky;top:0;z-index:5}
-.brand{font-weight:800;font-size:20px;color:var(--text);text-decoration:none}.brand span{color:var(--accent)}.brand img{display:block;height:32px;width:auto}
+.brand{font-weight:800;font-size:20px;color:var(--text);text-decoration:none}.brand span{color:var(--accent)}.brand img{display:block;height:68px;width:auto}@media(max-width:600px){.brand img{height:56px}}
 nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}nav a:hover{color:var(--text)}
 main{max-width:1040px;margin:0 auto;padding:0 20px 60px}
 h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
