@@ -11,6 +11,7 @@
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0f1115">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -22,6 +23,7 @@
     header { display:flex; justify-content:space-between; align-items:center; padding:16px 28px; border-bottom:1px solid var(--line); background:#12151b; position:sticky; top:0; z-index:5; }
     .brand { font-weight:800; font-size:20px; color:var(--text); text-decoration:none; }
     .brand span { color: var(--accent); }
+    .brand img{display:block;height:68px;width:auto}@media(max-width:600px){.brand img{height:56px}}
     nav a { color: var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
     nav a:hover { color: var(--text); }
     main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
@@ -69,7 +71,7 @@
 </head>
 <body>
   <header>
-    <a class="brand" href="/">Sampios<span>.</span></a>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
     <nav><a href="/#products" data-t>Products</a><a href="/#contact" data-t>Contact</a></nav>
   </header>
 

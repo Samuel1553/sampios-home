@@ -7,6 +7,22 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Year-End Sale until 3 January": {
+  "pl": "Wyprzedaż na koniec roku do 3 stycznia",
+  "de": "Jahresendverkauf bis 3. Januar"
+ },
+ "80% off advertising with code <b>SAMPIONS80</b>": {
+  "pl": "80% zniżki na reklamę z kodem <b>SAMPIONS80</b>",
+  "de": "80 % Rabatt auf Werbung mit dem Code <b>SAMPIONS80</b>"
+ },
+ "50% off your first Faceless Video App payment with code <b>SAMPIONS50</b>": {
+  "pl": "50% zniżki na pierwszą płatność za aplikację Faceless Video z kodem <b>SAMPIONS50</b>",
+  "de": "50 % Rabatt auf Ihre erste Zahlung für die Faceless Video App mit dem Code <b>SAMPIONS50</b>"
+ },
+ "Book an ad →": {
+  "pl": "Zamów reklamę →",
+  "de": "Werbung buchen →"
+ },
  "Products": {
   "pl": "Produkty",
   "de": "Produkte"

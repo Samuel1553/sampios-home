@@ -25,6 +25,8 @@ export default handle(async (req, context) => {
     // (which only covers eligible software products and is on by default).
     managed_payments: { enabled: false },
     customer_email: ad.email,
+    // Lets advertisers type a discount code (promotion code) on the Stripe page.
+    allow_promotion_codes: true,
     client_reference_id: ad.id,
     line_items: [
       {
