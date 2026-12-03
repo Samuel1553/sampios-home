@@ -7,6 +7,18 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Discount": {
+  "pl": "Rabat",
+  "de": "Rabatt"
+ },
+ "No discount": {
+  "pl": "Bez rabatu",
+  "de": "Kein Rabatt"
+ },
+ "Year-End Sale: 80% off (until 3 January)": {
+  "pl": "Wyprzedaż na koniec roku: 80% zniżki (do 3 stycznia)",
+  "de": "Jahresendverkauf: 80 % Rabatt (bis 3. Januar)"
+ },
  "Year-End Sale until 3 January": {
   "pl": "Wyprzedaż na koniec roku do 3 stycznia",
   "de": "Jahresendverkauf bis 3. Januar"

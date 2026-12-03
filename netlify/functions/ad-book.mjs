@@ -6,6 +6,10 @@ import { stripeRequest } from "../lib/stripe.mjs";
 
 export const config = { path: "/api/ads/book", method: ["POST"] };
 
+// Discount codes a customer may pick in the booking form. The code itself, its percentage,
+// end date and use limit all live in Stripe (Product catalog > Coupons).
+const OFFERS = new Set(["SAMPIONS80"]);
+
 export default handle(async (req, context) => {
   sameOrigin(req);
   if ((await bump("limits", `book/${today()}/${visitorKey(req, context)}`)) > 10) {
@@ -17,6 +21,14 @@ export default handle(async (req, context) => {
   if (!(await hasRoom(pkg.placement, fields.start_date, pkg.days))) {
     throw new HttpError(409, "That placement is fully booked for those dates. Please choose a later start date.");
   }
+  const offer = String(input.offer || "").trim().toUpperCase();
+  let promotionId = null;
+  if (offer) {
+    if (!OFFERS.has(offer)) throw new HttpError(400, "That discount is not available.");
+    const found = await stripeRequest("GET", "/v1/promotion_codes", { code: offer, active: true, limit: 1 });
+    promotionId = found?.data?.[0]?.id || null;
+    if (!promotionId) throw new HttpError(400, "This discount has ended or is fully used. Please choose \"No discount\" to book at the normal price.");
+  }
   const ad = await createAd(fields, image);
   const base = siteUrl(req);
   const session = await stripeRequest("POST", "/v1/checkout/sessions", {
@@ -25,8 +37,8 @@ export default handle(async (req, context) => {
     // (which only covers eligible software products and is on by default).
     managed_payments: { enabled: false },
     customer_email: ad.email,
-    // Lets advertisers type a discount code (promotion code) on the Stripe page.
-    allow_promotion_codes: true,
+    // A chosen discount is applied here. Otherwise the Stripe page offers a promotion code box.
+    ...(promotionId ? { discounts: [{ promotion_code: promotionId }] } : { allow_promotion_codes: true }),
     client_reference_id: ad.id,
     line_items: [
       {
