@@ -55,6 +55,10 @@
   "pl": "Poradniki",
   "de": "Ratgeber"
  },
+ "Free Guides": {
+  "pl": "Darmowe poradniki",
+  "de": "Kostenlose Ratgeber"
+ },
  "Advertise": {
   "pl": "Reklama",
   "de": "Werbung"
