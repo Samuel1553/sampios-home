@@ -3,6 +3,7 @@
 Static pages published by Netlify, plus a few small server functions.
 
 - `index.html` – home page (products, sponsored ads, contact form, early-access form)
+- `stamps.html` – product page for Sampios Stamps (the loyalty card app at stamps.sampios.com; its code lives in a separate project): menu, how it works, who it is for, features, user guide, price and questions. Translations are in `i18n.js`
 - `advertise.html` – rates, ad rules and the booking form (pays with Stripe)
 - `ad-status.html` – advertiser's private page (status, views, clicks); link is sent after payment
 - `admin.html` – your ad review desk (approve, reject and refund, pause)

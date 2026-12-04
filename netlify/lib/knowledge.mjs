@@ -25,7 +25,14 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 3. Sampios Tutor Companion - https://tutor.sampios.com (early access)
 - For private tutors and small tutoring businesses: students, weekly schedule and attendance, who has paid, progress notes, parent reports, a tutor toolkit; English, Polish or German. Records stay in the user's browser unless they connect their own cloud database.
 
-4. Advertising on sampios.com - https://sampios.com/advertise.html
+4. Sampios Stamps - https://stamps.sampios.com (early access; full guide at https://sampios.com/stamps.html)
+- Digital loyalty stamp cards for local businesses (cafés, bakeries, barbers, hair, nail and beauty salons, takeaways, car washes, gyms, studios, tutors). No app to download: customers scan the shop's QR poster with their phone camera, type a first name (phone or email optional) and get a card in their web browser; they can add it to their home screen.
+- Staff add a stamp by typing a staff PIN (4-6 digits) on the customer's phone; when the card is full, staff give the reward with the PIN and a new card starts. One stamp per card in a set time (60 minutes by default, owner can change it); after 10 wrong PINs stamping pauses for 15 minutes.
+- Owners create an account at stamps.sampios.com ("Shop owner login"), set the shop name, reward and number of stamps (3-20), print the QR poster, and see a dashboard: customers, stamps in the last 7 days, rewards given, stamps per day, customers not seen for 30 days. They can download the customer list (shows who agreed to receive offers) and delete a customer. One shop per account for now. English and Polish.
+- Data (first name, optional contact, offers consent, stamps and visit dates) is stored in the European Union. If a customer clears their browser or changes phone, they join again and start a new card; the old card stays in the shop's list.
+- Price: early access, free for the first pilot shops; any paid plan will be announced in advance and nothing is charged automatically. Demos via the contact form.
+
+5. Advertising on sampios.com - https://sampios.com/advertise.html
 - Spotlight banner (top of the home page, picture + headline + text, up to 3 advertisers share it, shown in rotation): $25 for 7 days or $79 for 30 days.
 - Partner listing (card in the "Partner picks" section, headline + text, up to 6 at a time): $29 for 30 days.
 - Book and pay online by card. Every ad is checked by a person before it goes live (usually within 1 working day). If an ad is not approved, the payment is refunded in full. Advertisers get a private page with views and clicks.
