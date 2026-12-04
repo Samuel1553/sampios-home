@@ -184,14 +184,8 @@
     .spot-card.house { grid-template-columns:minmax(0,260px) minmax(0,1fr); }
     @media (max-width:760px) { .spot-card.house { grid-template-columns:1fr; } }
     @media (prefers-reduced-motion:reduce) { .house::after, .house .spot-go, .house small, .house-art, .house-mega { animation:none; } }
-    .join-wrap { min-height:54px; margin:0 0 16px; }
-    .join { display:inline-block; padding:12px 26px; border-radius:999px; border:1px solid #6b4a1f; background:#2a1d12; color:var(--accent-2); font-weight:800; font-size:20px; text-decoration:none; animation:joinfade 9s ease-in-out infinite; }
-    .join b { color:#fff; }
-    .join:hover, .join:focus-visible { animation-play-state:paused; opacity:1; }
-    @keyframes joinfade { 0% { opacity:0; transform:translateY(8px) scale(.96); } 8%,75% { opacity:1; transform:none; } 88%,100% { opacity:0; transform:translateY(-6px) scale(.98); } }
-    @media (prefers-reduced-motion:reduce) { .join { animation:none; } }
     .adv-cta { text-align:center; margin-top:18px; font-size:14px; color:var(--muted); }
-    @media (max-width:600px) { .join { font-size:17px; padding:10px 18px; } header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; overflow-x:auto; white-space:nowrap; } nav a:first-child { margin-left:0; } }
+    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; overflow-x:auto; white-space:nowrap; } nav a:first-child { margin-left:0; } }
     @media (max-width:760px) { .spot-card { grid-template-columns:1fr; } .partner-grid { grid-template-columns:1fr; } }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
     @media (max-width:900px) { .products { grid-template-columns:1fr; } .feature { grid-template-columns:1fr; } }
@@ -209,7 +203,6 @@
 
   <main>
     <div class="hero">
-      <p class="join-wrap"><a class="join" href="#products" data-t>We are the Sampions! <b>Join us!</b></a></p>
       <h1 data-t>Practical AI tools for creators, trainers and learning teams</h1>
       <p class="lead" data-t>Simple, focused apps that save you hours: make short videos without a camera, run training without heavy software, and keep your tutoring business in order.</p>
       <div class="row">
