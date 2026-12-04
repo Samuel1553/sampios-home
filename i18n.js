@@ -99,10 +99,6 @@
   "pl": "Poradniki (PL)",
   "de": "Poradniki (PL)"
  },
- "We are the Sampions! <b>Join us!</b>": {
-  "pl": "Jesteśmy Sampions! <b>Dołącz do nas!</b>",
-  "de": "Wir sind Sampios! <b>Machen Sie mit!</b>"
- },
  "Practical AI tools for creators, trainers and learning teams": {
   "pl": "Praktyczne narzędzia AI dla twórców, trenerów i zespołów szkoleniowych",
   "de": "Praktische KI-Werkzeuge für Kreative, Trainer und Lernteams"
