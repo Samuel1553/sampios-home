@@ -822,21 +822,427 @@
  "Sorry, something went wrong.": {
   "pl": "Przepraszam, coś poszło nie tak.",
   "de": "Entschuldigung, etwas ist schiefgelaufen."
+ },
+ "How it works": {
+  "pl": "Jak to działa",
+  "de": "So funktioniert es"
+ },
+ "Who it is for": {
+  "pl": "Dla kogo",
+  "de": "Für wen"
+ },
+ "Features": {
+  "pl": "Funkcje",
+  "de": "Funktionen"
+ },
+ "How to use it": {
+  "pl": "Instrukcja",
+  "de": "Anleitung"
+ },
+ "Price": {
+  "pl": "Cena",
+  "de": "Preis"
+ },
+ "Questions": {
+  "pl": "Pytania",
+  "de": "Fragen"
+ },
+ "Get started": {
+  "pl": "Zacznij",
+  "de": "Loslegen"
+ },
+ "Stamps": {
+  "pl": "Pieczątki",
+  "de": "Stempel"
+ },
+ "Digital loyalty stamp cards for local businesses": {
+  "pl": "Cyfrowe karty lojalnościowe z pieczątkami dla lokalnych firm",
+  "de": "Digitale Stempelkarten für lokale Geschäfte"
+ },
+ "Replace paper stamp cards that customers lose. Customers scan a QR code and get a card on their phone, staff add a stamp with a short PIN, and you finally see who your regular customers are.": {
+  "pl": "Zastąp papierowe karty z pieczątkami, które klienci gubią. Klient skanuje kod QR i dostaje kartę w telefonie, obsługa dodaje pieczątkę krótkim PIN-em, a Ty wreszcie widzisz, kto jest Twoim stałym klientem.",
+  "de": "Ersetzen Sie Papier-Stempelkarten, die Kunden verlieren. Kunden scannen einen QR-Code und erhalten eine Karte auf dem Handy, das Personal setzt einen Stempel mit einer kurzen PIN, und Sie sehen endlich, wer Ihre Stammkunden sind."
+ },
+ "Open Sampios Stamps": {
+  "pl": "Otwórz Sampios Stamps",
+  "de": "Sampios Stamps öffnen"
+ },
+ "No app to download. Works on any smartphone. English and Polish.": {
+  "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku i po polsku.",
+  "de": "Keine App zum Herunterladen. Funktioniert auf jedem Smartphone. Auf Englisch und Polnisch."
+ },
+ "Collect stamps and get a free coffee": {
+  "pl": "Zbieraj pieczątki i odbierz darmową kawę",
+  "de": "Stempel sammeln und einen Gratis-Kaffee erhalten"
+ },
+ "7 of 10": {
+  "pl": "7 z 10",
+  "de": "7 von 10"
+ },
+ "Staff: add stamp": {
+  "pl": "Obsługa: dodaj pieczątkę",
+  "de": "Personal: Stempel setzen"
+ },
+ "Five simple steps. A shop can be ready in about five minutes.": {
+  "pl": "Pięć prostych kroków. Lokal może być gotowy w około pięć minut.",
+  "de": "Fünf einfache Schritte. Ein Geschäft ist in etwa fünf Minuten startklar."
+ },
+ "<b>Set your reward.</b> For example: the 10th coffee is free.": {
+  "pl": "<b>Ustal nagrodę.</b> Na przykład: 10. kawa gratis.",
+  "de": "<b>Legen Sie die Prämie fest.</b> Zum Beispiel: Der 10. Kaffee ist gratis."
+ },
+ "<b>Print your QR poster</b> and put it at the till or on the tables.": {
+  "pl": "<b>Wydrukuj plakat z kodem QR</b> i postaw go przy kasie lub na stolikach.",
+  "de": "<b>Drucken Sie Ihr QR-Plakat</b> und stellen Sie es an die Kasse oder auf die Tische."
+ },
+ "<b>Customers scan it</b> with their phone camera and get their card. No app needed.": {
+  "pl": "<b>Klienci skanują go</b> aparatem w telefonie i dostają swoją kartę. Bez aplikacji.",
+  "de": "<b>Kunden scannen es</b> mit der Handykamera und erhalten ihre Karte. Ohne App."
+ },
+ "<b>Staff add a stamp</b> at each visit by typing a short PIN on the customer's phone.": {
+  "pl": "<b>Obsługa dodaje pieczątkę</b> przy każdej wizycie, wpisując krótki PIN w telefonie klienta.",
+  "de": "<b>Das Personal setzt bei jedem Besuch einen Stempel</b>, indem es eine kurze PIN auf dem Handy des Kunden eingibt."
+ },
+ "<b>Give the reward</b> when the card is full, and follow visits on your dashboard.": {
+  "pl": "<b>Wydaj nagrodę</b>, gdy karta jest pełna, i śledź wizyty w swoim panelu.",
+  "de": "<b>Geben Sie die Prämie aus</b>, wenn die Karte voll ist, und verfolgen Sie die Besuche in Ihrem Dashboard."
+ },
+ "Any business where the same people come back again and again.": {
+  "pl": "Każda firma, do której ci sami ludzie wracają raz po raz.",
+  "de": "Jedes Geschäft, in das dieselben Menschen immer wieder kommen."
+ },
+ "Cafés and bakeries": {
+  "pl": "Kawiarnie i piekarnie",
+  "de": "Cafés und Bäckereien"
+ },
+ "Turn first-time visitors into morning regulars.": {
+  "pl": "Zamień nowych gości w stałych porannych klientów.",
+  "de": "Machen Sie Erstbesucher zu Stammgästen am Morgen."
+ },
+ "Example: 10th coffee free": {
+  "pl": "Przykład: 10. kawa gratis",
+  "de": "Beispiel: 10. Kaffee gratis"
+ },
+ "Barbers and hair salons": {
+  "pl": "Barberzy i salony fryzjerskie",
+  "de": "Barbiere und Friseursalons"
+ },
+ "Reward clients who book with you every month.": {
+  "pl": "Nagradzaj klientów, którzy umawiają się do Ciebie co miesiąc.",
+  "de": "Belohnen Sie Kunden, die jeden Monat bei Ihnen buchen."
+ },
+ "Example: 6th haircut half price": {
+  "pl": "Przykład: 6. strzyżenie za pół ceny",
+  "de": "Beispiel: 6. Haarschnitt zum halben Preis"
+ },
+ "Nail and beauty salons": {
+  "pl": "Salony paznokci i kosmetyczne",
+  "de": "Nagel- und Kosmetikstudios"
+ },
+ "Keep clients coming back instead of trying the salon next door.": {
+  "pl": "Spraw, by klientki wracały, zamiast próbować salonu obok.",
+  "de": "Sorgen Sie dafür, dass Kundinnen wiederkommen, statt das Studio nebenan auszuprobieren."
+ },
+ "Example: free treatment after 8 visits": {
+  "pl": "Przykład: darmowy zabieg po 8 wizytach",
+  "de": "Beispiel: Gratis-Behandlung nach 8 Besuchen"
+ },
+ "Takeaways and restaurants": {
+  "pl": "Lokale na wynos i restauracje",
+  "de": "Imbisse und Restaurants"
+ },
+ "Give lunch customers a reason to choose you again.": {
+  "pl": "Daj klientom w porze lunchu powód, by znów wybrali Ciebie.",
+  "de": "Geben Sie Mittagsgästen einen Grund, wieder zu Ihnen zu kommen."
+ },
+ "Example: 8th lunch free": {
+  "pl": "Przykład: 8. lunch gratis",
+  "de": "Beispiel: 8. Mittagessen gratis"
+ },
+ "Car washes and repair shops": {
+  "pl": "Myjnie i warsztaty",
+  "de": "Autowaschanlagen und Werkstätten"
+ },
+ "Build loyalty for services people need often.": {
+  "pl": "Buduj lojalność przy usługach, których ludzie często potrzebują.",
+  "de": "Bauen Sie Treue bei Leistungen auf, die Menschen oft brauchen."
+ },
+ "Example: 5th wash free": {
+  "pl": "Przykład: 5. mycie gratis",
+  "de": "Beispiel: 5. Wäsche gratis"
+ },
+ "Gyms, studios and tutors": {
+  "pl": "Siłownie, studia i korepetytorzy",
+  "de": "Fitnessstudios, Kursstudios und Nachhilfe"
+ },
+ "Reward attendance at classes, sessions and lessons.": {
+  "pl": "Nagradzaj obecność na zajęciach, sesjach i lekcjach.",
+  "de": "Belohnen Sie die Teilnahme an Kursen, Sitzungen und Unterrichtsstunden."
+ },
+ "Example: 10th class free": {
+  "pl": "Przykład: 10. zajęcia gratis",
+  "de": "Beispiel: 10. Kurs gratis"
+ },
+ "Everything a small shop needs, and nothing it does not.": {
+  "pl": "Wszystko, czego potrzebuje mały lokal, i nic ponad to.",
+  "de": "Alles, was ein kleines Geschäft braucht, und nichts, was es nicht braucht."
+ },
+ "<b>No app to download.</b> The card opens in the phone's web browser.": {
+  "pl": "<b>Bez pobierania aplikacji.</b> Karta otwiera się w przeglądarce telefonu.",
+  "de": "<b>Keine App zum Herunterladen.</b> Die Karte öffnet sich im Browser des Handys."
+ },
+ "<b>Ready-made QR poster</b> to print for your till or tables.": {
+  "pl": "<b>Gotowy plakat z kodem QR</b> do wydruku na kasę lub stoliki.",
+  "de": "<b>Fertiges QR-Plakat</b> zum Ausdrucken für Kasse oder Tische."
+ },
+ "<b>Staff PIN for every stamp</b>, so customers cannot stamp their own cards.": {
+  "pl": "<b>PIN obsługi przy każdej pieczątce</b>, więc klienci nie mogą sami dodawać sobie pieczątek.",
+  "de": "<b>Personal-PIN für jeden Stempel</b>, damit Kunden ihre Karten nicht selbst abstempeln können."
+ },
+ "<b>Protection against cheating:</b> one stamp per visit, and stamping pauses after 10 wrong PINs.": {
+  "pl": "<b>Ochrona przed oszustwem:</b> jedna pieczątka na wizytę, a po 10 błędnych PIN-ach dodawanie pieczątek zostaje wstrzymane.",
+  "de": "<b>Schutz vor Betrug:</b> ein Stempel pro Besuch, und nach 10 falschen PINs wird das Stempeln pausiert."
+ },
+ "<b>Your own reward</b> and number of stamps (from 3 to 20). Change them any time.": {
+  "pl": "<b>Własna nagroda</b> i liczba pieczątek (od 3 do 20). Możesz je zmienić w każdej chwili.",
+  "de": "<b>Ihre eigene Prämie</b> und Anzahl der Stempel (von 3 bis 20). Jederzeit änderbar."
+ },
+ "<b>Simple dashboard:</b> customers, stamps in the last 7 days, rewards given and stamps per day.": {
+  "pl": "<b>Prosty panel:</b> klienci, pieczątki z ostatnich 7 dni, wydane nagrody i pieczątki dziennie.",
+  "de": "<b>Einfaches Dashboard:</b> Kunden, Stempel der letzten 7 Tage, ausgegebene Prämien und Stempel pro Tag."
+ },
+ "<b>See who has stopped coming:</b> customers not seen for 30 days are marked.": {
+  "pl": "<b>Zobacz, kto przestał przychodzić:</b> klienci nieobecni od 30 dni są oznaczeni.",
+  "de": "<b>Sehen Sie, wer nicht mehr kommt:</b> Kunden, die 30 Tage nicht da waren, werden markiert."
+ },
+ "<b>Customer list</b> you can download, showing who agreed to receive offers.": {
+  "pl": "<b>Lista klientów</b> do pobrania, z informacją, kto zgodził się na oferty.",
+  "de": "<b>Kundenliste</b> zum Herunterladen, mit Angabe, wer Angebote erhalten möchte."
+ },
+ "<b>Delete a customer</b> in one click when they ask.": {
+  "pl": "<b>Usuń klienta</b> jednym kliknięciem, gdy o to poprosi.",
+  "de": "<b>Kunden löschen</b> mit einem Klick, wenn er darum bittet."
+ },
+ "<b>English and Polish</b> for you, your staff and your customers.": {
+  "pl": "<b>Po angielsku i po polsku</b> dla Ciebie, Twojej obsługi i klientów.",
+  "de": "<b>Englisch und Polnisch</b> für Sie, Ihr Personal und Ihre Kunden."
+ },
+ "A short guide for each person who uses Sampios Stamps.": {
+  "pl": "Krótka instrukcja dla każdej osoby, która korzysta z Sampios Stamps.",
+  "de": "Eine kurze Anleitung für jede Person, die Sampios Stamps nutzt."
+ },
+ "Shop owner": {
+  "pl": "Właściciel",
+  "de": "Inhaber"
+ },
+ "Set up your shop": {
+  "pl": "Skonfiguruj swój lokal",
+  "de": "Richten Sie Ihr Geschäft ein"
+ },
+ "Open <a href=\"https://stamps.sampios.com/\">stamps.sampios.com</a>, click <b>Shop owner login</b> and create an account.": {
+  "pl": "Otwórz <a href=\"https://stamps.sampios.com/\">stamps.sampios.com</a>, kliknij <b>Logowanie dla właściciela</b> i załóż konto.",
+  "de": "Öffnen Sie <a href=\"https://stamps.sampios.com/\">stamps.sampios.com</a>, klicken Sie auf <b>Shop owner login</b> und erstellen Sie ein Konto."
+ },
+ "Enter your shop name, your reward, the number of stamps and a staff PIN of 4 to 6 digits.": {
+  "pl": "Wpisz nazwę lokalu, nagrodę, liczbę pieczątek i PIN obsługi (4–6 cyfr).",
+  "de": "Geben Sie den Namen Ihres Geschäfts, die Prämie, die Anzahl der Stempel und eine Personal-PIN mit 4 bis 6 Ziffern ein."
+ },
+ "Open the <b>QR poster</b> tab, print the poster and place it where customers pay.": {
+  "pl": "Otwórz kartę <b>Plakat QR</b>, wydrukuj plakat i postaw go tam, gdzie klienci płacą.",
+  "de": "Öffnen Sie den Reiter <b>QR poster</b>, drucken Sie das Plakat und stellen Sie es dort auf, wo Kunden bezahlen."
+ },
+ "In <b>Settings</b>, choose the minimum time between stamps (60 minutes is a good start).": {
+  "pl": "W <b>Ustawieniach</b> wybierz minimalny czas między pieczątkami (na start dobre jest 60 minut).",
+  "de": "Wählen Sie unter <b>Settings</b> die Mindestzeit zwischen zwei Stempeln (60 Minuten sind ein guter Start)."
+ },
+ "Check <b>Overview</b> and <b>Customers</b> to see visits, rewards and who has not come back.": {
+  "pl": "Sprawdzaj <b>Podsumowanie</b> i <b>Klientów</b>, aby widzieć wizyty, nagrody i to, kto nie wrócił.",
+  "de": "Unter <b>Overview</b> und <b>Customers</b> sehen Sie Besuche, Prämien und wer nicht wiedergekommen ist."
+ },
+ "Staff": {
+  "pl": "Obsługa",
+  "de": "Personal"
+ },
+ "Add stamps and give rewards": {
+  "pl": "Dodawaj pieczątki i wydawaj nagrody",
+  "de": "Stempel setzen und Prämien ausgeben"
+ },
+ "When a customer pays, ask: \"Do you have our stamp card?\"": {
+  "pl": "Gdy klient płaci, zapytaj: „Czy ma Pan/Pani naszą kartę z pieczątkami?”",
+  "de": "Wenn ein Kunde bezahlt, fragen Sie: „Haben Sie unsere Stempelkarte?“"
+ },
+ "The customer opens their card on their phone (or scans the poster).": {
+  "pl": "Klient otwiera swoją kartę w telefonie (albo skanuje plakat).",
+  "de": "Der Kunde öffnet seine Karte auf dem Handy (oder scannt das Plakat)."
+ },
+ "Tap <b>Staff: add stamp</b>, type the PIN and tap <b>OK</b>.": {
+  "pl": "Stuknij <b>Obsługa: dodaj pieczątkę</b>, wpisz PIN i stuknij <b>OK</b>.",
+  "de": "Tippen Sie auf <b>Staff: add stamp</b>, geben Sie die PIN ein und tippen Sie auf <b>OK</b>."
+ },
+ "When the card is full, tap <b>Staff: give reward</b> and type the PIN. A new card starts.": {
+  "pl": "Gdy karta jest pełna, stuknij <b>Obsługa: wydaj nagrodę</b> i wpisz PIN. Zaczyna się nowa karta.",
+  "de": "Wenn die Karte voll ist, tippen Sie auf <b>Staff: give reward</b> und geben Sie die PIN ein. Eine neue Karte beginnt."
+ },
+ "Never tell customers the PIN. If you think someone has seen it, ask the owner to change it.": {
+  "pl": "Nigdy nie podawaj PIN-u klientom. Jeśli ktoś mógł go zobaczyć, poproś właściciela o zmianę.",
+  "de": "Verraten Sie Kunden nie die PIN. Wenn Sie glauben, dass jemand sie gesehen hat, bitten Sie den Inhaber, sie zu ändern."
+ },
+ "Customer": {
+  "pl": "Klient",
+  "de": "Kunde"
+ },
+ "Collect stamps": {
+  "pl": "Zbieraj pieczątki",
+  "de": "Stempel sammeln"
+ },
+ "Point your phone camera at the shop's QR poster and open the link.": {
+  "pl": "Skieruj aparat telefonu na plakat QR w lokalu i otwórz link.",
+  "de": "Richten Sie die Handykamera auf das QR-Plakat im Geschäft und öffnen Sie den Link."
+ },
+ "Type your first name and tap <b>Get my card</b>. Phone or email is optional.": {
+  "pl": "Wpisz swoje imię i stuknij <b>Odbierz kartę</b>. Telefon lub e-mail jest opcjonalny.",
+  "de": "Geben Sie Ihren Vornamen ein und tippen Sie auf <b>Get my card</b>. Telefon oder E-Mail ist freiwillig."
+ },
+ "Show your card at each visit so the staff can add a stamp.": {
+  "pl": "Pokazuj kartę przy każdej wizycie, aby obsługa mogła dodać pieczątkę.",
+  "de": "Zeigen Sie Ihre Karte bei jedem Besuch, damit das Personal einen Stempel setzen kann."
+ },
+ "Android (Chrome): tap <b>⋮</b> then <b>Add to home screen</b>.": {
+  "pl": "Android (Chrome): stuknij <b>⋮</b>, a potem <b>Dodaj do ekranu głównego</b>.",
+  "de": "Android (Chrome): Tippen Sie auf <b>⋮</b> und dann auf <b>Zum Startbildschirm hinzufügen</b>."
+ },
+ "iPhone (Safari): tap <b>Share</b> then <b>Add to Home Screen</b>.": {
+  "pl": "iPhone (Safari): stuknij <b>Udostępnij</b>, a potem <b>Do ekranu początkowego</b>.",
+  "de": "iPhone (Safari): Tippen Sie auf <b>Teilen</b> und dann auf <b>Zum Home-Bildschirm</b>."
+ },
+ "Tip: give every new customer their first stamp on the day they join. A card that is already started feels closer to the reward, so people are more likely to come back and finish it.": {
+  "pl": "Wskazówka: daj każdemu nowemu klientowi pierwszą pieczątkę w dniu dołączenia. Rozpoczęta karta wydaje się bliższa nagrody, więc ludzie chętniej wracają, by ją ukończyć.",
+  "de": "Tipp: Geben Sie jedem neuen Kunden am Tag der Anmeldung den ersten Stempel. Eine bereits begonnene Karte fühlt sich näher an der Prämie an, daher kommen die Leute eher wieder, um sie zu füllen."
+ },
+ "Free <small>for our first pilot shops</small>": {
+  "pl": "Bezpłatnie <small>dla naszych pierwszych lokali pilotażowych</small>",
+  "de": "Kostenlos <small>für unsere ersten Pilot-Geschäfte</small>"
+ },
+ "All features included": {
+  "pl": "Wszystkie funkcje w cenie",
+  "de": "Alle Funktionen enthalten"
+ },
+ "Help setting up your shop and printing your poster": {
+  "pl": "Pomoc w konfiguracji lokalu i wydruku plakatu",
+  "de": "Hilfe bei der Einrichtung und beim Drucken Ihres Plakats"
+ },
+ "We will tell you about any paid plan in advance. Nothing is charged automatically.": {
+  "pl": "O każdym płatnym planie poinformujemy z wyprzedzeniem. Nic nie jest pobierane automatycznie.",
+  "de": "Über einen kostenpflichtigen Tarif informieren wir Sie vorab. Es wird nichts automatisch abgebucht."
+ },
+ "Do my customers need to download an app?": {
+  "pl": "Czy moi klienci muszą pobierać aplikację?",
+  "de": "Müssen meine Kunden eine App herunterladen?"
+ },
+ "No. They scan the QR code with their phone camera and the card opens in their web browser. They can add it to their home screen if they like.": {
+  "pl": "Nie. Skanują kod QR aparatem w telefonie, a karta otwiera się w przeglądarce. Jeśli chcą, mogą dodać ją do ekranu głównego.",
+  "de": "Nein. Sie scannen den QR-Code mit der Handykamera, und die Karte öffnet sich im Browser. Wer möchte, kann sie zum Startbildschirm hinzufügen."
+ },
+ "Can customers add stamps to their own card?": {
+  "pl": "Czy klienci mogą sami dodawać sobie pieczątki?",
+  "de": "Können Kunden ihre eigene Karte abstempeln?"
+ },
+ "No. Every stamp needs the staff PIN. A card can get only one stamp in a set time (60 minutes by default), and after 10 wrong PINs stamping pauses for 15 minutes.": {
+  "pl": "Nie. Każda pieczątka wymaga PIN-u obsługi. Karta może dostać tylko jedną pieczątkę w ustalonym czasie (domyślnie 60 minut), a po 10 błędnych PIN-ach dodawanie pieczątek jest wstrzymane na 15 minut.",
+  "de": "Nein. Jeder Stempel braucht die Personal-PIN. Eine Karte kann in einer festgelegten Zeit nur einen Stempel erhalten (standardmäßig 60 Minuten), und nach 10 falschen PINs wird das Stempeln für 15 Minuten pausiert."
+ },
+ "What if a customer changes phone or clears their browser?": {
+  "pl": "Co jeśli klient zmieni telefon lub wyczyści przeglądarkę?",
+  "de": "Was passiert, wenn ein Kunde das Handy wechselt oder den Browser leert?"
+ },
+ "The card is linked to the phone's browser. If that is cleared, the customer joins again and starts a new card. Their old card stays in your Customers list, so you can still see their stamps.": {
+  "pl": "Karta jest powiązana z przeglądarką telefonu. Jeśli zostanie wyczyszczona, klient dołącza ponownie i zaczyna nową kartę. Stara karta zostaje na Twojej liście klientów, więc nadal widzisz jego pieczątki.",
+  "de": "Die Karte ist mit dem Browser des Handys verknüpft. Wird er geleert, meldet sich der Kunde neu an und beginnt eine neue Karte. Die alte Karte bleibt in Ihrer Kundenliste, sodass Sie seine Stempel weiterhin sehen."
+ },
+ "What customer data is stored?": {
+  "pl": "Jakie dane klientów są zapisywane?",
+  "de": "Welche Kundendaten werden gespeichert?"
+ },
+ "A first name, an optional phone number or email, whether they agreed to receive offers, and their stamps and visit dates. The data is stored in the European Union. The shop owns its customer list and can delete any customer.": {
+  "pl": "Imię, opcjonalnie numer telefonu lub e-mail, informacja o zgodzie na oferty oraz pieczątki i daty wizyt. Dane są przechowywane w Unii Europejskiej. Lokal jest właścicielem swojej listy klientów i może usunąć każdego klienta.",
+  "de": "Ein Vorname, optional eine Telefonnummer oder E-Mail, ob der Kunde Angebote erhalten möchte, sowie seine Stempel und Besuchsdaten. Die Daten werden in der Europäischen Union gespeichert. Das Geschäft besitzt seine Kundenliste und kann jeden Kunden löschen."
+ },
+ "Can I change my reward or the number of stamps?": {
+  "pl": "Czy mogę zmienić nagrodę lub liczbę pieczątek?",
+  "de": "Kann ich die Prämie oder die Anzahl der Stempel ändern?"
+ },
+ "Yes. Open <b>Settings</b> on your dashboard. You can change the shop name, reward, number of stamps, time between stamps and the staff PIN.": {
+  "pl": "Tak. Otwórz <b>Ustawienia</b> w swoim panelu. Możesz zmienić nazwę lokalu, nagrodę, liczbę pieczątek, czas między pieczątkami i PIN obsługi.",
+  "de": "Ja. Öffnen Sie <b>Settings</b> in Ihrem Dashboard. Sie können Namen, Prämie, Anzahl der Stempel, Zeit zwischen Stempeln und die Personal-PIN ändern."
+ },
+ "I have more than one shop. Can I use it?": {
+  "pl": "Mam więcej niż jeden lokal. Czy mogę z tego korzystać?",
+  "de": "Ich habe mehr als ein Geschäft. Kann ich es nutzen?"
+ },
+ "Right now each account has one shop. For more branches, contact us and we will help you set it up.": {
+  "pl": "Obecnie jedno konto obejmuje jeden lokal. Jeśli masz więcej oddziałów, skontaktuj się z nami, a pomożemy Ci to ustawić.",
+  "de": "Derzeit gehört zu jedem Konto ein Geschäft. Für weitere Filialen kontaktieren Sie uns, und wir helfen Ihnen bei der Einrichtung."
+ },
+ "Which languages does it support?": {
+  "pl": "Jakie języki są dostępne?",
+  "de": "Welche Sprachen werden unterstützt?"
+ },
+ "English and Polish. Each person can switch language with one tap.": {
+  "pl": "Angielski i polski. Każdy może zmienić język jednym stuknięciem.",
+  "de": "Englisch und Polnisch. Jede Person kann die Sprache mit einem Tippen wechseln."
+ },
+ "Ready to replace your paper cards?": {
+  "pl": "Gotowy, by zastąpić papierowe karty?",
+  "de": "Bereit, Ihre Papierkarten zu ersetzen?"
+ },
+ "Set up your shop in five minutes, or ask us to help you with a short demo.": {
+  "pl": "Skonfiguruj lokal w pięć minut albo poproś nas o krótkie demo.",
+  "de": "Richten Sie Ihr Geschäft in fünf Minuten ein oder bitten Sie uns um eine kurze Demo."
+ },
+ "Digital loyalty stamp cards for cafés, barbers, salons and other local shops. Customers scan a QR code and collect stamps on their phone. No app to download.": {
+  "pl": "Cyfrowe karty lojalnościowe z pieczątkami dla kawiarni, barberów, salonów i innych lokalnych firm. Klienci skanują kod QR i zbierają pieczątki w telefonie. Bez pobierania aplikacji.",
+  "de": "Digitale Stempelkarten für Cafés, Barbiere, Salons und andere lokale Geschäfte. Kunden scannen einen QR-Code und sammeln Stempel auf dem Handy. Keine App zum Herunterladen."
+ },
+ "Printable QR poster for your till": {
+  "pl": "Plakat z kodem QR do wydruku przy kasie",
+  "de": "QR-Plakat zum Ausdrucken für Ihre Kasse"
+ },
+ "Staff add stamps with a short PIN": {
+  "pl": "Obsługa dodaje pieczątki krótkim PIN-em",
+  "de": "Das Personal stempelt mit einer kurzen PIN"
+ },
+ "See your regulars and who has stopped coming": {
+  "pl": "Zobacz stałych klientów i tych, którzy przestali przychodzić",
+  "de": "Sehen Sie Ihre Stammkunden und wer nicht mehr kommt"
  }
 };
   var META = {
  "/": {
   "en": [
    "Sampios – practical AI tools for creators, trainers and learning teams",
-   "Sampios builds simple tools: Faceless Video for short-form creators, MiniLearning Suite for training teams, and Tutor Companion for private tutors."
+   "Sampios builds simple tools: Faceless Video for short-form creators, MiniLearning Suite for training teams, Tutor Companion for private tutors, and Sampios Stamps loyalty cards for local shops."
   ],
   "pl": [
    "Sampios – praktyczne narzędzia AI dla twórców, trenerów i zespołów szkoleniowych",
-   "Sampios tworzy proste narzędzia: Faceless Video dla twórców krótkich filmów, MiniLearning Suite dla zespołów szkoleniowych i Tutor Companion dla korepetytorów."
+   "Sampios tworzy proste narzędzia: Faceless Video dla twórców krótkich filmów, MiniLearning Suite dla zespołów szkoleniowych, Tutor Companion dla korepetytorów i karty lojalnościowe Sampios Stamps dla lokalnych firm."
   ],
   "de": [
    "Sampios – praktische KI-Werkzeuge für Kreative, Trainer und Lernteams",
-   "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams und Tutor Companion für private Nachhilfelehrkräfte."
+   "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams, Tutor Companion für private Nachhilfelehrkräfte und Sampios Stamps Treuekarten für lokale Geschäfte."
+  ]
+ },
+ "/stamps.html": {
+  "en": [
+   "Sampios Stamps – digital loyalty stamp cards for local businesses",
+   "Replace paper stamp cards. Customers scan a QR code and get a loyalty card on their phone, staff add stamps with a PIN, and you see your regulars on a simple dashboard. No app to download."
+  ],
+  "pl": [
+   "Sampios Stamps – cyfrowe karty lojalnościowe z pieczątkami dla lokalnych firm",
+   "Zastąp papierowe karty z pieczątkami. Klienci skanują kod QR i dostają kartę lojalnościową w telefonie, obsługa dodaje pieczątki PIN-em, a Ty widzisz stałych klientów w prostym panelu. Bez pobierania aplikacji."
+  ],
+  "de": [
+   "Sampios Stamps – digitale Stempelkarten für lokale Geschäfte",
+   "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
   ]
  },
  "/thanks.html": {

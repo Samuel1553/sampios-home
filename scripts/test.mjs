@@ -111,7 +111,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(ld, "home page has structured data");
   const graph = JSON.parse(ld[1])["@graph"];
   assert.ok(graph.some((n) => n["@type"] === "Organization"), "structured data names the organisation");
-  assert.equal(graph.filter((n) => n["@type"] === "SoftwareApplication").length, 3, "three products described");
+  assert.equal(graph.filter((n) => n["@type"] === "SoftwareApplication").length, 4, "four products described");
   assert.ok(existsSync(new URL("../og-image.png", import.meta.url)), "share picture exists");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   assert.ok(map.includes("<loc>https://sampios.com/</loc>"), "sitemap lists the home page");
@@ -135,5 +135,25 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
       }
     }
   }
+}
+// 10. Sampios Stamps page: tags, sitemap, link from the home page, and every text translated
+{
+  const { readFileSync } = await import("node:fs");
+  const page = readFileSync(new URL("../stamps.html", import.meta.url), "utf8");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/stamps.html">'), "stamps canonical");
+  assert.ok(map.includes("<loc>https://sampios.com/stamps.html</loc>"), "stamps in sitemap");
+  assert.ok(home.includes('href="/stamps.html"') && home.includes("https://stamps.sampios.com/"), "home links to Sampios Stamps");
+  const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "stamps structured data");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
+  const norm = (s) => s.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const m of page.matchAll(/<(\w+)[^>]*\sdata-t[\s>][^]*?(?=<\/\1>)/g)) {
+    const inner = norm(m[0].slice(m[0].indexOf(">") + 1));
+    if (/<(li|div|p|h\d|details)\b/.test(inner)) continue;
+    assert.ok(text[inner] && text[inner].pl && text[inner].de, "translated: " + inner.slice(0, 60));
+  }
+  assert.ok(i18n.includes('"/stamps.html": {'), "stamps page title translated");
 }
 console.log("All checks passed.");

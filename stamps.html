@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sampios Stamps – digital loyalty stamp cards for local businesses</title>
+  <meta name="description" content="Replace paper stamp cards. Customers scan a QR code and get a loyalty card on their phone, staff add stamps with a PIN, and you see your regulars on a simple dashboard. No app to download.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="canonical" href="https://sampios.com/stamps.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sampios.com/stamps.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:title" content="Sampios Stamps – digital loyalty stamp cards for local businesses">
+  <meta property="og:description" content="Customers scan a QR code and collect stamps on their phone. No app to download. Made in Warsaw for cafés, barbers, salons and other local shops.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sampios Stamps – digital loyalty stamp cards for local businesses">
+  <meta name="twitter:description" content="Customers scan a QR code and collect stamps on their phone. No app to download. Made in Warsaw for cafés, barbers, salons and other local shops.">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sampios Stamps",
+        "url": "https://stamps.sampios.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "description": "Digital loyalty stamp cards for local businesses: customers scan a QR code and collect stamps on their phone, staff add stamps with a PIN, owners see visits and regulars on a dashboard.",
+        "publisher": { "@type": "Organization", "name": "Sampios", "url": "https://sampios.com/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do my customers need to download an app?", "acceptedAnswer": { "@type": "Answer", "text": "No. They scan the QR code with their phone camera and the card opens in their web browser. They can add it to their home screen if they like." } },
+          { "@type": "Question", "name": "Can customers add stamps to their own card?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every stamp needs the staff PIN. A card can get only one stamp in a set time (60 minutes by default), and after 10 wrong PINs stamping pauses for 15 minutes." } },
+          { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Sampios Stamps is in early access and free for our first pilot shops. We will tell you about any paid plan in advance, and nothing is charged automatically." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <style>
+    html{scroll-padding-top:150px}
+    .pagemenu{position:sticky;top:101px;z-index:4;background:rgba(15,17,21,.96);border-bottom:1px solid var(--line);margin:0 -20px;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;white-space:nowrap}
+    .pagemenu a{flex:none;color:#d6dae2;text-decoration:none;font-size:14px;font-weight:600;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+    .pagemenu a:hover{border-color:var(--accent-2);color:var(--text)}
+    @media(max-width:600px){.pagemenu{top:0;position:relative}html{scroll-padding-top:20px}}
+    .s-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;padding:52px 0 36px}
+    .eyebrow{color:var(--accent-2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 10px}
+    .s-hero .row{display:flex;gap:12px;flex-wrap:wrap}
+    .phone{justify-self:center;width:min(300px,100%);background:#fff;color:#1f1f1d;border-radius:30px;border:8px solid #2c313c;padding:22px 18px 26px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+    .phone .shop{font-weight:800;font-size:20px;margin:2px 0}
+    .phone .rw{color:#6b6a64;font-size:14px;margin:0 0 14px}
+    .dots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 12px}
+    .dots span{aspect-ratio:1;border-radius:50%;border:2px dashed #d6cfbe}
+    .dots span.on{border:0;background:#e8741e;position:relative}
+    .dots span.on::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
+    .phone .n{font-weight:700;margin:0 0 12px}
+    .phone .btn{background:#e8741e;color:#fff;border-radius:8px;padding:10px;font-weight:600;font-size:14px}
+    .steps{list-style:none;counter-reset:s;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+    .steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:#d6dae2;font-size:15px}
+    .steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2a1d12;color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .uses .card p{margin:0;color:var(--muted);font-size:15px}
+    .uses .card .ex{margin-top:8px;color:var(--accent-2);font-size:14px;font-weight:600}
+    .checks{list-style:none;margin:18px 0 0;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+    .checks li{position:relative;padding-left:28px;color:#d6dae2;font-size:16px}
+    .checks li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+    .guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .guide ol{margin:8px 0 0;padding-left:22px;color:#d6dae2;font-size:15px}
+    .guide li{margin:0 0 8px}
+    .guide .who{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--accent-2);margin-bottom:4px}
+    .tip{margin-top:16px;background:#2a1d12;border:1px solid #6b4a1f;color:#f3dcc0;border-radius:12px;padding:14px 16px;font-size:15px}
+    .price-card{max-width:620px;border-color:#6b4a1f;background:linear-gradient(135deg,#2a1d12,#181b22)}
+    .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+    .faq details p{margin:10px 0 0;color:#d6dae2}
+    .final{text-align:center}
+    .final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+    @media(max-width:900px){.s-hero{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.uses,.guide{grid-template-columns:1fr}.checks{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products" data-t>Products</a><a href="https://stamps.sampios.com/" data-t>Open the app</a><a href="/?topic=Sampios%20Stamps#contact" data-t>Contact</a></nav>
+  </header>
+
+  <main>
+    <nav class="pagemenu" aria-label="On this page">
+      <a href="#how" data-t>How it works</a>
+      <a href="#uses" data-t>Who it is for</a>
+      <a href="#features" data-t>Features</a>
+      <a href="#guide" data-t>How to use it</a>
+      <a href="#price" data-t>Price</a>
+      <a href="#faq" data-t>Questions</a>
+      <a href="#start" data-t>Get started</a>
+    </nav>
+
+    <div class="s-hero">
+      <div>
+        <p class="eyebrow">Sampios Stamps</p>
+        <h1 data-t>Digital loyalty stamp cards for local businesses</h1>
+        <p class="lead" data-t>Replace paper stamp cards that customers lose. Customers scan a QR code and get a card on their phone, staff add a stamp with a short PIN, and you finally see who your regular customers are.</p>
+        <div class="row">
+          <a class="button" href="https://stamps.sampios.com/" data-t>Open Sampios Stamps</a>
+          <a class="button ghost" href="/?topic=Sampios%20Stamps#contact" data-t>Request a demo</a>
+        </div>
+        <p class="small" data-t>No app to download. Works on any smartphone. English and Polish.</p>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="shop">Kawiarnia Demo</div>
+        <p class="rw" data-t>Collect stamps and get a free coffee</p>
+        <div class="dots"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div>
+        <p class="n" data-t>7 of 10</p>
+        <div class="btn" data-t>Staff: add stamp</div>
+      </div>
+    </div>
+
+    <section id="how">
+      <h2 data-t>How it works</h2>
+      <p class="muted" data-t>Five simple steps. A shop can be ready in about five minutes.</p>
+      <ol class="steps">
+        <li data-t><b>Set your reward.</b> For example: the 10th coffee is free.</li>
+        <li data-t><b>Print your QR poster</b> and put it at the till or on the tables.</li>
+        <li data-t><b>Customers scan it</b> with their phone camera and get their card. No app needed.</li>
+        <li data-t><b>Staff add a stamp</b> at each visit by typing a short PIN on the customer's phone.</li>
+        <li data-t><b>Give the reward</b> when the card is full, and follow visits on your dashboard.</li>
+      </ol>
+    </section>
+
+    <section id="uses">
+      <h2 data-t>Who it is for</h2>
+      <p class="muted" data-t>Any business where the same people come back again and again.</p>
+      <div class="uses">
+        <div class="card"><h3 data-t>Cafés and bakeries</h3><p data-t>Turn first-time visitors into morning regulars.</p><p class="ex" data-t>Example: 10th coffee free</p></div>
+        <div class="card"><h3 data-t>Barbers and hair salons</h3><p data-t>Reward clients who book with you every month.</p><p class="ex" data-t>Example: 6th haircut half price</p></div>
+        <div class="card"><h3 data-t>Nail and beauty salons</h3><p data-t>Keep clients coming back instead of trying the salon next door.</p><p class="ex" data-t>Example: free treatment after 8 visits</p></div>
+        <div class="card"><h3 data-t>Takeaways and restaurants</h3><p data-t>Give lunch customers a reason to choose you again.</p><p class="ex" data-t>Example: 8th lunch free</p></div>
+        <div class="card"><h3 data-t>Car washes and repair shops</h3><p data-t>Build loyalty for services people need often.</p><p class="ex" data-t>Example: 5th wash free</p></div>
+        <div class="card"><h3 data-t>Gyms, studios and tutors</h3><p data-t>Reward attendance at classes, sessions and lessons.</p><p class="ex" data-t>Example: 10th class free</p></div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 data-t>Features</h2>
+      <p class="muted" data-t>Everything a small shop needs, and nothing it does not.</p>
+      <ul class="checks">
+        <li data-t><b>No app to download.</b> The card opens in the phone's web browser.</li>
+        <li data-t><b>Ready-made QR poster</b> to print for your till or tables.</li>
+        <li data-t><b>Staff PIN for every stamp</b>, so customers cannot stamp their own cards.</li>
+        <li data-t><b>Protection against cheating:</b> one stamp per visit, and stamping pauses after 10 wrong PINs.</li>
+        <li data-t><b>Your own reward</b> and number of stamps (from 3 to 20). Change them any time.</li>
+        <li data-t><b>Simple dashboard:</b> customers, stamps in the last 7 days, rewards given and stamps per day.</li>
+        <li data-t><b>See who has stopped coming:</b> customers not seen for 30 days are marked.</li>
+        <li data-t><b>Customer list</b> you can download, showing who agreed to receive offers.</li>
+        <li data-t><b>Delete a customer</b> in one click when they ask.</li>
+        <li data-t><b>English and Polish</b> for you, your staff and your customers.</li>
+      </ul>
+    </section>
+
+    <section id="guide">
+      <h2 data-t>How to use it</h2>
+      <p class="muted" data-t>A short guide for each person who uses Sampios Stamps.</p>
+      <div class="guide">
+        <div class="card">
+          <span class="who" data-t>Shop owner</span>
+          <h3 data-t>Set up your shop</h3>
+          <ol>
+            <li data-t>Open <a href="https://stamps.sampios.com/">stamps.sampios.com</a>, click <b>Shop owner login</b> and create an account.</li>
+            <li data-t>Enter your shop name, your reward, the number of stamps and a staff PIN of 4 to 6 digits.</li>
+            <li data-t>Open the <b>QR poster</b> tab, print the poster and place it where customers pay.</li>
+            <li data-t>In <b>Settings</b>, choose the minimum time between stamps (60 minutes is a good start).</li>
+            <li data-t>Check <b>Overview</b> and <b>Customers</b> to see visits, rewards and who has not come back.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <span class="who" data-t>Staff</span>
+          <h3 data-t>Add stamps and give rewards</h3>
+          <ol>
+            <li data-t>When a customer pays, ask: "Do you have our stamp card?"</li>
+            <li data-t>The customer opens their card on their phone (or scans the poster).</li>
+            <li data-t>Tap <b>Staff: add stamp</b>, type the PIN and tap <b>OK</b>.</li>
+            <li data-t>When the card is full, tap <b>Staff: give reward</b> and type the PIN. A new card starts.</li>
+            <li data-t>Never tell customers the PIN. If you think someone has seen it, ask the owner to change it.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <span class="who" data-t>Customer</span>
+          <h3 data-t>Collect stamps</h3>
+          <ol>
+            <li data-t>Point your phone camera at the shop's QR poster and open the link.</li>
+            <li data-t>Type your first name and tap <b>Get my card</b>. Phone or email is optional.</li>
+            <li data-t>Show your card at each visit so the staff can add a stamp.</li>
+            <li data-t>Android (Chrome): tap <b>⋮</b> then <b>Add to home screen</b>.</li>
+            <li data-t>iPhone (Safari): tap <b>Share</b> then <b>Add to Home Screen</b>.</li>
+          </ol>
+        </div>
+      </div>
+      <p class="tip" data-t>Tip: give every new customer their first stamp on the day they join. A card that is already started feels closer to the reward, so people are more likely to come back and finish it.</p>
+    </section>
+
+    <section id="price">
+      <h2 data-t>Price</h2>
+      <div class="card price-card">
+        <h3 data-t>Early access</h3>
+        <div class="price" data-t>Free <small>for our first pilot shops</small></div>
+        <ul>
+          <li data-t>All features included</li>
+          <li data-t>Help setting up your shop and printing your poster</li>
+          <li data-t>We will tell you about any paid plan in advance. Nothing is charged automatically.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2 data-t>Questions</h2>
+      <details><summary data-t>Do my customers need to download an app?</summary><p data-t>No. They scan the QR code with their phone camera and the card opens in their web browser. They can add it to their home screen if they like.</p></details>
+      <details><summary data-t>Can customers add stamps to their own card?</summary><p data-t>No. Every stamp needs the staff PIN. A card can get only one stamp in a set time (60 minutes by default), and after 10 wrong PINs stamping pauses for 15 minutes.</p></details>
+      <details><summary data-t>What if a customer changes phone or clears their browser?</summary><p data-t>The card is linked to the phone's browser. If that is cleared, the customer joins again and starts a new card. Their old card stays in your Customers list, so you can still see their stamps.</p></details>
+      <details><summary data-t>What customer data is stored?</summary><p data-t>A first name, an optional phone number or email, whether they agreed to receive offers, and their stamps and visit dates. The data is stored in the European Union. The shop owns its customer list and can delete any customer.</p></details>
+      <details><summary data-t>Can I change my reward or the number of stamps?</summary><p data-t>Yes. Open <b>Settings</b> on your dashboard. You can change the shop name, reward, number of stamps, time between stamps and the staff PIN.</p></details>
+      <details><summary data-t>I have more than one shop. Can I use it?</summary><p data-t>Right now each account has one shop. For more branches, contact us and we will help you set it up.</p></details>
+      <details><summary data-t>Which languages does it support?</summary><p data-t>English and Polish. Each person can switch language with one tap.</p></details>
+    </section>
+
+    <section id="start" class="final">
+      <h2 data-t>Ready to replace your paper cards?</h2>
+      <p class="muted" data-t>Set up your shop in five minutes, or ask us to help you with a short demo.</p>
+      <div class="row">
+        <a class="button" href="https://stamps.sampios.com/" data-t>Open Sampios Stamps</a>
+        <a class="button ghost" href="/?topic=Sampios%20Stamps#contact" data-t>Request a demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+  <script src="/i18n.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
