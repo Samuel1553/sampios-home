@@ -156,4 +156,38 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   }
   assert.ok(i18n.includes('"/stamps.html": {'), "stamps page title translated");
 }
+// 11. Revenue Leak Calculator page: tags, sitemap, home link, every text translated, and the sums
+{
+  const { readFileSync } = await import("node:fs");
+  const page = readFileSync(new URL("../revenue-leak-check.html", import.meta.url), "utf8");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/revenue-leak-check.html">'), "leak canonical");
+  assert.ok(map.includes("<loc>https://sampios.com/revenue-leak-check.html</loc>"), "leak page in sitemap");
+  assert.ok(home.includes('href="/revenue-leak-check.html"'), "home links to the calculator");
+  assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
+  const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "leak structured data");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
+  const norm = (s) => s.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const src of [page, home]) for (const m of src.matchAll(/<(\w+)[^>]*\sdata-t[\s>][^]*?(?=<\/\1>)/g)) {
+    const inner = norm(m[0].slice(m[0].indexOf(">") + 1));
+    if (/<(li|div|p|h\d|details)\b/.test(inner) || src === home && !/leak|revenue|calculator|close the gap|Free tool/i.test(inner)) continue;
+    assert.ok(text[inner] && text[inner].pl && text[inner].de, "translated: " + inner.slice(0, 60));
+  }
+  assert.ok(i18n.includes('"/revenue-leak-check.html": {'), "leak page title translated");
+  // Run the calculator on a fake page: 60 enquiries x $500, next-day replies -> $8,820 a month.
+  const els = {};
+  const mk = (id) => (els[id] ||= { id, value: "", hidden: false, style: {}, textContent: "", className: "", firstChild: null, children: [], addEventListener() {}, appendChild(c) { this.children.push(c); }, removeChild() {} });
+  Object.assign(mk("enq"), { value: "60" }); Object.assign(mk("val"), { value: "500" }); Object.assign(mk("cur"), { value: "USD" }); Object.assign(mk("speed"), { value: "4" });
+  const g = globalThis, saved = g.document;
+  g.window = {};
+  g.document = { getElementById: mk, createElement: () => mk("x" + Math.random()), addEventListener() {} };
+  new Function(readFileSync(new URL("../revenue-leak-check.js", import.meta.url), "utf8"))();
+  g.document = saved; delete g.window;
+  assert.equal(els["r-month"].textContent, "US$8,820");
+  assert.equal(els["r-year"].textContent, "US$105,840");
+  assert.equal(els["r-cust"].textContent, "17.6");
+  assert.equal(els["h-leak"].value, "8820 USD a month");
+}
 console.log("All checks passed.");
