@@ -32,6 +32,10 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 - Data (first name, optional contact, offers consent, stamps and visit dates) is stored in the European Union. If a customer clears their browser or changes phone, they join again and start a new card; the old card stays in the shop's list.
 - Price: early access, free for the first pilot shops; any paid plan will be announced in advance and nothing is charged automatically. Demos via the contact form.
 
+Free tool: Revenue Leak Calculator - https://sampios.com/revenue-leak-check.html
+- Free calculator for local service businesses. The visitor enters new enquiries per month, the value of one customer (8 currencies) and their usual reply speed; it shows the revenue lost each month and each year by replying slowly, customers lost per month, a table for every reply speed and three fixes (reply within 5 minutes, give one person the job, book the next step on the first call).
+- Conversion rates used: under 5 minutes 35%, 5-30 minutes 21%, 30 minutes to 4 hours 14%, same day 9.8%, next day 5.6%, 2+ days 3.5%. Leak per month = enquiries x (35% - current rate) x customer value. It is a simplified model based on lead-response research (Oldroyd 2007, Harvard Business Review 2011), an estimate and not a forecast. Free, no sign-up; numbers typed into it are not sent anywhere unless the visitor uses the optional email form.
+
 5. Advertising on sampios.com - https://sampios.com/advertise.html
 - Spotlight banner (top of the home page, picture + headline + text, up to 3 advertisers share it, shown in rotation): $25 for 7 days or $79 for 30 days.
 - Partner listing (card in the "Partner picks" section, headline + text, up to 6 at a time): $29 for 30 days.

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revenue Leak Calculator – how much do slow replies cost your business? | Sampios</title>
+  <meta name="description" content="Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue slow replies cost you each month and each year.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="canonical" href="https://sampios.com/revenue-leak-check.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sampios.com/revenue-leak-check.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:title" content="Revenue Leak Calculator – how much do slow replies cost your business?">
+  <meta property="og:description" content="Free calculator: see how much revenue slow replies to enquiries cost a local business each month and each year.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Revenue Leak Calculator – how much do slow replies cost your business?">
+  <meta name="twitter:description" content="Free calculator: see how much revenue slow replies to enquiries cost a local business each month and each year.">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Sampios Revenue Leak Calculator",
+        "url": "https://sampios.com/revenue-leak-check.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free calculator that estimates how much monthly and yearly revenue a local service business loses when it replies slowly to new enquiries.",
+        "publisher": { "@type": "Organization", "name": "Sampios", "url": "https://sampios.com/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How is the leak calculated?", "acceptedAnswer": { "@type": "Answer", "text": "We take your monthly enquiries and the value of one customer. We work out what you earn now at your reply speed, and what you would earn if you replied within 5 minutes. The difference is your monthly leak. The yearly figure is the monthly leak times 12." } },
+          { "@type": "Question", "name": "Where do the conversion rates come from?", "acceptedAnswer": { "@type": "Answer", "text": "They are a simple model based on published lead-response research, including the Lead Response Management study (Dr James Oldroyd, 2007) and Harvard Business Review's 2011 article on how quickly online sales leads go cold. Both found that fast replies win far more customers. The exact percentages are our simplified model, not figures from one study." } },
+          { "@type": "Question", "name": "How accurate is the result?", "acceptedAnswer": { "@type": "Answer", "text": "It is an estimate, not a forecast. Your real numbers depend on your prices, your market and how well you handle each enquiry. Use it to see the size of the problem, then track your own reply times and bookings for a month to check it." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <style>
+    .eyebrow{color:var(--accent-2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 10px}
+    .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;margin:8px 0 10px}
+    .calc .form label{margin-bottom:16px}
+    .money{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:8px}
+    .result{background:linear-gradient(135deg,#2a1d12,#181b22);border:1px solid #6b4a1f;border-radius:14px;padding:24px}
+    .result .big{font-size:clamp(34px,6vw,48px);font-weight:800;color:var(--accent-2);line-height:1.1;margin:4px 0 6px}
+    .result .label{color:#f3dcc0;font-size:15px;margin:0}
+    .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+    .figs div{background:rgba(15,17,21,.55);border:1px solid var(--line);border-radius:10px;padding:12px}
+    .figs b{display:block;font-size:22px}
+    .figs span{color:var(--muted);font-size:13px}
+    .bars{margin:6px 0 0}
+    .bar{margin:0 0 12px}
+    .bar .top{display:flex;justify-content:space-between;font-size:14px;color:#d6dae2;margin-bottom:4px}
+    .bar .track{height:12px;background:#0b0d10;border-radius:999px;overflow:hidden}
+    .bar .fill{height:100%;border-radius:999px;background:var(--accent);transition:width .3s}
+    .bar.best .fill{background:var(--ok)}
+    .speeds td,.speeds th{font-size:14px}
+    .speeds tr.on td{color:var(--accent-2);font-weight:700}
+    .fixes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+    .fixes .card p{margin:0;color:#d6dae2;font-size:15px}
+    .fixes .n{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#2a1d12;color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+    .faq details p{margin:10px 0 0;color:#d6dae2}
+    .field-row{display:flex;gap:8px}.field-row input{margin-top:0}.field-row .button{white-space:nowrap}
+    .hidden-field{position:absolute;left:-9999px}
+    @media(max-width:860px){.calc,.fixes{grid-template-columns:1fr}.field-row{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products" data-t>Products</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-t>Free Guides</a><a href="/?topic=Revenue%20Leak%20Calculator#contact" data-t>Contact</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="eyebrow" data-t>Free tool for local service businesses</p>
+      <h1 data-t>How much are slow replies costing you?</h1>
+      <p class="lead" data-t>Most new customers go with the first business that answers. Enter three numbers and see how much revenue you lose each month by replying late to enquiries.</p>
+    </div>
+
+    <div class="calc" id="calculator">
+      <form class="form" id="leak-form" novalidate>
+        <label><span data-t>New enquiries per month</span>
+          <input id="enq" type="number" inputmode="numeric" min="0" step="1" value="60">
+        </label>
+        <label><span data-t>Value of one new customer (revenue, not profit)</span>
+          <span class="money">
+            <input id="val" type="number" inputmode="decimal" min="0" step="any" value="500">
+            <select id="cur" aria-label="Currency" data-ta="aria-label">
+              <option value="USD">USD $</option>
+              <option value="EUR">EUR €</option>
+              <option value="GBP">GBP £</option>
+              <option value="PLN">PLN zł</option>
+              <option value="TRY">TRY ₺</option>
+              <option value="INR">INR ₹</option>
+              <option value="AUD">AUD $</option>
+              <option value="CAD">CAD $</option>
+            </select>
+          </span>
+        </label>
+        <label><span data-t>How fast do you usually reply?</span>
+          <select id="speed">
+            <option value="0" data-t>Under 5 minutes</option>
+            <option value="1" data-t>5–30 minutes</option>
+            <option value="2" data-t>30 minutes to 4 hours</option>
+            <option value="3" data-t>Same day</option>
+            <option value="4" selected data-t>Next day</option>
+            <option value="5" data-t>2+ days</option>
+          </select>
+        </label>
+        <p class="small" data-t>The result updates as you type. Nothing you enter here is sent anywhere.</p>
+      </form>
+
+      <div class="result" aria-live="polite">
+        <p class="label" data-t>Estimated revenue you lose each month</p>
+        <p class="big" id="r-month">–</p>
+        <div class="figs">
+          <div><b id="r-year">–</b><span data-t>lost each year</span></div>
+          <div><b id="r-cust">–</b><span data-t>customers lost each month</span></div>
+        </div>
+        <div class="bars">
+          <div class="bar"><div class="top"><span data-t>Your conversion now</span><b id="r-now">–</b></div><div class="track"><div class="fill" id="b-now"></div></div></div>
+          <div class="bar best"><div class="top"><span data-t>If you reply within 5 minutes</span><b>35%</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+        </div>
+        <p class="small" id="r-fast-note" hidden data-t>You already reply within 5 minutes. Well done – keep it that way.</p>
+      </div>
+    </div>
+
+    <section id="breakdown">
+      <h2 data-t>Reply speed and what it is worth</h2>
+      <p class="muted" data-t>The same enquiries at each reply speed. Your current speed is highlighted.</p>
+      <table class="speeds">
+        <thead><tr><th data-t>Reply speed</th><th class="num" data-t>Conversion</th><th class="num" data-t>Customers a month</th><th class="num" data-t>Revenue a month</th></tr></thead>
+        <tbody id="speed-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="fixes">
+      <h2 data-t>How to close the leak</h2>
+      <div class="fixes">
+        <div class="card"><span class="n">1</span><h3 data-t>Reply within five minutes</h3><p data-t>Even a short "Thanks, I will call you in ten minutes" keeps the customer from asking the next business. Turn on phone alerts for every new enquiry.</p></div>
+        <div class="card"><span class="n">2</span><h3 data-t>Give one person the job</h3><p data-t>When everyone is responsible, nobody is. Choose one person per shift who answers new enquiries first, and a back-up for busy times.</p></div>
+        <div class="card"><span class="n">3</span><h3 data-t>Book the next step on the first call</h3><p data-t>Do not end with "I will send you a quote". Agree a visit, a call or a date while the customer is still on the line.</p></div>
+      </div>
+    </section>
+
+    <section id="help">
+      <h2 data-t>Want help replying faster?</h2>
+      <p class="muted" data-t>Leave your email and we will send you simple ideas to answer every enquiry quickly. We also send your numbers from the calculator, so the advice fits your business.</p>
+      <form class="form" name="revenue-leak" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="revenue-leak">
+        <input type="hidden" name="enquiries" id="h-enq">
+        <input type="hidden" name="customer_value" id="h-val">
+        <input type="hidden" name="reply_speed" id="h-speed">
+        <input type="hidden" name="monthly_leak" id="h-leak">
+        <p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
+        <label for="lk-email" data-t>Your email</label>
+        <div class="field-row">
+          <input id="lk-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+          <button type="submit" class="button" data-t>Send me ideas</button>
+        </div>
+        <p class="small"><span data-t>We use your email only to reply to you.</span> <a href="/website-privacy.html" data-t>Website privacy</a></p>
+      </form>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2 data-t>Questions about the numbers</h2>
+      <details><summary data-t>How is the leak calculated?</summary><p data-t>We take your monthly enquiries and the value of one customer. We work out what you earn now at your reply speed, and what you would earn if you replied within 5 minutes. The difference is your monthly leak. The yearly figure is the monthly leak times 12.</p></details>
+      <details><summary data-t>Which conversion rates do you use?</summary><p data-t>Under 5 minutes: 35%. 5–30 minutes: 21%. 30 minutes to 4 hours: 14%. Same day: 9.8%. Next day: 5.6%. 2+ days: 3.5%.</p></details>
+      <details><summary data-t>Where do the conversion rates come from?</summary><p data-t>They are a simple model based on published lead-response research, including the Lead Response Management study (Dr James Oldroyd, 2007) and Harvard Business Review's 2011 article on how quickly online sales leads go cold. Both found that fast replies win far more customers. The exact percentages are our simplified model, not figures from one study.</p></details>
+      <details><summary data-t>How accurate is the result?</summary><p data-t>It is an estimate, not a forecast. Your real numbers depend on your prices, your market and how well you handle each enquiry. Use it to see the size of the problem, then track your own reply times and bookings for a month to check it.</p></details>
+      <details><summary data-t>What counts as an enquiry?</summary><p data-t>Any new person who asks about your service: a phone call, a website form, an email, a WhatsApp or social media message, or a booking request. Do not count existing customers or spam.</p></details>
+      <details><summary data-t>Is this right for my business?</summary><p data-t>It works best for businesses where people ask first and buy later: trades, cleaners, salons, clinics, tutors, repair shops and other local services. If customers buy straight away online, reply speed matters less.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+  <script src="/i18n.js" defer></script>
+  <script src="/revenue-leak-check.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

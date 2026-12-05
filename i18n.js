@@ -1214,6 +1214,230 @@
  "See your regulars and who has stopped coming": {
   "pl": "Zobacz stałych klientów i tych, którzy przestali przychodzić",
   "de": "Sehen Sie Ihre Stammkunden und wer nicht mehr kommt"
+ },
+ "Free tool for local service businesses": {
+  "pl": "Darmowe narzędzie dla lokalnych firm usługowych",
+  "de": "Kostenloses Werkzeug für lokale Dienstleister"
+ },
+ "How much are slow replies costing you?": {
+  "pl": "Ile kosztują Cię wolne odpowiedzi?",
+  "de": "Was kosten Sie langsame Antworten?"
+ },
+ "Most new customers go with the first business that answers. Enter three numbers and see how much revenue you lose each month by replying late to enquiries.": {
+  "pl": "Większość nowych klientów wybiera firmę, która odpowie pierwsza. Wpisz trzy liczby i zobacz, ile przychodu tracisz co miesiąc przez spóźnione odpowiedzi na zapytania.",
+  "de": "Die meisten Neukunden entscheiden sich für das Unternehmen, das zuerst antwortet. Geben Sie drei Zahlen ein und sehen Sie, wie viel Umsatz Sie jeden Monat durch späte Antworten auf Anfragen verlieren."
+ },
+ "New enquiries per month": {
+  "pl": "Nowe zapytania w miesiącu",
+  "de": "Neue Anfragen pro Monat"
+ },
+ "Value of one new customer (revenue, not profit)": {
+  "pl": "Wartość jednego nowego klienta (przychód, nie zysk)",
+  "de": "Wert eines Neukunden (Umsatz, nicht Gewinn)"
+ },
+ "How fast do you usually reply?": {
+  "pl": "Jak szybko zwykle odpowiadasz?",
+  "de": "Wie schnell antworten Sie normalerweise?"
+ },
+ "Under 5 minutes": {
+  "pl": "Poniżej 5 minut",
+  "de": "Unter 5 Minuten"
+ },
+ "5–30 minutes": {
+  "pl": "5–30 minut",
+  "de": "5–30 Minuten"
+ },
+ "30 minutes to 4 hours": {
+  "pl": "Od 30 minut do 4 godzin",
+  "de": "30 Minuten bis 4 Stunden"
+ },
+ "Same day": {
+  "pl": "Tego samego dnia",
+  "de": "Am selben Tag"
+ },
+ "Next day": {
+  "pl": "Następnego dnia",
+  "de": "Am nächsten Tag"
+ },
+ "2+ days": {
+  "pl": "2 dni lub dłużej",
+  "de": "2 Tage oder mehr"
+ },
+ "The result updates as you type. Nothing you enter here is sent anywhere.": {
+  "pl": "Wynik zmienia się w trakcie pisania. Nic, co tu wpiszesz, nie jest nigdzie wysyłane.",
+  "de": "Das Ergebnis aktualisiert sich beim Tippen. Nichts, was Sie hier eingeben, wird gesendet."
+ },
+ "Estimated revenue you lose each month": {
+  "pl": "Szacowany przychód tracony co miesiąc",
+  "de": "Geschätzter Umsatzverlust pro Monat"
+ },
+ "lost each year": {
+  "pl": "tracone co roku",
+  "de": "Verlust pro Jahr"
+ },
+ "customers lost each month": {
+  "pl": "utraconych klientów miesięcznie",
+  "de": "verlorene Kunden pro Monat"
+ },
+ "Your conversion now": {
+  "pl": "Twoja obecna konwersja",
+  "de": "Ihre aktuelle Abschlussquote"
+ },
+ "If you reply within 5 minutes": {
+  "pl": "Gdy odpowiesz w ciągu 5 minut",
+  "de": "Wenn Sie innerhalb von 5 Minuten antworten"
+ },
+ "You already reply within 5 minutes. Well done – keep it that way.": {
+  "pl": "Już odpowiadasz w ciągu 5 minut. Świetnie – tak trzymaj.",
+  "de": "Sie antworten bereits innerhalb von 5 Minuten. Sehr gut – bleiben Sie dabei."
+ },
+ "Reply speed and what it is worth": {
+  "pl": "Szybkość odpowiedzi i jej wartość",
+  "de": "Antwortgeschwindigkeit und was sie wert ist"
+ },
+ "The same enquiries at each reply speed. Your current speed is highlighted.": {
+  "pl": "Te same zapytania przy każdej szybkości odpowiedzi. Twoja obecna szybkość jest wyróżniona.",
+  "de": "Dieselben Anfragen bei jeder Antwortgeschwindigkeit. Ihre aktuelle Geschwindigkeit ist hervorgehoben."
+ },
+ "Reply speed": {
+  "pl": "Szybkość odpowiedzi",
+  "de": "Antwortgeschwindigkeit"
+ },
+ "Conversion": {
+  "pl": "Konwersja",
+  "de": "Abschlussquote"
+ },
+ "Customers a month": {
+  "pl": "Klienci w miesiącu",
+  "de": "Kunden pro Monat"
+ },
+ "Revenue a month": {
+  "pl": "Przychód w miesiącu",
+  "de": "Umsatz pro Monat"
+ },
+ "How to close the leak": {
+  "pl": "Jak zatrzymać ten wyciek",
+  "de": "So stopfen Sie das Leck"
+ },
+ "Reply within five minutes": {
+  "pl": "Odpowiadaj w ciągu pięciu minut",
+  "de": "Antworten Sie innerhalb von fünf Minuten"
+ },
+ "Even a short \"Thanks, I will call you in ten minutes\" keeps the customer from asking the next business. Turn on phone alerts for every new enquiry.": {
+  "pl": "Nawet krótkie „Dziękuję, oddzwonię za dziesięć minut” sprawia, że klient nie pyta kolejnej firmy. Włącz powiadomienia w telefonie dla każdego nowego zapytania.",
+  "de": "Schon ein kurzes „Danke, ich rufe Sie in zehn Minuten an“ hält den Kunden davon ab, das nächste Unternehmen zu fragen. Schalten Sie Handy-Benachrichtigungen für jede neue Anfrage ein."
+ },
+ "Give one person the job": {
+  "pl": "Powierz to jednej osobie",
+  "de": "Geben Sie einer Person die Aufgabe"
+ },
+ "When everyone is responsible, nobody is. Choose one person per shift who answers new enquiries first, and a back-up for busy times.": {
+  "pl": "Gdy wszyscy są odpowiedzialni, nikt nie jest. Wybierz na każdą zmianę jedną osobę, która jako pierwsza odpowiada na nowe zapytania, i zastępcę na pracowite chwile.",
+  "de": "Wenn alle verantwortlich sind, ist es niemand. Bestimmen Sie pro Schicht eine Person, die neue Anfragen zuerst beantwortet, und eine Vertretung für Stoßzeiten."
+ },
+ "Book the next step on the first call": {
+  "pl": "Umów kolejny krok już przy pierwszej rozmowie",
+  "de": "Vereinbaren Sie den nächsten Schritt beim ersten Gespräch"
+ },
+ "Do not end with \"I will send you a quote\". Agree a visit, a call or a date while the customer is still on the line.": {
+  "pl": "Nie kończ słowami „Wyślę Panu wycenę”. Umów wizytę, rozmowę lub termin, póki klient jest jeszcze przy telefonie.",
+  "de": "Beenden Sie das Gespräch nicht mit „Ich schicke Ihnen ein Angebot“. Vereinbaren Sie einen Besuch, einen Anruf oder einen Termin, solange der Kunde noch am Telefon ist."
+ },
+ "Want help replying faster?": {
+  "pl": "Chcesz odpowiadać szybciej?",
+  "de": "Möchten Sie schneller antworten?"
+ },
+ "Leave your email and we will send you simple ideas to answer every enquiry quickly. We also send your numbers from the calculator, so the advice fits your business.": {
+  "pl": "Zostaw e-mail, a wyślemy Ci proste pomysły, jak szybko odpowiadać na każde zapytanie. Przesyłamy też Twoje liczby z kalkulatora, aby rady pasowały do Twojej firmy.",
+  "de": "Hinterlassen Sie Ihre E-Mail, und wir senden Ihnen einfache Ideen, wie Sie jede Anfrage schnell beantworten. Ihre Zahlen aus dem Rechner werden mitgesendet, damit die Tipps zu Ihrem Unternehmen passen."
+ },
+ "Send me ideas": {
+  "pl": "Wyślij mi pomysły",
+  "de": "Ideen senden"
+ },
+ "We use your email only to reply to you.": {
+  "pl": "Używamy Twojego e-maila tylko po to, by Ci odpowiedzieć.",
+  "de": "Wir nutzen Ihre E-Mail nur, um Ihnen zu antworten."
+ },
+ "Questions about the numbers": {
+  "pl": "Pytania o liczby",
+  "de": "Fragen zu den Zahlen"
+ },
+ "How is the leak calculated?": {
+  "pl": "Jak obliczany jest wyciek?",
+  "de": "Wie wird das Leck berechnet?"
+ },
+ "We take your monthly enquiries and the value of one customer. We work out what you earn now at your reply speed, and what you would earn if you replied within 5 minutes. The difference is your monthly leak. The yearly figure is the monthly leak times 12.": {
+  "pl": "Bierzemy Twoje miesięczne zapytania i wartość jednego klienta. Liczymy, ile zarabiasz teraz przy swojej szybkości odpowiedzi i ile zarabiał(a)byś, odpowiadając w ciągu 5 minut. Różnica to Twój miesięczny wyciek. Kwota roczna to wyciek miesięczny razy 12.",
+  "de": "Wir nehmen Ihre monatlichen Anfragen und den Wert eines Kunden. Wir berechnen, was Sie jetzt bei Ihrer Antwortgeschwindigkeit verdienen und was Sie verdienen würden, wenn Sie innerhalb von 5 Minuten antworten. Die Differenz ist Ihr monatliches Leck. Der Jahreswert ist das monatliche Leck mal 12."
+ },
+ "Which conversion rates do you use?": {
+  "pl": "Jakich wskaźników konwersji używacie?",
+  "de": "Welche Abschlussquoten verwenden Sie?"
+ },
+ "Under 5 minutes: 35%. 5–30 minutes: 21%. 30 minutes to 4 hours: 14%. Same day: 9.8%. Next day: 5.6%. 2+ days: 3.5%.": {
+  "pl": "Poniżej 5 minut: 35%. 5–30 minut: 21%. Od 30 minut do 4 godzin: 14%. Tego samego dnia: 9,8%. Następnego dnia: 5,6%. 2 dni lub dłużej: 3,5%.",
+  "de": "Unter 5 Minuten: 35 %. 5–30 Minuten: 21 %. 30 Minuten bis 4 Stunden: 14 %. Am selben Tag: 9,8 %. Am nächsten Tag: 5,6 %. 2 Tage oder mehr: 3,5 %."
+ },
+ "Where do the conversion rates come from?": {
+  "pl": "Skąd pochodzą wskaźniki konwersji?",
+  "de": "Woher stammen die Abschlussquoten?"
+ },
+ "They are a simple model based on published lead-response research, including the Lead Response Management study (Dr James Oldroyd, 2007) and Harvard Business Review's 2011 article on how quickly online sales leads go cold. Both found that fast replies win far more customers. The exact percentages are our simplified model, not figures from one study.": {
+  "pl": "To prosty model oparty na opublikowanych badaniach nad czasem reakcji na zapytania, m.in. badaniu Lead Response Management (dr James Oldroyd, 2007) i artykule Harvard Business Review z 2011 roku o tym, jak szybko stygną zapytania online. Oba pokazały, że szybkie odpowiedzi zdobywają znacznie więcej klientów. Dokładne wartości procentowe to nasz uproszczony model, a nie liczby z jednego badania.",
+  "de": "Es ist ein einfaches Modell auf Basis veröffentlichter Studien zur Reaktionszeit auf Anfragen, darunter die Lead Response Management Study (Dr. James Oldroyd, 2007) und ein Artikel der Harvard Business Review von 2011 darüber, wie schnell Online-Anfragen kalt werden. Beide zeigten, dass schnelle Antworten deutlich mehr Kunden gewinnen. Die genauen Prozentwerte sind unser vereinfachtes Modell, keine Zahlen aus einer einzelnen Studie."
+ },
+ "How accurate is the result?": {
+  "pl": "Jak dokładny jest wynik?",
+  "de": "Wie genau ist das Ergebnis?"
+ },
+ "It is an estimate, not a forecast. Your real numbers depend on your prices, your market and how well you handle each enquiry. Use it to see the size of the problem, then track your own reply times and bookings for a month to check it.": {
+  "pl": "To szacunek, nie prognoza. Twoje prawdziwe liczby zależą od cen, rynku i tego, jak dobrze obsługujesz każde zapytanie. Użyj go, by zobaczyć skalę problemu, a potem przez miesiąc notuj własne czasy odpowiedzi i rezerwacje, aby to sprawdzić.",
+  "de": "Es ist eine Schätzung, keine Prognose. Ihre echten Zahlen hängen von Ihren Preisen, Ihrem Markt und davon ab, wie gut Sie jede Anfrage bearbeiten. Nutzen Sie es, um die Größe des Problems zu sehen, und erfassen Sie dann einen Monat lang Ihre eigenen Antwortzeiten und Buchungen, um es zu prüfen."
+ },
+ "What counts as an enquiry?": {
+  "pl": "Co liczy się jako zapytanie?",
+  "de": "Was zählt als Anfrage?"
+ },
+ "Any new person who asks about your service: a phone call, a website form, an email, a WhatsApp or social media message, or a booking request. Do not count existing customers or spam.": {
+  "pl": "Każda nowa osoba, która pyta o Twoją usługę: telefon, formularz na stronie, e-mail, wiadomość na WhatsAppie lub w mediach społecznościowych albo prośba o rezerwację. Nie licz obecnych klientów ani spamu.",
+  "de": "Jede neue Person, die nach Ihrer Leistung fragt: ein Anruf, ein Website-Formular, eine E-Mail, eine WhatsApp- oder Social-Media-Nachricht oder eine Buchungsanfrage. Bestehende Kunden und Spam zählen nicht."
+ },
+ "Is this right for my business?": {
+  "pl": "Czy to pasuje do mojej firmy?",
+  "de": "Passt das zu meinem Unternehmen?"
+ },
+ "It works best for businesses where people ask first and buy later: trades, cleaners, salons, clinics, tutors, repair shops and other local services. If customers buy straight away online, reply speed matters less.": {
+  "pl": "Najlepiej sprawdza się w firmach, w których klienci najpierw pytają, a potem kupują: fachowcy, firmy sprzątające, salony, gabinety, korepetytorzy, warsztaty i inne lokalne usługi. Jeśli klienci kupują od razu online, szybkość odpowiedzi ma mniejsze znaczenie.",
+  "de": "Es passt am besten zu Unternehmen, bei denen Kunden erst fragen und dann kaufen: Handwerker, Reinigungsfirmen, Salons, Praxen, Nachhilfelehrkräfte, Werkstätten und andere lokale Dienstleister. Wenn Kunden sofort online kaufen, ist die Antwortgeschwindigkeit weniger wichtig."
+ },
+ "Currency": {
+  "pl": "Waluta",
+  "de": "Währung"
+ },
+ "Free tool": {
+  "pl": "Darmowe narzędzie",
+  "de": "Kostenloses Werkzeug"
+ },
+ "See how much revenue slow replies to enquiries cost a local business each month. Three numbers, one minute.": {
+  "pl": "Zobacz, ile przychodu lokalna firma traci co miesiąc przez wolne odpowiedzi na zapytania. Trzy liczby, jedna minuta.",
+  "de": "Sehen Sie, wie viel Umsatz ein lokales Unternehmen jeden Monat durch langsame Antworten auf Anfragen verliert. Drei Zahlen, eine Minute."
+ },
+ "Monthly and yearly revenue leak": {
+  "pl": "Miesięczny i roczny wyciek przychodu",
+  "de": "Monatliches und jährliches Umsatzleck"
+ },
+ "Customers lost to slower replies": {
+  "pl": "Klienci utraceni przez wolniejsze odpowiedzi",
+  "de": "Durch langsame Antworten verlorene Kunden"
+ },
+ "Three simple fixes to close the gap": {
+  "pl": "Trzy proste sposoby, by zamknąć lukę",
+  "de": "Drei einfache Maßnahmen, um die Lücke zu schließen"
+ },
+ "Open the calculator": {
+  "pl": "Otwórz kalkulator",
+  "de": "Rechner öffnen"
  }
 };
   var META = {
@@ -1243,6 +1467,20 @@
   "de": [
    "Sampios Stamps – digitale Stempelkarten für lokale Geschäfte",
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
+  ]
+ },
+ "/revenue-leak-check.html": {
+  "en": [
+   "Revenue Leak Calculator – how much do slow replies cost your business? | Sampios",
+   "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue slow replies cost you each month and each year."
+  ],
+  "pl": [
+   "Kalkulator wycieku przychodu – ile kosztują Twoją firmę wolne odpowiedzi? | Sampios",
+   "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez wolne odpowiedzi co miesiąc i co rok."
+  ],
+  "de": [
+   "Umsatzleck-Rechner – was kosten langsame Antworten Ihr Unternehmen? | Sampios",
+   "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch langsame Antworten pro Monat und Jahr verlieren."
   ]
  },
  "/thanks.html": {
