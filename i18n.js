@@ -851,9 +851,9 @@
   "pl": "Zacznij",
   "de": "Loslegen"
  },
- "Stamps": {
-  "pl": "Pieczątki",
-  "de": "Stempel"
+ "e-Loyalty Card": {
+  "pl": "e-Karta lojalnościowa",
+  "de": "e-Treuekarte"
  },
  "Digital loyalty stamp cards for local businesses": {
   "pl": "Cyfrowe karty lojalnościowe z pieczątkami dla lokalnych firm",
@@ -863,9 +863,9 @@
   "pl": "Zastąp papierowe karty z pieczątkami, które klienci gubią. Klient skanuje kod QR i dostaje kartę w telefonie, obsługa dodaje pieczątkę krótkim PIN-em, a Ty wreszcie widzisz, kto jest Twoim stałym klientem.",
   "de": "Ersetzen Sie Papier-Stempelkarten, die Kunden verlieren. Kunden scannen einen QR-Code und erhalten eine Karte auf dem Handy, das Personal setzt einen Stempel mit einer kurzen PIN, und Sie sehen endlich, wer Ihre Stammkunden sind."
  },
- "Open Sampios Stamps": {
-  "pl": "Otwórz Sampios Stamps",
-  "de": "Sampios Stamps öffnen"
+ "Open Sampios e-Loyalty Card": {
+  "pl": "Otwórz Sampios e-Loyalty Card",
+  "de": "Sampios e-Loyalty Card öffnen"
  },
  "No app to download. Works on any smartphone. English and Polish.": {
   "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku i po polsku.",
@@ -1027,9 +1027,9 @@
   "pl": "<b>Po angielsku i po polsku</b> dla Ciebie, Twojej obsługi i klientów.",
   "de": "<b>Englisch und Polnisch</b> für Sie, Ihr Personal und Ihre Kunden."
  },
- "A short guide for each person who uses Sampios Stamps.": {
-  "pl": "Krótka instrukcja dla każdej osoby, która korzysta z Sampios Stamps.",
-  "de": "Eine kurze Anleitung für jede Person, die Sampios Stamps nutzt."
+ "A short guide for each person who uses Sampios e-Loyalty Card.": {
+  "pl": "Krótka instrukcja dla każdej osoby, która korzysta z Sampios e-Loyalty Card.",
+  "de": "Eine kurze Anleitung für jede Person, die Sampios e-Loyalty Card nutzt."
  },
  "Shop owner": {
   "pl": "Właściciel",
@@ -1444,28 +1444,28 @@
  "/": {
   "en": [
    "Sampios – practical AI tools for creators, trainers and learning teams",
-   "Sampios builds simple tools: Faceless Video for short-form creators, MiniLearning Suite for training teams, Tutor Companion for private tutors, and Sampios Stamps loyalty cards for local shops."
+   "Sampios builds simple tools: Faceless Video for short-form creators, MiniLearning Suite for training teams, Tutor Companion for private tutors, and the Sampios e-Loyalty Card for local shops."
   ],
   "pl": [
    "Sampios – praktyczne narzędzia AI dla twórców, trenerów i zespołów szkoleniowych",
-   "Sampios tworzy proste narzędzia: Faceless Video dla twórców krótkich filmów, MiniLearning Suite dla zespołów szkoleniowych, Tutor Companion dla korepetytorów i karty lojalnościowe Sampios Stamps dla lokalnych firm."
+   "Sampios tworzy proste narzędzia: Faceless Video dla twórców krótkich filmów, MiniLearning Suite dla zespołów szkoleniowych, Tutor Companion dla korepetytorów i e-kartę lojalnościową Sampios e-Loyalty Card dla lokalnych firm."
   ],
   "de": [
    "Sampios – praktische KI-Werkzeuge für Kreative, Trainer und Lernteams",
-   "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams, Tutor Companion für private Nachhilfelehrkräfte und Sampios Stamps Treuekarten für lokale Geschäfte."
+   "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams, Tutor Companion für private Nachhilfelehrkräfte und die digitale Treuekarte Sampios e-Loyalty Card für lokale Geschäfte."
   ]
  },
  "/stamps.html": {
   "en": [
-   "Sampios Stamps – digital loyalty stamp cards for local businesses",
+   "Sampios e-Loyalty Card – digital loyalty stamp cards for local businesses",
    "Replace paper stamp cards. Customers scan a QR code and get a loyalty card on their phone, staff add stamps with a PIN, and you see your regulars on a simple dashboard. No app to download."
   ],
   "pl": [
-   "Sampios Stamps – cyfrowe karty lojalnościowe z pieczątkami dla lokalnych firm",
+   "Sampios e-Loyalty Card – cyfrowe karty lojalnościowe z pieczątkami dla lokalnych firm",
    "Zastąp papierowe karty z pieczątkami. Klienci skanują kod QR i dostają kartę lojalnościową w telefonie, obsługa dodaje pieczątki PIN-em, a Ty widzisz stałych klientów w prostym panelu. Bez pobierania aplikacji."
   ],
   "de": [
-   "Sampios Stamps – digitale Stempelkarten für lokale Geschäfte",
+   "Sampios e-Loyalty Card – digitale Stempelkarten für lokale Geschäfte",
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
   ]
  },

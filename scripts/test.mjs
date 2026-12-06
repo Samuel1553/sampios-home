@@ -136,7 +136,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     }
   }
 }
-// 10. Sampios Stamps page: tags, sitemap, link from the home page, and every text translated
+// 10. Sampios e-Loyalty Card page: tags, sitemap, link from the home page, and every text translated
 {
   const { readFileSync } = await import("node:fs");
   const page = readFileSync(new URL("../stamps.html", import.meta.url), "utf8");
@@ -144,7 +144,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/stamps.html">'), "stamps canonical");
   assert.ok(map.includes("<loc>https://sampios.com/stamps.html</loc>"), "stamps in sitemap");
-  assert.ok(home.includes('href="/stamps.html"') && home.includes("https://stamps.sampios.com/"), "home links to Sampios Stamps");
+  assert.ok(home.includes('href="/stamps.html"') && home.includes("https://stamps.sampios.com/"), "home links to Sampios e-Loyalty Card");
   const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "stamps structured data");
   const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
   const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
