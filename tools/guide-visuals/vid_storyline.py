@@ -3,7 +3,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from anim import *
 
 def make(lang, out):
-    t_ = lambda en, pl: en if lang == "en" else pl
+    from figs import DE
+    t_ = lambda en, pl: en if lang == "en" else (DE.get(en, en) if lang == "de" else pl)
+    L = lambda en, pl, de: {"en": en, "pl": pl, "de": de}[lang]
     LABEL = t_("Illustration · simplified Storyline-style screens", "Ilustracja · uproszczone ekrany w stylu Storyline")
     TOTAL = 6
 

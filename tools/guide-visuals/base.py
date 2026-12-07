@@ -48,7 +48,20 @@ def page(body, w=1200, h=675, extra_css=""):
 <body><div class="bg"></div>{body}</body></html>"""
 
 def frame(kicker, title, inner, lang, extra=""):
-    foot = "sampios.com/guides" if lang == "en" else "sampios.com/pl/poradniki"
-    lab = "Illustration" if lang == "en" else "Ilustracja"
+    foot = {"en": "sampios.com/guides", "pl": "sampios.com/pl/poradniki", "de": "sampios.com/de/ratgeber"}[lang]
+    lab = {"en": "Illustration", "pl": "Ilustracja", "de": "Illustration"}[lang]
     return f"""<div class="wrap"><p class="kicker">{kicker}</p><h2 class="h">{title}</h2><div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:34px">{inner}</div></div>
 <div class="foot"><span><b>sampios</b> · {foot}</span><span>{lab}</span></div>{extra}"""
+
+# German: words that sit in hard-coded parts of the pictures (statuses, formulas).
+DE_POST = [
+  ('>Done</b>', '>Erledigt</b>'), ('>Overdue</b>', '>Überfällig</b>'), ('>Open</b>', '>Offen</b>'),
+  ('=IF([@Completed]&lt;&gt;"", "Done",<br>&nbsp;IF(TODAY()&gt;[@Due], "Overdue", "Open"))',
+   '=WENN([@Abgeschlossen]&lt;&gt;""; "Erledigt";<br>&nbsp;WENN(HEUTE()&gt;[@Fällig]; "Überfällig"; "Offen"))'),
+  ('</b> Done</span>', '</b> Erledigt</span>'), ('</b> Open</span>', '</b> Offen</span>'), ('</b> Overdue</span>', '</b> Überfällig</span>'),
+  ('× 0.2', '× 0,2'), ('× 0.5', '× 0,5'), ('× 0.8', '× 0,8'), ('× 1.2', '× 1,2'), ('÷ 1.2', '÷ 1,2'), ('$15.80', '$15,80'),
+  ('=COUNTIFS(Training[Course], A2, Training[Status], "Done")', '=ZÄHLENWENNS(Schulungen[Kurs]; A2; Schulungen[Status]; "Erledigt")'),
+]
+def de_post(html):
+    for a, b in DE_POST: html = html.replace(a, b)
+    return html

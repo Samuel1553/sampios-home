@@ -1,7 +1,15 @@
 from base import frame, CURSOR
 
+import json as _json, os as _os
+from de_list import DE_LIST
+_EN = _json.load(open(_os.path.join(_os.path.dirname(__file__), "en_strings.json")))
+DE = dict(zip(_EN, DE_LIST))
+
 def T(lang):
-    return lambda en, pl: en if lang == "en" else pl
+    return lambda en, pl: en if lang == "en" else (DE.get(en, en) if lang == "de" else pl)
+
+def L(lang, en, pl, de):
+    return {"en": en, "pl": pl, "de": de}[lang]
 
 def steps(items, small=False):
     out = []
@@ -23,7 +31,7 @@ def s_trigger(lang):
     </div>
     <div class="card" style="margin-top:34px;padding:28px 30px;font:600 28px/1.45 Inter">
       <span class="muted">{t("In Storyline it reads:","W Storyline brzmi to tak:")}</span><br>
-      <b class="or">Jump to slide</b> 1.2 <b class="acc">when the user clicks</b> {t("the","przycisk")} <b>Next</b> {t("button","")}</div>'''
+      <b class="or">Jump to slide</b> 1.2 <b class="acc">when the user clicks</b> {L(lang, "the <b>Next</b> button", "przycisk <b>Next</b>", "<b>Next</b> (Weiter)")}</div>'''
     return frame("Articulate Storyline", t("A trigger = action + object + event","Wyzwalacz = akcja + obiekt + zdarzenie"), inner, lang)
 
 def story_window(lang, triggers_html, slide_html, title="Slide 1.1"):
@@ -125,9 +133,9 @@ def e_autosum(lang):
       <div class="win"><div class="bar"><i></i><i></i><i></i><span>{t("Sales.xlsx","Sprzedaz.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}</div>
       <div class="col" style="flex:1;gap:20px">
         <div style="font:600 21px/1.5 Inter">{t("1. Click the empty cell under the numbers","1. Kliknij pustą komórkę pod liczbami")}</div>
-        <div style="font:600 21px/1.5 Inter">{t("2. Press","2. Naciśnij")} &nbsp;{keys("Alt","=")}</div>
-        <div style="font:600 21px/1.5 Inter">{t("3. Check the highlighted range, press","3. Sprawdź zaznaczony zakres i naciśnij")} {keys("Enter")}</div>
-        <div class="card" style="padding:14px 18px;font:600 19px Inter">{t("Result:","Wynik:")} <b class="acc">4 700</b></div>
+        <div style="font:600 21px/1.5 Inter">{t("2. Press","2. Naciśnij")} &nbsp;{keys("Alt","Umschalt","0") if lang=="de" else keys("Alt","=")}</div>
+        <div style="font:600 21px/1.5 Inter">{t("3. Check the highlighted range, press","3. Sprawdź zaznaczony zakres i naciśnij")} {keys("Eingabe" if lang=="de" else "Enter")}</div>
+        <div class="card" style="padding:14px 18px;font:600 19px Inter">{t("Result:","Wynik:")} <b class="acc">4 700</b>{'<span class="muted" style="font-size:15px"> · =SUMME(B2:B5)</span>' if lang=="de" else ""}</div>
       </div></div>'''
     return frame("Excel", t("AutoSum in one shortcut","Autosumowanie jednym skrótem"), inner, lang)
 
@@ -140,7 +148,7 @@ def e_flash(lang):
       <div class="win"><div class="bar"><i></i><i></i><i></i><span>{t("Team.xlsx","Zespol.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}</div>
       <div class="col" style="flex:1;gap:20px">
         <div style="font:600 21px/1.5 Inter">{t("1. Type the first result by hand","1. Wpisz pierwszy wynik ręcznie")} <span class="pill">Anna</span></div>
-        <div style="font:600 21px/1.5 Inter">{t("2. Click the cell below and press","2. Kliknij komórkę niżej i naciśnij")} {keys("Ctrl","E")}</div>
+        <div style="font:600 21px/1.5 Inter">{t("2. Click the cell below and press","2. Kliknij komórkę niżej i naciśnij")} {keys("Strg" if lang=="de" else "Ctrl","E")}</div>
         <div style="font:600 21px/1.5 Inter">{t("3. Excel fills the rest","3. Excel uzupełnia resztę")} <span class="acc">✦</span></div>
         <div class="card" style="padding:14px 18px;font:500 18px/1.45 Inter;color:#d6dae2">{t("Check a few results: Flash Fill is a good guess, not a promise.","Sprawdź kilka wyników: to dobre zgadywanie, nie gwarancja.")}</div>
       </div></div>'''
@@ -156,22 +164,23 @@ def e_dropdown(lang):
       <div class="win" style="position:relative;padding-bottom:140px;background:#fff;width:330px;flex:none"><div class="bar"><i></i><i></i><i></i><span>{t("Invoices.xlsx","Faktury.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}{dd}</div>
       <div class="col" style="flex:1;gap:18px">
         <div style="font:600 21px/1.5 Inter">1. {t("Select the cells","Zaznacz komórki")}</div>
-        <div style="font:600 21px/1.5 Inter">2. <span class="pill">Data</span> → <span class="pill">Data Validation</span></div>
-        <div style="font:600 21px/1.5 Inter">3. Allow: <span class="pill">List</span></div>
-        <div style="font:600 21px/1.5 Inter">4. Source: <span class="pill">{t("Paid,Unpaid,Pending","Opłacona,Nieopłacona,Oczekuje")}</span></div>
+        <div style="font:600 21px/1.5 Inter">2. <span class="pill">{L(lang,"Data","Data","Daten")}</span> → <span class="pill">{L(lang,"Data Validation","Data Validation","Datenüberprüfung")}</span></div>
+        <div style="font:600 21px/1.5 Inter">3. {L(lang,"Allow","Allow","Zulassen")}: <span class="pill">{L(lang,"List","List","Liste")}</span></div>
+        <div style="font:600 21px/1.5 Inter">4. {L(lang,"Source","Source","Quelle")}: <span class="pill">{t("Paid,Unpaid,Pending","Opłacona,Nieopłacona,Oczekuje")}</span></div>
         <div class="card" style="padding:14px 18px;font:500 18px/1.45 Inter;color:#d6dae2">{t('No more "Paid", "paid" and "Payed" in one column.','Koniec z „Opłacona”, „opłacona” i „oplacona” w jednej kolumnie.')}</div>
       </div></div>'''
     return frame("Excel", t("Drop-down lists stop typing mistakes","Listy rozwijane kończą z literówkami"), inner, lang)
 
 def e_shortcuts(lang):
     t = T(lang)
-    items = [("Alt + =", "AutoSum", t("Adds the numbers above","Sumuje liczby powyżej")),
-             ("Ctrl + T", t("Table","Tabela"), t("Filters, banded rows, grows","Filtry, pasy, sama rośnie")),
-             ("Ctrl + E", "Flash Fill", t("Fills a pattern for you","Uzupełnia według wzoru")),
-             ("Data", t("Remove Duplicates","Usuń duplikaty"), t("Copy the sheet first","Najpierw kopia arkusza")),
-             ("Data Validation", t("Drop-down list","Lista rozwijana"), t("One spelling per value","Jedna pisownia")),
+    de = lang == "de"
+    items = [("Alt + Umschalt + 0" if de else "Alt + =", "AutoSumme" if de else "AutoSum", t("Adds the numbers above","Sumuje liczby powyżej")),
+             ("Strg + T" if de else "Ctrl + T", t("Table","Tabela"), t("Filters, banded rows, grows","Filtry, pasy, sama rośnie")),
+             ("Strg + E" if de else "Ctrl + E", "Blitzvorschau" if de else "Flash Fill", t("Fills a pattern for you","Uzupełnia według wzoru")),
+             ("Daten" if de else "Data", t("Remove Duplicates","Usuń duplikaty"), t("Copy the sheet first","Najpierw kopia arkusza")),
+             ("Datenüberprüfung" if de else "Data Validation", t("Drop-down list","Lista rozwijana"), t("One spelling per value","Jedna pisownia")),
              (t("Paste Special","Wklej specjalnie"), t("Values","Wartości"), t("Results, not formulas","Wyniki zamiast formuł")),
-             ("View", "Freeze Panes", t("Headers stay visible","Nagłówki zawsze widoczne"))]
+             ("Ansicht" if de else "View", "Fenster fixieren" if de else "Freeze Panes", t("Headers stay visible","Nagłówki zawsze widoczne"))]
     cards = "".join(f'<div class="card" style="padding:18px 18px;min-height:150px"><div class="pill" style="background:#f3f4f6;color:#111;font-size:17px">{k}</div><div style="font:800 23px Inter;margin:14px 0 6px">{n}</div><div style="font:500 17px/1.35 Inter;color:#9aa2b2">{d}</div></div>' for k, n, d in items)
     inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}</div>'
     return frame("Excel", t("7 time-savers at a glance","7 skrótów w pigułce"), inner, lang)
@@ -224,7 +233,7 @@ def g_its(lang):
       <div class="card" style="flex:1;padding:28px"><div style="font:800 54px Inter" class="or">its</div><div class="tag" style="margin:8px 0 16px">{t("belongs to it","należy do „it”")}</div>
         <div style="font:600 24px/1.5 Inter">The company changed its name.</div><div class="muted" style="font:500 18px Inter">({t("the name belongs to the company","nazwa należy do firmy")})</div></div></div>
       <div class="card" style="margin-top:22px;padding:18px 24px;font:600 21px/1.5 Inter">💡 {t('Test: say "it is" in your head. If it still works, write it\'s.','Test: powiedz w myślach „it is”. Jeśli zdanie dalej ma sens, pisz it\'s.')}</div>'''
-    return frame(t("English","Angielski"), "Its or it's?" if lang=="en" else "Its czy it's?", inner, lang)
+    return frame(t("English","Angielski"), L(lang, "Its or it's?", "Its czy it's?", "Its oder it's?"), inner, lang)
 
 def g_fewer(lang):
     t = T(lang)
@@ -234,7 +243,7 @@ def g_fewer(lang):
         <div>{dots}</div><div style="font:600 24px/1.6 Inter;margin-top:12px">fewer cars · fewer mistakes</div></div>
       <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="or">less</div><div class="tag" style="margin:6px 0 14px">{t("things you cannot count","rzeczy niepoliczalne")}</div>
         <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff7a45,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
-    return frame(t("English","Angielski"), "Fewer or less?" if lang=="en" else "Fewer czy less?", inner, lang)
+    return frame(t("English","Angielski"), L(lang, "Fewer or less?", "Fewer czy less?", "Fewer oder less?"), inner, lang)
 
 def g_forsince(lang):
     t = T(lang)
@@ -250,7 +259,7 @@ def g_forsince(lang):
       <div class="row" style="margin-top:22px">
         <div class="card" style="flex:1;padding:20px 24px;font:600 22px/1.5 Inter"><span class="acc">for</span> + {t("a length of time","okres czasu")}<br><span class="muted">I have worked here for two years.</span></div>
         <div class="card" style="flex:1;padding:20px 24px;font:600 22px/1.5 Inter"><span class="or">since</span> + {t("a starting point","punkt startowy")}<br><span class="muted">I have worked here since 2024.</span></div></div>'''
-    return frame(t("English","Angielski"), "For or since?" if lang=="en" else "For czy since?", inner, lang)
+    return frame(t("English","Angielski"), L(lang, "For or since?", "For czy since?", "For oder since?"), inner, lang)
 
 # ---------------- Faceless ----------------
 def f_steps(lang):
