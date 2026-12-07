@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 globalThis.__MEM_STORES = {};
-Object.assign(process.env, { STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ADMIN_KEY: "a".repeat(30), ANTHROPIC_API_KEY: "k", URL: "https://sampios.com", CHAT_LIMIT_PER_VISITOR: "3" });
+Object.assign(process.env, { STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ADMIN_KEY: "a".repeat(30), ANTHROPIC_API_KEY: "k", URL: "https://sampios.com", CHAT_LIMIT_PER_VISITOR: "3", N8N_LEAD_WEBHOOK_URL: "https://n8n.example/webhook/sampios-lead", LEAD_LIMIT_PER_VISITOR: "3" });
 
 const calls = [];
 globalThis.fetch = async (url, opts = {}) => {
@@ -12,6 +12,8 @@ globalThis.fetch = async (url, opts = {}) => {
   if (String(url).includes("/v1/refunds") && String(opts.body || "").includes("pi_manual")) return new Response(JSON.stringify({ error: { message: "Charge ch_x has already been refunded." } }), { status: 400 });
   if (String(url).includes("/v1/refunds")) return new Response(JSON.stringify({ id: "re_1" }));
   if (String(url).includes("anthropic")) return new Response(JSON.stringify({ content: [{ type: "text", text: "Plans start at $16 a month. See https://video.sampios.com." }] }));
+  if (String(url).includes("n8n.example/webhook/down")) return new Response("{}", { status: 500 });
+  if (String(url).includes("n8n.example")) return new Response(JSON.stringify({ message: "Workflow was started" }));
   throw new Error("unexpected fetch " + url);
 };
 
@@ -219,5 +221,74 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.equal(els["r-year"].textContent, "US$105,840");
   assert.equal(els["r-cust"].textContent, "17.6");
   assert.equal(els["h-leak"].value, "8820 USD a month");
+}
+// 12. Operational Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
+{
+  const { readFileSync } = await import("node:fs");
+  const page = readFileSync(new URL("../operational-leak-check.html", import.meta.url), "utf8");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  const privacy = readFileSync(new URL("../website-privacy.html", import.meta.url), "utf8");
+  assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/operational-leak-check.html">'), "op-leak canonical");
+  assert.ok(map.includes("<loc>https://sampios.com/operational-leak-check.html</loc>"), "op-leak page in sitemap");
+  assert.ok(home.includes('href="/operational-leak-check.html"'), "home links to the operational calculator");
+  assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
+  assert.ok(!page.includes("n8n"), "the n8n address is never in the page");
+  const ids = [...page.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(ids).size, ids.length, "no two elements share an id (the script finds fields by id)");
+  assert.ok(privacy.includes("Operational Leak Calculator") && privacy.includes("Brevo") && privacy.includes("OpenAI"), "privacy notice covers the calculator emails");
+  const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "op-leak structured data");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
+  const norm = (s) => s.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const src of [page, privacy]) for (const m of src.matchAll(/<(\w+)[^>]*\sdata-t[\s>][^]*?(?=<\/\1>)/g)) {
+    const inner = norm(m[0].slice(m[0].indexOf(">") + 1));
+    if (/<(li|div|p|h\d|details)\b/.test(inner)) continue;
+    assert.ok(text[inner] && text[inner].pl && text[inner].de, "translated: " + inner.slice(0, 60));
+  }
+  const js = readFileSync(new URL("../operational-leak-check.js", import.meta.url), "utf8");
+  for (const m of js.matchAll(/\bt\("([^"]+)"\)/g)) assert.ok(text[m[1]] && text[m[1]].pl && text[m[1]].de, "script message translated: " + m[1]);
+  for (const c of ["Missed enquiries", "Unbilled work", "Unpaid invoices", "Manual admin", "Errors and rework"]) assert.ok(text[c], "leak name translated: " + c);
+  assert.ok(i18n.includes('"/operational-leak-check.html": {'), "op-leak page title translated");
+
+  // The sums, run on the real script (no page needed).
+  globalThis.window = {};
+  new Function(js)();
+  const { calculate, payload } = globalThis.window.SampiosOpLeak; delete globalThis.window;
+  const input = { currency: "PLN", turnover: "2000000", headcount: "25", sector: "professional services",
+    me_count: "15", me_rate: "20", me_value: "3000", ub_hours: "20", ub_rate: "150", ui_amount: "12000",
+    ma_hours: "10", ma_cost: "60", er_count: "2", er_cost: "500", email: " Jan@Example.com ", name: "Jan", consent: true, website: "" };
+  const res = calculate(input);
+  assert.deepEqual(res.parts.map((p) => p.value), [108000, 36000, 12000, 28800, 12000]);
+  assert.equal(res.total, 196800); assert.equal(res.leak_pct, 9.8); assert.equal(res.turnover_band, "250k_1m");
+  assert.equal(res.worst_category, "missed enquiries"); assert.equal(res.second_category, "unbilled work");
+  assert.equal(calculate({ currency: "EUR", me_count: "-5", ui_amount: "abc" }).total, 0, "junk counts as zero");
+  assert.equal(calculate({ currency: "EUR", me_count: "1", me_rate: "500", me_value: "100" }).total, 1200, "share capped at 100%");
+
+  // /api/lead: checks, then passes a clean lead to n8n
+  const lead = await mod("lead");
+  const body = payload(input, res);
+  calls.length = 0;
+  let r = await lead(post("/api/lead", body), { ip: "9.9.9.1" });
+  assert.equal(r.status, 200);
+  const sentLead = JSON.parse(calls.find((c) => c.url.includes("n8n.example")).opts.body);
+  assert.equal(sentLead.email, "jan@example.com"); assert.equal(sentLead.leak_value_annual, 196800);
+  assert.equal(sentLead.currency, "PLN"); assert.equal(sentLead.consent, true); assert.equal(sentLead.source, "calculator");
+  assert.equal(sentLead.website, undefined, "spam-trap field not passed on");
+  calls.length = 0;
+  r = await lead(post("/api/lead", { ...body, website: "http://spam" }), { ip: "9.9.9.2" });
+  assert.equal(r.status, 200); assert.equal(calls.length, 0, "spam trap: nothing sent to n8n");
+  r = await lead(post("/api/lead", { ...body, email: "nope" }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
+  r = await lead(post("/api/lead", { ...body, consent: false }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
+  r = await lead(post("/api/lead", { ...body, leak_value_annual: 0 }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
+  r = await lead(post("/api/lead", body, { origin: "https://evil.example" }), { ip: "9.9.9.4" }); assert.equal(r.status, 403);
+  r = await lead(post("/api/lead", { ...body, currency: "BTC", sector: "<script>", worst_category: "x" }), { ip: "9.9.9.5" });
+  const odd = JSON.parse(calls.filter((c) => c.url.includes("n8n.example")).pop().opts.body);
+  assert.equal(odd.currency, "EUR"); assert.equal(odd.sector, "other"); assert.equal(odd.worst_category, "");
+  for (let k = 0; k < 3; k++) await lead(post("/api/lead", body), { ip: "9.9.9.6" });
+  r = await lead(post("/api/lead", body), { ip: "9.9.9.6" }); assert.equal(r.status, 429, "per-visitor limit");
+  process.env.N8N_LEAD_WEBHOOK_URL = "https://n8n.example/webhook/down";
+  r = await lead(post("/api/lead", body), { ip: "9.9.9.7" }); assert.equal(r.status, 502, "n8n down is reported");
+  process.env.N8N_LEAD_WEBHOOK_URL = "https://n8n.example/webhook/sampios-lead";
 }
 console.log("All checks passed.");
