@@ -222,21 +222,33 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.equal(els["r-cust"].textContent, "17.6");
   assert.equal(els["h-leak"].value, "8820 USD a month");
 }
-// 12. Operational Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
+// 12. Sampios Business Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
 {
   const { readFileSync } = await import("node:fs");
-  const page = readFileSync(new URL("../operational-leak-check.html", import.meta.url), "utf8");
+  const page = readFileSync(new URL("../business-leak-check.html", import.meta.url), "utf8");
   const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   const privacy = readFileSync(new URL("../website-privacy.html", import.meta.url), "utf8");
-  assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/operational-leak-check.html">'), "op-leak canonical");
-  assert.ok(map.includes("<loc>https://sampios.com/operational-leak-check.html</loc>"), "op-leak page in sitemap");
-  assert.ok(home.includes('href="/operational-leak-check.html"'), "home links to the operational calculator");
+  assert.ok(page.includes('<link rel="canonical" href="https://sampios.com/business-leak-check.html">'), "op-leak canonical");
+  assert.ok(map.includes("<loc>https://sampios.com/business-leak-check.html</loc>"), "op-leak page in sitemap");
+  assert.ok(home.includes('href="/business-leak-check.html"'), "home links to the operational calculator");
   assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
   assert.ok(!page.includes("n8n"), "the n8n address is never in the page");
+  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("<h3>Sampios Business Leak Calculator</h3>"), "named Sampios Business Leak Calculator");
+  for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
+  assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
+  const { existsSync } = await import("node:fs");
+  const cards = home.split('<div class="product">').slice(1);
+  assert.ok(cards.length >= 7, "product cards found");
+  for (const c of cards) {
+    const img = c.match(/<img class="thumb" src="([^"]+)"[^>]*width="600" height="375"/);
+    assert.ok(img, "every product card has a thumbnail: " + (c.match(/<h3>(.*?)<\/h3>/) || [])[1]);
+    assert.ok(existsSync(new URL(".." + img[1], import.meta.url)), "thumbnail file exists: " + img[1]);
+  }
+  assert.ok(readFileSync(new URL("../_redirects", import.meta.url), "utf8").includes("/operational-leak-check.html  /business-leak-check.html  301"), "old address forwards");
   const ids = [...page.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, "no two elements share an id (the script finds fields by id)");
-  assert.ok(privacy.includes("Operational Leak Calculator") && privacy.includes("Brevo") && privacy.includes("OpenAI"), "privacy notice covers the calculator emails");
+  assert.ok(privacy.includes("Sampios Business Leak Calculator") && privacy.includes("Brevo") && privacy.includes("OpenAI"), "privacy notice covers the calculator emails");
   const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "op-leak structured data");
   const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
   const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
@@ -246,10 +258,10 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     if (/<(li|div|p|h\d|details)\b/.test(inner)) continue;
     assert.ok(text[inner] && text[inner].pl && text[inner].de, "translated: " + inner.slice(0, 60));
   }
-  const js = readFileSync(new URL("../operational-leak-check.js", import.meta.url), "utf8");
+  const js = readFileSync(new URL("../business-leak-check.js", import.meta.url), "utf8");
   for (const m of js.matchAll(/\bt\("([^"]+)"\)/g)) assert.ok(text[m[1]] && text[m[1]].pl && text[m[1]].de, "script message translated: " + m[1]);
   for (const c of ["Missed enquiries", "Unbilled work", "Unpaid invoices", "Manual admin", "Errors and rework"]) assert.ok(text[c], "leak name translated: " + c);
-  assert.ok(i18n.includes('"/operational-leak-check.html": {'), "op-leak page title translated");
+  assert.ok(i18n.includes('"/business-leak-check.html": {'), "op-leak page title translated");
 
   // The sums, run on the real script (no page needed).
   globalThis.window = {};

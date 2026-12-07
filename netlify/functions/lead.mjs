@@ -1,4 +1,4 @@
-// Operational Leak Calculator leads. POST /api/lead
+// Sampios Business Leak Calculator leads. POST /api/lead
 // Checks the visitor's results and passes them to the n8n workflow
 // "01 - Instant Calculator Follow-Up" (setting N8N_LEAD_WEBHOOK_URL).
 // The page cannot post to n8n itself: the site's security policy only lets

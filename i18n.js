@@ -2025,17 +2025,109 @@
   "pl": "Zestawienie wysłane na Twoją skrzynkę",
   "de": "Aufstellung direkt in Ihr Postfach"
  },
- "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). For the Operational Leak Calculator emails: n8n (our email automation), Google (our lead list in Google Sheets), Brevo (sending the emails), OpenAI (drafting the first email from your numbers; your email address is not sent to it) and Telegram (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
-  "pl": "Netlify (hosting strony, formularze i przechowywanie danych), Anthropic (odpowiedzi czatu), Stripe (płatności). Przy e-mailach z Kalkulatora wycieków operacyjnych: n8n (nasza automatyzacja e-maili), Google (nasza lista kontaktów w Arkuszach Google), Brevo (wysyłka e-maili), OpenAI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) i Telegram (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym z zabezpieczeniami wymaganymi przez prawo.",
-  "de": "Netlify (Hosting der Website, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Für die E-Mails des Betriebsleck-Rechners: n8n (unsere E-Mail-Automatisierung), Google (unsere Kontaktliste in Google Sheets), Brevo (Versand der E-Mails), OpenAI (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und Telegram (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien."
- },
- "<b>Operational Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
-  "pl": "<b>Kalkulator wycieków operacyjnych:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
-  "de": "<b>Betriebsleck-Rechner:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
- },
  "Last updated: 7 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
   "pl": "Ostatnia aktualizacja: 7 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
   "de": "Zuletzt aktualisiert: 7. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ },
+ "Free tool for small and medium businesses. No sign-up.": {
+  "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
+  "de": "Kostenloses Werkzeug für kleine und mittlere Unternehmen. Ohne Anmeldung."
+ },
+ "Fix it with Sampios": {
+  "pl": "Napraw to z Sampios",
+  "de": "Mit Sampios beheben"
+ },
+ "Each leak has a practical fix. Your biggest leaks are shown first.": {
+  "pl": "Każdy wyciek ma praktyczne rozwiązanie. Największe wycieki są pokazane na początku.",
+  "de": "Für jedes Leck gibt es eine praktische Lösung. Ihre größten Lecks stehen oben."
+ },
+ "Your biggest leak": {
+  "pl": "Twój największy wyciek",
+  "de": "Ihr größtes Leck"
+ },
+ "Lead Recovery set-up": {
+  "pl": "Wdrożenie Lead Recovery",
+  "de": "Lead-Recovery-Einrichtung"
+ },
+ "Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.": {
+  "pl": "Każde zapytanie dostaje natychmiastową, osobistą odpowiedź, a uprzejme przypomnienia wysyłają się same, dopóki klient nie umówi się albo nie odmówi. O najlepszych kontaktach dostajesz powiadomienie na telefon.",
+  "de": "Jede Anfrage erhält sofort eine persönliche Antwort, und höfliche Nachfassungen gehen von selbst hinaus, bis die Person bucht oder absagt. Für Ihre besten Kontakte bekommen Sie eine Benachrichtigung aufs Handy."
+ },
+ "Time and billing tracking": {
+  "pl": "Śledzenie czasu i rozliczeń",
+  "de": "Zeit- und Abrechnungserfassung"
+ },
+ "A simple way for your team to log extra work as they do it, so it ends up on the invoice. Built in Excel or a tool you already use, with a short how-to for staff.": {
+  "pl": "Prosty sposób, by zespół zapisywał dodatkową pracę na bieżąco, tak aby trafiła na fakturę. W Excelu lub narzędziu, którego już używasz, z krótką instrukcją dla pracowników.",
+  "de": "Ein einfacher Weg, damit Ihr Team Zusatzarbeit gleich erfasst und sie auf der Rechnung landet. In Excel oder einem Werkzeug, das Sie schon nutzen, mit einer kurzen Anleitung für das Team."
+ },
+ "Automatic payment reminders": {
+  "pl": "Automatyczne przypomnienia o płatnościach",
+  "de": "Automatische Zahlungserinnerungen"
+ },
+ "Friendly reminders go out before and after the due date, so you stop chasing payments by hand and get paid sooner.": {
+  "pl": "Uprzejme przypomnienia wychodzą przed terminem płatności i po nim, więc przestajesz ręcznie ścigać należności i szybciej dostajesz pieniądze.",
+  "de": "Freundliche Erinnerungen gehen vor und nach dem Fälligkeitsdatum hinaus, sodass Sie Zahlungen nicht mehr von Hand hinterherlaufen und schneller bezahlt werden."
+ },
+ "Admin automation and dashboards": {
+  "pl": "Automatyzacja administracji i pulpity",
+  "de": "Verwaltungsautomatisierung und Dashboards"
+ },
+ "We connect your forms, email and spreadsheets so data is typed once, and build a dashboard in Excel or Power BI that shows the numbers you check every week.": {
+  "pl": "Łączymy Twoje formularze, e-mail i arkusze, aby dane wpisywać tylko raz, i budujemy pulpit w Excelu lub Power BI z liczbami, które sprawdzasz co tydzień.",
+  "de": "Wir verbinden Ihre Formulare, E-Mails und Tabellen, damit Daten nur einmal eingegeben werden, und bauen ein Dashboard in Excel oder Power BI mit den Zahlen, die Sie jede Woche prüfen."
+ },
+ "Checklists and short staff training": {
+  "pl": "Listy kontrolne i krótkie szkolenia",
+  "de": "Checklisten und kurze Schulungen"
+ },
+ "Clear step-by-step checklists and short online lessons (MiniLearning Suite) for the jobs that most often go wrong.": {
+  "pl": "Jasne listy kontrolne krok po kroku i krótkie lekcje online (MiniLearning Suite) dla zadań, które najczęściej idą źle.",
+  "de": "Klare Schritt-für-Schritt-Checklisten und kurze Online-Lektionen (MiniLearning Suite) für die Aufgaben, die am häufigsten schiefgehen."
+ },
+ "How Sampios helps": {
+  "pl": "Jak pomaga Sampios",
+  "de": "So hilft Sampios"
+ },
+ "Free: Business Leak Calculator": {
+  "pl": "Bezpłatnie: Business Leak Calculator",
+  "de": "Kostenlos: Business Leak Calculator"
+ },
+ "You are here. Find your biggest leaks in a few minutes.": {
+  "pl": "Jesteś tutaj. Znajdź największe wycieki w kilka minut.",
+  "de": "Hier sind Sie gerade. Finden Sie Ihre größten Lecks in wenigen Minuten."
+ },
+ "Leak Audit": {
+  "pl": "Audyt wycieków",
+  "de": "Leck-Audit"
+ },
+ "A session with Samuel and a short written plan: which leaks to fix first, how, and what each fix should save. Fixed price, agreed before we start.": {
+  "pl": "Spotkanie z Samuelem i krótki pisemny plan: które wycieki naprawić najpierw, jak to zrobić i ile każda poprawka powinna zaoszczędzić. Stała cena ustalona przed rozpoczęciem.",
+  "de": "Ein Termin mit Samuel und ein kurzer schriftlicher Plan: welche Lecks zuerst, wie, und was jede Lösung einsparen soll. Festpreis, vor Beginn vereinbart."
+ },
+ "Fix package": {
+  "pl": "Pakiet naprawczy",
+  "de": "Lösungspaket"
+ },
+ "We set up the fix for your biggest leak and show your team how to use it. Fixed price per fix, with optional monthly support.": {
+  "pl": "Wdrażamy rozwiązanie dla Twojego największego wycieku i pokazujemy zespołowi, jak z niego korzystać. Stała cena za rozwiązanie, z opcjonalnym wsparciem miesięcznym.",
+  "de": "Wir richten die Lösung für Ihr größtes Leck ein und zeigen Ihrem Team, wie es sie nutzt. Festpreis pro Lösung, mit optionaler monatlicher Betreuung."
+ },
+ "Book a free 20-minute call": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę",
+  "de": "Kostenloses 20-Minuten-Gespräch buchen"
+ },
+ "On the call we look at your numbers together and agree which fix is worth doing first. No obligation.": {
+  "pl": "Podczas rozmowy wspólnie przeglądamy Twoje liczby i ustalamy, które rozwiązanie warto wdrożyć najpierw. Bez zobowiązań.",
+  "de": "Im Gespräch sehen wir uns Ihre Zahlen gemeinsam an und vereinbaren, welche Lösung sich zuerst lohnt. Unverbindlich."
+ },
+ "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). For the Sampios Business Leak Calculator emails: n8n (our email automation), Google (our lead list in Google Sheets), Brevo (sending the emails), OpenAI (drafting the first email from your numbers; your email address is not sent to it) and Telegram (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
+  "pl": "Netlify (hosting strony, formularze i przechowywanie danych), Anthropic (odpowiedzi czatu), Stripe (płatności). Przy e-mailach z Sampios Business Leak Calculator: n8n (nasza automatyzacja e-maili), Google (nasza lista kontaktów w Arkuszach Google), Brevo (wysyłka e-maili), OpenAI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) i Telegram (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym z zabezpieczeniami wymaganymi przez prawo.",
+  "de": "Netlify (Hosting der Website, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Für die E-Mails des Sampios Business Leak Calculator: n8n (unsere E-Mail-Automatisierung), Google (unsere Kontaktliste in Google Sheets), Brevo (Versand der E-Mails), OpenAI (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und Telegram (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien."
+ },
+ "<b>Sampios Business Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
+  "pl": "<b>Sampios Business Leak Calculator:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
+  "de": "<b>Sampios Business Leak Calculator:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
  }
 };
   var META = {
@@ -2067,18 +2159,18 @@
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
   ]
  },
- "/operational-leak-check.html": {
+ "/business-leak-check.html": {
   "en": [
-   "Operational Leak Calculator – where is your business losing money? | Sampios",
-   "Free calculator for small and medium businesses. Enter your own numbers for missed enquiries, unbilled work, unpaid invoices, manual admin and rework, and see what they cost you each year."
+   "Sampios Business Leak Calculator – where is your business losing money?",
+   "Free calculator for small and medium businesses. Enter your own numbers for missed enquiries, unbilled work, unpaid invoices, manual admin and rework, see what they cost you each year, and find the fix for your biggest leak."
   ],
   "pl": [
-   "Kalkulator wycieków operacyjnych – gdzie Twoja firma traci pieniądze? | Sampios",
-   "Darmowy kalkulator dla małych i średnich firm. Wpisz własne liczby dotyczące nieobsłużonych zapytań, niezafakturowanej pracy, niezapłaconych faktur, ręcznej administracji i poprawek, a zobaczysz, ile kosztują Cię co roku."
+   "Sampios Business Leak Calculator – gdzie Twoja firma traci pieniądze?",
+   "Darmowy kalkulator dla małych i średnich firm. Wpisz własne liczby dotyczące nieobsłużonych zapytań, niezafakturowanej pracy, niezapłaconych faktur, ręcznej administracji i poprawek, zobacz, ile kosztują Cię co roku, i znajdź rozwiązanie dla największego wycieku."
   ],
   "de": [
-   "Betriebsleck-Rechner – wo verliert Ihr Unternehmen Geld? | Sampios",
-   "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein und sehen Sie, was sie Sie jedes Jahr kosten."
+   "Sampios Business Leak Calculator – wo verliert Ihr Unternehmen Geld?",
+   "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein, sehen Sie, was sie Sie jedes Jahr kosten, und finden Sie die Lösung für Ihr größtes Leck."
   ]
  },
  "/revenue-leak-check.html": {
