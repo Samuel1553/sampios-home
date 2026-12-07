@@ -120,13 +120,13 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
 {
   const { readFileSync, readdirSync, existsSync } = await import("node:fs");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
-  for (const [dir, lang] of [["guides", "en"], ["pl/poradniki", "pl"]]) {
+  for (const [dir, lang] of [["guides", "en"], ["pl/poradniki", "pl"], ["de/ratgeber", "de"]]) {
     for (const f of readdirSync(new URL(`../${dir}/`, import.meta.url)).filter((n) => n.endsWith(".html"))) {
       const page = readFileSync(new URL(`../${dir}/${f}`, import.meta.url), "utf8");
       const loc = `https://sampios.com/${dir}/${f === "index.html" ? "" : f}`;
       assert.ok(page.includes(`<html lang="${lang}">`), `${f} language`);
       assert.ok(page.includes(`<link rel="canonical" href="${loc}">`), `${f} canonical`);
-      assert.ok(page.includes('hreflang="en"') && page.includes('hreflang="pl"'), `${f} language links`);
+      assert.ok(page.includes('hreflang="en"') && page.includes('hreflang="pl"') && page.includes('hreflang="de"'), `${f} language links`);
       assert.ok(map.includes(`<loc>${loc}</loc>`), `${f} in sitemap`);
       const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
       assert.ok(ld && JSON.parse(ld[1]), `${f} structured data`);
@@ -138,7 +138,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
         assert.ok(existsSync(new URL(`..${m[1]}`, import.meta.url)), `${f} uses ${m[1]}`);
       }
       if (f !== "index.html") {
-        assert.ok(/og:image" content="https:\/\/sampios\.com\/guides\/img\/[^"]+--share--(en|pl)\.jpg"/.test(page), `${f} has its own share picture`);
+        assert.ok(/og:image" content="https:\/\/sampios\.com\/guides\/img\/[^"]+--share--(en|pl|de)\.jpg"/.test(page), `${f} has its own share picture`);
         assert.ok(page.includes('class="guide-fig'), `${f} has pictures`);
       }
     }

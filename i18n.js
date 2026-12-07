@@ -2,7 +2,7 @@
 // English text stays in the HTML (so search engines and no-script visitors see it). This file swaps it for
 // Polish or German. To add or change a translation, edit the TEXT table below: the English sentence is the key.
 // Elements marked data-t are translated; data-ta="placeholder,aria-label" translates those attributes;
-// data-href-pl="/pl/poradniki/" sends Polish visitors to a Polish version of a link.
+// data-href-pl="/pl/poradniki/" (and data-href-de="/de/ratgeber/") send Polish (German) visitors to their version of a link.
 (function () {
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
@@ -1563,10 +1563,10 @@
         a.setAttribute(name, lang !== "en" && t && t[lang] ? t[lang] : a.__ea[name]);
       });
     }
-    var links = document.querySelectorAll("[data-href-pl]");
+    var links = document.querySelectorAll("[data-href-pl], [data-href-de]");
     for (var k = 0; k < links.length; k++) {
       var l = links[k]; if (l.__href === undefined) l.__href = l.getAttribute("href");
-      l.setAttribute("href", lang === "pl" ? l.getAttribute("data-href-pl") : l.__href);
+      l.setAttribute("href", l.getAttribute("data-href-" + lang) || l.__href);
     }
     document.documentElement.lang = lang;
     var m = META[location.pathname === "/index.html" ? "/" : location.pathname.replace(/\/$/, "") || "/"];

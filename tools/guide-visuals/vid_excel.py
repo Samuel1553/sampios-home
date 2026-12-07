@@ -12,7 +12,9 @@ def cell_xy(col, row):     # col 1=A ; row 1..n  -> centre
     return x, y
 
 def make(lang, out):
-    t_ = lambda en, pl: en if lang == "en" else pl
+    from figs import DE
+    t_ = lambda en, pl: en if lang == "en" else (DE.get(en, en) if lang == "de" else pl)
+    L = lambda en, pl, de: {"en": en, "pl": pl, "de": de}[lang]
     LABEL = t_("Illustration · simplified spreadsheet screens", "Ilustracja · uproszczone ekrany arkusza")
     TOTAL = 5
 
@@ -27,7 +29,7 @@ def make(lang, out):
                 v = row[c] if c < len(row) else ""
                 body += f'<div style="width:{COLW[c+1]}px;border-left:1px solid #dfe3ea;border-top:1px solid #dfe3ea;padding:0 14px;font:500 21px/{RH}px Inter;color:#1f2430;white-space:nowrap;overflow:hidden;position:relative;{style(c+1, r)}">{v}</div>'
             body += '</div>'
-        tabs = "".join(f'<span style="padding:6px 14px;border-radius:7px;{"background:#ff7a45;color:#111" if n == tab else "color:#cbd5e1"}">{n}</span>' for n in ["Home", "Insert", "Data", "View"])
+        tabs = "".join(f'<span style="padding:6px 14px;border-radius:7px;{"background:#ff7a45;color:#111" if n == tab else "color:#cbd5e1"}">{n}</span>' for n in L(["Home", "Insert", "Data", "View"], ["Home", "Insert", "Data", "View"], ["Start", "Einfügen", "Daten", "Ansicht"]))
         return f'''<div class="win" style="position:absolute;left:{GX-30}px;top:{GY-150}px;width:{w+60}px;height:{40+RH*len(rows)+200}px;background:#1b1f27">
             <div class="bar"><i></i><i></i><i></i><span>{title}</span></div>
             <div style="display:flex;gap:6px;padding:10px 14px;font:700 17px Inter">{tabs}</div>
@@ -48,7 +50,7 @@ def make(lang, out):
         return f'''<div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px;opacity:{o}">
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">EXCEL · {t_("FREE GUIDE","DARMOWY PORADNIK")}</div>
           <div style="font:800 62px/1.1 Inter;margin-top:18px">{t_("4 Excel shortcuts that save time","4 skróty Excela, które oszczędzają czas")}</div>
-          <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">AutoSum · {t_("Tables","Tabele")} · Flash Fill · {t_("Drop-down lists","Listy rozwijane")}</div>
+          <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("AutoSum","AutoSum","AutoSumme")} · {t_("Tables","Tabele")} · {L("Flash Fill","Flash Fill","Blitzvorschau")} · {t_("Drop-down lists","Listy rozwijane")}</div>
           <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
 
     # --- AutoSum
@@ -56,7 +58,7 @@ def make(lang, out):
         months = [t_("Jan","Sty"), t_("Feb","Lut"), t_("Mar","Mar"), t_("Apr","Kwi")]
         vals = ["1 200", "950", "1 430", "1 120"]
         f_on = t >= 2.4; done = t >= 4.7
-        rows = [[t_("Month","Miesiąc"), t_("Sales","Sprzedaż")]] + [[m, v] for m, v in zip(months, vals)] + [[t_("Total","Suma"), "<b>4 700</b>" if done else ("<b>=SUM(B2:B5)</b>" if f_on else "")]]
+        rows = [[t_("Month","Miesiąc"), t_("Sales","Sprzedaż")]] + [[m, v] for m, v in zip(months, vals)] + [[t_("Total","Suma"), "<b>4 700</b>" if done else (L("<b>=SUM(B2:B5)</b>","<b>=SUM(B2:B5)</b>","<b>=SUMME(B2:B5)</b>") if f_on else "")]]
         def st(c, r):
             s = "font-weight:800;background:#f6f7f9;" if r == 1 else ""
             if c == 2 and 2 <= r <= 5 and f_on and not done: s += "background:#fff4ec;box-shadow:inset 0 0 0 2px #ff7a45;"
@@ -64,8 +66,8 @@ def make(lang, out):
             if done and c == 2 and r == 6: s += "background:#ecfdf5;"
             return s
         cx, cy = path(t, [(0, 700, 560), (1.0, *cell_xy(2, 6)), (8, *cell_xy(2, 6))])
-        body = grid(rows, 2, st, "=SUM(B2:B5)" if f_on else "", title=t_("Sales.xlsx","Sprzedaz.xlsx"))
-        body += keybox(["Alt", "="], t, 1.9) + (keybox(["Enter"], t, 4.3, 900, 340) if t >= 4.3 else "")
+        body = grid(rows, 2, st, L("=SUM(B2:B5)","=SUM(B2:B5)","=SUMME(B2:B5)") if f_on else "", title=t_("Sales.xlsx","Sprzedaz.xlsx"))
+        body += keybox(L(["Alt", "="], ["Alt", "="], ["Alt", "Umschalt", "0"]), t, 1.9) + (keybox([L("Enter","Enter","Eingabe")], t, 4.3, 900, 340) if t >= 4.3 else "")
         body += note(t_("Excel guesses the range – check it before Enter.","Excel zgaduje zakres – sprawdź go przed Enter."), 900, 430) if t >= 2.6 else ""
         body += cursor(cx, cy, clicking(t, [1.1]))
         return chrome(body, t_("AutoSum: click under the numbers, press Alt + =, then Enter", "Autosumowanie: kliknij pod liczbami, naciśnij Alt + =, potem Enter"), 0, TOTAL, LABEL)
@@ -87,13 +89,13 @@ def make(lang, out):
         dialog = ""
         if 2.2 <= t < 4.3:
             dialog = f'''<div style="position:absolute;left:560px;top:250px;width:380px;padding:22px 24px;border-radius:14px;background:#fff;color:#1f2430;box-shadow:0 26px 50px rgba(0,0,0,.5);z-index:10">
-              <div style="font:800 22px Inter">Create Table</div>
+              <div style="font:800 22px Inter">{L("Create Table","Create Table","Tabelle erstellen")}</div>
               <div style="font:500 17px Inter;color:#5b6272;margin:12px 0 6px">{t_("Where is the data for your table?","Gdzie są dane do tabeli?")}</div>
               <div style="border:1px solid #c9ced8;border-radius:6px;padding:8px 10px;font:600 17px 'DejaVu Sans Mono',monospace">=$A$1:$C$5</div>
               <div style="font:600 18px Inter;margin:14px 0">☑ {t_("My table has headers","Moja tabela ma nagłówki")}</div>
               <div style="text-align:right"><span style="display:inline-block;padding:8px 26px;border-radius:7px;background:{"#d9582a" if 3.6<t<3.9 else "#ff7a45"};color:#fff;font:800 17px Inter">OK</span></div></div>'''
-        body = grid(data, 3, st, title=t_("Team.xlsx","Zespol.xlsx"), tab="Insert" if t > 2 else None)
-        body += dialog + keybox(["Ctrl", "T"], t, 1.6, 900, 150)
+        body = grid(data, 3, st, title=t_("Team.xlsx","Zespol.xlsx"), tab=L("Insert","Insert","Einfügen") if t > 2 else None)
+        body += dialog + keybox([L("Ctrl","Ctrl","Strg"), "T"], t, 1.6, 900, 150)
         if made: body += note(t_("Filters, banded rows, and the table grows with new rows.","Filtry, pasy, a tabela rośnie z nowymi wierszami."), 900, 260)
         body += cursor(cx, cy, clicking(t, [1.0, 3.7]))
         COLW[:] = COLW_save
@@ -116,7 +118,7 @@ def make(lang, out):
             return s
         cx, cy = path(t, [(0, 700, 560), (0.7, *cell_xy(2, 2)), (2.0, *cell_xy(2, 2)), (2.4, *cell_xy(2, 3)), (8, *cell_xy(2, 3))])
         body = grid(rows, 2, st, b2 if t < 2.4 else "", title=t_("Team.xlsx","Zespol.xlsx"))
-        body += keybox(["Ctrl", "E"], t, 3.0)
+        body += keybox([L("Ctrl","Ctrl","Strg"), "E"], t, 3.0)
         if t >= 4.6: body += note(t_("Check a few results: it is a smart guess, not a promise.","Sprawdź kilka wyników: to sprytne zgadywanie, nie gwarancja."), 900, 360)
         body += cursor(cx, cy, clicking(t, [0.8, 2.4]))
         return chrome(body, t_("Flash Fill: type the first result, then press Ctrl + E", "Wypełnianie błyskawiczne: wpisz pierwszy wynik i naciśnij Ctrl + E"), 2, TOTAL, LABEL)
@@ -134,7 +136,7 @@ def make(lang, out):
             return s
         if t >= 6.2 and not chosen:
             rows[3][1] = '<span style="position:absolute;right:8px;top:12px;width:26px;height:26px;border-radius:4px;background:#e5e7eb;font:800 14px/26px Inter;text-align:center">▾</span>'
-        tab = "Data" if t >= 1.9 else None
+        tab = L("Data","Data","Daten") if t >= 1.9 else None
         x4, y4 = cell_xy(2, 4)
         DATA_TAB = (GX - 30 + 14 + 175, GY - 150 + 34 + 22)
         DV = (980, 190)
@@ -144,13 +146,13 @@ def make(lang, out):
         cx, cy = path(t, [(0, 700, 560), (0.5, *cell_xy(2, 2)), (1.3, *cell_xy(2, 4)), (1.8, *DATA_TAB), (2.2, *DATA_TAB), (2.6, *DV), (3.0, *DV), (5.3, *OK), (5.9, *OK), (6.5, *ARROW), (7.2, *ARROW), (7.7, *OPT), (9, *OPT)])
         extra = ""
         if t >= 2.0:
-            extra += f'<div style="position:absolute;left:880px;top:160px;padding:14px 20px;border-radius:10px;background:{"#ffb020" if 2.6<t<3.0 else "#262b35"};color:{"#111" if 2.6<t<3.0 else "#eef0f4"};font:800 19px Inter">Data Validation</div>'
+            extra += f'<div style="position:absolute;left:880px;top:160px;padding:14px 20px;border-radius:10px;background:{"#ffb020" if 2.6<t<3.0 else "#262b35"};color:{"#111" if 2.6<t<3.0 else "#eef0f4"};font:800 19px Inter">{L("Data Validation","Data Validation","Datenüberprüfung")}</div>'
         if 3.0 <= t < 5.9:
-            src = typed(",".join(opts), t, 3.6, 16)
+            src = typed((";" if lang == "de" else ",").join(opts), t, 3.6, 16)
             extra += f'''<div style="position:absolute;left:780px;top:240px;width:420px;padding:22px 24px;border-radius:14px;background:#fff;color:#1f2430;box-shadow:0 26px 50px rgba(0,0,0,.5);z-index:10">
-              <div style="font:800 22px Inter">Data Validation</div>
-              <div style="display:flex;align-items:center;gap:12px;margin:14px 0"><div style="width:80px;font:600 17px Inter;color:#5b6272">Allow</div><div style="flex:1;border:1px solid #c9ced8;border-radius:6px;padding:7px 10px;font:600 17px Inter">{"List ▾" if t > 3.3 else "Any value ▾"}</div></div>
-              <div style="display:flex;align-items:center;gap:12px"><div style="width:80px;font:600 17px Inter;color:#5b6272">Source</div><div style="flex:1;border:1px solid #ff7a45;border-radius:6px;padding:7px 10px;font:600 16px Inter;min-height:36px">{src}</div></div>
+              <div style="font:800 22px Inter">{L("Data Validation","Data Validation","Datenüberprüfung")}</div>
+              <div style="display:flex;align-items:center;gap:12px;margin:14px 0"><div style="width:80px;font:600 17px Inter;color:#5b6272">{L("Allow","Allow","Zulassen")}</div><div style="flex:1;border:1px solid #c9ced8;border-radius:6px;padding:7px 10px;font:600 17px Inter">{L("List ▾","List ▾","Liste ▾") if t > 3.3 else L("Any value ▾","Any value ▾","Jeden Wert ▾")}</div></div>
+              <div style="display:flex;align-items:center;gap:12px"><div style="width:80px;font:600 17px Inter;color:#5b6272">{L("Source","Source","Quelle")}</div><div style="flex:1;border:1px solid #ff7a45;border-radius:6px;padding:7px 10px;font:600 16px Inter;min-height:36px">{src}</div></div>
               <div style="text-align:right;margin-top:16px"><span style="display:inline-block;padding:8px 26px;border-radius:7px;background:#ff7a45;color:#fff;font:800 17px Inter">OK</span></div></div>'''
         if 7.0 <= t < 7.9:
             items = "".join(f'<div style="padding:10px 14px;{"background:#fff4ec" if (i==1 and t>7.6) else ""}">{o}</div>' for i, o in enumerate(opts))

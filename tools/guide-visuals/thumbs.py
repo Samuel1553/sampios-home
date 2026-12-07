@@ -63,8 +63,8 @@ def thumb_html(kind):
     return f'''<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform:scale(1)">{motif(kind)}</div>'''
 
 def og_html(kind, tag, title, lang):
-    foot = "sampios.com/guides" if lang == "en" else "sampios.com/pl/poradniki"
-    lab = "Free guide" if lang == "en" else "Darmowy poradnik"
+    foot = {"en": "sampios.com/guides", "pl": "sampios.com/pl/poradniki", "de": "sampios.com/de/ratgeber"}[lang]
+    lab = {"en": "Free guide", "pl": "Darmowy poradnik", "de": "Kostenloser Ratgeber"}[lang]
     return f'''<div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 60px;gap:40px">
       <div style="flex:1.1">
         <div style="font:800 22px Inter;letter-spacing:.14em;text-transform:uppercase;color:#ffb020">{tag} · {lab}</div>
