@@ -237,6 +237,14 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("<h3>Sampios Business Leak Calculator</h3>"), "named Sampios Business Leak Calculator");
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
+  const { existsSync } = await import("node:fs");
+  const cards = home.split('<div class="product">').slice(1);
+  assert.ok(cards.length >= 7, "product cards found");
+  for (const c of cards) {
+    const img = c.match(/<img class="thumb" src="([^"]+)"[^>]*width="600" height="375"/);
+    assert.ok(img, "every product card has a thumbnail: " + (c.match(/<h3>(.*?)<\/h3>/) || [])[1]);
+    assert.ok(existsSync(new URL(".." + img[1], import.meta.url)), "thumbnail file exists: " + img[1]);
+  }
   assert.ok(readFileSync(new URL("../_redirects", import.meta.url), "utf8").includes("/operational-leak-check.html  /business-leak-check.html  301"), "old address forwards");
   const ids = [...page.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, "no two elements share an id (the script finds fields by id)");
