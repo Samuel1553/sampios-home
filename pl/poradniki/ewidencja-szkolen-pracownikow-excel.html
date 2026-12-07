@@ -15,11 +15,11 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:title" content="Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację | Sampios">
   <meta property="og:description" content="Zbuduj w Excelu czytelny rejestr szkoleń z kilkoma formułami: status, ostrzeżenia o zaległościach, daty odnowienia i podsumowanie. Plus sygnały, że pora na aplikację.">
-  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image" content="https://sampios.com/guides/img/track-employee-training-excel--share--pl.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/track-employee-training-excel--share--pl.jpg">
   <meta name="theme-color" content="#0f1115">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -36,8 +36,8 @@
       "description": "Zbuduj w Excelu czytelny rejestr szkoleń z kilkoma formułami: status, ostrzeżenia o zaległościach, daty odnowienia i podsumowanie. Plus sygnały, że pora na aplikację.",
       "inLanguage": "pl",
       "datePublished": "2026-11-30",
-      "dateModified": "2026-11-30",
-      "image": "https://sampios.com/og-image.png",
+      "dateModified": "2026-12-07",
+      "image": "https://sampios.com/guides/img/track-employee-training-excel--share--pl.jpg",
       "mainEntityOfPage": "https://sampios.com/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html",
       "author": {
         "@type": "Person",
@@ -84,13 +84,13 @@
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><a href="/#products">Produkty</a><a href="/pl/poradniki/">Darmowe poradniki</a><a href="/#contact">Kontakt</a><a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en">EN</a></nav>
+    <nav><a href="/#products">Produkty</a><a href="/pl/poradniki/">Darmowe poradniki</a><a href="/#contact">Kontakt</a><a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></nav>
   </header>
   <main class="article">
     <p class="crumbs"><a href="/">Strona główna</a> › <a href="/pl/poradniki/">Poradniki</a></p>
     <article>
       <h1>Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację</h1>
-      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-11-30">30 listopada 2026</time> · <a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en">Read in English</a></p>
+      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-12-07">7 grudnia 2026</time> · <a href="https://sampios.com/guides/track-employee-training-excel.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
       <p class="lead">Excel to dobre miejsce na start. Jedna uporządkowana tabela i cztery formuły wystarczą, by widzieć, kto ukończył szkolenie, kto jest spóźniony i co wkrótce wygasa.</p>
 <p class="small">Formuły podajemy w polskiej wersji Excela (separator: średnik). W angielskiej wersji funkcje nazywają się IF, TODAY, EDATE i COUNTIFS, a separatorem jest przecinek.</p>
 
@@ -117,6 +117,8 @@
 <pre><code>=JEŻELI([@Ukończono]&lt;&gt;""; "Ukończone"; JEŻELI(DZIŚ()&gt;[@Termin]; "Zaległe"; "W toku"))</code></pre>
 <p>Excel codziennie sprawdza datę, więc „W toku” samo zmieni się w „Zaległe”.</p>
 
+
+<figure class="guide-fig"><a href="/guides/img/track-employee-training-excel--tracker-table--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/track-employee-training-excel--tracker-table--pl.webp" alt="Jeden wiersz na osobę i kurs, ze statusem, który aktualizuje się sam." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Jeden wiersz na osobę i kurs, ze statusem, który aktualizuje się sam.</figcaption></figure>
 <h2>Krok 4: Daty odnowienia</h2>
 <p>Niektóre szkolenia trzeba powtarzać, na przykład co 12 miesięcy. W kolumnie Odnowić do wpisz:</p>
 <pre><code>=JEŻELI([@Ukończono]=""; ""; NR.SER.DATY([@Ukończono]; 12))</code></pre>
@@ -131,6 +133,8 @@
 =LICZ.WARUNKI(Szkolenia[Kurs]; A2; Szkolenia[Status]; "Zaległe")</code></pre>
 <p>Podziel „Ukończone” przez łączną liczbę przydziałów danego kursu, aby otrzymać odsetek ukończeń. Szerszy obraz da tabela przestawna utworzona z tabeli Szkolenia: Zespół w wierszach, Status w kolumnach.</p>
 
+
+<figure class="guide-fig"><a href="/guides/img/track-employee-training-excel--summary--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/track-employee-training-excel--summary--pl.webp" alt="Podsumowanie każdego kursu zbudowane z COUNTIFS." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Podsumowanie każdego kursu zbudowane z COUNTIFS.</figcaption></figure>
 <h2>Kiedy Excel przestaje wystarczać</h2>
 <p>Arkusz działa dobrze, dopóki ma jednego właściciela. Rozważ aplikację szkoleniową, gdy:</p>
 <ul>
@@ -150,14 +154,14 @@
     <section class="related">
       <h2>Więcej poradników</h2>
       <ul>
-      <li><a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html">7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku</a></li>
-      <li><a href="/pl/poradniki/czeste-bledy-w-angielskim.html">5 częstych błędów w angielskim i jak ich unikać</a></li>
-      <li><a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html">Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny</a></li>
-      <li><a href="/pl/poradniki/articulate-storyline-podstawy.html">Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM</a></li>
-      <li><a href="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html">Jak odpowiedzialnie tworzyć Shorty o zdrowiu: źródła, słowa i zasady YouTube</a></li>
-      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html">Jak tworzyć filmy YouTube Shorts bez pokazywania twarzy</a></li>
-      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html">Proste LMS dla małego zespołu: czego naprawdę potrzebujesz</a></li>
-      <li><a href="/pl/poradniki/administracja-korepetytora.html">Porady dla korepetytorów: grafik, płatności i raporty dla rodziców</a></li>
+      <li><a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku</span></a></li>
+      <li><a href="/pl/poradniki/czeste-bledy-w-angielskim.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 częstych błędów w angielskim i jak ich unikać</span></a></li>
+      <li><a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny</span></a></li>
+      <li><a href="/pl/poradniki/articulate-storyline-podstawy.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM</span></a></li>
+      <li><a href="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak odpowiedzialnie tworzyć Shorty o zdrowiu: źródła, słowa i zasady YouTube</span></a></li>
+      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak tworzyć filmy YouTube Shorts bez pokazywania twarzy</span></a></li>
+      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Proste LMS dla małego zespołu: czego naprawdę potrzebujesz</span></a></li>
+      <li><a href="/pl/poradniki/administracja-korepetytora.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Porady dla korepetytorów: grafik, płatności i raporty dla rodziców</span></a></li>
       </ul>
     </section>
   </main>
