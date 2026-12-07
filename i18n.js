@@ -1438,6 +1438,54 @@
  "Open the calculator": {
   "pl": "Otwórz kalkulator",
   "de": "Rechner öffnen"
+ },
+ "Excel coaching": {
+  "pl": "Excel",
+  "de": "Excel-Coaching"
+ },
+ "7 Excel features that save time every day, with the steps": {
+  "pl": "7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku",
+  "de": "7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten"
+ },
+ "English coaching": {
+  "pl": "Angielski",
+  "de": "Englisch-Coaching"
+ },
+ "5 common English mistakes and how to fix them": {
+  "pl": "5 częstych błędów w angielskim i jak ich unikać",
+  "de": "5 häufige Englischfehler und wie Sie sie vermeiden"
+ },
+ "Maths coaching": {
+  "pl": "Matematyka",
+  "de": "Mathe-Coaching"
+ },
+ "Percentages made simple: discounts, increases and how to check a price": {
+  "pl": "Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny",
+  "de": "Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen"
+ },
+ "Storyline coaching": {
+  "pl": "Storyline",
+  "de": "Storyline-Coaching"
+ },
+ "Articulate Storyline basics: triggers, states and publishing to SCORM": {
+  "pl": "Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM",
+  "de": "Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM"
+ },
+ "Free guides": {
+  "pl": "Darmowe poradniki",
+  "de": "Kostenlose Ratgeber"
+ },
+ "Short, practical guides with simple steps you can use today.": {
+  "pl": "Krótkie, praktyczne poradniki z prostymi krokami, które możesz zastosować od razu.",
+  "de": "Kurze, praktische Ratgeber mit einfachen Schritten, die Sie sofort nutzen können."
+ },
+ "Read the guide →": {
+  "pl": "Czytaj poradnik →",
+  "de": "Ratgeber lesen →"
+ },
+ "See all free guides →": {
+  "pl": "Zobacz wszystkie darmowe poradniki →",
+  "de": "Alle kostenlosen Ratgeber ansehen →"
  }
 };
   var META = {
