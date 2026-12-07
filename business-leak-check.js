@@ -1,4 +1,4 @@
-// Operational Leak Calculator (operational-leak-check.html).
+// Sampios Business Leak Calculator (business-leak-check.html).
 // Every number comes from the visitor. The only pre-filled value is 20% for the
 // share of enquiries that become customers. If you change a formula, change the
 // FAQ answer on the page, its translations in i18n.js and netlify/lib/knowledge.mjs.
@@ -94,6 +94,23 @@
       var fill = document.createElement("div"); fill.className = "fill"; fill.style.width = Math.round(p.value / max * 100) + "%";
       track.appendChild(fill); row.appendChild(top); row.appendChild(track); bars.appendChild(row);
     });
+    // "Fix it with Sampios": biggest leaks first, the top one marked.
+    var list = $("fix-list");
+    if (list) {
+      var byCat = {};
+      r.parts.forEach(function (p) { byCat[p.category] = p.value; });
+      var cards = Array.prototype.slice.call(list.querySelectorAll("[data-fix]"));
+      cards.sort(function (a, b) { return (byCat[b.getAttribute("data-fix")] || 0) - (byCat[a.getAttribute("data-fix")] || 0); });
+      cards.forEach(function (c, k) {
+        var v = byCat[c.getAttribute("data-fix")] || 0;
+        var top = k === 0 && v > 0;
+        c.className = "card fix" + (top ? " top" : "");
+        c.querySelector(".fix-badge").hidden = !top;
+        c.querySelector(".fix-val").hidden = !v;
+        c.querySelector("[data-out-fix]").textContent = money(v, i.currency);
+        list.appendChild(c);
+      });
+    }
     var worst = $("r-worst");
     if (r.worst_category) { worst.hidden = false; $("r-worst-name").textContent = t(cap(r.worst_category)); }
     else worst.hidden = true;

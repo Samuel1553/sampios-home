@@ -4,4 +4,5 @@
 /video         https://video.sampios.com/              301
 /learn         https://learn.sampios.com/              301
 /tutor         https://tutor.sampios.com/              301
+/operational-leak-check.html  /business-leak-check.html  301
 /tools/*  /404  404
