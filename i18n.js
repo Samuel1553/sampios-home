@@ -1487,14 +1487,6 @@
   "pl": "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i wstawi do folderu właściwego sklepu, a Ty znajdziesz go później, gdy trzeba zwrócić towar, złożyć reklamację lub udowodnić zakup.",
   "de": "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn im richtigen Geschäftsordner ab. So finden Sie ihn später, wenn Sie etwas zurückgeben, reklamieren oder einen Kauf nachweisen müssen."
  },
- "Early access. The app is not in the app stores yet. Ask for access and we will send you the install link.": {
-  "pl": "Dostęp wczesny. Aplikacji nie ma jeszcze w sklepach z aplikacjami. Poproś o dostęp, a wyślemy Ci link do instalacji.",
-  "de": "Früher Zugang. Die App ist noch nicht in den App-Stores. Fragen Sie den Zugang an, dann senden wir Ihnen den Installationslink."
- },
- "Ask for early access": {
-  "pl": "Poproś o wczesny dostęp",
-  "de": "Frühen Zugang anfragen"
- },
  "How to install": {
   "pl": "Jak zainstalować",
   "de": "So installieren Sie die App"
@@ -1575,10 +1567,6 @@
   "pl": "Prywatne i zablokowane",
   "de": "Privat und gesperrt"
  },
- "Sign in with your email. The app locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
-  "pl": "Logujesz się adresem e-mail. Aplikacja blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
-  "de": "Sie melden sich mit Ihrer E-Mail an. Die App sperrt sich mit Fingerabdruck, Gesicht oder Handy-PIN und sperrt sich nach 2 Minuten Abwesenheit erneut."
- },
  "Receipts by email": {
   "pl": "Paragony e-mailem",
   "de": "Belege per E-Mail"
@@ -1587,53 +1575,13 @@
   "pl": "Dostajesz prywatny adres e-mail. Przekazuj na niego potwierdzenia zamówień online i faktury. Załączniki PDF i zdjęcia są odczytywane, a gdy załącznika nie ma, odczytywana jest treść e-maila.",
   "de": "Sie erhalten eine private E-Mail-Adresse. Leiten Sie Bestellbestätigungen und Rechnungen dorthin weiter. PDF- und Foto-Anhänge werden gelesen, ebenso der E-Mail-Text, wenn es keinen Anhang gibt."
  },
- "Tags and notes": {
-  "pl": "Tagi i notatki",
-  "de": "Tags und Notizen"
- },
- "Add tags such as warranty, tax deductible or to claim back, and your own notes.": {
-  "pl": "Dodawaj tagi, np. gwarancja, do odliczenia od podatku lub do zwrotu, oraz własne notatki.",
-  "de": "Fügen Sie Tags wie Garantie, steuerlich absetzbar oder zurückfordern hinzu, dazu eigene Notizen."
- },
  "Warranty and return dates": {
   "pl": "Terminy gwarancji i zwrotu",
   "de": "Garantie- und Rückgabefristen"
  },
- "The app suggests warranty and return periods that you can change. Always check the rules that apply to your purchase.": {
-  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
-  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
- },
- "The app is in early access, so there is no public store listing yet. Here is how it works.": {
-  "pl": "Aplikacja jest w dostępie wczesnym, więc nie ma jeszcze publicznej strony w sklepie. Oto jak to wygląda.",
-  "de": "Die App ist im frühen Zugang, deshalb gibt es noch keinen öffentlichen Store-Eintrag. So läuft es ab."
- },
- "<b>Ask for access.</b> Use the button below and tell us if you have an Android phone or an iPhone.": {
-  "pl": "<b>Poproś o dostęp.</b> Użyj przycisku poniżej i napisz, czy masz telefon z Androidem, czy iPhone'a.",
-  "de": "<b>Zugang anfragen.</b> Nutzen Sie die Schaltfläche unten und schreiben Sie uns, ob Sie ein Android-Handy oder ein iPhone haben."
- },
- "<b>Get your link.</b> We email you the install link for your phone.": {
-  "pl": "<b>Odbierz link.</b> Wyślemy Ci e-mailem link do instalacji na Twoim telefonie.",
-  "de": "<b>Link erhalten.</b> Wir senden Ihnen per E-Mail den Installationslink für Ihr Handy."
- },
- "<b>Install.</b> Open the link on your phone and follow the steps on the screen.": {
-  "pl": "<b>Zainstaluj.</b> Otwórz link na telefonie i postępuj zgodnie z instrukcjami na ekranie.",
-  "de": "<b>Installieren.</b> Öffnen Sie den Link auf Ihrem Handy und folgen Sie den Schritten auf dem Bildschirm."
- },
- "<b>Create your account.</b> Use your email and a password, and confirm the email we send you.": {
-  "pl": "<b>Załóż konto.</b> Podaj e-mail i hasło oraz potwierdź wiadomość, którą Ci wyślemy.",
-  "de": "<b>Konto erstellen.</b> Nutzen Sie Ihre E-Mail und ein Passwort und bestätigen Sie die E-Mail, die wir Ihnen senden."
- },
- "<b>Scan your first receipt.</b> Tap <b>Scan receipt</b>, check the shop, date and total, and save it.": {
-  "pl": "<b>Zeskanuj pierwszy paragon.</b> Dotknij <b>Skanuj paragon</b>, sprawdź sklep, datę i kwotę i zapisz.",
-  "de": "<b>Ersten Beleg scannen.</b> Tippen Sie auf <b>Beleg scannen</b>, prüfen Sie Geschäft, Datum und Summe und speichern Sie ihn."
- },
  "<b>Receipts by email:</b> copy your private address from the home screen of the app and add it as a forwarding address in your email settings. Your email service may send a confirmation message. It appears under Recent emails in the app, where you tap its link.": {
   "pl": "<b>Paragony e-mailem:</b> skopiuj swój prywatny adres z ekranu głównego aplikacji i dodaj go jako adres przekazywania w ustawieniach poczty. Twoja poczta może wysłać wiadomość potwierdzającą. Pojawi się ona w aplikacji w sekcji Ostatnie e-maile, gdzie dotykasz jej linku.",
   "de": "<b>Belege per E-Mail:</b> Kopieren Sie Ihre private Adresse vom Startbildschirm der App und tragen Sie sie in den E-Mail-Einstellungen als Weiterleitungsadresse ein. Ihr E-Mail-Dienst sendet eventuell eine Bestätigungsnachricht. Sie erscheint in der App unter Letzte E-Mails, dort tippen Sie auf den Link."
- },
- "Google Play and App Store versions are planned. When they are ready, this page will show the download buttons.": {
-  "pl": "Wersje w Google Play i App Store są planowane. Gdy będą gotowe, na tej stronie pojawią się przyciski pobierania.",
-  "de": "Versionen für Google Play und den App Store sind geplant. Sobald sie fertig sind, zeigt diese Seite die Download-Schaltflächen."
  },
  "Good to know": {
   "pl": "Warto wiedzieć",
@@ -1647,33 +1595,13 @@
   "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
   "de": "Sampios Receipt Vault hilft Ihnen, Unterlagen zu ordnen. Es ist keine Steuer-, Rechts- oder Buchhaltungsberatung."
  },
- "Planned for later, with no date yet: reminders linked to bank payments, and import of invoices from KSeF (Krajowy System e-Faktur, Poland's national e-invoice system).": {
-  "pl": "Planowane na później, bez daty: przypomnienia powiązane z płatnościami bankowymi oraz import faktur z KSeF (Krajowego Systemu e-Faktur, polskiego systemu faktur elektronicznych).",
-  "de": "Für später geplant, noch ohne Termin: Erinnerungen, die mit Bankzahlungen verknüpft sind, und der Import von Rechnungen aus KSeF (Krajowy System e-Faktur, dem polnischen E-Rechnungssystem)."
- },
  "Is it free?": {
   "pl": "Czy jest darmowa?",
   "de": "Ist sie kostenlos?"
  },
- "Pricing has not been announced yet.": {
-  "pl": "Cennik nie został jeszcze ogłoszony.",
-  "de": "Die Preise wurden noch nicht bekanntgegeben."
- },
- "Which phones does it work on?": {
-  "pl": "Na jakich telefonach działa?",
-  "de": "Auf welchen Handys funktioniert sie?"
- },
- "It is built for Android phones and iPhones.": {
-  "pl": "Jest przygotowana na telefony z Androidem i iPhone'y.",
-  "de": "Sie ist für Android-Handys und iPhones gemacht."
- },
  "Where are my receipts stored?": {
   "pl": "Gdzie są przechowywane moje paragony?",
   "de": "Wo werden meine Belege gespeichert?"
- },
- "Online, in your own account. You sign in with your email, and the app adds a lock on your phone.": {
-  "pl": "Online, na Twoim koncie. Logujesz się adresem e-mail, a aplikacja dodaje blokadę na telefonie.",
-  "de": "Online, in Ihrem eigenen Konto. Sie melden sich mit Ihrer E-Mail an, und die App fügt eine Sperre auf Ihrem Handy hinzu."
  },
  "What if the app cannot read my receipt?": {
   "pl": "Co, jeśli aplikacja nie odczyta mojego paragonu?",
@@ -1691,31 +1619,145 @@
   "pl": "Tak. Możesz przechowywać faktury i paragony oraz dodawać tagi, np. do odliczenia od podatku. Aplikacja nie zastępuje księgowego.",
   "de": "Ja. Sie können Rechnungen ebenso wie Belege aufbewahren und Tags wie steuerlich absetzbar hinzufügen. Die App ersetzt nicht Ihre Buchhaltung."
  },
- "Want to try it first?": {
-  "pl": "Chcesz wypróbować jako jeden z pierwszych?",
-  "de": "Möchten Sie sie als Erste ausprobieren?"
+ "Open Receipt Vault": {
+  "pl": "Otwórz Receipt Vault",
+  "de": "Receipt Vault öffnen"
  },
- "Tell us if you use Android or iPhone and we will send your install link.": {
-  "pl": "Napisz, czy masz Androida, czy iPhone'a, a wyślemy Ci link do instalacji.",
-  "de": "Schreiben Sie uns, ob Sie Android oder iPhone nutzen, dann senden wir Ihnen Ihren Installationslink."
+ "Early access, free. Use it in any web browser, or install the Android app.": {
+  "pl": "Wczesny dostęp, bezpłatnie. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
+  "de": "Früher Zugang, kostenlos. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
  },
- "/receipt-vault.html": {
-  "en": [
-   "Sampios Receipt Vault – keep receipts and invoices safe in one app",
-   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Early access."
-  ],
-  "pl": [
-   "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
-   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. Dostęp wczesny."
-  ],
-  "de": [
-   "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
-   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. Früher Zugang."
-  ]
+ "Sign in with your email, and only you can see your receipts. The Android app also locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
+  "pl": "Logujesz się adresem e-mail i tylko Ty widzisz swoje paragony. Aplikacja na Androida dodatkowo blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
+  "de": "Sie melden sich mit Ihrer E-Mail an, und nur Sie sehen Ihre Belege. Die Android-App sperrt sich zusätzlich mit Fingerabdruck, Gesicht oder Handy-PIN und nach 2 Minuten Abwesenheit erneut."
  },
- "Keep receipts and invoices safe in one phone app. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
-  "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji w telefonie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
-  "de": "Bewahren Sie Belege und Rechnungen sicher in einer Handy-App auf. Scannen Sie einen Beleg oder leiten Sie eine E-Mail weiter, und er wird im Ordner des Geschäfts abgelegt."
+ "KSeF invoices and bank checks": {
+  "pl": "Faktury z KSeF i kontrola wyciągów",
+  "de": "KSeF-Rechnungen und Kontoabgleich"
+ },
+ "Polish businesses can connect KSeF (Krajowy System e-Faktur, Poland's national e-invoice system) so purchase invoices arrive on their own. Import a bank statement (CSV file) to see card payments that have no receipt yet.": {
+  "pl": "Firmy w Polsce mogą połączyć KSeF (Krajowy System e-Faktur), aby faktury zakupowe trafiały do aplikacji same. Zaimportuj wyciąg bankowy (plik CSV), aby zobaczyć płatności kartą, do których brakuje paragonu.",
+  "de": "Polnische Unternehmen können KSeF (Krajowy System e-Faktur, das polnische E-Rechnungssystem) verbinden, damit Einkaufsrechnungen von selbst ankommen. Importieren Sie einen Kontoauszug (CSV-Datei), um Kartenzahlungen ohne Beleg zu sehen."
+ },
+ "The app suggests warranty and return periods that you can change, and shows what is due soon. The Android app also sends reminders. Always check the rules that apply to your purchase.": {
+  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić, i pokazuje, co wkrótce mija. Aplikacja na Androida wysyła też przypomnienia. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
+  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können, und zeigt, was bald fällig ist. Die Android-App sendet zusätzlich Erinnerungen. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
+ },
+ "Early access is free. Choose the way that suits your device. One account works everywhere.": {
+  "pl": "Wczesny dostęp jest bezpłatny. Wybierz sposób dopasowany do Twojego urządzenia. Jedno konto działa wszędzie.",
+  "de": "Der frühe Zugang ist kostenlos. Wählen Sie den Weg, der zu Ihrem Gerät passt. Ein Konto funktioniert überall."
+ },
+ "Any device": {
+  "pl": "Każde urządzenie",
+  "de": "Jedes Gerät"
+ },
+ "In your web browser": {
+  "pl": "W przeglądarce",
+  "de": "Im Webbrowser"
+ },
+ "Open <b>vault.sampios.com</b> and tap <b>Open Receipt Vault</b>.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> i dotknij <b>Open Receipt Vault</b>.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> und tippen Sie auf <b>Open Receipt Vault</b>."
+ },
+ "Create an account with your email and a password, then confirm the email we send you.": {
+  "pl": "Załóż konto, podając e-mail i hasło, a potem potwierdź wiadomość, którą Ci wyślemy.",
+  "de": "Erstellen Sie ein Konto mit E-Mail und Passwort und bestätigen Sie dann die E-Mail, die wir Ihnen senden."
+ },
+ "On a computer, <b>Scan receipt</b> lets you choose a photo or PDF. On a phone, it opens the camera.": {
+  "pl": "Na komputerze przycisk <b>Scan receipt</b> pozwala wybrać zdjęcie lub PDF. Na telefonie otwiera aparat.",
+  "de": "Am Computer können Sie mit <b>Scan receipt</b> ein Foto oder PDF auswählen. Am Handy öffnet sich die Kamera."
+ },
+ "Open the web app": {
+  "pl": "Otwórz aplikację w przeglądarce",
+  "de": "Web-App öffnen"
+ },
+ "Android app": {
+  "pl": "Aplikacja na Androida",
+  "de": "Android-App"
+ },
+ "Tap <b>Download for Android</b> on your phone.": {
+  "pl": "Dotknij <b>Pobierz na Androida</b> na telefonie.",
+  "de": "Tippen Sie auf dem Handy auf <b>Für Android herunterladen</b>."
+ },
+ "Open the downloaded file. If your phone asks, allow your browser to install apps.": {
+  "pl": "Otwórz pobrany plik. Jeśli telefon zapyta, zezwól przeglądarce na instalowanie aplikacji.",
+  "de": "Öffnen Sie die heruntergeladene Datei. Wenn Ihr Handy fragt, erlauben Sie Ihrem Browser, Apps zu installieren."
+ },
+ "Tap <b>Install</b>, open the app and sign in.": {
+  "pl": "Dotknij <b>Zainstaluj</b>, otwórz aplikację i zaloguj się.",
+  "de": "Tippen Sie auf <b>Installieren</b>, öffnen Sie die App und melden Sie sich an."
+ },
+ "Download for Android": {
+  "pl": "Pobierz na Androida",
+  "de": "Für Android herunterladen"
+ },
+ "Google Play version coming soon.": {
+  "pl": "Wersja w Google Play już wkrótce.",
+  "de": "Die Version für Google Play folgt bald."
+ },
+ "iPhone and iPad": {
+  "pl": "iPhone i iPad",
+  "de": "iPhone und iPad"
+ },
+ "On iPhone": {
+  "pl": "Na iPhonie",
+  "de": "Auf dem iPhone"
+ },
+ "Open <b>vault.sampios.com</b> in Safari.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> w Safari.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> in Safari."
+ },
+ "Tap the Share button, then <b>Add to Home Screen</b>.": {
+  "pl": "Dotknij przycisku Udostępnij, a potem <b>Do ekranu początkowego</b>.",
+  "de": "Tippen Sie auf Teilen und dann auf <b>Zum Home-Bildschirm</b>."
+ },
+ "Open it from your Home Screen and sign in. It works like an app.": {
+  "pl": "Otwórz ją z ekranu początkowego i zaloguj się. Działa jak aplikacja.",
+  "de": "Öffnen Sie sie vom Home-Bildschirm und melden Sie sich an. Sie funktioniert wie eine App."
+ },
+ "App Store version planned.": {
+  "pl": "Wersja w App Store jest planowana.",
+  "de": "Eine Version für den App Store ist geplant."
+ },
+ "Some features are only in the Android app for now: the fingerprint or face lock and reminder notifications.": {
+  "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
+  "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
+ },
+ "It is free during early access. We will tell you well in advance before any paid plan starts.": {
+  "pl": "W okresie wczesnego dostępu jest bezpłatna. Z dużym wyprzedzeniem poinformujemy Cię, zanim zacznie obowiązywać płatny plan.",
+  "de": "Während des frühen Zugangs ist sie kostenlos. Bevor ein kostenpflichtiger Tarif startet, informieren wir Sie rechtzeitig."
+ },
+ "Which devices does it work on?": {
+  "pl": "Na jakich urządzeniach działa?",
+  "de": "Auf welchen Geräten funktioniert sie?"
+ },
+ "Any phone, tablet or computer with a web browser, at vault.sampios.com. There is also an Android app. On iPhone, add the web app to your Home Screen.": {
+  "pl": "Na każdym telefonie, tablecie lub komputerze z przeglądarką, pod adresem vault.sampios.com. Jest też aplikacja na Androida. Na iPhonie dodaj aplikację internetową do ekranu początkowego.",
+  "de": "Auf jedem Handy, Tablet oder Computer mit Webbrowser unter vault.sampios.com. Außerdem gibt es eine Android-App. Auf dem iPhone fügen Sie die Web-App zum Home-Bildschirm hinzu."
+ },
+ "Online, in your own private account, so they are the same on the web and on your phone. You sign in with your email.": {
+  "pl": "Online, na Twoim prywatnym koncie, więc są takie same w przeglądarce i w telefonie. Logujesz się adresem e-mail.",
+  "de": "Online, in Ihrem eigenen privaten Konto, daher sind sie im Browser und auf dem Handy gleich. Sie melden sich mit Ihrer E-Mail an."
+ },
+ "Ready to try it?": {
+  "pl": "Chcesz wypróbować?",
+  "de": "Bereit zum Ausprobieren?"
+ },
+ "Open it in your browser, or download the Android app. Early access is free.": {
+  "pl": "Otwórz ją w przeglądarce albo pobierz aplikację na Androida. Wczesny dostęp jest bezpłatny.",
+  "de": "Öffnen Sie sie im Browser oder laden Sie die Android-App herunter. Der frühe Zugang ist kostenlos."
+ },
+ "Keep receipts and invoices safe in one app, in your browser or on Android. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
+  "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji, w przeglądarce lub na Androidzie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
+  "de": "Bewahren Sie Belege und Rechnungen sicher in einer App auf, im Browser oder auf Android. Scannen Sie einen Beleg oder leiten Sie eine E-Mail weiter, und er wird im Ordner des Geschäfts abgelegt."
+ },
+ "KSeF invoices and bank statement checks": {
+  "pl": "Faktury z KSeF i kontrola wyciągów bankowych",
+  "de": "KSeF-Rechnungen und Abgleich mit dem Kontoauszug"
+ },
+ "Open Sampios Receipt Vault": {
+  "pl": "Otwórz Sampios Receipt Vault",
+  "de": "Sampios Receipt Vault öffnen"
  },
  "Reads the shop, date and total for you": {
   "pl": "Odczytuje sklep, datę i kwotę za Ciebie",
@@ -1724,14 +1766,6 @@
  "Receipts by email to your private address": {
   "pl": "Paragony e-mailem na Twój prywatny adres",
   "de": "Belege per E-Mail an Ihre private Adresse"
- },
- "Locked with fingerprint, face or phone PIN": {
-  "pl": "Blokada odciskiem palca, twarzą lub PIN-em telefonu",
-  "de": "Gesperrt mit Fingerabdruck, Gesicht oder Handy-PIN"
- },
- "See how to install": {
-  "pl": "Zobacz, jak zainstalować",
-  "de": "So installieren Sie die App"
  },
  "Free tool for small and medium businesses": {
   "pl": "Darmowe narzędzie dla małych i średnich firm",
@@ -2143,6 +2177,20 @@
   "de": [
    "Sampios – praktische KI-Werkzeuge für Kreative, Trainer und Lernteams",
    "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams, Tutor Companion für private Nachhilfelehrkräfte und die digitale Treuekarte Sampios e-Loyalty Card für lokale Geschäfte."
+  ]
+ },
+ "/receipt-vault.html": {
+  "en": [
+   "Sampios Receipt Vault – keep receipts and invoices safe in one app",
+   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Free during early access, on the web and Android."
+  ],
+  "pl": [
+   "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
+   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. Bezpłatnie we wczesnym dostępie, w przeglądarce i na Androidzie."
+  ],
+  "de": [
+   "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
+   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. Kostenlos im frühen Zugang, im Browser und auf Android."
   ]
  },
  "/stamps.html": {
