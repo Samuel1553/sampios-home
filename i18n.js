@@ -1486,6 +1486,260 @@
  "See all free guides →": {
   "pl": "Zobacz wszystkie darmowe poradniki →",
   "de": "Alle kostenlosen Ratgeber ansehen →"
+ },
+ "Keep every receipt and invoice safe in one place": {
+  "pl": "Trzymaj wszystkie paragony i faktury bezpiecznie w jednym miejscu",
+  "de": "Alle Belege und Rechnungen sicher an einem Ort"
+ },
+ "Photograph a receipt or forward an email. The app reads it, puts it in the right shop folder, and you can find it later when you need to return, claim or prove a purchase.": {
+  "pl": "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i wstawi do folderu właściwego sklepu, a Ty znajdziesz go później, gdy trzeba zwrócić towar, złożyć reklamację lub udowodnić zakup.",
+  "de": "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn im richtigen Geschäftsordner ab. So finden Sie ihn später, wenn Sie etwas zurückgeben, reklamieren oder einen Kauf nachweisen müssen."
+ },
+ "Early access. The app is not in the app stores yet. Ask for access and we will send you the install link.": {
+  "pl": "Dostęp wczesny. Aplikacji nie ma jeszcze w sklepach z aplikacjami. Poproś o dostęp, a wyślemy Ci link do instalacji.",
+  "de": "Früher Zugang. Die App ist noch nicht in den App-Stores. Fragen Sie den Zugang an, dann senden wir Ihnen den Installationslink."
+ },
+ "Ask for early access": {
+  "pl": "Poproś o wczesny dostęp",
+  "de": "Frühen Zugang anfragen"
+ },
+ "How to install": {
+  "pl": "Jak zainstalować",
+  "de": "So installieren Sie die App"
+ },
+ "Shop folders": {
+  "pl": "Foldery sklepów",
+  "de": "Geschäftsordner"
+ },
+ "Grocery shop": {
+  "pl": "Sklep spożywczy",
+  "de": "Lebensmittelgeschäft"
+ },
+ "12 receipts": {
+  "pl": "12 paragonów",
+  "de": "12 Belege"
+ },
+ "Electronics shop": {
+  "pl": "Sklep z elektroniką",
+  "de": "Elektronikgeschäft"
+ },
+ "3 receipts": {
+  "pl": "3 paragony",
+  "de": "3 Belege"
+ },
+ "Fuel station": {
+  "pl": "Stacja paliw",
+  "de": "Tankstelle"
+ },
+ "5 receipts": {
+  "pl": "5 paragonów",
+  "de": "5 Belege"
+ },
+ "Scan receipt": {
+  "pl": "Skanuj paragon",
+  "de": "Beleg scannen"
+ },
+ "Four simple steps.": {
+  "pl": "Cztery proste kroki.",
+  "de": "Vier einfache Schritte."
+ },
+ "<b>Scan or forward.</b> Take a photo of a paper receipt, or forward the email to your private address in the app.": {
+  "pl": "<b>Zeskanuj lub przekaż.</b> Zrób zdjęcie papierowego paragonu albo przekaż e-mail na swój prywatny adres z aplikacji.",
+  "de": "<b>Scannen oder weiterleiten.</b> Fotografieren Sie einen Papierbeleg oder leiten Sie die E-Mail an Ihre private Adresse in der App weiter."
+ },
+ "<b>An AI reads it.</b> The app finds the shop, date and total for you, and other details when they are on the receipt.": {
+  "pl": "<b>Sztuczna inteligencja go czyta.</b> Aplikacja sama znajduje sklep, datę i kwotę, a także inne dane, jeśli są na paragonie.",
+  "de": "<b>Eine KI liest ihn.</b> Die App findet Geschäft, Datum und Summe für Sie, dazu weitere Angaben, wenn sie auf dem Beleg stehen."
+ },
+ "<b>You check it.</b> Confirm the shop, date and total. If the app cannot read a receipt, you only type those three things.": {
+  "pl": "<b>Ty sprawdzasz.</b> Potwierdź sklep, datę i kwotę. Jeśli aplikacja nie odczyta paragonu, wpisujesz tylko te trzy rzeczy.",
+  "de": "<b>Sie prüfen.</b> Bestätigen Sie Geschäft, Datum und Summe. Kann die App einen Beleg nicht lesen, tippen Sie nur diese drei Angaben ein."
+ },
+ "<b>It is filed for you</b> in the folder of that shop, ready when you need it.": {
+  "pl": "<b>Zapisuje się sam</b> w folderze tego sklepu i czeka, aż będzie potrzebny.",
+  "de": "<b>Er wird für Sie abgelegt</b>, und zwar im Ordner dieses Geschäfts, bereit für den Moment, in dem Sie ihn brauchen."
+ },
+ "What you get": {
+  "pl": "Co dostajesz",
+  "de": "Das bekommen Sie"
+ },
+ "Simple tools to keep your purchase records in order.": {
+  "pl": "Proste narzędzia, które porządkują dowody zakupu.",
+  "de": "Einfache Werkzeuge, mit denen Ihre Kaufbelege in Ordnung bleiben."
+ },
+ "Every shop gets its own folder, so a receipt is never lost in a pile of photos.": {
+  "pl": "Każdy sklep ma własny folder, więc paragon nie ginie w stosie zdjęć.",
+  "de": "Jedes Geschäft bekommt einen eigenen Ordner, damit kein Beleg in einem Fotoberg verloren geht."
+ },
+ "Automatic reading": {
+  "pl": "Automatyczne odczytywanie",
+  "de": "Automatisches Auslesen"
+ },
+ "Shop, date and total are filled in for you. Address, VAT (value added tax), items and warranty can be saved too when they are on the receipt.": {
+  "pl": "Sklep, data i kwota wypełniają się same. Adres, VAT (podatek od towarów i usług), pozycje i gwarancję też można zapisać, jeśli są na paragonie.",
+  "de": "Geschäft, Datum und Summe werden für Sie ausgefüllt. Adresse, MwSt. (Mehrwertsteuer), Positionen und Garantie lassen sich ebenfalls speichern, wenn sie auf dem Beleg stehen."
+ },
+ "Private and locked": {
+  "pl": "Prywatne i zablokowane",
+  "de": "Privat und gesperrt"
+ },
+ "Sign in with your email. The app locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
+  "pl": "Logujesz się adresem e-mail. Aplikacja blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
+  "de": "Sie melden sich mit Ihrer E-Mail an. Die App sperrt sich mit Fingerabdruck, Gesicht oder Handy-PIN und sperrt sich nach 2 Minuten Abwesenheit erneut."
+ },
+ "Receipts by email": {
+  "pl": "Paragony e-mailem",
+  "de": "Belege per E-Mail"
+ },
+ "You get a private email address. Forward online order confirmations and invoices to it. PDF and photo attachments are read, and so is the email text when there is no attachment.": {
+  "pl": "Dostajesz prywatny adres e-mail. Przekazuj na niego potwierdzenia zamówień online i faktury. Załączniki PDF i zdjęcia są odczytywane, a gdy załącznika nie ma, odczytywana jest treść e-maila.",
+  "de": "Sie erhalten eine private E-Mail-Adresse. Leiten Sie Bestellbestätigungen und Rechnungen dorthin weiter. PDF- und Foto-Anhänge werden gelesen, ebenso der E-Mail-Text, wenn es keinen Anhang gibt."
+ },
+ "Tags and notes": {
+  "pl": "Tagi i notatki",
+  "de": "Tags und Notizen"
+ },
+ "Add tags such as warranty, tax deductible or to claim back, and your own notes.": {
+  "pl": "Dodawaj tagi, np. gwarancja, do odliczenia od podatku lub do zwrotu, oraz własne notatki.",
+  "de": "Fügen Sie Tags wie Garantie, steuerlich absetzbar oder zurückfordern hinzu, dazu eigene Notizen."
+ },
+ "Warranty and return dates": {
+  "pl": "Terminy gwarancji i zwrotu",
+  "de": "Garantie- und Rückgabefristen"
+ },
+ "The app suggests warranty and return periods that you can change. Always check the rules that apply to your purchase.": {
+  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
+  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
+ },
+ "The app is in early access, so there is no public store listing yet. Here is how it works.": {
+  "pl": "Aplikacja jest w dostępie wczesnym, więc nie ma jeszcze publicznej strony w sklepie. Oto jak to wygląda.",
+  "de": "Die App ist im frühen Zugang, deshalb gibt es noch keinen öffentlichen Store-Eintrag. So läuft es ab."
+ },
+ "<b>Ask for access.</b> Use the button below and tell us if you have an Android phone or an iPhone.": {
+  "pl": "<b>Poproś o dostęp.</b> Użyj przycisku poniżej i napisz, czy masz telefon z Androidem, czy iPhone'a.",
+  "de": "<b>Zugang anfragen.</b> Nutzen Sie die Schaltfläche unten und schreiben Sie uns, ob Sie ein Android-Handy oder ein iPhone haben."
+ },
+ "<b>Get your link.</b> We email you the install link for your phone.": {
+  "pl": "<b>Odbierz link.</b> Wyślemy Ci e-mailem link do instalacji na Twoim telefonie.",
+  "de": "<b>Link erhalten.</b> Wir senden Ihnen per E-Mail den Installationslink für Ihr Handy."
+ },
+ "<b>Install.</b> Open the link on your phone and follow the steps on the screen.": {
+  "pl": "<b>Zainstaluj.</b> Otwórz link na telefonie i postępuj zgodnie z instrukcjami na ekranie.",
+  "de": "<b>Installieren.</b> Öffnen Sie den Link auf Ihrem Handy und folgen Sie den Schritten auf dem Bildschirm."
+ },
+ "<b>Create your account.</b> Use your email and a password, and confirm the email we send you.": {
+  "pl": "<b>Załóż konto.</b> Podaj e-mail i hasło oraz potwierdź wiadomość, którą Ci wyślemy.",
+  "de": "<b>Konto erstellen.</b> Nutzen Sie Ihre E-Mail und ein Passwort und bestätigen Sie die E-Mail, die wir Ihnen senden."
+ },
+ "<b>Scan your first receipt.</b> Tap <b>Scan receipt</b>, check the shop, date and total, and save it.": {
+  "pl": "<b>Zeskanuj pierwszy paragon.</b> Dotknij <b>Skanuj paragon</b>, sprawdź sklep, datę i kwotę i zapisz.",
+  "de": "<b>Ersten Beleg scannen.</b> Tippen Sie auf <b>Beleg scannen</b>, prüfen Sie Geschäft, Datum und Summe und speichern Sie ihn."
+ },
+ "<b>Receipts by email:</b> copy your private address from the home screen of the app and add it as a forwarding address in your email settings. Your email service may send a confirmation message. It appears under Recent emails in the app, where you tap its link.": {
+  "pl": "<b>Paragony e-mailem:</b> skopiuj swój prywatny adres z ekranu głównego aplikacji i dodaj go jako adres przekazywania w ustawieniach poczty. Twoja poczta może wysłać wiadomość potwierdzającą. Pojawi się ona w aplikacji w sekcji Ostatnie e-maile, gdzie dotykasz jej linku.",
+  "de": "<b>Belege per E-Mail:</b> Kopieren Sie Ihre private Adresse vom Startbildschirm der App und tragen Sie sie in den E-Mail-Einstellungen als Weiterleitungsadresse ein. Ihr E-Mail-Dienst sendet eventuell eine Bestätigungsnachricht. Sie erscheint in der App unter Letzte E-Mails, dort tippen Sie auf den Link."
+ },
+ "Google Play and App Store versions are planned. When they are ready, this page will show the download buttons.": {
+  "pl": "Wersje w Google Play i App Store są planowane. Gdy będą gotowe, na tej stronie pojawią się przyciski pobierania.",
+  "de": "Versionen für Google Play und den App Store sind geplant. Sobald sie fertig sind, zeigt diese Seite die Download-Schaltflächen."
+ },
+ "Good to know": {
+  "pl": "Warto wiedzieć",
+  "de": "Gut zu wissen"
+ },
+ "Automatic reading sends the photo or email text to an AI service (Claude, made by Anthropic) so it can read the receipt. Always check the details before you save.": {
+  "pl": "Automatyczne odczytywanie wysyła zdjęcie lub treść e-maila do usługi AI (Claude, firmy Anthropic), aby odczytać paragon. Zawsze sprawdź dane przed zapisaniem.",
+  "de": "Beim automatischen Auslesen werden das Foto oder der E-Mail-Text an einen KI-Dienst (Claude von Anthropic) gesendet, damit er den Beleg lesen kann. Prüfen Sie die Angaben immer, bevor Sie speichern."
+ },
+ "Sampios Receipt Vault helps you keep records. It is not tax, legal or accounting advice.": {
+  "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
+  "de": "Sampios Receipt Vault hilft Ihnen, Unterlagen zu ordnen. Es ist keine Steuer-, Rechts- oder Buchhaltungsberatung."
+ },
+ "Planned for later, with no date yet: reminders linked to bank payments, and import of invoices from KSeF (Krajowy System e-Faktur, Poland's national e-invoice system).": {
+  "pl": "Planowane na później, bez daty: przypomnienia powiązane z płatnościami bankowymi oraz import faktur z KSeF (Krajowego Systemu e-Faktur, polskiego systemu faktur elektronicznych).",
+  "de": "Für später geplant, noch ohne Termin: Erinnerungen, die mit Bankzahlungen verknüpft sind, und der Import von Rechnungen aus KSeF (Krajowy System e-Faktur, dem polnischen E-Rechnungssystem)."
+ },
+ "Is it free?": {
+  "pl": "Czy jest darmowa?",
+  "de": "Ist sie kostenlos?"
+ },
+ "Pricing has not been announced yet.": {
+  "pl": "Cennik nie został jeszcze ogłoszony.",
+  "de": "Die Preise wurden noch nicht bekanntgegeben."
+ },
+ "Which phones does it work on?": {
+  "pl": "Na jakich telefonach działa?",
+  "de": "Auf welchen Handys funktioniert sie?"
+ },
+ "It is built for Android phones and iPhones.": {
+  "pl": "Jest przygotowana na telefony z Androidem i iPhone'y.",
+  "de": "Sie ist für Android-Handys und iPhones gemacht."
+ },
+ "Where are my receipts stored?": {
+  "pl": "Gdzie są przechowywane moje paragony?",
+  "de": "Wo werden meine Belege gespeichert?"
+ },
+ "Online, in your own account. You sign in with your email, and the app adds a lock on your phone.": {
+  "pl": "Online, na Twoim koncie. Logujesz się adresem e-mail, a aplikacja dodaje blokadę na telefonie.",
+  "de": "Online, in Ihrem eigenen Konto. Sie melden sich mit Ihrer E-Mail an, und die App fügt eine Sperre auf Ihrem Handy hinzu."
+ },
+ "What if the app cannot read my receipt?": {
+  "pl": "Co, jeśli aplikacja nie odczyta mojego paragonu?",
+  "de": "Was, wenn die App meinen Beleg nicht lesen kann?"
+ },
+ "You type the shop, date and total. That is all that is needed to save it.": {
+  "pl": "Wpisujesz sklep, datę i kwotę. To wystarczy, aby go zapisać.",
+  "de": "Sie tippen Geschäft, Datum und Summe ein. Mehr braucht es zum Speichern nicht."
+ },
+ "Can I save invoices too?": {
+  "pl": "Czy mogę zapisywać też faktury?",
+  "de": "Kann ich auch Rechnungen speichern?"
+ },
+ "Yes. You can keep invoices as well as receipts and add tags such as tax deductible. It does not replace your accountant.": {
+  "pl": "Tak. Możesz przechowywać faktury i paragony oraz dodawać tagi, np. do odliczenia od podatku. Aplikacja nie zastępuje księgowego.",
+  "de": "Ja. Sie können Rechnungen ebenso wie Belege aufbewahren und Tags wie steuerlich absetzbar hinzufügen. Die App ersetzt nicht Ihre Buchhaltung."
+ },
+ "Want to try it first?": {
+  "pl": "Chcesz wypróbować jako jeden z pierwszych?",
+  "de": "Möchten Sie sie als Erste ausprobieren?"
+ },
+ "Tell us if you use Android or iPhone and we will send your install link.": {
+  "pl": "Napisz, czy masz Androida, czy iPhone'a, a wyślemy Ci link do instalacji.",
+  "de": "Schreiben Sie uns, ob Sie Android oder iPhone nutzen, dann senden wir Ihnen Ihren Installationslink."
+ },
+ "/receipt-vault.html": {
+  "en": [
+   "Sampios Receipt Vault – keep receipts and invoices safe in one app",
+   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Early access."
+  ],
+  "pl": [
+   "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
+   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. Dostęp wczesny."
+  ],
+  "de": [
+   "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
+   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. Früher Zugang."
+  ]
+ },
+ "Keep receipts and invoices safe in one phone app. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
+  "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji w telefonie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
+  "de": "Bewahren Sie Belege und Rechnungen sicher in einer Handy-App auf. Scannen Sie einen Beleg oder leiten Sie eine E-Mail weiter, und er wird im Ordner des Geschäfts abgelegt."
+ },
+ "Reads the shop, date and total for you": {
+  "pl": "Odczytuje sklep, datę i kwotę za Ciebie",
+  "de": "Liest Geschäft, Datum und Summe für Sie aus"
+ },
+ "Receipts by email to your private address": {
+  "pl": "Paragony e-mailem na Twój prywatny adres",
+  "de": "Belege per E-Mail an Ihre private Adresse"
+ },
+ "Locked with fingerprint, face or phone PIN": {
+  "pl": "Blokada odciskiem palca, twarzą lub PIN-em telefonu",
+  "de": "Gesperrt mit Fingerabdruck, Gesicht oder Handy-PIN"
+ },
+ "See how to install": {
+  "pl": "Zobacz, jak zainstalować",
+  "de": "So installieren Sie die App"
  }
 };
   var META = {

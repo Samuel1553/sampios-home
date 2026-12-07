@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sampios Receipt Vault – keep receipts and invoices safe in one app</title>
+  <meta name="description" content="Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Early access.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="canonical" href="https://sampios.com/receipt-vault.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sampios.com/receipt-vault.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:title" content="Sampios Receipt Vault – keep receipts and invoices safe in one app">
+  <meta property="og:description" content="Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Early access.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sampios Receipt Vault – keep receipts and invoices safe in one app">
+  <meta name="twitter:description" content="Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Early access.">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sampios Receipt Vault",
+        "url": "https://sampios.com/receipt-vault.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "Keep receipts and invoices safe in one phone app: scan a receipt or forward an email, the app reads it and files it in a folder for each shop. Early access.",
+        "publisher": { "@type": "Organization", "name": "Sampios", "url": "https://sampios.com/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing has not been announced yet." } },
+          { "@type": "Question", "name": "Which phones does it work on?", "acceptedAnswer": { "@type": "Answer", "text": "It is built for Android phones and iPhones." } },
+          { "@type": "Question", "name": "Where are my receipts stored?", "acceptedAnswer": { "@type": "Answer", "text": "Online, in your own account. You sign in with your email, and the app adds a lock on your phone." } },
+          { "@type": "Question", "name": "What if the app cannot read my receipt?", "acceptedAnswer": { "@type": "Answer", "text": "You type the shop, date and total. That is all that is needed to save it." } },
+          { "@type": "Question", "name": "Can I save invoices too?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can keep invoices as well as receipts and add tags such as tax deductible. It does not replace your accountant." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <style>
+    html{scroll-padding-top:150px}
+    .pagemenu{position:sticky;top:101px;z-index:4;background:rgba(15,17,21,.96);border-bottom:1px solid var(--line);margin:0 -20px;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;white-space:nowrap}
+    .pagemenu a{flex:none;color:#d6dae2;text-decoration:none;font-size:14px;font-weight:600;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+    .pagemenu a:hover{border-color:var(--accent-2);color:var(--text)}
+    @media(max-width:600px){.pagemenu{top:0;position:relative}html{scroll-padding-top:20px}}
+    .s-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;padding:52px 0 36px}
+    .eyebrow{color:var(--accent-2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 10px}
+    .s-hero .row{display:flex;gap:12px;flex-wrap:wrap}
+    .phone{justify-self:center;width:min(300px,100%);background:#fff;color:#1f1f1d;border-radius:30px;border:8px solid #2c313c;padding:22px 18px 26px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+    .phone .shop{font-weight:800;font-size:20px;margin:2px 0}
+    .phone .rw{color:#6b6a64;font-size:14px;margin:0 0 14px}
+    .dots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 12px}
+    .dots span{aspect-ratio:1;border-radius:50%;border:2px dashed #d6cfbe}
+    .dots span.on{border:0;background:#e8741e;position:relative}
+    .dots span.on::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
+    .phone .n{font-weight:700;margin:0 0 12px}
+    .phone .btn{background:#e8741e;color:#fff;border-radius:8px;padding:10px;font-weight:600;font-size:14px}
+    .steps{list-style:none;counter-reset:s;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+    .steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:#d6dae2;font-size:15px}
+    .steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2a1d12;color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .uses .card p{margin:0;color:var(--muted);font-size:15px}
+    .uses .card .ex{margin-top:8px;color:var(--accent-2);font-size:14px;font-weight:600}
+    .checks{list-style:none;margin:18px 0 0;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+    .checks li{position:relative;padding-left:28px;color:#d6dae2;font-size:16px}
+    .checks li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+    .guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .guide ol{margin:8px 0 0;padding-left:22px;color:#d6dae2;font-size:15px}
+    .guide li{margin:0 0 8px}
+    .guide .who{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--accent-2);margin-bottom:4px}
+    .tip{margin-top:16px;background:#2a1d12;border:1px solid #6b4a1f;color:#f3dcc0;border-radius:12px;padding:14px 16px;font-size:15px}
+    .price-card{max-width:620px;border-color:#6b4a1f;background:linear-gradient(135deg,#2a1d12,#181b22)}
+    .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+    .faq details p{margin:10px 0 0;color:#d6dae2}
+    .final{text-align:center}
+    .final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+    @media(max-width:900px){.s-hero{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.uses,.guide{grid-template-columns:1fr}.checks{grid-template-columns:1fr}}
+    .folders{text-align:left;margin:0 0 14px}
+    .folders div{display:flex;justify-content:space-between;gap:8px;padding:10px 12px;margin:0 0 8px;border:1px solid #e3e0d6;border-radius:10px;font-size:14px;font-weight:600}
+    .folders span{color:#6b6a64;font-weight:400}
+    .install .steps{grid-template-columns:repeat(5,minmax(0,1fr))}
+    .how4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+    .gk{margin:18px 0 0;padding-left:20px}.gk li{margin:0 0 10px;color:var(--text)}
+    @media(max-width:900px){.how4,.install .steps{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+  </style>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products" data-t>Products</a><a href="#install" data-t>How to install</a><a href="/?topic=Sampios%20Receipt%20Vault#contact" data-t>Contact</a></nav>
+  </header>
+
+  <main>
+    <div class="s-hero">
+      <div>
+        <p class="eyebrow">Sampios Receipt Vault</p>
+        <h1 data-t>Keep every receipt and invoice safe in one place</h1>
+        <p class="lead" data-t>Photograph a receipt or forward an email. The app reads it, puts it in the right shop folder, and you can find it later when you need to return, claim or prove a purchase.</p>
+        <div class="row">
+          <a class="button" href="/?topic=Sampios%20Receipt%20Vault#contact" data-t>Ask for early access</a>
+          <a class="button ghost" href="#install" data-t>How to install</a>
+        </div>
+        <p class="small" data-t>Early access. The app is not in the app stores yet. Ask for access and we will send you the install link.</p>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="shop" data-t>Shop folders</div>
+        <div class="folders" style="margin-top:14px">
+          <div><b data-t>Grocery shop</b><span data-t>12 receipts</span></div>
+          <div><b data-t>Electronics shop</b><span data-t>3 receipts</span></div>
+          <div><b data-t>Fuel station</b><span data-t>5 receipts</span></div>
+        </div>
+        <div class="btn" data-t>Scan receipt</div>
+      </div>
+    </div>
+
+    <section id="how">
+      <h2 data-t>How it works</h2>
+      <p class="muted" data-t>Four simple steps.</p>
+      <ol class="steps how4">
+        <li data-t><b>Scan or forward.</b> Take a photo of a paper receipt, or forward the email to your private address in the app.</li>
+        <li data-t><b>An AI reads it.</b> The app finds the shop, date and total for you, and other details when they are on the receipt.</li>
+        <li data-t><b>You check it.</b> Confirm the shop, date and total. If the app cannot read a receipt, you only type those three things.</li>
+        <li data-t><b>It is filed for you</b> in the folder of that shop, ready when you need it.</li>
+      </ol>
+    </section>
+
+    <section id="features">
+      <h2 data-t>What you get</h2>
+      <p class="muted" data-t>Simple tools to keep your purchase records in order.</p>
+      <div class="uses">
+        <div class="card"><h3 data-t>Shop folders</h3><p data-t>Every shop gets its own folder, so a receipt is never lost in a pile of photos.</p></div>
+        <div class="card"><h3 data-t>Automatic reading</h3><p data-t>Shop, date and total are filled in for you. Address, VAT (value added tax), items and warranty can be saved too when they are on the receipt.</p></div>
+        <div class="card"><h3 data-t>Private and locked</h3><p data-t>Sign in with your email. The app locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.</p></div>
+        <div class="card"><h3 data-t>Receipts by email</h3><p data-t>You get a private email address. Forward online order confirmations and invoices to it. PDF and photo attachments are read, and so is the email text when there is no attachment.</p></div>
+        <div class="card"><h3 data-t>Tags and notes</h3><p data-t>Add tags such as warranty, tax deductible or to claim back, and your own notes.</p></div>
+        <div class="card"><h3 data-t>Warranty and return dates</h3><p data-t>The app suggests warranty and return periods that you can change. Always check the rules that apply to your purchase.</p></div>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <h2 data-t>How to install</h2>
+      <p class="muted" data-t>The app is in early access, so there is no public store listing yet. Here is how it works.</p>
+      <ol class="steps">
+        <li data-t><b>Ask for access.</b> Use the button below and tell us if you have an Android phone or an iPhone.</li>
+        <li data-t><b>Get your link.</b> We email you the install link for your phone.</li>
+        <li data-t><b>Install.</b> Open the link on your phone and follow the steps on the screen.</li>
+        <li data-t><b>Create your account.</b> Use your email and a password, and confirm the email we send you.</li>
+        <li data-t><b>Scan your first receipt.</b> Tap <b>Scan receipt</b>, check the shop, date and total, and save it.</li>
+      </ol>
+      <p class="tip" data-t><b>Receipts by email:</b> copy your private address from the home screen of the app and add it as a forwarding address in your email settings. Your email service may send a confirmation message. It appears under Recent emails in the app, where you tap its link.</p>
+      <p class="small" data-t>Google Play and App Store versions are planned. When they are ready, this page will show the download buttons.</p>
+    </section>
+
+    <section id="know">
+      <h2 data-t>Good to know</h2>
+      <ul class="gk">
+        <li data-t>Automatic reading sends the photo or email text to an AI service (Claude, made by Anthropic) so it can read the receipt. Always check the details before you save.</li>
+        <li data-t>Sampios Receipt Vault helps you keep records. It is not tax, legal or accounting advice.</li>
+        <li data-t>Planned for later, with no date yet: reminders linked to bank payments, and import of invoices from KSeF (Krajowy System e-Faktur, Poland's national e-invoice system).</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2 data-t>Questions</h2>
+      <details><summary data-t>Is it free?</summary><p data-t>Pricing has not been announced yet.</p></details>
+      <details><summary data-t>Which phones does it work on?</summary><p data-t>It is built for Android phones and iPhones.</p></details>
+      <details><summary data-t>Where are my receipts stored?</summary><p data-t>Online, in your own account. You sign in with your email, and the app adds a lock on your phone.</p></details>
+      <details><summary data-t>What if the app cannot read my receipt?</summary><p data-t>You type the shop, date and total. That is all that is needed to save it.</p></details>
+      <details><summary data-t>Can I save invoices too?</summary><p data-t>Yes. You can keep invoices as well as receipts and add tags such as tax deductible. It does not replace your accountant.</p></details>
+    </section>
+
+    <section id="start" class="final">
+      <h2 data-t>Want to try it first?</h2>
+      <p class="muted" data-t>Tell us if you use Android or iPhone and we will send your install link.</p>
+      <div class="row">
+        <a class="button" href="/?topic=Sampios%20Receipt%20Vault#contact" data-t>Ask for early access</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+  <script src="/i18n.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
