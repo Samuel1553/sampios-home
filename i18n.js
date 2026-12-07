@@ -635,10 +635,6 @@
   "pl": "© 2026 Sampios · Sampios Freelancing, Warszawa, Polska",
   "de": "© 2026 Sampios · Sampios Freelancing, Warschau, Polen"
  },
- "Last updated: 29 November 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 29 listopada 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 29. November 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
- },
  "Sampios (Sampios Freelancing, Samuel Sule), Warsaw, Poland. Contact: support@sampios.com.": {
   "pl": "Sampios (Sampios Freelancing, Samuel Sule), Warszawa, Polska. Kontakt: support@sampios.com.",
   "de": "Sampios (Sampios Freelancing, Samuel Sule), Warschau, Polen. Kontakt: support@sampios.com."
@@ -674,10 +670,6 @@
  "Who processes data for us": {
   "pl": "Kto przetwarza dane w naszym imieniu",
   "de": "Wer Daten für uns verarbeitet"
- },
- "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
-  "pl": "Netlify (hosting strony, formularze i przechowywanie), Anthropic (odpowiedzi czatu), Stripe (płatności). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, stosując zabezpieczenia wymagane prawem.",
-  "de": "Netlify (Website-Hosting, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, unter den gesetzlich vorgeschriebenen Garantien."
  },
  "Your rights": {
   "pl": "Twoje prawa",
@@ -1740,6 +1732,310 @@
  "See how to install": {
   "pl": "Zobacz, jak zainstalować",
   "de": "So installieren Sie die App"
+ },
+ "Free tool for small and medium businesses": {
+  "pl": "Darmowe narzędzie dla małych i średnich firm",
+  "de": "Kostenloses Werkzeug für kleine und mittlere Unternehmen"
+ },
+ "Where is your business losing money?": {
+  "pl": "Gdzie Twoja firma traci pieniądze?",
+  "de": "Wo verliert Ihr Unternehmen Geld?"
+ },
+ "Five everyday leaks quietly drain small businesses: missed enquiries, unbilled work, unpaid invoices, manual admin and rework. Enter your own numbers and see what they cost you each year.": {
+  "pl": "Pięć codziennych wycieków po cichu drenuje małe firmy: nieobsłużone zapytania, niezafakturowana praca, niezapłacone faktury, ręczna administracja i poprawki. Wpisz własne liczby i zobacz, ile kosztują Cię co roku.",
+  "de": "Fünf alltägliche Lecks belasten kleine Unternehmen unbemerkt: verpasste Anfragen, nicht abgerechnete Arbeit, unbezahlte Rechnungen, manuelle Verwaltung und Nacharbeit. Geben Sie Ihre eigenen Zahlen ein und sehen Sie, was sie Sie jedes Jahr kosten."
+ },
+ "About your business": {
+  "pl": "O Twojej firmie",
+  "de": "Über Ihr Unternehmen"
+ },
+ "Company name (optional)": {
+  "pl": "Nazwa firmy (opcjonalnie)",
+  "de": "Firmenname (optional)"
+ },
+ "Sector": {
+  "pl": "Branża",
+  "de": "Branche"
+ },
+ "Professional services": {
+  "pl": "Usługi profesjonalne",
+  "de": "Freiberufliche Dienstleistungen"
+ },
+ "Manufacturing": {
+  "pl": "Produkcja",
+  "de": "Produktion"
+ },
+ "Logistics and transport": {
+  "pl": "Logistyka i transport",
+  "de": "Logistik und Transport"
+ },
+ "Retail": {
+  "pl": "Handel detaliczny",
+  "de": "Einzelhandel"
+ },
+ "E-commerce": {
+  "pl": "Handel internetowy",
+  "de": "Onlinehandel"
+ },
+ "Hospitality": {
+  "pl": "Gastronomia i hotelarstwo",
+  "de": "Gastgewerbe"
+ },
+ "Construction and trades": {
+  "pl": "Budownictwo i rzemiosło",
+  "de": "Bau und Handwerk"
+ },
+ "Health and beauty": {
+  "pl": "Zdrowie i uroda",
+  "de": "Gesundheit und Schönheit"
+ },
+ "Education and training": {
+  "pl": "Edukacja i szkolenia",
+  "de": "Bildung und Weiterbildung"
+ },
+ "Other": {
+  "pl": "Inna",
+  "de": "Sonstige"
+ },
+ "Yearly turnover": {
+  "pl": "Roczny obrót",
+  "de": "Jahresumsatz"
+ },
+ "Number of staff": {
+  "pl": "Liczba pracowników",
+  "de": "Anzahl der Mitarbeitenden"
+ },
+ "Missed enquiries": {
+  "pl": "Nieobsłużone zapytania",
+  "de": "Verpasste Anfragen"
+ },
+ "People who asked about your service but never heard back, or heard back too late.": {
+  "pl": "Osoby, które pytały o Twoją usługę, ale nie dostały odpowiedzi albo dostały ją za późno.",
+  "de": "Menschen, die nach Ihrer Leistung gefragt, aber keine oder eine zu späte Antwort erhalten haben."
+ },
+ "Enquiries missed or answered late, per month": {
+  "pl": "Zapytania pominięte lub obsłużone za późno, miesięcznie",
+  "de": "Verpasste oder zu spät beantwortete Anfragen pro Monat"
+ },
+ "Share that usually become customers (%)": {
+  "pl": "Odsetek, który zwykle zostaje klientami (%)",
+  "de": "Anteil, der normalerweise Kunde wird (%)"
+ },
+ "Average value of one new customer": {
+  "pl": "Średnia wartość jednego nowego klienta",
+  "de": "Durchschnittlicher Wert eines Neukunden"
+ },
+ "Yearly leak:": {
+  "pl": "Roczny wyciek:",
+  "de": "Jährliches Leck:"
+ },
+ "Unbilled work": {
+  "pl": "Niezafakturowana praca",
+  "de": "Nicht abgerechnete Arbeit"
+ },
+ "Work your team did but never invoiced: extra tasks, small jobs, time not recorded.": {
+  "pl": "Praca, którą zespół wykonał, ale której nigdy nie zafakturowano: dodatkowe zadania, drobne zlecenia, niezapisany czas.",
+  "de": "Arbeit, die Ihr Team erledigt, aber nie in Rechnung gestellt hat: Zusatzaufgaben, Kleinaufträge, nicht erfasste Zeit."
+ },
+ "Hours of unbilled work, per month": {
+  "pl": "Godziny niezafakturowanej pracy, miesięcznie",
+  "de": "Stunden nicht abgerechneter Arbeit pro Monat"
+ },
+ "Your hourly rate to clients": {
+  "pl": "Twoja stawka godzinowa dla klientów",
+  "de": "Ihr Stundensatz für Kunden"
+ },
+ "Unpaid invoices": {
+  "pl": "Niezapłacone faktury",
+  "de": "Unbezahlte Rechnungen"
+ },
+ "Money you invoiced but had to write off because the customer never paid.": {
+  "pl": "Pieniądze, które zafakturowałeś, ale musiałeś spisać na straty, bo klient nigdy nie zapłacił.",
+  "de": "Geld, das Sie in Rechnung gestellt, aber abschreiben mussten, weil der Kunde nie bezahlt hat."
+ },
+ "Amount written off as unpaid, per year": {
+  "pl": "Kwota spisana jako niezapłacona, rocznie",
+  "de": "Als unbezahlt abgeschriebener Betrag pro Jahr"
+ },
+ "Manual admin": {
+  "pl": "Ręczna administracja",
+  "de": "Manuelle Verwaltung"
+ },
+ "Staff time spent re-typing data, chasing people and fixing spreadsheets that a better process could remove. Count only the hours you think could be cut.": {
+  "pl": "Czas pracowników spędzony na przepisywaniu danych, ponaglaniu ludzi i poprawianiu arkuszy, który lepszy proces mógłby usunąć. Licz tylko godziny, które Twoim zdaniem da się odzyskać.",
+  "de": "Arbeitszeit für das erneute Eintippen von Daten, das Nachfassen bei Leuten und das Korrigieren von Tabellen, die ein besserer Ablauf einsparen könnte. Zählen Sie nur die Stunden, die sich Ihrer Meinung nach einsparen lassen."
+ },
+ "Hours that could be cut, per week (all staff)": {
+  "pl": "Godziny do odzyskania, tygodniowo (wszyscy pracownicy)",
+  "de": "Einsparbare Stunden pro Woche (alle Mitarbeitenden)"
+ },
+ "Cost of one staff hour (pay plus taxes)": {
+  "pl": "Koszt jednej godziny pracy (płaca z podatkami i składkami)",
+  "de": "Kosten einer Arbeitsstunde (Lohn plus Abgaben)"
+ },
+ "(48 working weeks)": {
+  "pl": "(48 tygodni pracy)",
+  "de": "(48 Arbeitswochen)"
+ },
+ "Errors and rework": {
+  "pl": "Błędy i poprawki",
+  "de": "Fehler und Nacharbeit"
+ },
+ "Jobs, orders or deliveries that had to be done again because something went wrong.": {
+  "pl": "Zlecenia, zamówienia lub dostawy, które trzeba było wykonać ponownie, bo coś poszło nie tak.",
+  "de": "Aufträge, Bestellungen oder Lieferungen, die wiederholt werden mussten, weil etwas schiefgelaufen ist."
+ },
+ "Jobs or orders redone, per month": {
+  "pl": "Zlecenia lub zamówienia wykonane ponownie, miesięcznie",
+  "de": "Wiederholte Aufträge oder Bestellungen pro Monat"
+ },
+ "Average cost of one redo": {
+  "pl": "Średni koszt jednej poprawki",
+  "de": "Durchschnittliche Kosten einer Wiederholung"
+ },
+ "Leave a section at zero if it does not apply. Nothing you type is sent anywhere until you ask for the email.": {
+  "pl": "Zostaw sekcję na zero, jeśli Cię nie dotyczy. Nic, co wpiszesz, nie jest nigdzie wysyłane, dopóki nie poprosisz o e-mail.",
+  "de": "Lassen Sie einen Abschnitt auf null, wenn er nicht zutrifft. Nichts, was Sie eingeben, wird gesendet, bevor Sie die E-Mail anfordern."
+ },
+ "Estimated money your business loses each year": {
+  "pl": "Szacunkowa kwota, którą Twoja firma traci co roku",
+  "de": "Geschätzter Betrag, den Ihr Unternehmen jedes Jahr verliert"
+ },
+ "lost each month": {
+  "pl": "tracone co miesiąc",
+  "de": "Verlust pro Monat"
+ },
+ "of yearly turnover": {
+  "pl": "rocznego obrotu",
+  "de": "des Jahresumsatzes"
+ },
+ "Biggest leak:": {
+  "pl": "Największy wyciek:",
+  "de": "Größtes Leck:"
+ },
+ "Get your breakdown by email": {
+  "pl": "Otrzymaj zestawienie e-mailem",
+  "de": "Aufstellung per E-Mail erhalten"
+ },
+ "We email you this breakdown and a short note on your biggest leak, then up to two follow-ups over the next week. Reply STOP at any time.": {
+  "pl": "Wyślemy Ci to zestawienie i krótką notatkę o największym wycieku, a potem najwyżej dwie wiadomości w ciągu tygodnia. W każdej chwili możesz odpowiedzieć STOP.",
+  "de": "Wir senden Ihnen diese Aufstellung und eine kurze Notiz zu Ihrem größten Leck per E-Mail, danach höchstens zwei Nachrichten innerhalb einer Woche. Sie können jederzeit mit STOP antworten."
+ },
+ "First name": {
+  "pl": "Imię",
+  "de": "Vorname"
+ },
+ "Work email": {
+  "pl": "Służbowy e-mail",
+  "de": "Geschäftliche E-Mail"
+ },
+ "I agree to receive my results and up to three emails from Sampios about them.": {
+  "pl": "Zgadzam się na otrzymanie wyników i najwyżej trzech e-maili od Sampios na ich temat.",
+  "de": "Ich bin damit einverstanden, meine Ergebnisse und höchstens drei E-Mails von Sampios dazu zu erhalten."
+ },
+ "Email me my breakdown": {
+  "pl": "Wyślij mi zestawienie",
+  "de": "Aufstellung per E-Mail senden"
+ },
+ "The emails are in English.": {
+  "pl": "E-maile są w języku angielskim.",
+  "de": "Die E-Mails sind auf Englisch."
+ },
+ "How is each leak worked out?": {
+  "pl": "Jak liczony jest każdy wyciek?",
+  "de": "Wie wird jedes Leck berechnet?"
+ },
+ "Missed enquiries: missed enquiries per month × share that become customers × value of one customer × 12. Unbilled work: unbilled hours per month × hourly rate × 12. Unpaid invoices: the yearly amount you enter. Manual admin: hours that could be cut per week × cost of one staff hour × 48 working weeks. Errors and rework: redos per month × cost of one redo × 12. The total is the sum of the five.": {
+  "pl": "Nieobsłużone zapytania: pominięte zapytania miesięcznie × odsetek, który zostaje klientami × wartość jednego klienta × 12. Niezafakturowana praca: niezafakturowane godziny miesięcznie × stawka godzinowa × 12. Niezapłacone faktury: wpisana kwota roczna. Ręczna administracja: godziny do odzyskania tygodniowo × koszt jednej godziny pracy × 48 tygodni pracy. Błędy i poprawki: poprawki miesięcznie × koszt jednej poprawki × 12. Suma to łączny wynik pięciu pozycji.",
+  "de": "Verpasste Anfragen: verpasste Anfragen pro Monat × Anteil, der Kunde wird × Wert eines Kunden × 12. Nicht abgerechnete Arbeit: nicht abgerechnete Stunden pro Monat × Stundensatz × 12. Unbezahlte Rechnungen: der eingegebene Jahresbetrag. Manuelle Verwaltung: einsparbare Stunden pro Woche × Kosten einer Arbeitsstunde × 48 Arbeitswochen. Fehler und Nacharbeit: Wiederholungen pro Monat × Kosten einer Wiederholung × 12. Die Summe ist der Gesamtbetrag der fünf Posten."
+ },
+ "Where do the numbers come from?": {
+  "pl": "Skąd pochodzą liczby?",
+  "de": "Woher kommen die Zahlen?"
+ },
+ "From you. The calculator adds no industry averages. The only pre-filled value is 20% for the share of enquiries that become customers; change it to your own figure.": {
+  "pl": "Od Ciebie. Kalkulator nie dodaje żadnych średnich branżowych. Jedyna wpisana z góry wartość to 20% dla odsetka zapytań, które zostają klientami; zmień ją na własną liczbę.",
+  "de": "Von Ihnen. Der Rechner fügt keine Branchendurchschnitte hinzu. Der einzige voreingestellte Wert sind 20 % für den Anteil der Anfragen, die Kunde werden; ändern Sie ihn auf Ihre eigene Zahl."
+ },
+ "It is an estimate built on your own estimates. Use it to find your biggest leak, then check that area with real records for a month.": {
+  "pl": "To szacunek oparty na Twoich własnych szacunkach. Użyj go, by znaleźć największy wyciek, a potem sprawdzaj ten obszar na prawdziwych danych przez miesiąc.",
+  "de": "Es ist eine Schätzung auf Grundlage Ihrer eigenen Schätzungen. Nutzen Sie sie, um Ihr größtes Leck zu finden, und prüfen Sie diesen Bereich dann einen Monat lang mit echten Zahlen."
+ },
+ "What happens to my details?": {
+  "pl": "Co dzieje się z moimi danymi?",
+  "de": "Was passiert mit meinen Angaben?"
+ },
+ "Nothing is sent while you type. If you ask for the email, we keep your name, email, company and numbers in our lead list to send your breakdown and up to two follow-ups. Reply STOP and you will not hear from us again.": {
+  "pl": "Podczas wpisywania nic nie jest wysyłane. Jeśli poprosisz o e-mail, zapiszemy Twoje imię, e-mail, firmę i liczby na naszej liście kontaktów, aby wysłać zestawienie i najwyżej dwie kolejne wiadomości. Odpowiedz STOP, a nie odezwiemy się więcej.",
+  "de": "Während Sie tippen, wird nichts gesendet. Wenn Sie die E-Mail anfordern, speichern wir Ihren Namen, Ihre E-Mail, Ihre Firma und Ihre Zahlen in unserer Kontaktliste, um Ihnen die Aufstellung und höchstens zwei weitere Nachrichten zu senden. Antworten Sie mit STOP, und Sie hören nicht mehr von uns."
+ },
+ "Want to know what slow replies alone cost you?": {
+  "pl": "Chcesz wiedzieć, ile kosztują Cię same wolne odpowiedzi?",
+  "de": "Möchten Sie wissen, was Sie allein langsame Antworten kosten?"
+ },
+ "Try the Revenue Leak Calculator": {
+  "pl": "Wypróbuj Kalkulator wycieku przychodu",
+  "de": "Probieren Sie den Umsatzleck-Rechner aus"
+ },
+ "Please enter a valid email address.": {
+  "pl": "Wpisz poprawny adres e-mail.",
+  "de": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+ },
+ "Please tick the box so we can email your results.": {
+  "pl": "Zaznacz pole, abyśmy mogli wysłać Ci wyniki.",
+  "de": "Bitte setzen Sie das Häkchen, damit wir Ihnen die Ergebnisse senden dürfen."
+ },
+ "Enter at least one leak above zero first.": {
+  "pl": "Najpierw wpisz co najmniej jeden wyciek większy od zera.",
+  "de": "Geben Sie zuerst mindestens ein Leck über null ein."
+ },
+ "Sending…": {
+  "pl": "Wysyłanie…",
+  "de": "Wird gesendet…"
+ },
+ "Thank you. Your breakdown is on its way. Check your inbox in a few minutes.": {
+  "pl": "Dziękujemy. Zestawienie jest w drodze. Sprawdź skrzynkę za kilka minut.",
+  "de": "Vielen Dank. Ihre Aufstellung ist unterwegs. Sehen Sie in ein paar Minuten in Ihr Postfach."
+ },
+ "Sorry, that did not send. Please try again or email support@sampios.com.": {
+  "pl": "Niestety nie udało się wysłać. Spróbuj ponownie lub napisz na support@sampios.com.",
+  "de": "Das hat leider nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie an support@sampios.com."
+ },
+ "We are very busy today. Please try again tomorrow.": {
+  "pl": "Mamy dziś bardzo dużo zgłoszeń. Spróbuj ponownie jutro.",
+  "de": "Heute ist sehr viel los. Bitte versuchen Sie es morgen erneut."
+ },
+ "You have sent enough results for today. Please try again tomorrow.": {
+  "pl": "Na dziś wysłano już wystarczająco dużo wyników. Spróbuj ponownie jutro.",
+  "de": "Sie haben heute genug Ergebnisse gesendet. Bitte versuchen Sie es morgen erneut."
+ },
+ "Find where your business loses money each year: missed enquiries, unbilled work, unpaid invoices, admin and rework.": {
+  "pl": "Sprawdź, gdzie Twoja firma traci pieniądze co roku: nieobsłużone zapytania, niezafakturowana praca, niezapłacone faktury, administracja i poprawki.",
+  "de": "Finden Sie heraus, wo Ihr Unternehmen jedes Jahr Geld verliert: verpasste Anfragen, nicht abgerechnete Arbeit, unbezahlte Rechnungen, Verwaltung und Nacharbeit."
+ },
+ "Yearly leak and share of turnover": {
+  "pl": "Roczny wyciek i jego udział w obrocie",
+  "de": "Jährliches Leck und Anteil am Umsatz"
+ },
+ "Your biggest leak, ranked": {
+  "pl": "Największy wyciek na pierwszym miejscu",
+  "de": "Ihr größtes Leck an erster Stelle"
+ },
+ "Breakdown sent to your inbox": {
+  "pl": "Zestawienie wysłane na Twoją skrzynkę",
+  "de": "Aufstellung direkt in Ihr Postfach"
+ },
+ "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). For the Operational Leak Calculator emails: n8n (our email automation), Google (our lead list in Google Sheets), Brevo (sending the emails), OpenAI (drafting the first email from your numbers; your email address is not sent to it) and Telegram (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
+  "pl": "Netlify (hosting strony, formularze i przechowywanie danych), Anthropic (odpowiedzi czatu), Stripe (płatności). Przy e-mailach z Kalkulatora wycieków operacyjnych: n8n (nasza automatyzacja e-maili), Google (nasza lista kontaktów w Arkuszach Google), Brevo (wysyłka e-maili), OpenAI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) i Telegram (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym z zabezpieczeniami wymaganymi przez prawo.",
+  "de": "Netlify (Hosting der Website, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Für die E-Mails des Betriebsleck-Rechners: n8n (unsere E-Mail-Automatisierung), Google (unsere Kontaktliste in Google Sheets), Brevo (Versand der E-Mails), OpenAI (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und Telegram (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien."
+ },
+ "<b>Operational Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
+  "pl": "<b>Kalkulator wycieków operacyjnych:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
+  "de": "<b>Betriebsleck-Rechner:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
+ },
+ "Last updated: 7 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 7 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 7. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
  }
 };
   var META = {
@@ -1769,6 +2065,20 @@
   "de": [
    "Sampios e-Loyalty Card – digitale Stempelkarten für lokale Geschäfte",
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
+  ]
+ },
+ "/operational-leak-check.html": {
+  "en": [
+   "Operational Leak Calculator – where is your business losing money? | Sampios",
+   "Free calculator for small and medium businesses. Enter your own numbers for missed enquiries, unbilled work, unpaid invoices, manual admin and rework, and see what they cost you each year."
+  ],
+  "pl": [
+   "Kalkulator wycieków operacyjnych – gdzie Twoja firma traci pieniądze? | Sampios",
+   "Darmowy kalkulator dla małych i średnich firm. Wpisz własne liczby dotyczące nieobsłużonych zapytań, niezafakturowanej pracy, niezapłaconych faktur, ręcznej administracji i poprawek, a zobaczysz, ile kosztują Cię co roku."
+  ],
+  "de": [
+   "Betriebsleck-Rechner – wo verliert Ihr Unternehmen Geld? | Sampios",
+   "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein und sehen Sie, was sie Sie jedes Jahr kosten."
   ]
  },
  "/revenue-leak-check.html": {
