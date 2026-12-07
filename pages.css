@@ -83,3 +83,16 @@ code{font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#f3dcc0}
 .flag{width:20px;height:14px;border-radius:2px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(255,255,255,.18);object-fit:cover}
 nav a[hreflang]{white-space:nowrap}
 .guide-text h3{margin:2px 0 4px}
+/* Language menu on guide pages (English / Polski) */
+.lang-dd{position:relative;margin-left:16px;font-size:14px;font-weight:600}
+.lang-dd summary{list-style:none;display:flex;align-items:center;gap:8px;padding:7px 10px;color:#eef0f4;background:#20242d;border:1px solid #2c313c;border-radius:8px;cursor:pointer}
+.lang-dd summary::-webkit-details-marker{display:none}
+.lang-dd summary:hover{border-color:#3a4150}
+.lang-dd summary:focus-visible,.lang-dd a:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+.lang-dd .caret{font-size:11px;opacity:.7}
+.lang-dd ul{position:absolute;right:0;top:calc(100% + 6px);min-width:150px;margin:0;padding:6px;list-style:none;background:#181b22;border:1px solid #2c313c;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.45);z-index:50}
+.lang-dd li a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;color:#eef0f4;text-decoration:none}
+.lang-dd li a:hover{background:#262b35}
+.lang-dd li a[aria-current]{color:#ffb020}
+.lang-dd .flag{width:22px;height:15px}
+@media (max-width:600px){header .lang-dd{order:1;margin-left:auto}header nav{order:2}}

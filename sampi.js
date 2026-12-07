@@ -94,3 +94,13 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && panel.classList.contains("open")) { open(false); btn.focus(); } });
   document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-open-sampi]"); if (a) { e.preventDefault(); open(true); } });
 })();
+
+// Guide pages: close the language menu when clicking elsewhere or pressing Esc.
+(function () {
+  var dd = document.querySelector("details.lang-dd");
+  if (!dd) return;
+  document.addEventListener("click", function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && dd.open) { dd.open = false; dd.querySelector("summary").focus(); }
+  });
+})();
