@@ -118,10 +118,10 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
 }
 // 9. Guides: every page has its tags, its language twin and a sitemap entry
 {
-  const { readFileSync, readdirSync } = await import("node:fs");
+  const { readFileSync, readdirSync, existsSync } = await import("node:fs");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   for (const [dir, lang] of [["guides", "en"], ["pl/poradniki", "pl"]]) {
-    for (const f of readdirSync(new URL(`../${dir}/`, import.meta.url))) {
+    for (const f of readdirSync(new URL(`../${dir}/`, import.meta.url)).filter((n) => n.endsWith(".html"))) {
       const page = readFileSync(new URL(`../${dir}/${f}`, import.meta.url), "utf8");
       const loc = `https://sampios.com/${dir}/${f === "index.html" ? "" : f}`;
       assert.ok(page.includes(`<html lang="${lang}">`), `${f} language`);
@@ -132,6 +132,14 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
       assert.ok(ld && JSON.parse(ld[1]), `${f} structured data`);
       for (const twin of page.matchAll(/hreflang="(en|pl)" href="https:\/\/sampios\.com\/([^"]+)"/g)) {
         readFileSync(new URL(`../${twin[2].endsWith("/") ? twin[2] + "index.html" : twin[2]}`, import.meta.url)); // twin page exists
+      }
+      // every picture, video and poster the page uses exists
+      for (const m of page.matchAll(/(?:src|poster|href)="(\/(?:guides|flags)\/(?:img|media)?\/?[^"]+\.(?:webp|jpg|mp4|svg))"/g)) {
+        assert.ok(existsSync(new URL(`..${m[1]}`, import.meta.url)), `${f} uses ${m[1]}`);
+      }
+      if (f !== "index.html") {
+        assert.ok(/og:image" content="https:\/\/sampios\.com\/guides\/img\/[^"]+--share--(en|pl)\.jpg"/.test(page), `${f} has its own share picture`);
+        assert.ok(page.includes('class="guide-fig'), `${f} has pictures`);
       }
     }
   }

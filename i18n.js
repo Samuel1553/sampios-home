@@ -1577,24 +1577,97 @@
         var tag = document.querySelector(p[0]); if (tag && v[p[1]]) tag.setAttribute("content", v[p[1]]);
       });
     }
-    var sel = document.getElementById("sampios-lang");
-    if (sel && sel.value !== lang) sel.value = lang;
+    showLang();
   }
   window.sampiosApply = apply;
 
+  var FLAGS = { en: "/flags/gb.svg", pl: "/flags/pl.svg", de: "/flags/de.svg" };
+  function flagImg(code) {
+    var i = document.createElement("img");
+    i.src = FLAGS[code]; i.alt = ""; i.width = 22; i.height = 15; i.className = "lang-flag";
+    return i;
+  }
+
+  // Language menu with flags. Flag emoji do not show on Windows, so the flags
+  // are small pictures in a custom menu (keyboard and screen-reader friendly).
   function buildSwitcher() {
     var header = document.querySelector("header");
     if (!header || document.getElementById("sampios-lang")) return;
     var st = document.createElement("style");
-    st.textContent = ".lang-sw{margin-left:16px;padding:7px 10px;font:600 14px Inter,system-ui,sans-serif;color:#eef0f4;background:#20242d;border:1px solid #2c313c;border-radius:8px;cursor:pointer;width:auto;margin-top:0}" +
-      ".lang-sw:focus-visible{outline:3px solid #ffb020;outline-offset:2px}" +
+    st.textContent =
+      ".lang-sw{position:relative;margin-left:16px;font:600 14px Inter,system-ui,sans-serif}" +
+      ".lang-btn{display:flex;align-items:center;gap:8px;padding:7px 10px;color:#eef0f4;background:#20242d;border:1px solid #2c313c;border-radius:8px;cursor:pointer;font:inherit;width:auto;margin:0}" +
+      ".lang-btn:hover{border-color:#3a4150}.lang-btn:focus-visible,.lang-opt:focus-visible{outline:3px solid #ffb020;outline-offset:2px}" +
+      ".lang-caret{font-size:11px;opacity:.7}" +
+      ".lang-flag{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.18);object-fit:cover;flex:none}" +
+      ".lang-list{position:absolute;right:0;top:calc(100% + 6px);min-width:150px;margin:0;padding:6px;list-style:none;background:#181b22;border:1px solid #2c313c;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.45);z-index:50}" +
+      ".lang-list[hidden]{display:none}" +
+      ".lang-opt{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;color:#eef0f4;cursor:pointer;outline:none}" +
+      ".lang-opt:hover,.lang-opt.active{background:#262b35}.lang-opt[aria-selected=true]{color:#ffb020}" +
       "@media (max-width:600px){header .brand{order:0}header .lang-sw{order:1;margin-left:auto}header nav{order:2}}";
     document.head.appendChild(st);
-    var sel = document.createElement("select");
-    sel.id = "sampios-lang"; sel.className = "lang-sw"; sel.setAttribute("aria-label", "Language / Język / Sprache");
-    LANGS.forEach(function (p) { var o = document.createElement("option"); o.value = p[0]; o.textContent = p[1]; sel.appendChild(o); });
-    sel.addEventListener("change", function () { set(sel.value); });
-    header.appendChild(sel);
+
+    var wrap = document.createElement("div");
+    wrap.id = "sampios-lang"; wrap.className = "lang-sw";
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "lang-btn";
+    btn.setAttribute("aria-haspopup", "listbox"); btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", "Language / Język / Sprache");
+    var list = document.createElement("ul");
+    list.className = "lang-list"; list.setAttribute("role", "listbox"); list.hidden = true;
+    list.id = "sampios-lang-list"; btn.setAttribute("aria-controls", list.id);
+    LANGS.forEach(function (p) {
+      var li = document.createElement("li");
+      li.className = "lang-opt"; li.setAttribute("role", "option"); li.tabIndex = -1;
+      li.dataset.lang = p[0]; li.lang = p[0];
+      li.appendChild(flagImg(p[0]));
+      li.appendChild(document.createTextNode(p[1]));
+      li.addEventListener("click", function () { choose(p[0]); });
+      list.appendChild(li);
+    });
+    wrap.appendChild(btn); wrap.appendChild(list);
+    header.appendChild(wrap);
+
+    function opts() { return Array.prototype.slice.call(list.children); }
+    function open() {
+      list.hidden = false; btn.setAttribute("aria-expanded", "true");
+      var cur = opts().filter(function (o) { return o.dataset.lang === lang; })[0] || opts()[0];
+      cur.focus();
+    }
+    function close(focusBtn) {
+      list.hidden = true; btn.setAttribute("aria-expanded", "false");
+      if (focusBtn) btn.focus();
+    }
+    function choose(code) { close(true); set(code); }
+    btn.addEventListener("click", function () { list.hidden ? open() : close(false); });
+    btn.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); open(); }
+    });
+    list.addEventListener("keydown", function (e) {
+      var o = opts(), i = o.indexOf(document.activeElement);
+      if (e.key === "ArrowDown") { e.preventDefault(); o[(i + 1) % o.length].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); o[(i - 1 + o.length) % o.length].focus(); }
+      else if (e.key === "Home") { e.preventDefault(); o[0].focus(); }
+      else if (e.key === "End") { e.preventDefault(); o[o.length - 1].focus(); }
+      else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); if (i >= 0) choose(o[i].dataset.lang); }
+      else if (e.key === "Escape" || e.key === "Tab") { close(e.key === "Escape"); }
+    });
+    document.addEventListener("click", function (e) { if (!wrap.contains(e.target)) close(false); });
+    showLang();
+  }
+
+  // Updates the button (flag + name) and the ticked option.
+  function showLang() {
+    var wrap = document.getElementById("sampios-lang");
+    if (!wrap) return;
+    var btn = wrap.querySelector(".lang-btn");
+    var name = (LANGS.filter(function (p) { return p[0] === lang; })[0] || LANGS[0])[1];
+    btn.innerHTML = "";
+    btn.appendChild(flagImg(lang));
+    btn.appendChild(document.createTextNode(name));
+    var c = document.createElement("span"); c.className = "lang-caret"; c.setAttribute("aria-hidden", "true"); c.textContent = "▾";
+    btn.appendChild(c);
+    wrap.querySelectorAll(".lang-opt").forEach(function (o) { o.setAttribute("aria-selected", o.dataset.lang === lang ? "true" : "false"); });
   }
 
   function set(l) {

@@ -1,0 +1,388 @@
+from base import frame, CURSOR
+
+def T(lang):
+    return lambda en, pl: en if lang == "en" else pl
+
+def steps(items, small=False):
+    out = []
+    for i, (h, p) in enumerate(items):
+        if i: out.append('<div class="arrow">→</div>')
+        out.append(f'<div class="card step"><div class="num">{i+1}</div><h4>{h}</h4><p>{p}</p></div>')
+    return f'<div class="row" style="flex:1;align-items:center">{"".join(out)}</div>'
+
+# ---------------- Storyline ----------------
+def s_trigger(lang):
+    t = T(lang)
+    box = lambda lab, val, col: f'<div class="card" style="flex:1;padding:40px 26px;min-height:190px;border-color:{col};border-width:2px"><div class="tag" style="color:{col};font-size:16px">{lab}</div><div style="font:800 36px/1.2 Inter;margin-top:14px">{val}</div></div>'
+    inner = f'''<div class="row" style="align-items:center;margin-top:10px">
+      {box(t("Do this action","Wykonaj akcję"), t("Jump to slide","Jump to slide<br><span class='muted' style='font-size:20px'>(przejdź do slajdu)</span>"), "#ff7a45")}
+      <div class="arrow">+</div>
+      {box(t("To this object","Na obiekcie"), t("Next button","Przycisk Next"), "#ffb020")}
+      <div class="arrow">+</div>
+      {box(t("When this happens","Gdy nastąpi"), t("The user clicks","Użytkownik kliknie"), "#4ade80")}
+    </div>
+    <div class="card" style="margin-top:34px;padding:28px 30px;font:600 28px/1.45 Inter">
+      <span class="muted">{t("In Storyline it reads:","W Storyline brzmi to tak:")}</span><br>
+      <b class="or">Jump to slide</b> 1.2 <b class="acc">when the user clicks</b> {t("the","przycisk")} <b>Next</b> {t("button","")}</div>'''
+    return frame("Articulate Storyline", t("A trigger = action + object + event","Wyzwalacz = akcja + obiekt + zdarzenie"), inner, lang)
+
+def story_window(lang, triggers_html, slide_html, title="Slide 1.1"):
+    return f'''<div class="win" style="flex:1;display:flex;flex-direction:column">
+      <div class="bar"><i></i><i></i><i></i><span>{title}</span></div>
+      <div style="flex:1;display:flex">
+        <div style="flex:1.55;background:#11141a;display:flex;align-items:center;justify-content:center;padding:18px">
+          <div style="width:100%;aspect-ratio:16/9;background:#f6f7f9;border-radius:6px;position:relative;color:#1f2430;overflow:hidden">{slide_html}</div>
+        </div>
+        <div style="flex:1;border-left:1px solid #333a47;padding:16px 16px;display:flex;flex-direction:column;gap:10px">{triggers_html}</div>
+      </div></div>'''
+
+def slide_basic(lang, sel=True, extra=""):
+    t = T(lang)
+    return f'''<div style="position:absolute;left:7%;top:12%;font:800 30px Inter">{t("Welcome to the course","Witaj w kursie")}</div>
+      <div style="position:absolute;left:7%;top:30%;width:60%;font:500 18px/1.5 Inter;color:#4b5263">{t("In this lesson you will learn three safety rules.","W tej lekcji poznasz trzy zasady bezpieczeństwa.")}</div>
+      <div style="position:absolute;right:7%;bottom:12%;padding:12px 30px;border-radius:8px;background:#ff7a45;color:#fff;font:700 20px Inter;{'outline:3px dashed #2563eb;outline-offset:5px' if sel else ''}">Next ›</div>{extra}'''
+
+def s_panel(lang):
+    t = T(lang)
+    trig = f'''<div style="font:800 16px Inter">Triggers</div>
+      <div style="padding:10px 12px;border-radius:9px;background:#ff7a45;color:#111;font:700 14px Inter;display:inline-block;align-self:flex-start">＋ {t("Create a new trigger","Create a new trigger")}</div>
+      <div class="card" style="padding:12px 14px;border-color:#ffb020">
+        <div class="tag" style="font-size:11px">{t("Next button","Przycisk Next")}</div>
+        <div style="font:600 15px/1.5 Inter;margin-top:6px"><b class="or">Jump to slide</b> 1.2<br><span class="muted">When</span> <b class="acc">the user clicks</b><br><span class="muted">Object</span> Next ›</div></div>
+      <div style="font:500 13px/1.45 Inter;color:#9aa2b2">{t("1 Select the button · 2 Create a new trigger · 3 Choose action, slide and event","1 Zaznacz przycisk · 2 Create a new trigger · 3 Wybierz akcję, slajd i zdarzenie")}</div>'''
+    inner = story_window(lang, trig, slide_basic(lang))
+    return frame("Articulate Storyline", t("Add a trigger to the Next button","Dodaj wyzwalacz do przycisku Next"), inner, lang,
+                 CURSOR.format(style="left:905px;top:262px"))
+
+def s_states(lang):
+    t = T(lang)
+    st = [("Normal", "background:#ff7a45;color:#fff", t("Default look","Wygląd domyślny")),
+          ("Hover", "background:#ff9a6b;color:#fff;box-shadow:0 0 0 4px rgba(255,122,69,.35)", t("Mouse over it","Kursor nad przyciskiem")),
+          ("Down", "background:#d9582a;color:#fff;transform:translateY(3px)", t("Being clicked","W trakcie kliknięcia")),
+          ("Visited", "background:#4b5563;color:#e5e7eb", t("Already seen","Już odwiedzony") + " ✓"),
+          ("Disabled", "background:#2a2f3a;color:#6b7280;border:1px dashed #4b5563", t("Not clickable yet","Jeszcze nieaktywny"))]
+    cards = "".join(f'''<div class="card" style="flex:1;padding:22px 14px;text-align:center">
+       <div class="tag" style="margin-bottom:18px">{n}</div>
+       <div style="display:inline-block;padding:14px 22px;border-radius:10px;font:700 20px Inter;{css}">{t("Lesson 2","Lekcja 2")}</div>
+       <p style="font:500 15px/1.4 Inter;color:#b8bfcc;margin:18px 0 0">{d}</p></div>''' for n, css, d in st)
+    inner = f'''<div class="row" style="margin-top:6px">{cards}</div>
+      <div class="card" style="margin-top:24px;padding:18px 22px;font:500 19px/1.5 Inter;color:#d6dae2">
+      {t("Select the object → open the <b>States</b> panel → add or edit a state. Storyline switches between them by itself.",
+         "Zaznacz obiekt → otwórz panel <b>States</b> → dodaj lub edytuj stan. Storyline sam przełącza stany.")}</div>'''
+    return frame("Articulate Storyline", t("One button, five states","Jeden przycisk, pięć stanów"), inner, lang)
+
+def s_layers(lang):
+    t = T(lang)
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:40px">
+      <div style="position:relative;width:600px;height:400px">
+        <div style="position:absolute;left:0;top:0;width:500px;height:290px;background:#f6f7f9;border-radius:10px;color:#1f2430;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.4)">
+          <div class="tag" style="color:#6b7280">{t("Base slide","Slajd bazowy")}</div>
+          <div style="font:800 22px Inter;margin:12px 0">{t("Which exit is closest?","Które wyjście jest najbliżej?")}</div>
+          <div style="font:500 16px/2 Inter">◯ A &nbsp; ◉ B &nbsp; ◯ C</div>
+          <div style="position:absolute;left:22px;bottom:20px;padding:9px 18px;border-radius:8px;background:#ff7a45;color:#fff;font:700 15px Inter">{t("Check answer","Sprawdź")}</div>
+        </div>
+        <div style="position:absolute;left:210px;top:190px;width:390px;height:200px;background:#fff;border:3px solid #22c55e;border-radius:12px;color:#1f2430;padding:20px;box-shadow:0 24px 50px rgba(0,0,0,.5)">
+          <div class="tag" style="color:#16a34a">{t("Layer: Correct","Warstwa: Dobrze")}</div>
+          <div style="font:800 26px Inter;margin:10px 0">✓ {t("Correct!","Dobrze!")}</div>
+          <div style="font:500 15px/1.4 Inter;color:#4b5263">{t("Exit B is 10 metres from your desk.","Wyjście B jest 10 metrów od biurka.")}</div>
+          <div style="position:absolute;right:14px;top:12px;width:30px;height:30px;border-radius:50%;background:#e5e7eb;font:800 16px/30px Inter;text-align:center">×</div>
+        </div>
+      </div>
+      <div class="col" style="flex:1">
+        <div class="card" style="padding:18px 20px;font:600 19px/1.45 Inter"><b class="or">Show layer</b> Correct<br><span class="muted">when the user clicks</span> {t("Check answer","Sprawdź")}</div>
+        <div class="card" style="padding:18px 20px;font:600 19px/1.45 Inter"><b class="or">Hide layer</b><br><span class="muted">when the user clicks</span> ×</div>
+        <p style="font:500 17px/1.5 Inter;color:#b8bfcc;margin:4px 0 0">{t("Use layers for feedback, pop-ups and extra detail. Always add a way to close them.","Warstwy służą do informacji zwrotnej, okienek i szczegółów. Zawsze dodaj sposób, by je zamknąć.")}</p>
+      </div></div>'''
+    return frame("Articulate Storyline", t("A layer sits on top of the slide","Warstwa leży nad slajdem"), inner, lang)
+
+def s_publish(lang):
+    t = T(lang)
+    inner = steps([
+        ("Publish", t("Click Publish on the Home tab.","Kliknij Publish na karcie Home.")),
+        (t("LMS tab","Karta LMS"), t("Choose the LMS tab.","Wybierz kartę LMS.")),
+        ("SCORM", t("Pick 1.2 or 2004 – ask your LMS admin.","Wybierz 1.2 lub 2004 – zapytaj administratora LMS.")),
+        (t("ZIP file","Plik ZIP"), t("Storyline creates one ZIP package.","Storyline tworzy jeden pakiet ZIP.")),
+        (t("Upload &amp; test","Wgraj i sprawdź"), t("Upload to the LMS, test as a learner.","Wgraj do LMS i przetestuj jako uczestnik.")),
+    ])
+    return frame("Articulate Storyline", t("Publish your course to SCORM","Publikacja kursu do SCORM"), inner, lang)
+
+# ---------------- Excel ----------------
+def sheet(rows, cols, cells, style=""):
+    head = "<tr><th></th>" + "".join(f"<th>{c}</th>" for c in cols) + "</tr>"
+    body = ""
+    for r, row in enumerate(rows, 1):
+        body += f'<tr><td class="rh">{r}</td>' + "".join(f'<td class="{cells.get((r,i),"")}">{v}</td>' for i, v in enumerate(row)) + "</tr>"
+    return f'<table class="sheet" style="{style}">{head}{body}</table>'
+
+def keys(*k):
+    return ' <span class="muted" style="font:700 22px Inter">+</span> '.join(f'<span class="key">{x}</span>' for x in k)
+
+def e_autosum(lang):
+    t = T(lang)
+    rows = [[t("Month","Miesiąc"), t("Sales","Sprzedaż")], [t("Jan","Sty"), "1 200"], [t("Feb","Lut"), "950"], [t("Mar","Mar"), "1 430"], [t("Apr","Kwi"), "1 120"], [t("Total","Suma"), "<b>=SUM(B2:B5)</b>"]]
+    cells = {(1,0):"hd",(1,1):"hd"} | {(r,1):"hl" for r in range(2,6)} | {(6,1):"sel"}
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:46px">
+      <div class="win"><div class="bar"><i></i><i></i><i></i><span>{t("Sales.xlsx","Sprzedaz.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}</div>
+      <div class="col" style="flex:1;gap:20px">
+        <div style="font:600 21px/1.5 Inter">{t("1. Click the empty cell under the numbers","1. Kliknij pustą komórkę pod liczbami")}</div>
+        <div style="font:600 21px/1.5 Inter">{t("2. Press","2. Naciśnij")} &nbsp;{keys("Alt","=")}</div>
+        <div style="font:600 21px/1.5 Inter">{t("3. Check the highlighted range, press","3. Sprawdź zaznaczony zakres i naciśnij")} {keys("Enter")}</div>
+        <div class="card" style="padding:14px 18px;font:600 19px Inter">{t("Result:","Wynik:")} <b class="acc">4 700</b></div>
+      </div></div>'''
+    return frame("Excel", t("AutoSum in one shortcut","Autosumowanie jednym skrótem"), inner, lang)
+
+def e_flash(lang):
+    t = T(lang)
+    names = ["Anna Kowalska", "Tom Becker", "Maria Silva", "Jan Nowak", "Lena Fischer"]
+    rows = [[t("Full name","Imię i nazwisko"), t("First name","Imię")]] + [[n, n.split()[0]] for n in names]
+    cells = {(1,0):"hd",(1,1):"hd",(2,1):"sel"} | {(r,1):"hl" for r in range(3,7)}
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:46px">
+      <div class="win"><div class="bar"><i></i><i></i><i></i><span>{t("Team.xlsx","Zespol.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}</div>
+      <div class="col" style="flex:1;gap:20px">
+        <div style="font:600 21px/1.5 Inter">{t("1. Type the first result by hand","1. Wpisz pierwszy wynik ręcznie")} <span class="pill">Anna</span></div>
+        <div style="font:600 21px/1.5 Inter">{t("2. Click the cell below and press","2. Kliknij komórkę niżej i naciśnij")} {keys("Ctrl","E")}</div>
+        <div style="font:600 21px/1.5 Inter">{t("3. Excel fills the rest","3. Excel uzupełnia resztę")} <span class="acc">✦</span></div>
+        <div class="card" style="padding:14px 18px;font:500 18px/1.45 Inter;color:#d6dae2">{t("Check a few results: Flash Fill is a good guess, not a promise.","Sprawdź kilka wyników: to dobre zgadywanie, nie gwarancja.")}</div>
+      </div></div>'''
+    return frame("Excel", t("Flash Fill: type one, get them all","Wypełnianie błyskawiczne: wpisz jedno, dostaniesz wszystko"), inner, lang)
+
+def e_dropdown(lang):
+    t = T(lang)
+    rows = [[t("Invoice","Faktura"), t("Status","Status")], ["#1021", t("Paid","Opłacona")], ["#1022", t("Unpaid","Nieopłacona")], ["#1023", '<span style="display:flex;justify-content:space-between">&nbsp;<span style="background:#e5e7eb;padding:0 6px;border-radius:3px">▾</span></span>']]
+    cells = {(1,0):"hd",(1,1):"hd",(4,1):"sel"}
+    dd = f'''<div style="position:absolute;left:118px;top:232px;width:190px;background:#fff;color:#1f2430;border:1px solid #c9ced8;border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.35);font:500 18px Inter">
+      <div style="padding:8px 12px">{t("Paid","Opłacona")}</div><div style="padding:8px 12px;background:#fff4ec">{t("Unpaid","Nieopłacona")}</div><div style="padding:8px 12px">{t("Pending","Oczekuje")}</div></div>'''
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:46px">
+      <div class="win" style="position:relative;padding-bottom:140px;background:#fff;width:330px;flex:none"><div class="bar"><i></i><i></i><i></i><span>{t("Invoices.xlsx","Faktury.xlsx")}</span></div>{sheet(rows, ["A","B"], cells, "font-size:19px")}{dd}</div>
+      <div class="col" style="flex:1;gap:18px">
+        <div style="font:600 21px/1.5 Inter">1. {t("Select the cells","Zaznacz komórki")}</div>
+        <div style="font:600 21px/1.5 Inter">2. <span class="pill">Data</span> → <span class="pill">Data Validation</span></div>
+        <div style="font:600 21px/1.5 Inter">3. Allow: <span class="pill">List</span></div>
+        <div style="font:600 21px/1.5 Inter">4. Source: <span class="pill">{t("Paid,Unpaid,Pending","Opłacona,Nieopłacona,Oczekuje")}</span></div>
+        <div class="card" style="padding:14px 18px;font:500 18px/1.45 Inter;color:#d6dae2">{t('No more "Paid", "paid" and "Payed" in one column.','Koniec z „Opłacona”, „opłacona” i „oplacona” w jednej kolumnie.')}</div>
+      </div></div>'''
+    return frame("Excel", t("Drop-down lists stop typing mistakes","Listy rozwijane kończą z literówkami"), inner, lang)
+
+def e_shortcuts(lang):
+    t = T(lang)
+    items = [("Alt + =", "AutoSum", t("Adds the numbers above","Sumuje liczby powyżej")),
+             ("Ctrl + T", t("Table","Tabela"), t("Filters, banded rows, grows","Filtry, pasy, sama rośnie")),
+             ("Ctrl + E", "Flash Fill", t("Fills a pattern for you","Uzupełnia według wzoru")),
+             ("Data", t("Remove Duplicates","Usuń duplikaty"), t("Copy the sheet first","Najpierw kopia arkusza")),
+             ("Data Validation", t("Drop-down list","Lista rozwijana"), t("One spelling per value","Jedna pisownia")),
+             (t("Paste Special","Wklej specjalnie"), t("Values","Wartości"), t("Results, not formulas","Wyniki zamiast formuł")),
+             ("View", "Freeze Panes", t("Headers stay visible","Nagłówki zawsze widoczne"))]
+    cards = "".join(f'<div class="card" style="padding:18px 18px;min-height:150px"><div class="pill" style="background:#f3f4f6;color:#111;font-size:17px">{k}</div><div style="font:800 23px Inter;margin:14px 0 6px">{n}</div><div style="font:500 17px/1.35 Inter;color:#9aa2b2">{d}</div></div>' for k, n, d in items)
+    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}</div>'
+    return frame("Excel", t("7 time-savers at a glance","7 skrótów w pigułce"), inner, lang)
+
+# ---------------- Percentages ----------------
+def p_multiplier(lang):
+    t = T(lang)
+    inner = f'''<div class="col" style="gap:22px;margin-top:6px">
+      <div style="display:flex;height:70px;border-radius:12px;overflow:hidden;font:800 24px/70px Inter;text-align:center">
+        <div style="flex:80;background:linear-gradient(90deg,#ff7a45,#ffb020);color:#111">{t("You pay 80%","Płacisz 80%")}</div>
+        <div style="flex:20;background:#2a2f3a;color:#9aa2b2">20% {t("off","rabatu")}</div></div>
+      <div class="row">
+        <div class="card" style="flex:1;padding:22px"><div class="tag">{t("Discount","Rabat")}</div><div style="font:800 34px Inter;margin-top:8px">× (1 − d)</div><div class="muted" style="font:600 18px Inter;margin-top:6px">20% {t("off","rabatu")} → × 0.8</div></div>
+        <div class="card" style="flex:1;padding:22px"><div class="tag">{t("Increase","Podwyżka")}</div><div style="font:800 34px Inter;margin-top:8px">× (1 + r)</div><div class="muted" style="font:600 18px Inter;margin-top:6px">+20% → × 1.2</div></div>
+        <div class="card" style="flex:1;padding:22px"><div class="tag">{t("Back to the original","Cena wyjściowa")}</div><div style="font:800 34px Inter;margin-top:8px">÷ {t("multiplier","mnożnik")}</div><div class="muted" style="font:600 18px Inter;margin-top:6px">60 ÷ 1.2 = 50</div></div>
+      </div></div>'''
+    return frame(t("Maths","Matematyka"), t("Turn the percent into a multiplier","Zamień procent na mnożnik"), inner, lang)
+
+def p_examples(lang):
+    t = T(lang)
+    ex = [("$25", "80%", "× 0.2", "$5"), ("$16", "50%", "× 0.5", "$8"), ("$79", "80%", "× 0.2", "$15.80")]
+    cards = "".join(f'''<div class="card" style="flex:1;padding:26px 22px;text-align:center">
+      <div style="font:700 22px Inter;color:#9aa2b2;text-decoration:line-through">{a}</div>
+      <div class="pill" style="margin:12px 0">−{d}</div>
+      <div style="font:600 22px Inter">{a} {m}</div>
+      <div style="font:800 46px Inter;margin-top:10px" class="acc">{r}</div></div>''' for a, d, m, r in ex)
+    inner = f'''<div class="row" style="margin-top:8px">{cards}</div>
+      <p style="font:500 19px/1.5 Inter;color:#b8bfcc;margin:24px 0 0">{t("Rule: price × (1 − discount). 80% off means you pay 20%, so multiply by 0.2.","Zasada: cena × (1 − rabat). 80% rabatu to płacisz 20%, więc mnożysz przez 0,2.")}</p>'''
+    return frame(t("Maths","Matematyka"), t("Worked discounts","Przykłady rabatów"), inner, lang)
+
+def p_trap(lang):
+    t = T(lang)
+    bar = lambda v, lab, c: f'<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font:800 30px Inter">{v}</div><div style="width:120px;height:{v*1.6}px;border-radius:10px 10px 0 0;background:{c}"></div><div style="font:600 17px Inter;color:#9aa2b2;text-align:center">{lab}</div></div>'
+    inner = f'''<div class="row" style="flex:1;align-items:stretch;gap:30px">
+      <div class="row card" style="flex:1.3;padding:20px 26px 18px;align-items:flex-end">
+        {bar(100, t("Start","Start"), "#4b5563")}{bar(150, "+50%", "linear-gradient(#ffb020,#ff7a45)")}{bar(75, "−50%", "#f87171")}
+      </div>
+      <div class="col" style="flex:1;justify-content:center">
+        <div style="font:800 26px/1.3 Inter">{t("+50% then −50% is not 100","+50%, a potem −50% to nie 100")}</div>
+        <p style="font:500 19px/1.5 Inter;color:#b8bfcc;margin:0">{t("100 + 50% = 150. Then 50% of 150 is 75, so you end at 75. Each percent is taken from a different starting amount.","100 + 50% = 150. Potem 50% ze 150 to 75, więc zostaje 75. Każdy procent liczysz od innej kwoty.")}</p>
+      </div></div>'''
+    return frame(t("Maths","Matematyka"), t("A common trap","Częsta pułapka"), inner, lang)
+
+# ---------------- English ----------------
+def g_its(lang):
+    t = T(lang)
+    inner = f'''<div class="row" style="margin-top:8px">
+      <div class="card" style="flex:1;padding:28px"><div style="font:800 54px Inter" class="acc">it's</div><div class="tag" style="margin:8px 0 16px">= it is / it has</div>
+        <div style="font:600 24px/1.5 Inter">It's a good plan.</div><div class="muted" style="font:500 18px Inter">(It is a good plan.)</div></div>
+      <div class="card" style="flex:1;padding:28px"><div style="font:800 54px Inter" class="or">its</div><div class="tag" style="margin:8px 0 16px">{t("belongs to it","należy do „it”")}</div>
+        <div style="font:600 24px/1.5 Inter">The company changed its name.</div><div class="muted" style="font:500 18px Inter">({t("the name belongs to the company","nazwa należy do firmy")})</div></div></div>
+      <div class="card" style="margin-top:22px;padding:18px 24px;font:600 21px/1.5 Inter">💡 {t('Test: say "it is" in your head. If it still works, write it\'s.','Test: powiedz w myślach „it is”. Jeśli zdanie dalej ma sens, pisz it\'s.')}</div>'''
+    return frame(t("English","Angielski"), "Its or it's?" if lang=="en" else "Its czy it's?", inner, lang)
+
+def g_fewer(lang):
+    t = T(lang)
+    dots = "".join('<span style="display:inline-block;width:34px;height:20px;border-radius:6px;background:#ffb020;margin:4px"></span>' for _ in range(8))
+    inner = f'''<div class="row" style="margin-top:8px">
+      <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="acc">fewer</div><div class="tag" style="margin:6px 0 14px">{t("things you can count","rzeczy policzalne")}</div>
+        <div>{dots}</div><div style="font:600 24px/1.6 Inter;margin-top:12px">fewer cars · fewer mistakes</div></div>
+      <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="or">less</div><div class="tag" style="margin:6px 0 14px">{t("things you cannot count","rzeczy niepoliczalne")}</div>
+        <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff7a45,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
+    return frame(t("English","Angielski"), "Fewer or less?" if lang=="en" else "Fewer czy less?", inner, lang)
+
+def g_forsince(lang):
+    t = T(lang)
+    inner = f'''<div class="card" style="padding:34px 40px;margin-top:8px;position:relative">
+      <div style="position:relative;height:120px">
+        <div style="position:absolute;left:0;right:0;top:60px;height:4px;background:#3a4150"></div>
+        <div style="position:absolute;left:12%;top:44px;width:36px;height:36px;border-radius:50%;background:#ff7a45"></div>
+        <div style="position:absolute;left:8%;top:0;font:800 24px Inter" class="or">since 2024</div>
+        <div style="position:absolute;right:6%;top:44px;width:36px;height:36px;border-radius:50%;background:#4ade80"></div>
+        <div style="position:absolute;right:4%;top:0;font:800 24px Inter" class="ok">{t("now","teraz")}</div>
+        <div style="position:absolute;left:15%;right:9%;top:92px;text-align:center;font:800 24px Inter" class="acc">← for two years →</div>
+      </div></div>
+      <div class="row" style="margin-top:22px">
+        <div class="card" style="flex:1;padding:20px 24px;font:600 22px/1.5 Inter"><span class="acc">for</span> + {t("a length of time","okres czasu")}<br><span class="muted">I have worked here for two years.</span></div>
+        <div class="card" style="flex:1;padding:20px 24px;font:600 22px/1.5 Inter"><span class="or">since</span> + {t("a starting point","punkt startowy")}<br><span class="muted">I have worked here since 2024.</span></div></div>'''
+    return frame(t("English","Angielski"), "For or since?" if lang=="en" else "For czy since?", inner, lang)
+
+# ---------------- Faceless ----------------
+def f_steps(lang):
+    t = T(lang)
+    items = [(t("Niche","Nisza"), t("Pick one, stay with it","Wybierz jedną i trzymaj się jej")),
+             (t("Hook","Początek"), t("First 2 seconds","Pierwsze 2 sekundy")),
+             (t("Script","Scenariusz"), t("Tight, one idea","Zwięźle, jedna myśl")),
+             (t("Voice &amp; pictures","Lektor i obrazy"), t("Plus captions","Plus napisy")),
+             (t("AI label","Oznacz AI"), t("Tell viewers","Powiedz widzom")),
+             (t("Rhythm","Rytm"), t("Post on a schedule","Publikuj regularnie")),
+             (t("Numbers","Liczby"), t("Learn and adjust","Ucz się i poprawiaj"))]
+    cards = "".join(f'<div class="card step" style="padding:18px;min-height:190px"><div class="num">{i+1}</div><h4 style="font-size:23px">{h}</h4><p style="font-size:18px">{p}</p></div>' for i, (h, p) in enumerate(items))
+    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}<div class="card" style="padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 20px/1.3 Inter;background:linear-gradient(135deg,rgba(255,122,69,.25),rgba(255,176,32,.12))">{t("Publish ✓","Publikuj ✓")}</div></div>'
+    return frame("Faceless Video", t("7 steps to a faceless Short","7 kroków do filmu bez twarzy"), inner, lang)
+
+def f_anatomy(lang):
+    t = T(lang)
+    phone = f'''<div style="width:250px;height:430px;border-radius:34px;border:8px solid #2c313c;background:linear-gradient(180deg,#3b2a20,#151821);position:relative;overflow:hidden;flex:none">
+      <div style="position:absolute;left:14px;right:14px;top:70px;padding:10px;border-radius:10px;background:rgba(0,0,0,.55);font:800 22px/1.2 Inter;text-align:center">{t("Why ships vanish here","Dlaczego tu znikają statki")}</div>
+      <div style="position:absolute;left:14px;right:14px;bottom:110px;font:800 21px/1.25 Inter;text-align:center">{t("In 1918 a ship with","W 1918 roku statek z")} <span class="acc">300</span> {t("people…","ludźmi…")}</div>
+      <div style="position:absolute;left:14px;bottom:40px;font:600 12px Inter;color:#cbd5e1;background:rgba(0,0,0,.5);padding:4px 8px;border-radius:6px">{t("Altered or synthetic content","Treść zmieniona lub syntetyczna")}</div></div>'''
+    lab = lambda title, d: f'<div class="card" style="padding:16px 20px"><div style="font:800 22px Inter">{title}</div><div style="font:500 17px/1.4 Inter;color:#9aa2b2;margin-top:5px">{d}</div></div>'
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:40px">{phone}
+      <div class="col" style="flex:1">
+        {lab(t("① Hook on screen, 0–2 s","① Mocny początek, 0–2 s"), t("A question or surprising fact viewers want answered.","Pytanie lub zaskakujący fakt, na który widz chce odpowiedzi."))}
+        {lab(t("② Voice + matching pictures","② Lektor + pasujące obrazy"), t("Change the picture every few seconds.","Zmieniaj obraz co kilka sekund."))}
+        {lab(t("③ Big captions","③ Duże napisy"), t("Many people watch without sound.","Wiele osób ogląda bez dźwięku."))}
+        {lab(t("④ AI disclosure","④ Oznaczenie AI"), t("Tick YouTube's altered or synthetic content box when it applies.","Zaznacz w YouTube treść zmienioną lub syntetyczną, gdy to dotyczy."))}
+      </div></div>'''
+    return frame("Faceless Video", t("Anatomy of a good Short","Anatomia dobrego Shorta"), inner, lang)
+
+# ---------------- Health ----------------
+def h_sources(lang):
+    t = T(lang)
+    good = [t("National health services and public health agencies","Krajowe służby zdrowia i instytucje zdrowia publicznego"), t("World Health Organization (WHO)","Światowa Organizacja Zdrowia (WHO)"), t("Peer-reviewed reviews and medical guidelines","Recenzowane przeglądy i wytyczne medyczne")]
+    bad = [t("A single viral post or video","Jeden popularny post lub film"), t("Product sellers' own claims","Twierdzenia sprzedawców produktów"), t("Anonymous forums","Anonimowe fora")]
+    li = lambda xs, m, c: "".join(f'<div style="font:600 20px/1.4 Inter;margin:10px 0"><span style="color:{c}">{m}</span> {x}</div>' for x in xs)
+    inner = f'''<div class="row" style="margin-top:6px">
+      <div class="card" style="flex:1;padding:24px 26px;border-color:#2f6b45"><div class="tag ok">{t("Use","Korzystaj")}</div>{li(good,"✓","#4ade80")}</div>
+      <div class="card" style="flex:1;padding:24px 26px;border-color:#6b2f2f"><div class="tag bad">{t("Avoid as a source","Nie jako źródło")}</div>{li(bad,"✕","#f87171")}</div></div>
+      <p style="font:500 18px/1.5 Inter;color:#b8bfcc;margin:20px 0 0">{t("Show your source on screen or in the description.","Pokaż źródło na ekranie lub w opisie.")}</p>'''
+    return frame("Faceless Video", t("Reliable sources only","Tylko wiarygodne źródła"), inner, lang)
+
+def h_wording(lang):
+    t = T(lang)
+    pairs = [(t("“This cures headaches.”","„To leczy ból głowy.”"), t("“Drinking water may help some headaches.”","„Picie wody może pomóc przy niektórych bólach głowy.”")),
+             (t("“Everyone should…”","„Każdy powinien…”"), t("“Many adults find… – check with your doctor.”","„Wielu dorosłych… – skonsultuj się z lekarzem.”")),
+             (t("“Doctors hate this trick.”","„Lekarze nienawidzą tej sztuczki.”"), t("“A simple habit, according to the NHS.”","„Prosty nawyk, według NHS.”"))]
+    rows = "".join(f'<div class="row"><div class="card" style="flex:1;padding:16px 20px;font:600 19px/1.4 Inter"><span class="bad">✕</span> {a}</div><div class="arrow">→</div><div class="card" style="flex:1.3;padding:16px 20px;font:600 19px/1.4 Inter;border-color:#2f6b45"><span class="ok">✓</span> {b}</div></div>' for a, b in pairs)
+    inner = f'<div class="col" style="gap:16px;margin-top:6px">{rows}</div>'
+    return frame("Faceless Video", t("Word your claims carefully","Waż słowa"), inner, lang)
+
+# ---------------- LMS ----------------
+def l_essentials(lang):
+    t = T(lang)
+    colm = lambda title, c, items: f'<div class="card" style="flex:1;padding:22px 22px;border-top:5px solid {c}"><div style="font:800 23px Inter;margin-bottom:12px">{title}</div>' + "".join(f'<div style="font:500 20px/1.4 Inter;color:#d6dae2;margin:10px 0">• {i}</div>' for i in items) + '</div>'
+    inner = f'''<div class="row" style="margin-top:4px">
+      {colm(t("Essentials","Niezbędne"), "#4ade80", [t("Course catalogue","Katalog kursów"), t("Assignments with due dates","Przydziały z terminami"), t("Automatic reminders","Automatyczne przypomnienia"), t("Simple quizzes","Proste quizy"), t("Records and certificates","Ewidencja i certyfikaty"), t("Dashboard and reports","Panel i raporty")])}
+      {colm(t("Later","Później"), "#ffb020", [t("SCORM import / export","Import / eksport SCORM"), t("Skills tracking","Śledzenie umiejętności"), t("Several languages","Kilka języków"), t("AI help for lessons","Pomoc AI przy lekcjach")])}
+      {colm(t("Usually skip","Zwykle pomiń"), "#f87171", [t("Complex learning paths","Złożone ścieżki"), t("Social feeds","Kanały społecznościowe"), t("Leaderboards","Rankingi"), t("Long integration projects","Długie integracje")])}
+    </div>'''
+    return frame("MiniLearning Suite", t("What a small team really needs","Czego naprawdę potrzebuje mały zespół"), inner, lang)
+
+# ---------------- Training tracker ----------------
+def tr_table(lang):
+    t = T(lang)
+    cols = ["A","B","C","D","E"]
+    rows = [[t("Employee","Pracownik"), t("Course","Kurs"), t("Due","Termin"), t("Completed","Ukończono"), "Status"],
+            ["Anna K.", t("Safety","BHP"), "15.11", "10.11", '<b style="color:#15803d">Done</b>'],
+            ["Tom B.", t("Safety","BHP"), "15.11", "", '<b style="color:#b91c1c">Overdue</b>'],
+            ["Maria S.", "GDPR", "20.12", "", '<b style="color:#1d4ed8">Open</b>'],
+            ["Jan N.", "GDPR", "20.12", "02.12", '<b style="color:#15803d">Done</b>']]
+    cells = {(1,i):"hd" for i in range(5)}
+    for r, c in [(2,"#dcfce7"),(3,"#fee2e2"),(5,"#dcfce7")]:
+        pass
+    tbl = sheet(rows, cols, cells, "font-size:17px")
+    tbl = tbl.replace('<td class=""><b style="color:#15803d">', '<td style="background:#dcfce7"><b style="color:#15803d">').replace('<td class=""><b style="color:#b91c1c">', '<td style="background:#fee2e2"><b style="color:#b91c1c">')
+    inner = f'''<div class="row" style="flex:1;align-items:center;gap:30px">
+      <div class="win"><div class="bar"><i></i><i></i><i></i><span>{t("Training.xlsx","Szkolenia.xlsx")}</span></div>{tbl}</div>
+      <div class="col" style="flex:1;gap:14px">
+        <div class="tag">{t("Status formula","Formuła statusu")}</div>
+        <div class="card" style="padding:14px 16px;font:600 15px/1.5 'DejaVu Sans Mono',monospace;color:#ffd79a">=IF([@Completed]&lt;&gt;"", "Done",<br>&nbsp;IF(TODAY()&gt;[@Due], "Overdue", "Open"))</div>
+        <div style="font:500 17px/1.5 Inter;color:#b8bfcc">{t("One row per person and course. Conditional formatting turns Overdue red and Done green.","Jeden wiersz na osobę i kurs. Formatowanie warunkowe barwi Overdue na czerwono, a Done na zielono.")}</div>
+      </div></div>'''
+    return frame("Excel", t("A tracker that updates itself","Ewidencja, która aktualizuje się sama"), inner, lang)
+
+def tr_summary(lang):
+    t = T(lang)
+    bars = [(t("Safety","BHP"), 18, 3, 1), ("GDPR", 12, 5, 0), (t("Onboarding","Wdrożenie"), 9, 2, 2)]
+    rows = ""
+    for name, d, o, ov in bars:
+        tot = d + o + ov
+        rows += f'''<div style="display:flex;align-items:center;gap:16px;margin:12px 0"><div style="width:150px;font:700 19px Inter">{name}</div>
+          <div style="flex:1;display:flex;height:34px;border-radius:8px;overflow:hidden;font:700 15px/34px Inter;text-align:center">
+          <div style="flex:{d};background:#22c55e;color:#06210f">{d}</div><div style="flex:{o};background:#3b82f6">{o}</div><div style="flex:{max(ov,0.001)};background:#ef4444">{ov or ''}</div></div>
+          <div style="width:70px;font:800 20px Inter" class="acc">{round(d*100/tot)}%</div></div>'''
+    inner = f'''<div class="card" style="padding:24px 28px">{rows}
+      <div style="display:flex;gap:22px;margin-top:14px;font:600 15px Inter;color:#9aa2b2"><span><b style="color:#22c55e">■</b> Done</span><span><b style="color:#3b82f6">■</b> Open</span><span><b style="color:#ef4444">■</b> Overdue</span><span>%: {t("completion rate","odsetek ukończeń")}</span></div></div>
+      <div class="card" style="margin-top:16px;padding:12px 16px;font:600 15px/1.5 'DejaVu Sans Mono',monospace;color:#ffd79a">=COUNTIFS(Training[Course], A2, Training[Status], "Done")</div>'''
+    return frame("Excel", t("A one-glance summary with COUNTIFS","Podsumowanie na jeden rzut oka z COUNTIFS"), inner, lang)
+
+# ---------------- Tutor ----------------
+def tu_week(lang):
+    t = T(lang)
+    days = [t("Mon","Pon"), t("Tue","Wt"), t("Wed","Śr"), t("Thu","Czw"), t("Fri","Pt")]
+    M, E, P = t("Maths","Matematyka"), t("English","Angielski"), t("Physics","Fizyka")
+    lessons = {0: [("16:00", f"Ola · {M}", "held")], 1: [("17:00", f"Kuba · {E}", "held"), ("18:30", f"Mia · {M}", "cancel")], 2: [("16:30", f"Leo · {P}", "held")], 3: [("17:00", f"Ola · {M}", "todo")], 4: [("15:00", f"Nina · {E}", "noshow")]}
+    sty = {"held": ("#163a26", "✓ " + t("Held","Odbyta")), "cancel": ("#3a2a16", "↺ " + t("Cancelled by student","Odwołana przez ucznia")), "todo": ("#1e2a40", "• " + t("Upcoming","Zaplanowana")), "noshow": ("#3a1616", "✕ " + t("No-show","Nieobecność"))}
+    cols = ""
+    for i, d in enumerate(days):
+        items = "".join(f'<div style="background:{sty[s][0]};border-radius:10px;padding:10px 10px;margin-top:10px"><div style="font:800 20px Inter">{h}</div><div style="font:600 17px Inter;margin:4px 0">{n}</div><div style="font:600 15px Inter;color:#cbd5e1">{sty[s][1]}</div></div>' for h, n, s in lessons.get(i, []))
+        cols += f'<div class="card" style="flex:1;padding:12px;min-height:280px"><div class="tag">{d}</div>{items}</div>'
+    inner = f'<div class="row" style="gap:12px">{cols}</div><p style="font:500 18px/1.5 Inter;color:#b8bfcc;margin:18px 0 0">{t("One schedule for every lesson. Mark attendance right after each lesson – payments follow attendance.","Jeden grafik na wszystkie lekcje. Zaznacz obecność od razu po lekcji – płatności wynikają z obecności.")}</p>'
+    return frame("Tutor Companion", t("One weekly schedule, one source of truth","Jeden grafik, jedno źródło prawdy"), inner, lang)
+
+def tu_routine(lang):
+    t = T(lang)
+    inner = steps([(t("Schedule","Grafik"), t("Check next week, confirm changes","Sprawdź przyszły tydzień, potwierdź zmiany")),
+                   (t("Attendance","Obecność"), t("Every lesson this week marked","Każda lekcja z tego tygodnia oznaczona")),
+                   (t("Payments","Płatności"), t("Friendly reminders for unpaid lessons","Uprzejme przypomnienia o zaległych")),
+                   (t("Notes","Notatki"), t("Flag who needs extra attention","Zaznacz, kto potrzebuje więcej uwagi"))])
+    return frame("Tutor Companion", t("A 15-minute weekly routine","15-minutowa rutyna na koniec tygodnia"), inner, lang)
+
+# guide slug -> list of (figure id, function, after-heading-index or keyword)
+FIGS = {
+  "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
+  "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
+  "percentages-discounts-made-simple": [("multiplier", p_multiplier), ("discount-examples", p_examples), ("trap", p_trap)],
+  "common-english-mistakes": [("its-its", g_its), ("fewer-less", g_fewer), ("for-since", g_forsince)],
+  "faceless-youtube-shorts": [("seven-steps", f_steps), ("short-anatomy", f_anatomy)],
+  "health-tip-shorts-responsibly": [("sources", h_sources), ("wording", h_wording)],
+  "simple-lms-small-team": [("essentials", l_essentials)],
+  "track-employee-training-excel": [("tracker-table", tr_table), ("summary", tr_summary)],
+  "private-tutor-admin": [("weekly-schedule", tu_week), ("weekly-routine", tu_routine)],
+}
