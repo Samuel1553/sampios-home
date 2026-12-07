@@ -1,3 +1,21 @@
+// Home page: product pictures. The small buttons switch between the overview and two demos.
+(function () {
+  var boxes = document.querySelectorAll(".pmedia");
+  for (var b = 0; b < boxes.length; b++) (function (box) {
+    var figs = box.querySelectorAll(".pm"), btns = box.querySelectorAll(".pm-tabs button");
+    if (!figs.length || figs.length !== btns.length) return;
+    function show(n) {
+      for (var i = 0; i < figs.length; i++) {
+        figs[i].classList.toggle("on", i === n);
+        btns[i].setAttribute("aria-pressed", i === n ? "true" : "false");
+      }
+    }
+    for (var i = 0; i < btns.length; i++) (function (n) { btns[n].addEventListener("click", function () { show(n); }); })(i);
+    show(0);
+    box.classList.add("ready");
+  })(boxes[b]);
+})();
+
 // Home page: pre-select the contact topic, and show sponsored ads.
 (function () {
   var t = new URLSearchParams(location.search).get("topic");
