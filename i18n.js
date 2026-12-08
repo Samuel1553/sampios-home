@@ -2059,9 +2059,9 @@
   "pl": "Zestawienie wysłane na Twoją skrzynkę",
   "de": "Aufstellung direkt in Ihr Postfach"
  },
- "Last updated: 7 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 7 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 7. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ "Last updated: 8 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 8 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 8. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
  },
  "Free tool for small and medium businesses. No sign-up.": {
   "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
