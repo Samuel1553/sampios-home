@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7 Excel-Funktionen, die jeden Tag Zeit sparen | Sampios</title>
+  <meta name="description" content="So nutzen Sie XVERWEIS (XLOOKUP) in Excel: Preise nach Code finden, eigene Meldung zeigen, zwei Spalten holen, Rabattstufen suchen und Fehler beheben.">
+  <link rel="canonical" href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="7 Excel-Funktionen, die jeden Tag Zeit sparen | Sampios">
+  <meta property="og:description" content="So nutzen Sie XVERWEIS (XLOOKUP) in Excel: Preise nach Code finden, eigene Meldung zeigen, zwei Spalten holen, Rabattstufen suchen und Fehler beheben.">
+  <meta property="og:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--de.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "XVERWEIS in Excel einfach erklärt, mit Beispielen",
+      "description": "So nutzen Sie XVERWEIS (XLOOKUP) in Excel: Preise nach Code finden, eigene Meldung zeigen, zwei Spalten holen, Rabattstufen suchen und Fehler beheben.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://sampios.com/guides/img/xlookup-excel-examples--share--de.jpg",
+      "mainEntityOfPage": "https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://sampios.com/de/ratgeber/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "XVERWEIS in Excel einfach erklärt, mit Beispielen",
+          "item": "https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, Startseite"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Produkte</a><a href="/de/ratgeber/">Kostenlose Ratgeber</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/xlookup-excel-examples.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html" hreflang="de" lang="de" aria-current="page"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Startseite</a> › <a href="/de/ratgeber/">Ratgeber</a></p>
+    <article>
+      <h1>XVERWEIS in Excel einfach erklärt, mit Beispielen</h1>
+      <p class="meta">Von Samuel Sule · Aktualisiert am <time datetime="2026-12-08">8. Dezember 2026</time> · <a href="https://sampios.com/guides/xlookup-excel-examples.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">XVERWEIS (englisch XLOOKUP) sucht einen Wert in einer Spalte und gibt den passenden Wert aus einer anderen Spalte zurück. Sie nennen drei Dinge: was gesucht wird, wo gesucht wird und was zurückkommen soll. Zum Beispiel findet <code>=XVERWEIS(E2; A2:A5; C2:C5)</code> den Code aus E2 und zeigt seinen Preis.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/xlookup-de-poster.jpg"><source src="/guides/media/xlookup-de.mp4" type="video/mp4"></video><figcaption>▶ Ansehen: Preis finden, eigene Meldung ergänzen und zwei Spalten holen (30 Sekunden, ohne Ton).</figcaption></figure>
+
+<h2>Was macht XVERWEIS?</h2>
+<p>Denken Sie an eine Preisliste. Sie kennen den Produktcode und möchten den Preis wissen, ohne die Liste Zeile für Zeile zu lesen. Alle Beispiele unten verwenden diese kleine Liste. Tippen Sie sie in die Spalten A bis C ein, wenn Sie mitmachen möchten.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Code</b></td><td><b>Produkt</b></td><td><b>Preis</b></td></tr><tr><td>2</td><td>P101</td><td>Heft</td><td>4,50</td></tr><tr><td>3</td><td>P102</td><td>Stift</td><td>1,20</td></tr><tr><td>4</td><td>P103</td><td>Ordner</td><td>2,80</td></tr><tr><td>5</td><td>P104</td><td>Hefter</td><td>6,90</td></tr></tbody></table>
+<p>XVERWEIS gibt es in Microsoft 365, Excel 2021, Excel 2024 und Excel für das Web. In Excel 2016 und Excel 2019 ist die Funktion nicht verfügbar. Im englischen Excel heißt sie XLOOKUP.</p>
+
+<h2>Wie verwende ich XVERWEIS Schritt für Schritt?</h2>
+<ol>
+<li>Tippen Sie in Zelle E2 den gesuchten Code ein: <b>P103</b>.</li>
+<li>Klicken Sie in Zelle F2 und tippen Sie <code>=XVERWEIS(</code></li>
+<li>Klicken Sie auf E2 (was gesucht wird) und tippen Sie ein Semikolon.</li>
+<li>Markieren Sie A2 bis A5 (wo gesucht wird) und tippen Sie ein Semikolon.</li>
+<li>Markieren Sie C2 bis C5 (was zurückkommt), schließen Sie die Klammer und drücken Sie die <b>Eingabetaste</b>.</li>
+</ol>
+<pre><code>=XVERWEIS(E2; A2:A5; C2:C5)</code></pre>
+<p>In F2 steht <b>4,50</b> für P101, <b>2,80</b> für P103 und so weiter. Ändern Sie den Code in E2, ändert sich auch der Preis. Mit deutschen Einstellungen trennt ein Semikolon die Angaben in der Formel; bei anderen Einstellungen kann es ein Komma sein.</p>
+<p>Gegen Tippfehler in E2 hilft eine Auswahlliste mit den Codes. So <a href="/de/ratgeber/excel-zeitsparende-funktionen.html">erstellen Sie eine Dropdown-Liste und sparen Zeit in Excel</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--three-parts--de.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--three-parts--de.webp" alt="XVERWEIS braucht drei Angaben: was gesucht wird, wo gesucht wird und was zurückkommt." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>XVERWEIS braucht drei Angaben: was gesucht wird, wo gesucht wird und was zurückkommt.</figcaption></figure>
+
+<h2>Wie zeige ich eine Meldung statt #NV?</h2>
+<p>Steht der Code nicht in der Liste, zeigt Excel den Fehler <b>#NV</b> („nicht verfügbar“). Ergänzen Sie als vierte Angabe Ihren eigenen Text in Anführungszeichen:</p>
+<pre><code>=XVERWEIS(E2; A2:A5; C2:C5; "Nicht gefunden")</code></pre>
+<p>Jetzt erscheint beim unbekannten Code P109 der Text <b>Nicht gefunden</b>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--not-found--de.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--not-found--de.webp" alt="Die vierte Angabe ist Ihre eigene Meldung für einen fehlenden Code." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Die vierte Angabe ist Ihre eigene Meldung für einen fehlenden Code.</figcaption></figure>
+
+<h2>Kann XVERWEIS zwei Spalten liefern oder nach links suchen?</h2>
+<p>Ja, beides. Um Produktname und Preis zusammen zu erhalten, markieren Sie als Rückgabebereich zwei Spalten:</p>
+<pre><code>=XVERWEIS(E2; A2:A5; B2:C5)</code></pre>
+<p>Das Ergebnis füllt F2 und die Zelle rechts daneben, also G2. Lassen Sie G2 leer, sonst zeigt Excel einen Fehler, weil kein Platz ist.</p>
+<p>XVERWEIS kann auch nach links suchen. Diese Formel sucht den Produktnamen in Spalte B und gibt den Code aus Spalte A zurück. Die Antwort ist <b>P104</b>:</p>
+<pre><code>=XVERWEIS("Hefter"; B2:B5; A2:A5)</code></pre>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--two-columns--de.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--two-columns--de.webp" alt="Eine Formel gibt Produktname und Preis zurück." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Eine Formel gibt Produktname und Preis zurück.</figcaption></figure>
+
+<h2>Wie finde ich die passende Rabattstufe?</h2>
+<p>Manchmal gibt es keinen genauen Treffer. Angenommen, ab 1 Stück gibt es 0 % Rabatt, ab 10 Stück 5 % und ab 50 Stück 10 %. Schreiben Sie auf einem neuen Blatt die Mengen 1, 10, 50 in A2 bis A4, die Rabatte in B2 bis B4 und die Bestellmenge in D2.</p>
+<pre><code>=XVERWEIS(D2; A2:A4; B2:B4; ; -1)</code></pre>
+<p>Die zwei Semikolons hintereinander lassen die Meldung leer. Die <b>-1</b> bedeutet: Gibt es keinen genauen Treffer, nimm den nächstkleineren Wert. Eine Bestellung über 25 Stück erhält <b>5 %</b>. Wie daraus ein Preis wird, zeigt der Ratgeber dazu, <a href="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html">wie man Rabatte mit Prozenten berechnet</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--discount-bands--de.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--discount-bands--de.webp" alt="Mit −1 nimmt XVERWEIS den nächstkleineren Wert, wenn es keinen genauen Treffer gibt." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Mit −1 nimmt XVERWEIS den nächstkleineren Wert, wenn es keinen genauen Treffer gibt.</figcaption></figure>
+
+<h2>XVERWEIS oder SVERWEIS?</h2>
+<p>SVERWEIS (kurz für „senkrechter Verweis“, englisch VLOOKUP) ist die ältere Funktion. Sie sucht nur in der ersten Spalte eines Bereichs, liefert Werte aus einer Spalte rechts davon und verlangt, dass Sie die Spalte abzählen. Bei XVERWEIS markieren Sie die Spalten direkt, und die Funktion sucht nach einem genauen Treffer, wenn Sie nichts anderes angeben. Arbeitet jemand, dem Sie die Datei schicken, mit Excel 2016 oder 2019, ist SVERWEIS die sicherere Wahl.</p>
+
+<h2>Warum funktioniert mein XVERWEIS nicht?</h2>
+<ul>
+<li><b>#NAME?</b> Prüfen Sie die Schreibweise. Vielleicht ist auch Ihre Excel-Version zu alt.</li>
+<li><b>#NV, obwohl der Wert da ist:</b> Suchen Sie nach zusätzlichen Leerzeichen oder nach einer Zahl, die an einer der beiden Stellen als Text gespeichert ist.</li>
+<li><b>Falsche Ergebnisse oder ein Fehler:</b> Beide Bereiche müssen dieselben Zeilen umfassen, zum Beispiel A2:A5 und C2:C5.</li>
+<li><b>Fehler nach dem Herunterkopieren:</b> Fixieren Sie die Bereiche mit Dollarzeichen, etwa <code>$A$2:$A$5</code>. Unter Windows drücken Sie beim Eingeben des Bereichs <b>F4</b>.</li>
+<li><b>Der Code kommt zweimal vor:</b> XVERWEIS gibt den ersten Treffer zurück.</li>
+</ul>
+<p>Dasselbe Prinzip hilft bei Personallisten, zum Beispiel wenn Sie <a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html">Mitarbeiterschulungen in Excel erfassen</a> und das Team einer Person nachschlagen möchten.</p>
+<aside class="cta">
+        <h2>Hilfe bei Ihrer eigenen Tabelle?</h2>
+        <p>Sampios Freelancing bietet Excel-Coaching online und vor Ort. Bringen Sie Ihre eigene Liste mit, und wir bauen die Suche gemeinsam darauf auf.</p>
+        <p><a class="button" href="/#contact">Kontakt aufnehmen</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Weitere Ratgeber</h2>
+      <ul>
+      <li><a href="/de/ratgeber/excel-zeitsparende-funktionen.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten</span></a></li>
+      <li><a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Mitarbeiterschulungen in Excel erfassen – und wann eine App besser ist</span></a></li>
+      <li><a href="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen</span></a></li>
+      <li><a href="/de/ratgeber/haeufige-englisch-fehler.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 häufige Englischfehler und wie Sie sie vermeiden</span></a></li>
+      <li><a href="/de/ratgeber/articulate-storyline-grundlagen.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM</span></a></li>
+      <li><a href="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Gesundheits-Shorts verantwortungsvoll erstellen: Quellen, Formulierungen und YouTubes Regeln</span></a></li>
+      <li><a href="/de/ratgeber/faceless-youtube-shorts-erstellen.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>YouTube Shorts ohne Gesicht erstellen: so geht&#x27;s</span></a></li>
+      <li><a href="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Ein einfaches LMS für ein kleines Team: was Sie wirklich brauchen</span></a></li>
+      <li><a href="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Verwaltungstipps für Nachhilfelehrkräfte: Stundenplan, Zahlungen und Elternberichte</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Startseite</a> · <a href="/de/ratgeber/">Ratgeber</a> · <a href="/website-privacy.html">Datenschutz der Website</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warschau, Polen</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X.WYSZUKAJ w Excelu: jak używać, proste przykłady | Sampios</title>
+  <meta name="description" content="Jak używać X.WYSZUKAJ (XLOOKUP) w Excelu: znajdź cenę po kodzie, pokaż własny komunikat, pobierz dwie kolumny, dobierz próg rabatu i napraw typowe błędy.">
+  <link rel="canonical" href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="X.WYSZUKAJ w Excelu: jak używać, proste przykłady | Sampios">
+  <meta property="og:description" content="Jak używać X.WYSZUKAJ (XLOOKUP) w Excelu: znajdź cenę po kodzie, pokaż własny komunikat, pobierz dwie kolumny, dobierz próg rabatu i napraw typowe błędy.">
+  <meta property="og:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--pl.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--pl.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "X.WYSZUKAJ w Excelu: jak używać, proste przykłady",
+      "description": "Jak używać X.WYSZUKAJ (XLOOKUP) w Excelu: znajdź cenę po kodzie, pokaż własny komunikat, pobierz dwie kolumny, dobierz próg rabatu i napraw typowe błędy.",
+      "inLanguage": "pl",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://sampios.com/guides/img/xlookup-excel-examples--share--pl.jpg",
+      "mainEntityOfPage": "https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Strona główna",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poradniki",
+          "item": "https://sampios.com/pl/poradniki/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "X.WYSZUKAJ w Excelu: jak używać, proste przykłady",
+          "item": "https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Produkty</a><a href="/pl/poradniki/">Darmowe poradniki</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/xlookup-excel-examples.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html" hreflang="pl" lang="pl" aria-current="page"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Strona główna</a> › <a href="/pl/poradniki/">Poradniki</a></p>
+    <article>
+      <h1>X.WYSZUKAJ w Excelu: jak używać, proste przykłady</h1>
+      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-12-08">8 grudnia 2026</time> · <a href="https://sampios.com/guides/xlookup-excel-examples.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">X.WYSZUKAJ (po angielsku XLOOKUP) znajduje wartość w jednej kolumnie i zwraca pasującą wartość z innej. Podajesz trzy rzeczy: czego szukać, gdzie szukać i co zwrócić. Na przykład <code>=X.WYSZUKAJ(E2; A2:A5; C2:C5)</code> znajduje kod z komórki E2 i pokazuje jego cenę.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/xlookup-pl-poster.jpg"><source src="/guides/media/xlookup-pl.mp4" type="video/mp4"></video><figcaption>▶ Zobacz: znajdowanie ceny, własny komunikat i dwie kolumny naraz (30 sekund, bez dźwięku).</figcaption></figure>
+
+<h2>Do czego służy X.WYSZUKAJ?</h2>
+<p>Wyobraź sobie cennik. Znasz kod produktu i chcesz poznać cenę bez czytania listy wiersz po wierszu. Wszystkie przykłady poniżej korzystają z tej małej listy. Jeśli chcesz ćwiczyć razem z nami, wpisz ją do kolumn od A do C.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Kod</b></td><td><b>Produkt</b></td><td><b>Cena</b></td></tr><tr><td>2</td><td>P101</td><td>Zeszyt</td><td>4,50</td></tr><tr><td>3</td><td>P102</td><td>Długopis</td><td>1,20</td></tr><tr><td>4</td><td>P103</td><td>Segregator</td><td>2,80</td></tr><tr><td>5</td><td>P104</td><td>Zszywacz</td><td>6,90</td></tr></tbody></table>
+<p>Funkcja jest dostępna w Microsoft 365, Excelu 2021, Excelu 2024 i Excelu dla sieci Web. Nie ma jej w Excelu 2016 ani 2019. W angielskim Excelu nazywa się XLOOKUP.</p>
+
+<h2>Jak użyć X.WYSZUKAJ krok po kroku?</h2>
+<ol>
+<li>W komórce E2 wpisz szukany kod: <b>P103</b>.</li>
+<li>Kliknij komórkę F2 i wpisz <code>=X.WYSZUKAJ(</code></li>
+<li>Kliknij E2 (czego szukasz) i wpisz średnik.</li>
+<li>Zaznacz od A2 do A5 (gdzie szukać) i wpisz średnik.</li>
+<li>Zaznacz od C2 do C5 (co zwrócić), zamknij nawias i naciśnij <b>Enter</b>.</li>
+</ol>
+<pre><code>=X.WYSZUKAJ(E2; A2:A5; C2:C5)</code></pre>
+<p>W F2 zobaczysz <b>4,50</b> dla kodu P101, <b>2,80</b> dla P103 i tak dalej. Zmień kod w E2, a cena zmieni się razem z nim. Przy polskich ustawieniach części formuły oddziela się zwykle średnikiem; przy innych ustawieniach może to być przecinek.</p>
+<p>Aby uniknąć literówek w E2, możesz wybierać kody z listy. Zobacz, jak <a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html">zrobić listę rozwijaną i oszczędzać czas w Excelu</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--three-parts--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--three-parts--pl.webp" alt="X.WYSZUKAJ potrzebuje trzech rzeczy: czego szukać, gdzie szukać i co zwrócić." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>X.WYSZUKAJ potrzebuje trzech rzeczy: czego szukać, gdzie szukać i co zwrócić.</figcaption></figure>
+
+<h2>Jak pokazać komunikat zamiast #N/D!?</h2>
+<p>Jeśli kodu nie ma na liście, Excel pokazuje błąd <b>#N/D!</b>, czyli „brak danych”. Dodaj czwartą część z własnym tekstem w cudzysłowie:</p>
+<pre><code>=X.WYSZUKAJ(E2; A2:A5; C2:C5; "Brak kodu")</code></pre>
+<p>Teraz przy nieznanym kodzie P109 zobaczysz <b>Brak kodu</b>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--not-found--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--not-found--pl.webp" alt="Czwarta część formuły to Twój komunikat na wypadek brakującego kodu." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Czwarta część formuły to Twój komunikat na wypadek brakującego kodu.</figcaption></figure>
+
+<h2>Czy można pobrać dwie kolumny albo szukać w lewo?</h2>
+<p>Tak, jedno i drugie. Aby dostać jednocześnie nazwę produktu i cenę, jako zakres do zwrócenia zaznacz dwie kolumny:</p>
+<pre><code>=X.WYSZUKAJ(E2; A2:A5; B2:C5)</code></pre>
+<p>Wynik wypełni F2 i komórkę po prawej, czyli G2. Zostaw G2 pustą, inaczej Excel pokaże błąd, bo nie ma miejsca na wynik.</p>
+<p>Funkcja potrafi też szukać w lewo. Ta formuła szuka nazwy produktu w kolumnie B i zwraca kod z kolumny A. Odpowiedź to <b>P104</b>:</p>
+<pre><code>=X.WYSZUKAJ("Zszywacz"; B2:B5; A2:A5)</code></pre>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--two-columns--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--two-columns--pl.webp" alt="Jedna formuła zwraca nazwę produktu i cenę." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Jedna formuła zwraca nazwę produktu i cenę.</figcaption></figure>
+
+<h2>Jak znaleźć właściwy próg rabatu?</h2>
+<p>Czasem nie ma dokładnego dopasowania. Załóżmy, że od 1 sztuki rabat wynosi 0%, od 10 sztuk 5%, a od 50 sztuk 10%. W nowym arkuszu wpisz liczby 1, 10, 50 do komórek od A2 do A4, rabaty od B2 do B4, a zamawianą ilość do D2.</p>
+<pre><code>=X.WYSZUKAJ(D2; A2:A4; B2:B4; ; -1)</code></pre>
+<p>Dwa średniki obok siebie oznaczają, że pomijasz komunikat. Wartość <b>-1</b> mówi: jeśli nie ma dokładnego dopasowania, weź najbliższą mniejszą wartość. Zamówienie na 25 sztuk dostaje <b>5%</b>. Jak zamienić to na cenę, wyjaśnia poradnik o tym, <a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html">jak liczyć rabaty i procenty</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--discount-bands--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--discount-bands--pl.webp" alt="Z wartością −1 funkcja bierze najbliższą mniejszą liczbę, gdy brak dokładnej." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Z wartością −1 funkcja bierze najbliższą mniejszą liczbę, gdy brak dokładnej.</figcaption></figure>
+
+<h2>X.WYSZUKAJ czy WYSZUKAJ.PIONOWO?</h2>
+<p>WYSZUKAJ.PIONOWO (po angielsku VLOOKUP, skrót od „vertical lookup”, czyli wyszukiwanie w pionie) to starsza funkcja. Szuka tylko w pierwszej kolumnie zakresu, zwraca dane z kolumny po prawej i wymaga policzenia, o którą kolumnę chodzi. W X.WYSZUKAJ po prostu zaznaczasz kolumny, a funkcja szuka dokładnego dopasowania, jeśli nie poprosisz o coś innego. Gdy ktoś, komu wysyłasz plik, ma Excela 2016 lub 2019, bezpieczniej użyć WYSZUKAJ.PIONOWO.</p>
+
+<h2>Dlaczego X.WYSZUKAJ nie działa?</h2>
+<ul>
+<li><b>#NAZWA?</b> Sprawdź pisownię. Twoja wersja Excela może też być zbyt stara.</li>
+<li><b>#N/D!, choć wartość jest na liście:</b> poszukaj dodatkowych spacji albo liczby zapisanej jako tekst w jednym z dwóch miejsc.</li>
+<li><b>Błędne wyniki lub błąd:</b> oba zakresy muszą obejmować te same wiersze, na przykład A2:A5 i C2:C5.</li>
+<li><b>Błędy po skopiowaniu formuły w dół:</b> zablokuj zakresy znakami dolara, np. <code>$A$2:$A$5</code>. W Windows naciśnij <b>F4</b> podczas wpisywania zakresu.</li>
+<li><b>Kod występuje dwa razy:</b> funkcja zwraca pierwszy znaleziony.</li>
+</ul>
+<p>Ten sam pomysł działa na listach pracowników, na przykład gdy prowadzisz <a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">ewidencję szkoleń w Excelu</a> i chcesz sprawdzić, w jakim zespole jest dana osoba.</p>
+<aside class="cta">
+        <h2>Potrzebujesz pomocy z własnym arkuszem?</h2>
+        <p>Sampios Freelancing prowadzi zajęcia z Excela online i na miejscu. Pokaż listę, na której pracujesz, a razem zbudujemy na niej wyszukiwanie.</p>
+        <p><a class="button" href="/#contact">Napisz do nas</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Więcej poradników</h2>
+      <ul>
+      <li><a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku</span></a></li>
+      <li><a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację</span></a></li>
+      <li><a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny</span></a></li>
+      <li><a href="/pl/poradniki/czeste-bledy-w-angielskim.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 częstych błędów w angielskim i jak ich unikać</span></a></li>
+      <li><a href="/pl/poradniki/articulate-storyline-podstawy.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM</span></a></li>
+      <li><a href="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak odpowiedzialnie tworzyć Shorty o zdrowiu: źródła, słowa i zasady YouTube</span></a></li>
+      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak tworzyć filmy YouTube Shorts bez pokazywania twarzy</span></a></li>
+      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Proste LMS dla małego zespołu: czego naprawdę potrzebujesz</span></a></li>
+      <li><a href="/pl/poradniki/administracja-korepetytora.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Porady dla korepetytorów: grafik, płatności i raporty dla rodziców</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Strona główna</a> · <a href="/pl/poradniki/">Poradniki</a> · <a href="/website-privacy.html">Prywatność strony</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

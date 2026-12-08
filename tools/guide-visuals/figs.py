@@ -383,6 +383,88 @@ def tu_routine(lang):
                    (t("Notes","Notatki"), t("Flag who needs extra attention","Zaznacz, kto potrzebuje więcej uwagi"))])
     return frame("Tutor Companion", t("A 15-minute weekly routine","15-minutowa rutyna na koniec tygodnia"), inner, lang)
 
+# ---------------- XLOOKUP ----------------
+XL_NAME = {"en": "XLOOKUP", "pl": "X.WYSZUKAJ", "de": "XVERWEIS"}
+XL_BLUE, XL_GREEN = "#2563eb", "#16a34a"
+
+def xl_fx(lang, *args):
+    """Formula text as typed in that language (Polish and German Excel use semicolons)."""
+    return f'={XL_NAME[lang]}({(", " if lang == "en" else "; ").join(args)})'
+
+def xl_prices(lang):
+    head = L(lang, ["Code", "Product", "Price"], ["Kod", "Produkt", "Cena"], ["Code", "Produkt", "Preis"])
+    items = L(lang, ["Notebook", "Pen", "Folder", "Stapler"], ["Zeszyt", "Długopis", "Segregator", "Zszywacz"], ["Heft", "Stift", "Ordner", "Hefter"])
+    prices = ["4.50", "1.20", "2.80", "6.90"]
+    if lang != "en": prices = [p.replace(".", ",") for p in prices]
+    return head, [[f"P10{i+1}", n, v] for i, (n, v) in enumerate(zip(items, prices))]
+
+def xl_win(lang, rows, ncols, cells, fbar, css=None):
+    css = css or {}
+    head = "<tr><th></th>" + "".join(f"<th>{c}</th>" for c in "ABCDEFG"[:ncols]) + "</tr>"
+    body = "".join(f'<tr><td class="rh">{r}</td>' + "".join(f'<td class="{cells.get((r,i),"")}" style="white-space:nowrap;{css.get((r,i),"")}">{v}</td>' for i, v in enumerate(row)) + "</tr>" for r, row in enumerate(rows, 1))
+    return f'''<div class="win" style="align-self:center"><div class="bar"><i></i><i></i><i></i><span>{L(lang,"Prices.xlsx","Ceny.xlsx","Preise.xlsx")}</span></div>
+      <div style="background:#fff;color:#1f2430;font:600 21px 'DejaVu Sans Mono',monospace;padding:11px 16px;border-bottom:1px solid #d5d9e0"><span style="color:#9aa2b2">fx</span>&nbsp; {fbar}</div>
+      <table class="sheet" style="font-size:19px;width:100%">{head}{body}</table></div>'''
+
+def xl_rows(lang, right):
+    head, data = xl_prices(lang)
+    return [r + [""] + extra for r, extra in zip([head] + data, right)]
+
+def xl_note(text):
+    return f'<div class="card" style="margin-top:22px;padding:16px 22px;font:600 21px/1.45 Inter;color:#d6dae2;align-self:center">{text}</div>'
+
+def xl_tint(color):
+    return f"background:{color}1f;box-shadow:inset 0 0 0 2px {color};"
+
+def x_parts(lang):
+    rows = xl_rows(lang, [[L(lang,"Search code","Szukany kod","Gesuchter Code"), L(lang,"Price","Cena","Preis")], ["P103", "<b>" + L(lang,"2.80","2,80","2,80") + "</b>"], ["",""], ["",""], ["",""]])
+    css = {(r,0): xl_tint(XL_BLUE) for r in range(2,6)} | {(r,2): xl_tint(XL_GREEN) for r in range(2,6)} | {(2,4): xl_tint("#ff7a45"), (4,0): xl_tint(XL_BLUE) + "font-weight:800;", (4,2): xl_tint(XL_GREEN) + "font-weight:800;"}
+    cells = {(1,i):"hd" for i in (0,1,2,4,5)}
+    fbar = xl_fx(lang, '<b style="color:#ea580c">E2</b>', f'<b style="color:{XL_BLUE}">A2:A5</b>', f'<b style="color:{XL_GREEN}">C2:C5</b>')
+    part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
+    cards = (part(1, "#ff7a45", L(lang,"What to find","Czego szukasz","Was Sie suchen"), L(lang,"E2: the code P103","E2: kod P103","E2: der Code P103"))
+           + part(2, "#60a5fa", L(lang,"Where to look","Gdzie szukać","Wo gesucht wird"), L(lang,"A2:A5: the codes","A2:A5: kody","A2:A5: die Codes"))
+           + part(3, "#4ade80", L(lang,"What to return","Co zwrócić","Was zurückkommt"), L(lang,"C2:C5: the prices","C2:C5: ceny","C2:C5: die Preise")))
+    inner = xl_win(lang, rows, 6, cells, fbar, css) + f'<div class="row" style="margin-top:20px">{cards}</div>'
+    return frame("Excel", L(lang,"XLOOKUP needs three things","X.WYSZUKAJ potrzebuje trzech rzeczy","XVERWEIS braucht drei Angaben"), inner, lang)
+
+def x_notfound(lang):
+    nf = L(lang, "Not found", "Brak kodu", "Nicht gefunden")
+    rows = xl_rows(lang, [[L(lang,"Search code","Szukany kod","Gesuchter Code"), L(lang,"Price","Cena","Preis")], ["P109", f"<b>{nf}</b>"], ["",""], ["",""], ["",""]])
+    cells = {(1,i):"hd" for i in (0,1,2,4,5)} | {(2,5):"sel"}
+    fbar = xl_fx(lang, "E2", "A2:A5", "C2:C5", f'<b style="color:#ea580c">"{nf}"</b>')
+    err = L(lang, "#N/A", "#N/D!", "#NV")
+    inner = xl_win(lang, rows, 6, cells, fbar) + xl_note(L(lang,
+        f'P109 is not in the list. Without the fourth part you would see <b class="bad">{err}</b>.',
+        f'Kodu P109 nie ma na liście. Bez czwartej części zobaczysz <b class="bad">{err}</b>.',
+        f'P109 steht nicht in der Liste. Ohne die vierte Angabe sehen Sie <b class="bad">{err}</b>.'))
+    return frame("Excel", L(lang,"Show your own message","Pokaż własny komunikat","Eine eigene Meldung anzeigen"), inner, lang)
+
+def x_columns(lang):
+    head, data = xl_prices(lang)
+    rows = xl_rows(lang, [[L(lang,"Search code","Szukany kod","Gesuchter Code"), head[1], head[2]], ["P103", f"<b>{data[2][1]}</b>", f"<b>{data[2][2]}</b>"], ["","",""], ["","",""], ["","",""]])
+    cells = {(1,i):"hd" for i in (0,1,2,4,5,6)} | {(2,5):"sel", (2,6):"hl"}
+    css = {(r,c): xl_tint(XL_GREEN) for r in range(2,6) for c in (1,2)}
+    fbar = xl_fx(lang, "E2", "A2:A5", f'<b style="color:{XL_GREEN}">B2:C5</b>')
+    inner = xl_win(lang, rows, 7, cells, fbar, css) + xl_note(L(lang,
+        "One formula in F2 fills F2 and G2. Keep the cell to the right empty.",
+        "Jedna formuła w F2 wypełnia F2 i G2. Komórka po prawej musi być pusta.",
+        "Eine Formel in F2 füllt F2 und G2. Die Zelle rechts muss leer sein."))
+    return frame("Excel", L(lang,"Get two columns with one formula","Dwie kolumny jedną formułą","Zwei Spalten mit einer Formel"), inner, lang)
+
+def x_bands(lang):
+    head = L(lang, ["From quantity", "Discount"], ["Od ilości", "Rabat"], ["Ab Menge", "Rabatt"])
+    pc = L(lang, ["0%", "5%", "10%"], ["0%", "5%", "10%"], ["0 %", "5 %", "10 %"])
+    rows = [head + ["", L(lang,"Quantity","Ilość","Menge"), head[1]], ["1", pc[0], "", "25", f"<b>{pc[1]}</b>"], ["10", pc[1], "", "", ""], ["50", pc[2], "", "", ""]]
+    cells = {(1,i):"hd" for i in (0,1,3,4)} | {(2,4):"sel"}
+    css = {(3,0): xl_tint(XL_BLUE) + "font-weight:800;", (3,1): xl_tint(XL_GREEN) + "font-weight:800;", (2,3): xl_tint("#ff7a45")}
+    fbar = xl_fx(lang, "D2", "A2:A4", "B2:B4", "", '<b style="color:#ea580c">-1</b>')
+    inner = xl_win(lang, rows, 5, cells, fbar, css) + xl_note(L(lang,
+        "25 is not in column A, so −1 takes the next smaller value: 10.",
+        "Liczby 25 nie ma w kolumnie A, więc −1 bierze najbliższą mniejszą: 10.",
+        "25 steht nicht in Spalte A, also nimmt −1 den nächstkleineren Wert: 10."))
+    return frame("Excel", L(lang,"Find the right discount band","Znajdź właściwy próg rabatu","Die passende Rabattstufe finden"), inner, lang)
+
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
@@ -394,4 +476,5 @@ FIGS = {
   "simple-lms-small-team": [("essentials", l_essentials)],
   "track-employee-training-excel": [("tracker-table", tr_table), ("summary", tr_summary)],
   "private-tutor-admin": [("weekly-schedule", tu_week), ("weekly-routine", tu_routine)],
+  "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
 }

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use XLOOKUP in Excel, with simple examples | Sampios</title>
+  <meta name="description" content="Learn how to use XLOOKUP in Excel: find a price by code, show your own message, return two columns, find a discount band and fix the most common problems.">
+  <link rel="canonical" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/xlookup-excel-examples.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/guides/xlookup-excel-examples.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="How to use XLOOKUP in Excel, with simple examples | Sampios">
+  <meta property="og:description" content="Learn how to use XLOOKUP in Excel: find a price by code, show your own message, return two columns, find a discount band and fix the most common problems.">
+  <meta property="og:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/xlookup-excel-examples--share--en.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to use XLOOKUP in Excel, with simple examples",
+      "description": "Learn how to use XLOOKUP in Excel: find a price by code, show your own message, return two columns, find a discount band and fix the most common problems.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://sampios.com/guides/img/xlookup-excel-examples--share--en.jpg",
+      "mainEntityOfPage": "https://sampios.com/guides/xlookup-excel-examples.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sampios.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to use XLOOKUP in Excel, with simple examples",
+          "item": "https://sampios.com/guides/xlookup-excel-examples.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Products</a><a href="/guides/">Free Guides</a><a href="/#contact">Contact</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/xlookup-excel-examples.html" hreflang="en" lang="en" aria-current="page"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/xverweis-excel-beispiele.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></p>
+    <article>
+      <h1>How to use XLOOKUP in Excel, with simple examples</h1>
+      <p class="meta">By Samuel Sule · Updated <time datetime="2026-12-08">8 December 2026</time> · <a href="https://sampios.com/pl/poradniki/x-wyszukaj-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Czytaj po polsku</a></p>
+      <p class="lead">XLOOKUP finds a value in one column and returns the matching value from another column. You tell it three things: what to find, where to look and what to return. For example, <code>=XLOOKUP(E2, A2:A5, C2:C5)</code> finds the code in E2 and shows its price.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/xlookup-en-poster.jpg"><source src="/guides/media/xlookup-en.mp4" type="video/mp4"></video><figcaption>▶ Watch: find a price, add your own message and return two columns (30 seconds, no sound).</figcaption></figure>
+
+<h2>What does XLOOKUP do?</h2>
+<p>Think of a price list. You know the product code and you want the price, without reading the list line by line. All the examples below use this small list. Type it into columns A to C if you want to follow along.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Code</b></td><td><b>Product</b></td><td><b>Price</b></td></tr><tr><td>2</td><td>P101</td><td>Notebook</td><td>4.50</td></tr><tr><td>3</td><td>P102</td><td>Pen</td><td>1.20</td></tr><tr><td>4</td><td>P103</td><td>Folder</td><td>2.80</td></tr><tr><td>5</td><td>P104</td><td>Stapler</td><td>6.90</td></tr></tbody></table>
+<p>XLOOKUP is available in Microsoft 365, Excel 2021, Excel 2024 and Excel for the web. It is not available in Excel 2016 or Excel 2019. In Polish Excel it is called X.WYSZUKAJ, and in German Excel XVERWEIS.</p>
+
+<h2>How do I use XLOOKUP, step by step?</h2>
+<ol>
+<li>In cell E2, type the code you are looking for: <b>P103</b>.</li>
+<li>Click cell F2 and type <code>=XLOOKUP(</code></li>
+<li>Click E2 (what to find) and type a comma.</li>
+<li>Select A2 to A5 (where to look) and type a comma.</li>
+<li>Select C2 to C5 (what to return), close the bracket and press <b>Enter</b>.</li>
+</ol>
+<pre><code>=XLOOKUP(E2, A2:A5, C2:C5)</code></pre>
+<p>F2 shows <b>4.50</b> for P101, <b>2.80</b> for P103, and so on. Change the code in E2 and the price changes with it. If your computer uses a comma for decimals, Excel usually expects semicolons (;) instead of commas inside formulas.</p>
+<p>To avoid typing mistakes in E2, you can offer the codes in a list. See how to <a href="/guides/excel-time-saving-features.html">make a drop-down list and save time in Excel</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--three-parts--en.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--three-parts--en.webp" alt="XLOOKUP needs three things: what to find, where to look and what to return." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>XLOOKUP needs three things: what to find, where to look and what to return.</figcaption></figure>
+
+<h2>How do I show a message instead of #N/A?</h2>
+<p>If the code is not in the list, Excel shows the error <b>#N/A</b>, which means "not available". Add a fourth part with your own words, in quotation marks:</p>
+<pre><code>=XLOOKUP(E2, A2:A5, C2:C5, "Not found")</code></pre>
+<p>Now the unknown code P109 shows <b>Not found</b>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--not-found--en.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--not-found--en.webp" alt="The fourth part of the formula is your own message for a missing code." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>The fourth part of the formula is your own message for a missing code.</figcaption></figure>
+
+<h2>Can XLOOKUP return two columns, or look to the left?</h2>
+<p>Yes, both. To get the product name and the price together, select two columns as the part to return:</p>
+<pre><code>=XLOOKUP(E2, A2:A5, B2:C5)</code></pre>
+<p>The result fills F2 and the cell to its right, G2. Keep G2 empty, otherwise Excel shows an error because it has no room.</p>
+<p>XLOOKUP can also look to the left. This formula searches the product names in column B and returns the code from column A. The answer is <b>P104</b>:</p>
+<pre><code>=XLOOKUP("Stapler", B2:B5, A2:A5)</code></pre>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--two-columns--en.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--two-columns--en.webp" alt="One formula returns the product name and the price." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>One formula returns the product name and the price.</figcaption></figure>
+
+<h2>How do I find a discount band?</h2>
+<p>Sometimes there is no exact match. Say you give 0% discount from 1 item, 5% from 10 items and 10% from 50 items. On a new sheet, put the quantities 1, 10, 50 in A2 to A4, the discounts in B2 to B4 and the order quantity in D2.</p>
+<pre><code>=XLOOKUP(D2, A2:A4, B2:B4, , -1)</code></pre>
+<p>The two commas in a row leave the message part empty. The <b>-1</b> means: if there is no exact match, use the next smaller value. An order of 25 gets <b>5%</b>. To turn that into a price, read <a href="/guides/percentages-discounts-made-simple.html">how to work out a discount with percentages</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/xlookup-excel-examples--discount-bands--en.webp" target="_blank" rel="noopener"><img src="/guides/img/xlookup-excel-examples--discount-bands--en.webp" alt="With −1, XLOOKUP takes the next smaller value when there is no exact match." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>With −1, XLOOKUP takes the next smaller value when there is no exact match.</figcaption></figure>
+
+<h2>XLOOKUP or VLOOKUP?</h2>
+<p>VLOOKUP (short for "vertical lookup") is the older function. It searches only the first column of a range, returns from a column to the right, and asks you to count which column you want. XLOOKUP lets you select the columns directly and looks for an exact match unless you ask for something else. If a colleague has Excel 2016 or 2019, VLOOKUP is the safer choice for a shared file.</p>
+
+<h2>Why does my XLOOKUP not work?</h2>
+<ul>
+<li><b>#NAME?</b> Check the spelling. Your Excel version may also be too old for XLOOKUP.</li>
+<li><b>#N/A although the value is there:</b> look for extra spaces, or a number stored as text in one of the two places.</li>
+<li><b>Wrong or missing results:</b> the two ranges must cover the same rows, for example A2:A5 and C2:C5.</li>
+<li><b>Errors after copying the formula down:</b> lock the ranges with dollar signs, like <code>$A$2:$A$5</code>. On Windows, press <b>F4</b> while typing the range.</li>
+<li><b>The code appears twice:</b> XLOOKUP returns the first one it finds.</li>
+</ul>
+<p>The same idea works for staff lists, for example when you <a href="/guides/track-employee-training-excel.html">track employee training in Excel</a> and want to look up a person's team.</p>
+<aside class="cta">
+        <h2>Want help with your own spreadsheet?</h2>
+        <p>Sampios Freelancing coaches Excel online and on site. Bring the list you work with and we can build the lookup on it together.</p>
+        <p><a class="button" href="/#contact">Get in touch</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>More guides</h2>
+      <ul>
+      <li><a href="/guides/excel-time-saving-features.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel features that save time every day, with the steps</span></a></li>
+      <li><a href="/guides/track-employee-training-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to track employee training in Excel, and when to move to an app</span></a></li>
+      <li><a href="/guides/percentages-discounts-made-simple.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Percentages made simple: discounts, increases and how to check a price</span></a></li>
+      <li><a href="/guides/common-english-mistakes.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 common English mistakes and how to fix them</span></a></li>
+      <li><a href="/guides/articulate-storyline-basics.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline basics: triggers, states and publishing to SCORM</span></a></li>
+      <li><a href="/guides/health-tip-shorts-responsibly.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to make health-tip Shorts responsibly: sources, wording and YouTube&#x27;s rules</span></a></li>
+      <li><a href="/guides/faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to make faceless YouTube Shorts without showing your face</span></a></li>
+      <li><a href="/guides/simple-lms-small-team.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>A simple LMS for a small team: what you really need</span></a></li>
+      <li><a href="/guides/private-tutor-admin.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Admin tips for private tutors: scheduling, payments and parent reports</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
