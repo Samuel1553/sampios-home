@@ -1619,6 +1619,30 @@
   "pl": "Tak. Możesz przechowywać faktury i paragony oraz dodawać tagi, np. do odliczenia od podatku. Aplikacja nie zastępuje księgowego.",
   "de": "Ja. Sie können Rechnungen ebenso wie Belege aufbewahren und Tags wie steuerlich absetzbar hinzufügen. Die App ersetzt nicht Ihre Buchhaltung."
  },
+ "Install on Android": {
+  "pl": "Zainstaluj na Androidzie",
+  "de": "Auf Android installieren"
+ },
+ "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> in Chrome auf Ihrem Handy."
+ },
+ "Tap <b>Install app</b>, then <b>Install</b>. There are no download warnings.": {
+  "pl": "Dotknij <b>Install app</b>, a potem <b>Zainstaluj</b>. Bez ostrzeżeń przy pobieraniu.",
+  "de": "Tippen Sie auf <b>Install app</b> und dann auf <b>Installieren</b>. Es erscheinen keine Download-Warnungen."
+ },
+ "Open Receipt Vault from its new icon and sign in.": {
+  "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
+  "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
+ },
+ "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
+  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
+  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
+ },
+ "Open it in your browser, or install it on your phone in one tap. Early access is free.": {
+  "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Wczesny dostęp jest bezpłatny.",
+  "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Der frühe Zugang ist kostenlos."
+ },
  "Open Receipt Vault": {
   "pl": "Otwórz Receipt Vault",
   "de": "Receipt Vault öffnen"
@@ -1675,26 +1699,6 @@
   "pl": "Aplikacja na Androida",
   "de": "Android-App"
  },
- "Tap <b>Download for Android</b> on your phone.": {
-  "pl": "Dotknij <b>Pobierz na Androida</b> na telefonie.",
-  "de": "Tippen Sie auf dem Handy auf <b>Für Android herunterladen</b>."
- },
- "Open the downloaded file. If your phone asks, allow your browser to install apps.": {
-  "pl": "Otwórz pobrany plik. Jeśli telefon zapyta, zezwól przeglądarce na instalowanie aplikacji.",
-  "de": "Öffnen Sie die heruntergeladene Datei. Wenn Ihr Handy fragt, erlauben Sie Ihrem Browser, Apps zu installieren."
- },
- "Tap <b>Install</b>, open the app and sign in.": {
-  "pl": "Dotknij <b>Zainstaluj</b>, otwórz aplikację i zaloguj się.",
-  "de": "Tippen Sie auf <b>Installieren</b>, öffnen Sie die App und melden Sie sich an."
- },
- "Download for Android": {
-  "pl": "Pobierz na Androida",
-  "de": "Für Android herunterladen"
- },
- "Google Play version coming soon.": {
-  "pl": "Wersja w Google Play już wkrótce.",
-  "de": "Die Version für Google Play folgt bald."
- },
  "iPhone and iPad": {
   "pl": "iPhone i iPad",
   "de": "iPhone und iPad"
@@ -1742,10 +1746,6 @@
  "Ready to try it?": {
   "pl": "Chcesz wypróbować?",
   "de": "Bereit zum Ausprobieren?"
- },
- "Open it in your browser, or download the Android app. Early access is free.": {
-  "pl": "Otwórz ją w przeglądarce albo pobierz aplikację na Androida. Wczesny dostęp jest bezpłatny.",
-  "de": "Öffnen Sie sie im Browser oder laden Sie die Android-App herunter. Der frühe Zugang ist kostenlos."
  },
  "Keep receipts and invoices safe in one app, in your browser or on Android. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
   "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji, w przeglądarce lub na Androidzie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
