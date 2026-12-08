@@ -1,4 +1,4 @@
-/* Light theme. Dark stays the default; visitors can switch with the button in the header. */
+/* Light theme. Dark stays the default; visitors can switch with the menu in the header. */
 html[data-theme="light"]{color-scheme:light;--bg:#f6f7f9;--panel:#ffffff;--panel-2:#eceff4;--line:#d6dbe3;--text:#14171c;--muted:#515b6b;--accent-2:#a85d00;--ok:#0d7f53;--bad:#c23232}
 html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="light"] body{background:var(--bg);color:var(--text)}
@@ -55,7 +55,19 @@ html[data-theme="light"] .figs div{background:#fff}
 html[data-theme="light"] .bar .top,html[data-theme="light"] .fixes .card p{color:#2b313c}
 html[data-theme="light"] .bar .track{background:#dfe3ea}
 html[data-theme="light"] .fixes .n{background:#fff3e0}
-/* Theme switch button */
-.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:0 12px;margin-left:12px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--text);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
-.theme-toggle:hover{border-color:var(--muted)}
-.theme-toggle:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+/* Theme dropdown (Light / Dark / Auto) */
+.theme-dd{position:relative;display:inline-block;margin-left:12px;font:600 14px Inter,system-ui,sans-serif}
+.theme-dd summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--text);cursor:pointer;white-space:nowrap}
+.theme-dd summary::-webkit-details-marker{display:none}
+.theme-dd summary:hover{border-color:var(--muted)}
+.theme-dd summary:focus-visible,.theme-dd button:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.theme-dd .caret{font-size:11px;opacity:.7}
+.theme-dd ul{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;margin:0;padding:6px;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.35);z-index:60}
+.theme-dd li{margin:0}
+.theme-dd li button{display:block;white-space:nowrap;line-height:1.2;width:100%;min-height:44px;padding:0 12px;text-align:left;border:0;border-radius:7px;background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.theme-dd li button:hover{background:var(--panel-2)}
+.theme-dd li button[aria-checked="true"]{color:var(--accent-2)}
+.theme-dd li button[aria-checked="true"]::after{content:" ✓"}
+header .theme-dd{order:1}
+header .lang-dd{order:2}
+@media (max-width:600px){header .theme-dd{order:0;margin-left:auto}header .lang-dd{order:1;margin-left:8px}header nav{order:2}}
