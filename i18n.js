@@ -647,9 +647,9 @@
   "pl": "<b>Formularze kontaktowe i wczesnego dostępu:</b> Twoje imię i nazwisko, e-mail i wiadomość, aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
   "de": "<b>Kontakt- und Früh-Zugang-Formulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht, um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
  },
- "<b>Sampi, the chat assistant:</b> your questions are sent to our AI provider, Anthropic, to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
-  "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do naszego dostawcy AI, firmy Anthropic, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać w czacie danych osobowych.",
-  "de": "<b>Sampi, der Chat-Assistent:</b> Ihre Fragen werden an unseren KI-Anbieter Anthropic gesendet, um die Antwort zu verfassen. Wir speichern das Gespräch nicht. Zur Missbrauchsvermeidung zählen wir die Fragen pro Besucher und Tag mithilfe eines Einweg-Codes, der aus Ihrer IP-Adresse gebildet wird (die Adresse selbst speichern wir nie); diese Zähler werden nach 2 Tagen gelöscht. Bitte geben Sie im Chat keine persönlichen Daten an."
+ "<b>Sampi, the chat assistant:</b> your questions are sent to a specialised AI service that works on our behalf to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
+  "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do wyspecjalizowanej usługi AI, która działa w naszym imieniu, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać danych osobowych w czacie.",
+  "de": "<b>Sampi, der Chat-Assistent:</b> Ihre Fragen werden an einen spezialisierten KI-Dienst gesendet, der in unserem Auftrag die Antwort verfasst. Wir speichern das Gespräch nicht. Zur Missbrauchsvermeidung zählen wir die Fragen pro Besucher und Tag mithilfe eines Einweg-Codes, der aus Ihrer IP-Adresse gebildet wird (die Adresse selbst speichern wir nie); diese Zähler werden nach 2 Tagen gelöscht. Bitte geben Sie im Chat keine persönlichen Daten an."
  },
  "<b>Advertisers:</b> business name, email, ad text, picture and website address, to review, show and report on your ad, and for our accounts. Payments are handled by Stripe; we never see your full card number. Booking and invoice records are kept as long as the law requires for accounting (in Poland, generally 5 years). Ad pictures are deleted 30 days after the ad ends, or straight away if the ad is not approved.": {
   "pl": "<b>Reklamodawcy:</b> nazwa firmy, e-mail, tekst reklamy, obraz i adres strony, aby sprawdzić, wyświetlać i raportować Twoją reklamę oraz na potrzeby naszej księgowości. Płatności obsługuje Stripe; nigdy nie widzimy pełnego numeru Twojej karty. Zapisy zamówień i faktur przechowujemy tak długo, jak wymaga tego prawo księgowe (w Polsce zwykle 5 lat). Obrazy reklam są usuwane 30 dni po zakończeniu reklamy lub od razu, jeśli reklama nie zostanie zatwierdzona.",
@@ -1587,9 +1587,9 @@
   "pl": "Warto wiedzieć",
   "de": "Gut zu wissen"
  },
- "Automatic reading sends the photo or email text to an AI service (Claude, made by Anthropic) so it can read the receipt. Always check the details before you save.": {
-  "pl": "Automatyczne odczytywanie wysyła zdjęcie lub treść e-maila do usługi AI (Claude, firmy Anthropic), aby odczytać paragon. Zawsze sprawdź dane przed zapisaniem.",
-  "de": "Beim automatischen Auslesen werden das Foto oder der E-Mail-Text an einen KI-Dienst (Claude von Anthropic) gesendet, damit er den Beleg lesen kann. Prüfen Sie die Angaben immer, bevor Sie speichern."
+ "Automatic reading can make mistakes, so always check the details before you save.": {
+  "pl": "Automatyczne odczytywanie może się pomylić, dlatego zawsze sprawdź dane przed zapisaniem.",
+  "de": "Das automatische Auslesen kann Fehler machen, prüfen Sie die Angaben daher immer, bevor Sie speichern."
  },
  "Sampios Receipt Vault helps you keep records. It is not tax, legal or accounting advice.": {
   "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
@@ -1618,6 +1618,30 @@
  "Yes. You can keep invoices as well as receipts and add tags such as tax deductible. It does not replace your accountant.": {
   "pl": "Tak. Możesz przechowywać faktury i paragony oraz dodawać tagi, np. do odliczenia od podatku. Aplikacja nie zastępuje księgowego.",
   "de": "Ja. Sie können Rechnungen ebenso wie Belege aufbewahren und Tags wie steuerlich absetzbar hinzufügen. Die App ersetzt nicht Ihre Buchhaltung."
+ },
+ "Install on Android": {
+  "pl": "Zainstaluj na Androidzie",
+  "de": "Auf Android installieren"
+ },
+ "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> in Chrome auf Ihrem Handy."
+ },
+ "Tap <b>Install app</b>, then <b>Install</b>. There are no download warnings.": {
+  "pl": "Dotknij <b>Install app</b>, a potem <b>Zainstaluj</b>. Bez ostrzeżeń przy pobieraniu.",
+  "de": "Tippen Sie auf <b>Install app</b> und dann auf <b>Installieren</b>. Es erscheinen keine Download-Warnungen."
+ },
+ "Open Receipt Vault from its new icon and sign in.": {
+  "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
+  "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
+ },
+ "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
+  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
+  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
+ },
+ "Open it in your browser, or install it on your phone in one tap. Early access is free.": {
+  "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Wczesny dostęp jest bezpłatny.",
+  "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Der frühe Zugang ist kostenlos."
  },
  "Open Receipt Vault": {
   "pl": "Otwórz Receipt Vault",
@@ -1675,26 +1699,6 @@
   "pl": "Aplikacja na Androida",
   "de": "Android-App"
  },
- "Tap <b>Download for Android</b> on your phone.": {
-  "pl": "Dotknij <b>Pobierz na Androida</b> na telefonie.",
-  "de": "Tippen Sie auf dem Handy auf <b>Für Android herunterladen</b>."
- },
- "Open the downloaded file. If your phone asks, allow your browser to install apps.": {
-  "pl": "Otwórz pobrany plik. Jeśli telefon zapyta, zezwól przeglądarce na instalowanie aplikacji.",
-  "de": "Öffnen Sie die heruntergeladene Datei. Wenn Ihr Handy fragt, erlauben Sie Ihrem Browser, Apps zu installieren."
- },
- "Tap <b>Install</b>, open the app and sign in.": {
-  "pl": "Dotknij <b>Zainstaluj</b>, otwórz aplikację i zaloguj się.",
-  "de": "Tippen Sie auf <b>Installieren</b>, öffnen Sie die App und melden Sie sich an."
- },
- "Download for Android": {
-  "pl": "Pobierz na Androida",
-  "de": "Für Android herunterladen"
- },
- "Google Play version coming soon.": {
-  "pl": "Wersja w Google Play już wkrótce.",
-  "de": "Die Version für Google Play folgt bald."
- },
  "iPhone and iPad": {
   "pl": "iPhone i iPad",
   "de": "iPhone und iPad"
@@ -1742,10 +1746,6 @@
  "Ready to try it?": {
   "pl": "Chcesz wypróbować?",
   "de": "Bereit zum Ausprobieren?"
- },
- "Open it in your browser, or download the Android app. Early access is free.": {
-  "pl": "Otwórz ją w przeglądarce albo pobierz aplikację na Androida. Wczesny dostęp jest bezpłatny.",
-  "de": "Öffnen Sie sie im Browser oder laden Sie die Android-App herunter. Der frühe Zugang ist kostenlos."
  },
  "Keep receipts and invoices safe in one app, in your browser or on Android. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
   "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji, w przeglądarce lub na Androidzie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
@@ -2059,9 +2059,9 @@
   "pl": "Zestawienie wysłane na Twoją skrzynkę",
   "de": "Aufstellung direkt in Ihr Postfach"
  },
- "Last updated: 7 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 7 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 7. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ "Last updated: 8 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 8 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 8. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
  },
  "Free tool for small and medium businesses. No sign-up.": {
   "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
@@ -2155,9 +2155,9 @@
   "pl": "Podczas rozmowy wspólnie przeglądamy Twoje liczby i ustalamy, które rozwiązanie warto wdrożyć najpierw. Bez zobowiązań.",
   "de": "Im Gespräch sehen wir uns Ihre Zahlen gemeinsam an und vereinbaren, welche Lösung sich zuerst lohnt. Unverbindlich."
  },
- "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). For the Sampios Business Leak Calculator emails: n8n (our email automation), Google (our lead list in Google Sheets), Brevo (sending the emails), OpenAI (drafting the first email from your numbers; your email address is not sent to it) and Telegram (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
-  "pl": "Netlify (hosting strony, formularze i przechowywanie danych), Anthropic (odpowiedzi czatu), Stripe (płatności). Przy e-mailach z Sampios Business Leak Calculator: n8n (nasza automatyzacja e-maili), Google (nasza lista kontaktów w Arkuszach Google), Brevo (wysyłka e-maili), OpenAI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) i Telegram (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym z zabezpieczeniami wymaganymi przez prawo.",
-  "de": "Netlify (Hosting der Website, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Für die E-Mails des Sampios Business Leak Calculator: n8n (unsere E-Mail-Automatisierung), Google (unsere Kontaktliste in Google Sheets), Brevo (Versand der E-Mails), OpenAI (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und Telegram (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien."
+ "A website hosting provider (hosting, forms and storage), an AI service (chat answers) and Stripe (payments). For the Sampios Business Leak Calculator emails: an email automation service, a spreadsheet service (our lead list), an email sending service, an AI service (drafting the first email from your numbers; your email address is not sent to it) and a messaging service (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law. You can ask us for the names of these providers at any time by emailing support@sampios.com.": {
+  "pl": "Dostawca hostingu strony (hosting, formularze i przechowywanie danych), usługa AI (odpowiedzi czatu) oraz Stripe (płatności). Przy e-mailach z Sampios Business Leak Calculator: usługa automatyzacji e-maili, usługa arkuszy kalkulacyjnych (nasza lista kontaktów), usługa wysyłki e-maili, usługa AI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) oraz komunikator (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, z zabezpieczeniami wymaganymi przez prawo. W każdej chwili możesz poprosić nas o nazwy tych dostawców, pisząc na support@sampios.com.",
+  "de": "Ein Website-Hosting-Anbieter (Hosting, Formulare und Speicherung), ein KI-Dienst (Chat-Antworten) und Stripe (Zahlungen). Für die E-Mails des Sampios Business Leak Calculator: ein E-Mail-Automatisierungsdienst, ein Tabellendienst (unsere Kontaktliste), ein E-Mail-Versanddienst, ein KI-Dienst (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und ein Messaging-Dienst (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien. Sie können uns jederzeit unter support@sampios.com nach den Namen dieser Anbieter fragen."
  },
  "<b>Sampios Business Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
   "pl": "<b>Sampios Business Leak Calculator:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
