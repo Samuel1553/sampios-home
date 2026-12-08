@@ -2,11 +2,120 @@
 // English text stays in the HTML (so search engines and no-script visitors see it). This file swaps it for
 // Polish or German. To add or change a translation, edit the TEXT table below: the English sentence is the key.
 // Elements marked data-t are translated; data-ta="placeholder,aria-label" translates those attributes;
+// data-lsrc="/img/x--{l}.webp" loads the picture made for the chosen language (en, pl or de).
 // data-href-pl="/pl/poradniki/" (and data-href-de="/de/ratgeber/") send Polish (German) visitors to their version of a link.
 (function () {
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Overview": {
+  "pl": "Przegląd",
+  "de": "Überblick"
+ },
+ "Topic to video": {
+  "pl": "Od tematu do filmu",
+  "de": "Vom Thema zum Video"
+ },
+ "Long videos": {
+  "pl": "Długie filmy",
+  "de": "Lange Videos"
+ },
+ "Assign courses": {
+  "pl": "Przypisywanie kursów",
+  "de": "Kurse zuweisen"
+ },
+ "Quizzes and skills": {
+  "pl": "Quizy i umiejętności",
+  "de": "Quizze und Kompetenzen"
+ },
+ "Payments": {
+  "pl": "Płatności",
+  "de": "Zahlungen"
+ },
+ "Parent reports": {
+  "pl": "Raporty dla rodziców",
+  "de": "Elternberichte"
+ },
+ "QR poster": {
+  "pl": "Plakat QR",
+  "de": "QR-Plakat"
+ },
+ "Staff PIN": {
+  "pl": "PIN personelu",
+  "de": "Personal-PIN"
+ },
+ "Three numbers": {
+  "pl": "Trzy liczby",
+  "de": "Drei Zahlen"
+ },
+ "Three fixes": {
+  "pl": "Trzy rozwiązania",
+  "de": "Drei Lösungen"
+ },
+ "Long 8–15 minute YouTube videos with chapters": {
+  "pl": "Długie, 8–15-minutowe filmy na YouTube z rozdziałami",
+  "de": "Lange YouTube-Videos von 8–15 Minuten mit Kapiteln"
+ },
+ "Faceless Video: a short vertical video and a long YouTube video with chapters": {
+  "pl": "Faceless Video: krótki pionowy film i długi film na YouTube z rozdziałami",
+  "de": "Faceless Video: ein kurzes Hochformat-Video und ein langes YouTube-Video mit Kapiteln"
+ },
+ "Demo: from one topic to an AI script and a finished short video": {
+  "pl": "Demo: od jednego tematu do skryptu AI i gotowego krótkiego filmu",
+  "de": "Demo: von einem Thema zum KI-Skript und fertigen Kurzvideo"
+ },
+ "Demo: a long YouTube video with chapters, a custom thumbnail and SEO text": {
+  "pl": "Demo: długi film na YouTube z rozdziałami, własną miniaturą i tekstami SEO",
+  "de": "Demo: ein langes YouTube-Video mit Kapiteln, eigenem Thumbnail und SEO-Texten"
+ },
+ "MiniLearning Suite: a team training dashboard with courses and progress": {
+  "pl": "MiniLearning Suite: pulpit szkoleń zespołu z kursami i postępami",
+  "de": "MiniLearning Suite: Schulungsübersicht für Teams mit Kursen und Fortschritt"
+ },
+ "Demo: assign a course to a team and see who has finished": {
+  "pl": "Demo: przypisz kurs zespołowi i zobacz, kto go ukończył",
+  "de": "Demo: einem Team einen Kurs zuweisen und sehen, wer fertig ist"
+ },
+ "Demo: a quiz question and a skills overview for the team": {
+  "pl": "Demo: pytanie z quizu i przegląd umiejętności zespołu",
+  "de": "Demo: eine Quizfrage und eine Kompetenzübersicht des Teams"
+ },
+ "Tutor Companion: a weekly lesson schedule": {
+  "pl": "Tutor Companion: tygodniowy plan lekcji",
+  "de": "Tutor Companion: ein Wochenplan mit Unterrichtsstunden"
+ },
+ "Demo: see which students have paid this month": {
+  "pl": "Demo: zobacz, którzy uczniowie zapłacili w tym miesiącu",
+  "de": "Demo: sehen, welche Schüler diesen Monat bezahlt haben"
+ },
+ "Demo: lesson notes turned into a progress report for parents": {
+  "pl": "Demo: notatki z lekcji zamienione w raport postępów dla rodziców",
+  "de": "Demo: Stundennotizen werden zum Fortschrittsbericht für Eltern"
+ },
+ "e-Loyalty Card: a digital stamp card on a phone and a list of regular customers": {
+  "pl": "e-Loyalty Card: cyfrowa karta z pieczątkami w telefonie i lista stałych klientów",
+  "de": "e-Loyalty Card: eine digitale Stempelkarte auf dem Handy und eine Liste der Stammkunden"
+ },
+ "Demo: customers scan the shop's QR poster to open their card": {
+  "pl": "Demo: klienci skanują plakat QR sklepu, aby otworzyć swoją kartę",
+  "de": "Demo: Kunden scannen das QR-Plakat des Geschäfts, um ihre Karte zu öffnen"
+ },
+ "Demo: staff enter a short PIN to add a stamp": {
+  "pl": "Demo: personel wpisuje krótki PIN, aby dodać pieczątkę",
+  "de": "Demo: Das Personal gibt eine kurze PIN ein, um einen Stempel hinzuzufügen"
+ },
+ "Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies": {
+  "pl": "Revenue Leak Calculator: miesięczny i roczny przychód tracony przez wolne odpowiedzi",
+  "de": "Revenue Leak Calculator: monatlicher und jährlicher Umsatzverlust durch langsame Antworten"
+ },
+ "Demo: enter three numbers and see the result": {
+  "pl": "Demo: wpisz trzy liczby i zobacz wynik",
+  "de": "Demo: drei Zahlen eingeben und das Ergebnis sehen"
+ },
+ "Demo: three simple fixes to reply faster": {
+  "pl": "Demo: trzy proste sposoby na szybsze odpowiedzi",
+  "de": "Demo: drei einfache Schritte für schnellere Antworten"
+ },
  "Discount": {
   "pl": "Rabat",
   "de": "Rabatt"
@@ -2319,6 +2428,11 @@
     for (var k = 0; k < links.length; k++) {
       var l = links[k]; if (l.__href === undefined) l.__href = l.getAttribute("href");
       l.setAttribute("href", l.getAttribute("data-href-" + lang) || l.__href);
+    }
+    var pics = document.querySelectorAll("[data-lsrc]");
+    for (var p = 0; p < pics.length; p++) {
+      var want = pics[p].getAttribute("data-lsrc").replace("{l}", lang);
+      if (pics[p].getAttribute("src") !== want) pics[p].setAttribute("src", want);
     }
     document.documentElement.lang = lang;
     var m = META[location.pathname === "/index.html" ? "/" : location.pathname.replace(/\/$/, "") || "/"];

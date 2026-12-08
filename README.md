@@ -45,3 +45,7 @@ Data (ads, pictures, counters) is kept in Netlify Blobs (built into Netlify; no 
 In `netlify/lib/ads.mjs` (`PACKAGES`), on `advertise.html` and in `netlify/lib/knowledge.mjs`. Change all three together.
 
 `npm test` runs the checks in `scripts/test.mjs`.
+
+## Product pictures (home page)
+
+`img/products/<product>--{overview,demo1,demo2}--{en,pl,de}.webp` are illustrations made by `tools/guide-visuals/products.py` (run: `python3 products.py img/products`). The small buttons under each picture switch between them (site.js); i18n.js swaps the picture language through `data-lsrc`.

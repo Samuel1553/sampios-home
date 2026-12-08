@@ -131,6 +131,18 @@
     .sub { text-align:center; color:var(--muted); margin:0 0 26px; }
     .products { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
     .product { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px; display:flex; flex-direction:column; gap:10px; }
+    .pmedia { margin:-8px -8px 6px; }
+    .pm { margin:0; border-radius:10px; overflow:hidden; border:1px solid var(--line); background:#0f1115; }
+    .pm img { display:block; width:100%; height:auto; aspect-ratio:1200/750; }
+    .pm + .pm { display:none; }
+    .pm-tabs { display:none; gap:6px; flex-wrap:wrap; margin-top:10px; }
+    .pmedia.ready .pm { display:none; }
+    .pmedia.ready .pm.on { display:block; }
+    .pmedia.ready .pm-tabs { display:flex; }
+    .pm-tabs button { width:auto; margin:0; padding:6px 12px; font:600 13px Inter,system-ui,sans-serif; color:var(--muted); background:var(--panel-2); border:1px solid var(--line); border-radius:999px; cursor:pointer; }
+    .pm-tabs button:hover { color:var(--text); border-color:#3a4150; }
+    .pm-tabs button[aria-pressed="true"] { color:#fff; background:#2a1d12; border-color:#6b4a1f; }
+    .pm-tabs button:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; }
     .product .thumb { width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); margin-bottom:6px; }
     .product h3 { margin:0; font-size:22px; }
     .tag { align-self:flex-start; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--line); }
@@ -250,7 +262,12 @@
       <p class="sub" data-t>Each one does one job well.</p>
       <div class="products">
         <div class="product">
-          <img class="thumb" src="/img/products/product-faceless-video--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <div class="pmedia">
+            <figure class="pm"><img src="/img/products/faceless-video--overview--en.webp" data-lsrc="/img/products/faceless-video--overview--{l}.webp" alt="Faceless Video: a short vertical video and a long YouTube video with chapters" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/faceless-video--demo1--en.webp" data-lsrc="/img/products/faceless-video--demo1--{l}.webp" alt="Demo: from one topic to an AI script and a finished short video" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/faceless-video--demo2--en.webp" data-lsrc="/img/products/faceless-video--demo2--{l}.webp" alt="Demo: a long YouTube video with chapters, a custom thumbnail and SEO text" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <div class="pm-tabs" role="group" aria-label="Faceless Video app"><button type="button" data-t>Overview</button><button type="button" data-t>Topic to video</button><button type="button" data-t>Long videos</button></div>
+          </div>
           <span class="tag live" data-t>Available now</span>
           <h3>Sampios Faceless Video</h3>
           <p data-t>Turn any topic into a ready-to-post short video for YouTube Shorts, TikTok and Instagram Reels.</p>
@@ -258,6 +275,7 @@
             <li data-t>Original AI scripts with a strong hook</li>
             <li data-t>Natural AI voices, pictures and captions</li>
             <li data-t>Moving and talking scenes, and your own style</li>
+            <li data-t>Long 8–15 minute YouTube videos with chapters</li>
           </ul>
           <div class="row">
             <a class="button" href="https://video.sampios.com/" data-t>Start free</a>
@@ -265,7 +283,12 @@
           </div>
         </div>
         <div class="product">
-          <img class="thumb" src="/img/products/product-minilearning--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <div class="pmedia">
+            <figure class="pm"><img src="/img/products/minilearning--overview--en.webp" data-lsrc="/img/products/minilearning--overview--{l}.webp" alt="MiniLearning Suite: a team training dashboard with courses and progress" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/minilearning--demo1--en.webp" data-lsrc="/img/products/minilearning--demo1--{l}.webp" alt="Demo: assign a course to a team and see who has finished" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/minilearning--demo2--en.webp" data-lsrc="/img/products/minilearning--demo2--{l}.webp" alt="Demo: a quiz question and a skills overview for the team" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <div class="pm-tabs" role="group" aria-label="MiniLearning Suite"><button type="button" data-t>Overview</button><button type="button" data-t>Assign courses</button><button type="button" data-t>Quizzes and skills</button></div>
+          </div>
           <span class="tag soon" data-t>Early access</span>
           <h3>Sampios MiniLearning Suite</h3>
           <p data-t>A simple, affordable training solution for startups, small businesses and departmental teams: courses, learners, quizzes and records in one place.</p>
@@ -289,7 +312,12 @@
           </form>
         </div>
         <div class="product">
-          <img class="thumb" src="/img/products/product-tutor-companion--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <div class="pmedia">
+            <figure class="pm"><img src="/img/products/tutor--overview--en.webp" data-lsrc="/img/products/tutor--overview--{l}.webp" alt="Tutor Companion: a weekly lesson schedule" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/tutor--demo1--en.webp" data-lsrc="/img/products/tutor--demo1--{l}.webp" alt="Demo: see which students have paid this month" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/tutor--demo2--en.webp" data-lsrc="/img/products/tutor--demo2--{l}.webp" alt="Demo: lesson notes turned into a progress report for parents" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <div class="pm-tabs" role="group" aria-label="Tutor Companion"><button type="button" data-t>Overview</button><button type="button" data-t>Payments</button><button type="button" data-t>Parent reports</button></div>
+          </div>
           <span class="tag soon" data-t>Early access</span>
           <h3>Sampios Tutor Companion</h3>
           <p data-t>A calm workspace for private tutors: your students, lessons, payments and progress notes in one place, so admin stops eating your evenings.</p>
@@ -303,7 +331,12 @@
           </div>
         </div>
         <div class="product">
-          <img class="thumb" src="/img/products/product-e-loyalty--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <div class="pmedia">
+            <figure class="pm"><img src="/img/products/loyalty--overview--en.webp" data-lsrc="/img/products/loyalty--overview--{l}.webp" alt="e-Loyalty Card: a digital stamp card on a phone and a list of regular customers" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/loyalty--demo1--en.webp" data-lsrc="/img/products/loyalty--demo1--{l}.webp" alt="Demo: customers scan the shop's QR poster to open their card" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/loyalty--demo2--en.webp" data-lsrc="/img/products/loyalty--demo2--{l}.webp" alt="Demo: staff enter a short PIN to add a stamp" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <div class="pm-tabs" role="group" aria-label="e-Loyalty Card"><button type="button" data-t>Overview</button><button type="button" data-t>QR poster</button><button type="button" data-t>Staff PIN</button></div>
+          </div>
           <span class="tag soon" data-t>Early access</span>
           <h3>Sampios e-Loyalty Card</h3>
           <p data-t>Digital loyalty stamp cards for cafés, barbers, salons and other local shops. Customers scan a QR code and collect stamps on their phone. No app to download.</p>
@@ -333,7 +366,12 @@
           </div>
         </div>
         <div class="product">
-          <img class="thumb" src="/img/products/product-revenue-leak--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <div class="pmedia">
+            <figure class="pm"><img src="/img/products/revenue-leak--overview--en.webp" data-lsrc="/img/products/revenue-leak--overview--{l}.webp" alt="Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/revenue-leak--demo1--en.webp" data-lsrc="/img/products/revenue-leak--demo1--{l}.webp" alt="Demo: enter three numbers and see the result" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/revenue-leak--demo2--en.webp" data-lsrc="/img/products/revenue-leak--demo2--{l}.webp" alt="Demo: three simple fixes to reply faster" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
+            <div class="pm-tabs" role="group" aria-label="Revenue Leak Calculator"><button type="button" data-t>Overview</button><button type="button" data-t>Three numbers</button><button type="button" data-t>Three fixes</button></div>
+          </div>
           <span class="tag live" data-t>Free tool</span>
           <h3>Revenue Leak Calculator</h3>
           <p data-t>See how much revenue slow replies to enquiries cost a local business each month. Three numbers, one minute.</p>
