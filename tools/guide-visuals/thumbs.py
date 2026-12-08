@@ -20,6 +20,12 @@ def motif(kind):
         return f'''<div style="position:relative;width:420px"><div style="display:grid;grid-template-columns:1fr 1.3fr;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{cells}</div>
         <div style="position:absolute;right:-34px;bottom:-30px;display:flex;gap:8px"><span class="key">Alt</span><span class="key">=</span></div>
         <div style="position:absolute;left:-30px;top:-26px;width:74px;height:74px;border-radius:18px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 44px/74px Inter;text-align:center">Σ</div></div>'''
+    if kind == "xlookup":
+        row = lambda code, price, on=False: f'<div style="display:flex;border-bottom:1px solid #e5e7eb;font:{800 if on else 600} 22px/52px Inter;color:#1f2430;background:{"#fff4ec" if on else "#fff"}"><div style="flex:1;padding-left:18px">{code}</div><div style="width:150px;padding-left:14px">{price}</div></div>'
+        rows = row("P101", "4.50") + row("P102", "1.20") + row("P103", "2.80", True) + row("P104", "6.90")
+        return f'''<div style="position:relative;width:400px"><div style="border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{rows}</div>
+        <div style="position:absolute;left:-26px;top:-56px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">XLOOKUP</div>
+        <div style="position:absolute;right:-30px;bottom:-30px;width:80px;height:80px;border-radius:50%;border:9px solid {a};background:rgba(15,17,21,.35)"></div></div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -57,6 +63,7 @@ GUIDES = {  # slug -> (motif, tag)
   "simple-lms-small-team": ("lms", "MiniLearning Suite"),
   "track-employee-training-excel": ("tracker", "Excel"),
   "private-tutor-admin": ("tutor", "Tutor Companion"),
+  "xlookup-excel-examples": ("xlookup", "Excel"),
 }
 
 def thumb_html(kind):
@@ -79,26 +86,29 @@ def titles(repo):
         for lang, path in (("en", f"{repo}/guides/{slug}.html"), ("pl", None)):
             pass
     import glob
-    for f in glob.glob(f"{repo}/guides/*.html") + glob.glob(f"{repo}/pl/poradniki/*.html"):
+    for f in glob.glob(f"{repo}/guides/*.html") + glob.glob(f"{repo}/pl/poradniki/*.html") + glob.glob(f"{repo}/de/ratgeber/*.html"):
         s = open(f, encoding="utf-8").read()
         m = re.search(r"<h1>(.*?)</h1>", s)
         en = re.search(r'hreflang="en" href="https://sampios.com/guides/([^"]+)\.html"', s)
-        if m and en: out[(en.group(1), "pl" if "/pl/" in f else "en")] = html.unescape(m.group(1))
+        if m and en: out[(en.group(1), "pl" if "/pl/" in f else "de" if "/de/" in f else "en")] = html.unescape(m.group(1))
     return out
 
 if __name__ == "__main__":
     repo, out = sys.argv[1], sys.argv[2]
+    only = sys.argv[3] if len(sys.argv) > 3 else None  # one slug, so older pictures stay as they are
     os.makedirs(out, exist_ok=True)
     ttl = titles(repo)
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 600, "height": 375})
         for slug, (kind, tag) in GUIDES.items():
+            if only and slug != only: continue
             pg.set_viewport_size({"width": 600, "height": 375})
             pg.set_content(page(f'<div style="position:absolute;inset:0;transform:scale(.82);transform-origin:center">{thumb_html(kind)}</div>', 600, 375))
             pg.evaluate("document.fonts.ready")
             Image.open(io.BytesIO(pg.screenshot())).convert("RGB").save(f"{out}/{slug}--thumb.webp", "WEBP", quality=84, method=6)
-            for lang in ("en", "pl"):
+            for lang in ("en", "pl", "de"):
+                if (slug, lang) not in ttl: continue
                 tg = tag if isinstance(tag, str) else (tag[0] if lang == "en" else tag[1])
                 pg.set_viewport_size({"width": 1200, "height": 630})
                 pg.set_content(page(og_html(kind, tg, html.escape(ttl[(slug, lang)]), lang), 1200, 630))
