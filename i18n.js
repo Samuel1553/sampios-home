@@ -1587,9 +1587,9 @@
   "pl": "Warto wiedzieć",
   "de": "Gut zu wissen"
  },
- "Automatic reading sends the photo or email text to an AI service (Claude, made by Anthropic) so it can read the receipt. Always check the details before you save.": {
-  "pl": "Automatyczne odczytywanie wysyła zdjęcie lub treść e-maila do usługi AI (Claude, firmy Anthropic), aby odczytać paragon. Zawsze sprawdź dane przed zapisaniem.",
-  "de": "Beim automatischen Auslesen werden das Foto oder der E-Mail-Text an einen KI-Dienst (Claude von Anthropic) gesendet, damit er den Beleg lesen kann. Prüfen Sie die Angaben immer, bevor Sie speichern."
+ "Automatic reading can make mistakes, so always check the details before you save.": {
+  "pl": "Automatyczne odczytywanie może się pomylić, dlatego zawsze sprawdź dane przed zapisaniem.",
+  "de": "Das automatische Auslesen kann Fehler machen, prüfen Sie die Angaben daher immer, bevor Sie speichern."
  },
  "Sampios Receipt Vault helps you keep records. It is not tax, legal or accounting advice.": {
   "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
