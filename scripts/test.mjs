@@ -248,7 +248,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(readFileSync(new URL("../_redirects", import.meta.url), "utf8").includes("/operational-leak-check.html  /business-leak-check.html  301"), "old address forwards");
   const ids = [...page.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, "no two elements share an id (the script finds fields by id)");
-  assert.ok(privacy.includes("Sampios Business Leak Calculator") && privacy.includes("Brevo") && privacy.includes("OpenAI"), "privacy notice covers the calculator emails");
+  assert.ok(privacy.includes("Sampios Business Leak Calculator") && privacy.includes("an email sending service") && privacy.includes("names of these providers"), "privacy notice covers the calculator emails");
   const ld = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "op-leak structured data");
   const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
   const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
