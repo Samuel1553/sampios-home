@@ -62,7 +62,7 @@ html[data-theme="light"] .fixes .n{background:#fff3e0}
 .theme-dd summary:hover{border-color:var(--muted)}
 .theme-dd summary:focus-visible,.theme-dd button:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
 .theme-dd .caret{font-size:11px;opacity:.7}
-.theme-dd ul{position:absolute;right:0;top:calc(100% + 6px);min-width:170px;margin:0;padding:6px;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.35);z-index:60}
+.theme-dd ul{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;margin:0;padding:6px;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.35);z-index:60}
 .theme-dd li{margin:0}
 .theme-dd li button{display:block;white-space:nowrap;line-height:1.2;width:100%;min-height:44px;padding:0 12px;text-align:left;border:0;border-radius:7px;background:transparent;color:var(--text);font:inherit;cursor:pointer}
 .theme-dd li button:hover{background:var(--panel-2)}

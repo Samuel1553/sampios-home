@@ -1,7 +1,7 @@
 // Dark is the default look. A visitor can pick Light, Dark or Auto (follows the device) from the header menu; the choice is remembered on their device.
 (function () {
   var KEY = "sampios-theme", root = document.documentElement;
-  var LABEL = { dark: "Dark", light: "Light", auto: "Auto" };
+  var LABEL = { dark: "Dark mode", light: "Light mode", auto: "Auto" };
   var ICON = { dark: "☾", light: "☀", auto: "◐" };
   var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
   function getChoice() {
