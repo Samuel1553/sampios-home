@@ -85,6 +85,16 @@
         "operatingSystem": "Web browser",
         "description": "Digital loyalty stamp cards for local businesses: customers scan a QR code and collect stamps on their phone, staff add stamps with a PIN, owners see visits and regulars on a dashboard.",
         "publisher": { "@id": "https://sampios.com/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sampios Receipt Vault",
+        "url": "https://sampios.com/receipt-vault.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser, Android",
+        "installUrl": "https://vault.sampios.com/",
+        "description": "Keep receipts and invoices safe in one app: scan a receipt or forward an email, the app reads it and files it in a folder for each shop. Works in any web browser and on Android. Free during early access.",
+        "publisher": { "@id": "https://sampios.com/#org" }
       }
     ]
   }
@@ -133,6 +143,7 @@
     .pm-tabs button:hover { color:var(--text); border-color:#3a4150; }
     .pm-tabs button[aria-pressed="true"] { color:#fff; background:#2a1d12; border-color:#6b4a1f; }
     .pm-tabs button:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; }
+    .product .thumb { width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); margin-bottom:6px; }
     .product h3 { margin:0; font-size:22px; }
     .tag { align-self:flex-start; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--line); }
     .tag.live { color:var(--ok); border-color:#245c45; background:#11261d; }
@@ -209,9 +220,19 @@
     @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; overflow-x:auto; white-space:nowrap; } nav a:first-child { margin-left:0; } }
     @media (max-width:760px) { .spot-card { grid-template-columns:1fr; } .partner-grid { grid-template-columns:1fr; } }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
+    .home-guides { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
+    .home-guide { display:flex; flex-direction:column; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; text-decoration:none; color:var(--text); }
+    .home-guide:hover { border-color:var(--accent-2); }
+    .home-guide img { width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
+    .home-guide h3 { margin:0; font-size:18px; line-height:1.3; }
+    .home-guide .more { margin-top:auto; color:var(--accent-2); font-weight:600; }
+    .all-guides { text-align:center; margin:22px 0 0; }
+    @media (max-width:700px) { .home-guides { grid-template-columns:1fr; } }
     @media (max-width:900px) { .products { grid-template-columns:1fr; } .feature { grid-template-columns:1fr; } }
     @media (max-width:760px) { h1 { font-size:32px; } .values { grid-template-columns:1fr; } nav a { margin-left:14px; } .feature h2 { font-size:26px; } }
   </style>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
 </head>
 <body>
   <header>
@@ -330,6 +351,21 @@
           </div>
         </div>
         <div class="product">
+          <img class="thumb" src="/img/products/product-receipt-vault--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag soon" data-t>Early access</span>
+          <h3>Sampios Receipt Vault</h3>
+          <p data-t>Keep receipts and invoices safe in one app, in your browser or on Android. Scan a receipt or forward an email, and it is filed in a folder for each shop.</p>
+          <ul>
+            <li data-t>Reads the shop, date and total for you</li>
+            <li data-t>Receipts by email to your private address</li>
+            <li data-t>KSeF invoices and bank statement checks</li>
+          </ul>
+          <div class="row">
+            <a class="button" href="https://vault.sampios.com/app/" data-t>Open Sampios Receipt Vault</a>
+            <a class="button ghost" href="/receipt-vault.html" data-t>How it works</a>
+          </div>
+        </div>
+        <div class="product">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/revenue-leak--overview--en.webp" data-lsrc="/img/products/revenue-leak--overview--{l}.webp" alt="Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/revenue-leak--demo1--en.webp" data-lsrc="/img/products/revenue-leak--demo1--{l}.webp" alt="Demo: enter three numbers and see the result" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -346,6 +382,20 @@
           </ul>
           <div class="row">
             <a class="button" href="/revenue-leak-check.html" data-t>Open the calculator</a>
+          </div>
+        </div>
+        <div class="product">
+          <img class="thumb" src="/img/products/product-business-leak--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag live" data-t>Free tool</span>
+          <h3>Sampios Business Leak Calculator</h3>
+          <p data-t>Find where your business loses money each year: missed enquiries, unbilled work, unpaid invoices, admin and rework.</p>
+          <ul>
+            <li data-t>Yearly leak and share of turnover</li>
+            <li data-t>Your biggest leak, ranked</li>
+            <li data-t>Breakdown sent to your inbox</li>
+          </ul>
+          <div class="row">
+            <a class="button" href="/business-leak-check.html" data-t>Open the calculator</a>
           </div>
         </div>
       </div>
@@ -407,6 +457,38 @@
       </div>
     </section>
 
+    <section id="free-guides">
+      <h2 data-t>Free guides</h2>
+      <p class="sub" data-t>Short, practical guides with simple steps you can use today.</p>
+      <div class="home-guides">
+        <a class="home-guide" href="/guides/excel-time-saving-features.html" data-href-pl="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html" data-href-de="/de/ratgeber/excel-zeitsparende-funktionen.html">
+          <img src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag" data-t>Excel coaching</span>
+          <h3 data-t>7 Excel features that save time every day, with the steps</h3>
+          <span class="more" data-t>Read the guide →</span>
+        </a>
+        <a class="home-guide" href="/guides/common-english-mistakes.html" data-href-pl="/pl/poradniki/czeste-bledy-w-angielskim.html" data-href-de="/de/ratgeber/haeufige-englisch-fehler.html">
+          <img src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag" data-t>English coaching</span>
+          <h3 data-t>5 common English mistakes and how to fix them</h3>
+          <span class="more" data-t>Read the guide →</span>
+        </a>
+        <a class="home-guide" href="/guides/percentages-discounts-made-simple.html" data-href-pl="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html" data-href-de="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html">
+          <img src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag" data-t>Maths coaching</span>
+          <h3 data-t>Percentages made simple: discounts, increases and how to check a price</h3>
+          <span class="more" data-t>Read the guide →</span>
+        </a>
+        <a class="home-guide" href="/guides/articulate-storyline-basics.html" data-href-pl="/pl/poradniki/articulate-storyline-podstawy.html" data-href-de="/de/ratgeber/articulate-storyline-grundlagen.html">
+          <img src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag" data-t>Storyline coaching</span>
+          <h3 data-t>Articulate Storyline basics: triggers, states and publishing to SCORM</h3>
+          <span class="more" data-t>Read the guide →</span>
+        </a>
+      </div>
+      <p class="all-guides"><a class="button ghost" href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>See all free guides →</a></p>
+    </section>
+
     <section id="about">
       <h2 data-t>About Sampios</h2>
       <p class="sub" data-t>Who we are, where we are going and why we build.</p>
@@ -460,6 +542,8 @@
             <option value="MiniLearning Suite">MiniLearning Suite</option>
             <option value="Tutor Companion">Tutor Companion</option>
             <option value="Sampios e-Loyalty Card">Sampios e-Loyalty Card</option>
+            <option value="Sampios Receipt Vault">Sampios Receipt Vault</option>
+            <option value="Business Leak Calculator">Business Leak Calculator</option>
             <option value="Revenue Leak Calculator">Revenue Leak Calculator</option>
             <option value="Partnership" data-t>Partnership</option>
             <option value="Something else" data-t>Something else</option>

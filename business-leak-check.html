@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sampios Business Leak Calculator – where is your business losing money?</title>
+  <meta name="description" content="Free calculator for small and medium businesses. Enter your own numbers for missed enquiries, unbilled work, unpaid invoices, manual admin and rework, see what they cost you each year, and find the fix for your biggest leak.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="canonical" href="https://sampios.com/business-leak-check.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sampios.com/business-leak-check.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:title" content="Sampios Business Leak Calculator – where is your business losing money?">
+  <meta property="og:description" content="Free calculator: see what missed enquiries, unbilled work, unpaid invoices, manual admin and rework cost your business each year.">
+  <meta property="og:image" content="https://sampios.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sampios Business Leak Calculator – where is your business losing money?">
+  <meta name="twitter:description" content="Free calculator: see what missed enquiries, unbilled work, unpaid invoices, manual admin and rework cost your business each year.">
+  <meta name="twitter:image" content="https://sampios.com/og-image.png">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Sampios Business Leak Calculator",
+      "url": "https://sampios.com/business-leak-check.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "description": "Free calculator that adds up what five everyday leaks cost a small or medium business each year: missed enquiries, unbilled work, unpaid invoices, manual admin, and errors and rework.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sampios",
+        "url": "https://sampios.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is each leak worked out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Missed enquiries: missed enquiries per month × share that become customers × value of one customer × 12. Unbilled work: unbilled hours per month × hourly rate × 12. Unpaid invoices: the yearly amount you enter. Manual admin: hours that could be cut per week × cost of one staff hour × 48 working weeks. Errors and rework: redos per month × cost of one redo × 12. The total is the sum of the five."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the numbers come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From you. The calculator adds no industry averages. The only pre-filled value is 20% for the share of enquiries that become customers; change it to your own figure."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <style>
+    .eyebrow{color:var(--accent-2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 10px}
+    .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;margin:8px 0 10px}
+    .calc .form label{margin-bottom:16px}
+    .money{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:8px}
+    .result{background:linear-gradient(135deg,#2a1d12,#181b22);border:1px solid #6b4a1f;border-radius:14px;padding:24px}
+    .leaks{display:grid;gap:14px}.leaks .card h3{margin:0 0 4px}.leaks .card .hint{color:var(--muted);font-size:14px;margin:0 0 12px}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.leaks label,.about label{margin-bottom:0}.out{margin:10px 0 0;font-size:14px;color:var(--muted)}.out b{color:var(--accent-2)}.sticky{position:sticky;top:16px}.bar.top-leak .fill{background:var(--accent-2)}.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400}.consent input{width:auto;margin-top:5px}.result .big{font-size:clamp(34px,6vw,48px);font-weight:800;color:var(--accent-2);line-height:1.1;margin:4px 0 6px}
+    .result .label{color:#f3dcc0;font-size:15px;margin:0}
+    .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+    .figs div{background:rgba(15,17,21,.55);border:1px solid var(--line);border-radius:10px;padding:12px}
+    .figs b{display:block;font-size:22px}
+    .figs span{color:var(--muted);font-size:13px}
+    .bars{margin:6px 0 0}
+    .bar{margin:0 0 12px}
+    .bar .top{display:flex;justify-content:space-between;font-size:14px;color:#d6dae2;margin-bottom:4px}
+    .bar .track{height:12px;background:#0b0d10;border-radius:999px;overflow:hidden}
+    .bar .fill{height:100%;border-radius:999px;background:var(--accent);transition:width .3s}
+    .bar.best .fill{background:var(--ok)}
+    .speeds td,.speeds th{font-size:14px}
+    .speeds tr.on td{color:var(--accent-2);font-weight:700}
+    .fixes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+    .fixes .card p{margin:0;color:#d6dae2;font-size:15px}
+    .fixes .n{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#2a1d12;color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+    .faq details p{margin:10px 0 0;color:#d6dae2}
+    .field-row{display:flex;gap:8px}.field-row input{margin-top:0}.field-row .button{white-space:nowrap}
+    .hidden-field{position:absolute;left:-9999px}
+    .fix-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:12px 0 26px}.fix h3{margin:4px 0 8px}.fix p{margin:0 0 8px;color:#d6dae2;font-size:15px}.fix .fix-top{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.fix-badge{background:#2a1d12;color:var(--accent-2);border-radius:999px;padding:2px 8px;font-weight:700;text-transform:none;letter-spacing:0}.fix.top{border-color:var(--accent-2)}.fix-val b{color:var(--accent-2)}.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+    #op-form{background:none;border:0;padding:0;box-shadow:none}
+    @media(max-width:860px){.calc,.fixes,.trio,.duo{grid-template-columns:1fr}.sticky{position:static}.field-row{flex-direction:column}}
+  </style>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products" data-t>Products</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="/?topic=Business%20Leak%20Calculator#contact" data-t>Contact</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Sampios Business Leak Calculator</p>
+      <h1 data-t>Where is your business losing money?</h1>
+      <p class="lead" data-t>Five everyday leaks quietly drain small businesses: missed enquiries, unbilled work, unpaid invoices, manual admin and rework. Enter your own numbers and see what they cost you each year.</p>
+      <p class="small" data-t>Free tool for small and medium businesses. No sign-up.</p>
+    </div>
+    <div class="calc" id="calculator">
+      <form class="form" id="op-form" novalidate>
+        <div class="card about">
+          <h3 data-t>About your business</h3>
+          <div class="duo">
+            <label><span data-t>Company name (optional)</span><input id="company" maxlength="120" autocomplete="organization"></label>
+            <label><span data-t>Sector</span><select id="sector"><option value="professional services" data-t>Professional services</option><option value="manufacturing" data-t>Manufacturing</option><option value="logistics" data-t>Logistics and transport</option><option value="retail" data-t>Retail</option><option value="e-commerce" data-t>E-commerce</option><option value="hospitality" data-t>Hospitality</option><option value="construction and trades" data-t>Construction and trades</option><option value="health and beauty" data-t>Health and beauty</option><option value="education and training" data-t>Education and training</option><option value="other" data-t>Other</option></select></label>
+          </div>
+          <div class="trio">
+            <label><span data-t>Yearly turnover</span><input id="turnover" type="number" inputmode="numeric" min="0" step="1000" value="0"></label>
+            <label><span data-t>Currency</span><select id="currency"><option value="EUR">EUR €</option><option value="PLN">PLN zł</option><option value="GBP">GBP £</option><option value="USD">USD $</option></select></label>
+            <label><span data-t>Number of staff</span><input id="headcount" type="number" inputmode="numeric" min="0" step="1" value="0"></label>
+          </div>
+        </div>
+        <div class="leaks">
+        <div class="card">
+          <h3 data-t>Missed enquiries</h3>
+          <p class="hint" data-t>People who asked about your service but never heard back, or heard back too late.</p>
+          <div class="trio"><label><span data-t>Enquiries missed or answered late, per month</span><input id="me_count" type="number" inputmode="numeric" min="0" step="1" value="0"></label><label><span data-t>Share that usually become customers (%)</span><input id="me_rate" type="number" inputmode="numeric" min="0" step="1" value="20"></label><label><span data-t>Average value of one new customer</span><input id="me_value" type="number" inputmode="decimal" min="0" step="10" value="0"></label></div>
+          <p class="out"><span data-t>Yearly leak:</span> <b data-out="missed enquiries">–</b></p>
+        </div>
+        <div class="card">
+          <h3 data-t>Unbilled work</h3>
+          <p class="hint" data-t>Work your team did but never invoiced: extra tasks, small jobs, time not recorded.</p>
+          <div class="duo"><label><span data-t>Hours of unbilled work, per month</span><input id="ub_hours" type="number" inputmode="numeric" min="0" step="1" value="0"></label><label><span data-t>Your hourly rate to clients</span><input id="ub_rate" type="number" inputmode="decimal" min="0" step="1" value="0"></label></div>
+          <p class="out"><span data-t>Yearly leak:</span> <b data-out="unbilled work">–</b></p>
+        </div>
+        <div class="card">
+          <h3 data-t>Unpaid invoices</h3>
+          <p class="hint" data-t>Money you invoiced but had to write off because the customer never paid.</p>
+          <label><span data-t>Amount written off as unpaid, per year</span><input id="ui_amount" type="number" inputmode="decimal" min="0" step="100" value="0"></label>
+          <p class="out"><span data-t>Yearly leak:</span> <b data-out="unpaid invoices">–</b></p>
+        </div>
+        <div class="card">
+          <h3 data-t>Manual admin</h3>
+          <p class="hint" data-t>Staff time spent re-typing data, chasing people and fixing spreadsheets that a better process could remove. Count only the hours you think could be cut.</p>
+          <div class="duo"><label><span data-t>Hours that could be cut, per week (all staff)</span><input id="ma_hours" type="number" inputmode="numeric" min="0" step="1" value="0"></label><label><span data-t>Cost of one staff hour (pay plus taxes)</span><input id="ma_cost" type="number" inputmode="decimal" min="0" step="1" value="0"></label></div>
+          <p class="out"><span data-t>Yearly leak:</span> <b data-out="manual admin">–</b> <small data-t>(48 working weeks)</small></p>
+        </div>
+        <div class="card">
+          <h3 data-t>Errors and rework</h3>
+          <p class="hint" data-t>Jobs, orders or deliveries that had to be done again because something went wrong.</p>
+          <div class="duo"><label><span data-t>Jobs or orders redone, per month</span><input id="er_count" type="number" inputmode="numeric" min="0" step="1" value="0"></label><label><span data-t>Average cost of one redo</span><input id="er_cost" type="number" inputmode="decimal" min="0" step="10" value="0"></label></div>
+          <p class="out"><span data-t>Yearly leak:</span> <b data-out="errors and rework">–</b></p>
+        </div>
+        </div>
+        <p class="small" data-t>Leave a section at zero if it does not apply. Nothing you type is sent anywhere until you ask for the email.</p>
+      </form>
+      <div class="sticky">
+        <div class="result" aria-live="polite">
+          <p class="label" data-t>Estimated money your business loses each year</p>
+          <p class="big" id="r-year">–</p>
+          <div class="figs">
+            <div><b id="r-month">–</b><span data-t>lost each month</span></div>
+            <div><b id="r-pct">–</b><span data-t>of yearly turnover</span></div>
+          </div>
+          <div class="bars" id="r-bars"></div>
+          <p class="label" id="r-worst" hidden><span data-t>Biggest leak:</span> <b id="r-worst-name"></b></p>
+        </div>
+      </div>
+    </div>
+    <section id="fix">
+      <h2 data-t>Fix it with Sampios</h2>
+      <p class="muted" data-t>Each leak has a practical fix. Your biggest leaks are shown first.</p>
+      <div class="fix-list" id="fix-list">
+        <div class="card fix" data-fix="missed enquiries">
+          <p class="fix-top"><span class="fix-leak" data-t>Missed enquiries</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
+          <h3 data-t>Lead Recovery set-up</h3>
+          <p data-t>Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.</p>
+          <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="missed enquiries">–</b></p>
+        </div>
+        <div class="card fix" data-fix="unbilled work">
+          <p class="fix-top"><span class="fix-leak" data-t>Unbilled work</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
+          <h3 data-t>Time and billing tracking</h3>
+          <p data-t>A simple way for your team to log extra work as they do it, so it ends up on the invoice. Built in Excel or a tool you already use, with a short how-to for staff.</p>
+          <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="unbilled work">–</b></p>
+        </div>
+        <div class="card fix" data-fix="unpaid invoices">
+          <p class="fix-top"><span class="fix-leak" data-t>Unpaid invoices</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
+          <h3 data-t>Automatic payment reminders</h3>
+          <p data-t>Friendly reminders go out before and after the due date, so you stop chasing payments by hand and get paid sooner.</p>
+          <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="unpaid invoices">–</b></p>
+        </div>
+        <div class="card fix" data-fix="manual admin">
+          <p class="fix-top"><span class="fix-leak" data-t>Manual admin</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
+          <h3 data-t>Admin automation and dashboards</h3>
+          <p data-t>We connect your forms, email and spreadsheets so data is typed once, and build a dashboard in Excel or Power BI that shows the numbers you check every week.</p>
+          <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="manual admin">–</b></p>
+        </div>
+        <div class="card fix" data-fix="errors and rework">
+          <p class="fix-top"><span class="fix-leak" data-t>Errors and rework</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
+          <h3 data-t>Checklists and short staff training</h3>
+          <p data-t>Clear step-by-step checklists and short online lessons (MiniLearning Suite) for the jobs that most often go wrong.</p>
+          <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="errors and rework">–</b></p>
+        </div>
+      </div>
+      <h2 data-t>How Sampios helps</h2>
+      <div class="fixes steps">
+        <div class="card"><span class="n">1</span><h3 data-t>Free: Business Leak Calculator</h3><p data-t>You are here. Find your biggest leaks in a few minutes.</p></div>
+        <div class="card"><span class="n">2</span><h3 data-t>Leak Audit</h3><p data-t>A session with Samuel and a short written plan: which leaks to fix first, how, and what each fix should save. Fixed price, agreed before we start.</p></div>
+        <div class="card"><span class="n">3</span><h3 data-t>Fix package</h3><p data-t>We set up the fix for your biggest leak and show your team how to use it. Fixed price per fix, with optional monthly support.</p></div>
+      </div>
+      <p class="cta-row"><a class="button" href="https://cal.com/sampios/intro" target="_blank" rel="noopener" data-t>Book a free 20-minute call</a> <a class="button ghost" href="/?topic=Business%20Leak%20Calculator#contact" data-t>Ask a question</a></p>
+      <p class="small" data-t>On the call we look at your numbers together and agree which fix is worth doing first. No obligation.</p>
+    </section>
+    <section id="get-results">
+      <h2 data-t>Get your breakdown by email</h2>
+      <p class="muted" data-t>We email you this breakdown and a short note on your biggest leak, then up to two follow-ups over the next week. Reply STOP at any time.</p>
+      <form class="form" id="op-send" novalidate>
+        <p class="hidden-field"><label>Leave this empty <input id="website" tabindex="-1" autocomplete="off"></label></p>
+        <div class="duo">
+          <label><span data-t>First name</span><input id="name" maxlength="80" autocomplete="given-name"></label>
+          <label><span data-t>Work email</span><input id="email" type="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"></label>
+        </div>
+        <label class="consent"><input id="consent" type="checkbox" required> <span data-t>I agree to receive my results and up to three emails from Sampios about them.</span></label>
+        <button type="submit" class="button" id="op-button" data-t>Email me my breakdown</button>
+        <p class="msg" id="op-msg" role="status"></p>
+        <p class="small"><span data-t>The emails are in English.</span> <a href="/website-privacy.html" data-t>Website privacy</a></p>
+      </form>
+    </section>
+    <section id="faq" class="faq">
+      <h2 data-t>Questions about the numbers</h2>
+      <details><summary data-t>How is each leak worked out?</summary><p data-t>Missed enquiries: missed enquiries per month × share that become customers × value of one customer × 12. Unbilled work: unbilled hours per month × hourly rate × 12. Unpaid invoices: the yearly amount you enter. Manual admin: hours that could be cut per week × cost of one staff hour × 48 working weeks. Errors and rework: redos per month × cost of one redo × 12. The total is the sum of the five.</p></details>
+      <details><summary data-t>Where do the numbers come from?</summary><p data-t>From you. The calculator adds no industry averages. The only pre-filled value is 20% for the share of enquiries that become customers; change it to your own figure.</p></details>
+      <details><summary data-t>How accurate is the result?</summary><p data-t>It is an estimate built on your own estimates. Use it to find your biggest leak, then check that area with real records for a month.</p></details>
+      <details><summary data-t>What happens to my details?</summary><p data-t>Nothing is sent while you type. If you ask for the email, we keep your name, email, company and numbers in our lead list to send your breakdown and up to two follow-ups. Reply STOP and you will not hear from us again.</p></details>
+    </section>
+    <p class="muted small"><span data-t>Want to know what slow replies alone cost you?</span> <a href="/revenue-leak-check.html" data-t>Try the Revenue Leak Calculator</a></p>
+  </main>
+  <footer>
+    <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
+    <p>© 2026 Sampios</p>
+  </footer>
+  <script src="/i18n.js" defer></script>
+  <script src="/business-leak-check.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

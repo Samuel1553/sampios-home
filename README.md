@@ -4,7 +4,9 @@ Static pages published by Netlify, plus a few small server functions.
 
 - `index.html` – home page (products, sponsored ads, contact form, early-access form)
 - `stamps.html` – product page for Sampios e-Loyalty Card (the loyalty card app at stamps.sampios.com; its code lives in a separate project): menu, how it works, who it is for, features, user guide, price and questions. Translations are in `i18n.js`
+- `receipt-vault.html` – product page for Sampios Receipt Vault (the receipt app at vault.sampios.com, with the Android download at vault.sampios.com/receipt-vault.apk; its code lives in a separate project): how it works, features, how to install on the web, Android and iPhone, and questions. Translations are in `i18n.js`
 - `revenue-leak-check.html` / `revenue-leak-check.js` – the free Revenue Leak Calculator (how much revenue slow replies cost a local business). The conversion rates are at the top of the .js file; if you change them, change the FAQ answer on the page, its translations in `i18n.js` and `netlify/lib/knowledge.mjs` too. Its optional email form arrives in Netlify Forms as "revenue-leak", with the visitor's numbers
+- `business-leak-check.html` / `business-leak-check.js` – the free Sampios Business Leak Calculator (five leaks: missed enquiries, unbilled work, unpaid invoices, manual admin, errors and rework; every number comes from the visitor). Below the results, "Fix it with Sampios" lists a fix for each leak (biggest first) and the three steps (free calculator, Leak Audit, Fix package) with a link to cal.com/sampios/intro. If you change a formula or an offer, change the page, its translations in `i18n.js` and `netlify/lib/knowledge.mjs` too. The old address /operational-leak-check.html forwards here (`_redirects`). Its email form posts to `/api/lead` (`netlify/functions/lead.mjs`), which checks the request and passes it to the n8n workflow "01 - Instant Calculator Follow-Up" (setting `N8N_LEAD_WEBHOOK_URL`). That workflow emails the visitor, saves the lead in the Sampios Leads sheet and alerts you on Telegram
 - `advertise.html` – rates, ad rules and the booking form (pays with Stripe)
 - `ad-status.html` – advertiser's private page (status, views, clicks); link is sent after payment
 - `admin.html` – your ad review desk (approve, reject and refund, pause)
@@ -34,6 +36,8 @@ Data (ads, pictures, counters) is kept in Netlify Blobs (built into Netlify; no 
 | `RATE_SALT` | Any long random text (secret); used to make visitor codes for rate limits |
 | `CLAUDE_MODEL` | Optional. Defaults to `claude-haiku-5-5` |
 | `CHAT_LIMIT_PER_VISITOR`, `CHAT_LIMIT_PER_DAY` | Optional. Defaults 40 and 1500 questions |
+| `N8N_LEAD_WEBHOOK_URL` | Production URL of the n8n workflow "01 - Instant Calculator Follow-Up" (`https://sampios.app.n8n.cloud/webhook/sampios-lead`). Needed for the Sampios Business Leak Calculator's email form |
+| `LEAD_LIMIT_PER_VISITOR`, `LEAD_LIMIT_PER_DAY` | Optional. Defaults 5 and 200 calculator emails |
 | `STRIPE_ADS_TAX_CODE` | Optional Stripe tax code for advertising |
 
 ## Prices

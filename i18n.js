@@ -744,10 +744,6 @@
   "pl": "© 2026 Sampios · Sampios Freelancing, Warszawa, Polska",
   "de": "© 2026 Sampios · Sampios Freelancing, Warschau, Polen"
  },
- "Last updated: 29 November 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 29 listopada 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 29. November 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
- },
  "Sampios (Sampios Freelancing, Samuel Sule), Warsaw, Poland. Contact: support@sampios.com.": {
   "pl": "Sampios (Sampios Freelancing, Samuel Sule), Warszawa, Polska. Kontakt: support@sampios.com.",
   "de": "Sampios (Sampios Freelancing, Samuel Sule), Warschau, Polen. Kontakt: support@sampios.com."
@@ -760,9 +756,9 @@
   "pl": "<b>Formularze kontaktowe i wczesnego dostępu:</b> Twoje imię i nazwisko, e-mail i wiadomość, aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
   "de": "<b>Kontakt- und Früh-Zugang-Formulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht, um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
  },
- "<b>Sampi, the chat assistant:</b> your questions are sent to our AI provider, Anthropic, to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
-  "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do naszego dostawcy AI, firmy Anthropic, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać w czacie danych osobowych.",
-  "de": "<b>Sampi, der Chat-Assistent:</b> Ihre Fragen werden an unseren KI-Anbieter Anthropic gesendet, um die Antwort zu verfassen. Wir speichern das Gespräch nicht. Zur Missbrauchsvermeidung zählen wir die Fragen pro Besucher und Tag mithilfe eines Einweg-Codes, der aus Ihrer IP-Adresse gebildet wird (die Adresse selbst speichern wir nie); diese Zähler werden nach 2 Tagen gelöscht. Bitte geben Sie im Chat keine persönlichen Daten an."
+ "<b>Sampi, the chat assistant:</b> your questions are sent to a specialised AI service that works on our behalf to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
+  "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do wyspecjalizowanej usługi AI, która działa w naszym imieniu, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać danych osobowych w czacie.",
+  "de": "<b>Sampi, der Chat-Assistent:</b> Ihre Fragen werden an einen spezialisierten KI-Dienst gesendet, der in unserem Auftrag die Antwort verfasst. Wir speichern das Gespräch nicht. Zur Missbrauchsvermeidung zählen wir die Fragen pro Besucher und Tag mithilfe eines Einweg-Codes, der aus Ihrer IP-Adresse gebildet wird (die Adresse selbst speichern wir nie); diese Zähler werden nach 2 Tagen gelöscht. Bitte geben Sie im Chat keine persönlichen Daten an."
  },
  "<b>Advertisers:</b> business name, email, ad text, picture and website address, to review, show and report on your ad, and for our accounts. Payments are handled by Stripe; we never see your full card number. Booking and invoice records are kept as long as the law requires for accounting (in Poland, generally 5 years). Ad pictures are deleted 30 days after the ad ends, or straight away if the ad is not approved.": {
   "pl": "<b>Reklamodawcy:</b> nazwa firmy, e-mail, tekst reklamy, obraz i adres strony, aby sprawdzić, wyświetlać i raportować Twoją reklamę oraz na potrzeby naszej księgowości. Płatności obsługuje Stripe; nigdy nie widzimy pełnego numeru Twojej karty. Zapisy zamówień i faktur przechowujemy tak długo, jak wymaga tego prawo księgowe (w Polsce zwykle 5 lat). Obrazy reklam są usuwane 30 dni po zakończeniu reklamy lub od razu, jeśli reklama nie zostanie zatwierdzona.",
@@ -783,10 +779,6 @@
  "Who processes data for us": {
   "pl": "Kto przetwarza dane w naszym imieniu",
   "de": "Wer Daten für uns verarbeitet"
- },
- "Netlify (website hosting, forms and storage), Anthropic (chat answers), Stripe (payments). Some of these providers may process data outside the European Economic Area under the safeguards required by law.": {
-  "pl": "Netlify (hosting strony, formularze i przechowywanie), Anthropic (odpowiedzi czatu), Stripe (płatności). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, stosując zabezpieczenia wymagane prawem.",
-  "de": "Netlify (Website-Hosting, Formulare und Speicherung), Anthropic (Chat-Antworten), Stripe (Zahlungen). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, unter den gesetzlich vorgeschriebenen Garantien."
  },
  "Your rights": {
   "pl": "Twoje prawa",
@@ -1547,6 +1539,738 @@
  "Open the calculator": {
   "pl": "Otwórz kalkulator",
   "de": "Rechner öffnen"
+ },
+ "Excel coaching": {
+  "pl": "Excel",
+  "de": "Excel-Coaching"
+ },
+ "7 Excel features that save time every day, with the steps": {
+  "pl": "7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku",
+  "de": "7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten"
+ },
+ "English coaching": {
+  "pl": "Angielski",
+  "de": "Englisch-Coaching"
+ },
+ "5 common English mistakes and how to fix them": {
+  "pl": "5 częstych błędów w angielskim i jak ich unikać",
+  "de": "5 häufige Englischfehler und wie Sie sie vermeiden"
+ },
+ "Maths coaching": {
+  "pl": "Matematyka",
+  "de": "Mathe-Coaching"
+ },
+ "Percentages made simple: discounts, increases and how to check a price": {
+  "pl": "Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny",
+  "de": "Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen"
+ },
+ "Storyline coaching": {
+  "pl": "Storyline",
+  "de": "Storyline-Coaching"
+ },
+ "Articulate Storyline basics: triggers, states and publishing to SCORM": {
+  "pl": "Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM",
+  "de": "Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM"
+ },
+ "Free guides": {
+  "pl": "Darmowe poradniki",
+  "de": "Kostenlose Ratgeber"
+ },
+ "Short, practical guides with simple steps you can use today.": {
+  "pl": "Krótkie, praktyczne poradniki z prostymi krokami, które możesz zastosować od razu.",
+  "de": "Kurze, praktische Ratgeber mit einfachen Schritten, die Sie sofort nutzen können."
+ },
+ "Read the guide →": {
+  "pl": "Czytaj poradnik →",
+  "de": "Ratgeber lesen →"
+ },
+ "See all free guides →": {
+  "pl": "Zobacz wszystkie darmowe poradniki →",
+  "de": "Alle kostenlosen Ratgeber ansehen →"
+ },
+ "Keep every receipt and invoice safe in one place": {
+  "pl": "Trzymaj wszystkie paragony i faktury bezpiecznie w jednym miejscu",
+  "de": "Alle Belege und Rechnungen sicher an einem Ort"
+ },
+ "Photograph a receipt or forward an email. The app reads it, puts it in the right shop folder, and you can find it later when you need to return, claim or prove a purchase.": {
+  "pl": "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i wstawi do folderu właściwego sklepu, a Ty znajdziesz go później, gdy trzeba zwrócić towar, złożyć reklamację lub udowodnić zakup.",
+  "de": "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn im richtigen Geschäftsordner ab. So finden Sie ihn später, wenn Sie etwas zurückgeben, reklamieren oder einen Kauf nachweisen müssen."
+ },
+ "How to install": {
+  "pl": "Jak zainstalować",
+  "de": "So installieren Sie die App"
+ },
+ "Shop folders": {
+  "pl": "Foldery sklepów",
+  "de": "Geschäftsordner"
+ },
+ "Grocery shop": {
+  "pl": "Sklep spożywczy",
+  "de": "Lebensmittelgeschäft"
+ },
+ "12 receipts": {
+  "pl": "12 paragonów",
+  "de": "12 Belege"
+ },
+ "Electronics shop": {
+  "pl": "Sklep z elektroniką",
+  "de": "Elektronikgeschäft"
+ },
+ "3 receipts": {
+  "pl": "3 paragony",
+  "de": "3 Belege"
+ },
+ "Fuel station": {
+  "pl": "Stacja paliw",
+  "de": "Tankstelle"
+ },
+ "5 receipts": {
+  "pl": "5 paragonów",
+  "de": "5 Belege"
+ },
+ "Scan receipt": {
+  "pl": "Skanuj paragon",
+  "de": "Beleg scannen"
+ },
+ "Four simple steps.": {
+  "pl": "Cztery proste kroki.",
+  "de": "Vier einfache Schritte."
+ },
+ "<b>Scan or forward.</b> Take a photo of a paper receipt, or forward the email to your private address in the app.": {
+  "pl": "<b>Zeskanuj lub przekaż.</b> Zrób zdjęcie papierowego paragonu albo przekaż e-mail na swój prywatny adres z aplikacji.",
+  "de": "<b>Scannen oder weiterleiten.</b> Fotografieren Sie einen Papierbeleg oder leiten Sie die E-Mail an Ihre private Adresse in der App weiter."
+ },
+ "<b>An AI reads it.</b> The app finds the shop, date and total for you, and other details when they are on the receipt.": {
+  "pl": "<b>Sztuczna inteligencja go czyta.</b> Aplikacja sama znajduje sklep, datę i kwotę, a także inne dane, jeśli są na paragonie.",
+  "de": "<b>Eine KI liest ihn.</b> Die App findet Geschäft, Datum und Summe für Sie, dazu weitere Angaben, wenn sie auf dem Beleg stehen."
+ },
+ "<b>You check it.</b> Confirm the shop, date and total. If the app cannot read a receipt, you only type those three things.": {
+  "pl": "<b>Ty sprawdzasz.</b> Potwierdź sklep, datę i kwotę. Jeśli aplikacja nie odczyta paragonu, wpisujesz tylko te trzy rzeczy.",
+  "de": "<b>Sie prüfen.</b> Bestätigen Sie Geschäft, Datum und Summe. Kann die App einen Beleg nicht lesen, tippen Sie nur diese drei Angaben ein."
+ },
+ "<b>It is filed for you</b> in the folder of that shop, ready when you need it.": {
+  "pl": "<b>Zapisuje się sam</b> w folderze tego sklepu i czeka, aż będzie potrzebny.",
+  "de": "<b>Er wird für Sie abgelegt</b>, und zwar im Ordner dieses Geschäfts, bereit für den Moment, in dem Sie ihn brauchen."
+ },
+ "What you get": {
+  "pl": "Co dostajesz",
+  "de": "Das bekommen Sie"
+ },
+ "Simple tools to keep your purchase records in order.": {
+  "pl": "Proste narzędzia, które porządkują dowody zakupu.",
+  "de": "Einfache Werkzeuge, mit denen Ihre Kaufbelege in Ordnung bleiben."
+ },
+ "Every shop gets its own folder, so a receipt is never lost in a pile of photos.": {
+  "pl": "Każdy sklep ma własny folder, więc paragon nie ginie w stosie zdjęć.",
+  "de": "Jedes Geschäft bekommt einen eigenen Ordner, damit kein Beleg in einem Fotoberg verloren geht."
+ },
+ "Automatic reading": {
+  "pl": "Automatyczne odczytywanie",
+  "de": "Automatisches Auslesen"
+ },
+ "Shop, date and total are filled in for you. Address, VAT (value added tax), items and warranty can be saved too when they are on the receipt.": {
+  "pl": "Sklep, data i kwota wypełniają się same. Adres, VAT (podatek od towarów i usług), pozycje i gwarancję też można zapisać, jeśli są na paragonie.",
+  "de": "Geschäft, Datum und Summe werden für Sie ausgefüllt. Adresse, MwSt. (Mehrwertsteuer), Positionen und Garantie lassen sich ebenfalls speichern, wenn sie auf dem Beleg stehen."
+ },
+ "Private and locked": {
+  "pl": "Prywatne i zablokowane",
+  "de": "Privat und gesperrt"
+ },
+ "Receipts by email": {
+  "pl": "Paragony e-mailem",
+  "de": "Belege per E-Mail"
+ },
+ "You get a private email address. Forward online order confirmations and invoices to it. PDF and photo attachments are read, and so is the email text when there is no attachment.": {
+  "pl": "Dostajesz prywatny adres e-mail. Przekazuj na niego potwierdzenia zamówień online i faktury. Załączniki PDF i zdjęcia są odczytywane, a gdy załącznika nie ma, odczytywana jest treść e-maila.",
+  "de": "Sie erhalten eine private E-Mail-Adresse. Leiten Sie Bestellbestätigungen und Rechnungen dorthin weiter. PDF- und Foto-Anhänge werden gelesen, ebenso der E-Mail-Text, wenn es keinen Anhang gibt."
+ },
+ "Warranty and return dates": {
+  "pl": "Terminy gwarancji i zwrotu",
+  "de": "Garantie- und Rückgabefristen"
+ },
+ "<b>Receipts by email:</b> copy your private address from the home screen of the app and add it as a forwarding address in your email settings. Your email service may send a confirmation message. It appears under Recent emails in the app, where you tap its link.": {
+  "pl": "<b>Paragony e-mailem:</b> skopiuj swój prywatny adres z ekranu głównego aplikacji i dodaj go jako adres przekazywania w ustawieniach poczty. Twoja poczta może wysłać wiadomość potwierdzającą. Pojawi się ona w aplikacji w sekcji Ostatnie e-maile, gdzie dotykasz jej linku.",
+  "de": "<b>Belege per E-Mail:</b> Kopieren Sie Ihre private Adresse vom Startbildschirm der App und tragen Sie sie in den E-Mail-Einstellungen als Weiterleitungsadresse ein. Ihr E-Mail-Dienst sendet eventuell eine Bestätigungsnachricht. Sie erscheint in der App unter Letzte E-Mails, dort tippen Sie auf den Link."
+ },
+ "Good to know": {
+  "pl": "Warto wiedzieć",
+  "de": "Gut zu wissen"
+ },
+ "Automatic reading can make mistakes, so always check the details before you save.": {
+  "pl": "Automatyczne odczytywanie może się pomylić, dlatego zawsze sprawdź dane przed zapisaniem.",
+  "de": "Das automatische Auslesen kann Fehler machen, prüfen Sie die Angaben daher immer, bevor Sie speichern."
+ },
+ "Sampios Receipt Vault helps you keep records. It is not tax, legal or accounting advice.": {
+  "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
+  "de": "Sampios Receipt Vault hilft Ihnen, Unterlagen zu ordnen. Es ist keine Steuer-, Rechts- oder Buchhaltungsberatung."
+ },
+ "Is it free?": {
+  "pl": "Czy jest darmowa?",
+  "de": "Ist sie kostenlos?"
+ },
+ "Where are my receipts stored?": {
+  "pl": "Gdzie są przechowywane moje paragony?",
+  "de": "Wo werden meine Belege gespeichert?"
+ },
+ "What if the app cannot read my receipt?": {
+  "pl": "Co, jeśli aplikacja nie odczyta mojego paragonu?",
+  "de": "Was, wenn die App meinen Beleg nicht lesen kann?"
+ },
+ "You type the shop, date and total. That is all that is needed to save it.": {
+  "pl": "Wpisujesz sklep, datę i kwotę. To wystarczy, aby go zapisać.",
+  "de": "Sie tippen Geschäft, Datum und Summe ein. Mehr braucht es zum Speichern nicht."
+ },
+ "Can I save invoices too?": {
+  "pl": "Czy mogę zapisywać też faktury?",
+  "de": "Kann ich auch Rechnungen speichern?"
+ },
+ "Yes. You can keep invoices as well as receipts and add tags such as tax deductible. It does not replace your accountant.": {
+  "pl": "Tak. Możesz przechowywać faktury i paragony oraz dodawać tagi, np. do odliczenia od podatku. Aplikacja nie zastępuje księgowego.",
+  "de": "Ja. Sie können Rechnungen ebenso wie Belege aufbewahren und Tags wie steuerlich absetzbar hinzufügen. Die App ersetzt nicht Ihre Buchhaltung."
+ },
+ "Install on Android": {
+  "pl": "Zainstaluj na Androidzie",
+  "de": "Auf Android installieren"
+ },
+ "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> in Chrome auf Ihrem Handy."
+ },
+ "Tap <b>Install app</b>, then <b>Install</b>. There are no download warnings.": {
+  "pl": "Dotknij <b>Install app</b>, a potem <b>Zainstaluj</b>. Bez ostrzeżeń przy pobieraniu.",
+  "de": "Tippen Sie auf <b>Install app</b> und dann auf <b>Installieren</b>. Es erscheinen keine Download-Warnungen."
+ },
+ "Open Receipt Vault from its new icon and sign in.": {
+  "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
+  "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
+ },
+ "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
+  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
+  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
+ },
+ "Open it in your browser, or install it on your phone in one tap. Early access is free.": {
+  "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Wczesny dostęp jest bezpłatny.",
+  "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Der frühe Zugang ist kostenlos."
+ },
+ "Open Receipt Vault": {
+  "pl": "Otwórz Receipt Vault",
+  "de": "Receipt Vault öffnen"
+ },
+ "Early access, free. Use it in any web browser, or install the Android app.": {
+  "pl": "Wczesny dostęp, bezpłatnie. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
+  "de": "Früher Zugang, kostenlos. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
+ },
+ "Sign in with your email, and only you can see your receipts. The Android app also locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
+  "pl": "Logujesz się adresem e-mail i tylko Ty widzisz swoje paragony. Aplikacja na Androida dodatkowo blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
+  "de": "Sie melden sich mit Ihrer E-Mail an, und nur Sie sehen Ihre Belege. Die Android-App sperrt sich zusätzlich mit Fingerabdruck, Gesicht oder Handy-PIN und nach 2 Minuten Abwesenheit erneut."
+ },
+ "KSeF invoices and bank checks": {
+  "pl": "Faktury z KSeF i kontrola wyciągów",
+  "de": "KSeF-Rechnungen und Kontoabgleich"
+ },
+ "Polish businesses can connect KSeF (Krajowy System e-Faktur, Poland's national e-invoice system) so purchase invoices arrive on their own. Import a bank statement (CSV file) to see card payments that have no receipt yet.": {
+  "pl": "Firmy w Polsce mogą połączyć KSeF (Krajowy System e-Faktur), aby faktury zakupowe trafiały do aplikacji same. Zaimportuj wyciąg bankowy (plik CSV), aby zobaczyć płatności kartą, do których brakuje paragonu.",
+  "de": "Polnische Unternehmen können KSeF (Krajowy System e-Faktur, das polnische E-Rechnungssystem) verbinden, damit Einkaufsrechnungen von selbst ankommen. Importieren Sie einen Kontoauszug (CSV-Datei), um Kartenzahlungen ohne Beleg zu sehen."
+ },
+ "The app suggests warranty and return periods that you can change, and shows what is due soon. The Android app also sends reminders. Always check the rules that apply to your purchase.": {
+  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić, i pokazuje, co wkrótce mija. Aplikacja na Androida wysyła też przypomnienia. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
+  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können, und zeigt, was bald fällig ist. Die Android-App sendet zusätzlich Erinnerungen. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
+ },
+ "Early access is free. Choose the way that suits your device. One account works everywhere.": {
+  "pl": "Wczesny dostęp jest bezpłatny. Wybierz sposób dopasowany do Twojego urządzenia. Jedno konto działa wszędzie.",
+  "de": "Der frühe Zugang ist kostenlos. Wählen Sie den Weg, der zu Ihrem Gerät passt. Ein Konto funktioniert überall."
+ },
+ "Any device": {
+  "pl": "Każde urządzenie",
+  "de": "Jedes Gerät"
+ },
+ "In your web browser": {
+  "pl": "W przeglądarce",
+  "de": "Im Webbrowser"
+ },
+ "Open <b>vault.sampios.com</b> and tap <b>Open Receipt Vault</b>.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> i dotknij <b>Open Receipt Vault</b>.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> und tippen Sie auf <b>Open Receipt Vault</b>."
+ },
+ "Create an account with your email and a password, then confirm the email we send you.": {
+  "pl": "Załóż konto, podając e-mail i hasło, a potem potwierdź wiadomość, którą Ci wyślemy.",
+  "de": "Erstellen Sie ein Konto mit E-Mail und Passwort und bestätigen Sie dann die E-Mail, die wir Ihnen senden."
+ },
+ "On a computer, <b>Scan receipt</b> lets you choose a photo or PDF. On a phone, it opens the camera.": {
+  "pl": "Na komputerze przycisk <b>Scan receipt</b> pozwala wybrać zdjęcie lub PDF. Na telefonie otwiera aparat.",
+  "de": "Am Computer können Sie mit <b>Scan receipt</b> ein Foto oder PDF auswählen. Am Handy öffnet sich die Kamera."
+ },
+ "Open the web app": {
+  "pl": "Otwórz aplikację w przeglądarce",
+  "de": "Web-App öffnen"
+ },
+ "Android app": {
+  "pl": "Aplikacja na Androida",
+  "de": "Android-App"
+ },
+ "iPhone and iPad": {
+  "pl": "iPhone i iPad",
+  "de": "iPhone und iPad"
+ },
+ "On iPhone": {
+  "pl": "Na iPhonie",
+  "de": "Auf dem iPhone"
+ },
+ "Open <b>vault.sampios.com</b> in Safari.": {
+  "pl": "Otwórz <b>vault.sampios.com</b> w Safari.",
+  "de": "Öffnen Sie <b>vault.sampios.com</b> in Safari."
+ },
+ "Tap the Share button, then <b>Add to Home Screen</b>.": {
+  "pl": "Dotknij przycisku Udostępnij, a potem <b>Do ekranu początkowego</b>.",
+  "de": "Tippen Sie auf Teilen und dann auf <b>Zum Home-Bildschirm</b>."
+ },
+ "Open it from your Home Screen and sign in. It works like an app.": {
+  "pl": "Otwórz ją z ekranu początkowego i zaloguj się. Działa jak aplikacja.",
+  "de": "Öffnen Sie sie vom Home-Bildschirm und melden Sie sich an. Sie funktioniert wie eine App."
+ },
+ "App Store version planned.": {
+  "pl": "Wersja w App Store jest planowana.",
+  "de": "Eine Version für den App Store ist geplant."
+ },
+ "Some features are only in the Android app for now: the fingerprint or face lock and reminder notifications.": {
+  "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
+  "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
+ },
+ "It is free during early access. We will tell you well in advance before any paid plan starts.": {
+  "pl": "W okresie wczesnego dostępu jest bezpłatna. Z dużym wyprzedzeniem poinformujemy Cię, zanim zacznie obowiązywać płatny plan.",
+  "de": "Während des frühen Zugangs ist sie kostenlos. Bevor ein kostenpflichtiger Tarif startet, informieren wir Sie rechtzeitig."
+ },
+ "Which devices does it work on?": {
+  "pl": "Na jakich urządzeniach działa?",
+  "de": "Auf welchen Geräten funktioniert sie?"
+ },
+ "Any phone, tablet or computer with a web browser, at vault.sampios.com. There is also an Android app. On iPhone, add the web app to your Home Screen.": {
+  "pl": "Na każdym telefonie, tablecie lub komputerze z przeglądarką, pod adresem vault.sampios.com. Jest też aplikacja na Androida. Na iPhonie dodaj aplikację internetową do ekranu początkowego.",
+  "de": "Auf jedem Handy, Tablet oder Computer mit Webbrowser unter vault.sampios.com. Außerdem gibt es eine Android-App. Auf dem iPhone fügen Sie die Web-App zum Home-Bildschirm hinzu."
+ },
+ "Online, in your own private account, so they are the same on the web and on your phone. You sign in with your email.": {
+  "pl": "Online, na Twoim prywatnym koncie, więc są takie same w przeglądarce i w telefonie. Logujesz się adresem e-mail.",
+  "de": "Online, in Ihrem eigenen privaten Konto, daher sind sie im Browser und auf dem Handy gleich. Sie melden sich mit Ihrer E-Mail an."
+ },
+ "Ready to try it?": {
+  "pl": "Chcesz wypróbować?",
+  "de": "Bereit zum Ausprobieren?"
+ },
+ "Keep receipts and invoices safe in one app, in your browser or on Android. Scan a receipt or forward an email, and it is filed in a folder for each shop.": {
+  "pl": "Trzymaj paragony i faktury bezpiecznie w jednej aplikacji, w przeglądarce lub na Androidzie. Zeskanuj paragon lub przekaż e-mail, a trafi do folderu danego sklepu.",
+  "de": "Bewahren Sie Belege und Rechnungen sicher in einer App auf, im Browser oder auf Android. Scannen Sie einen Beleg oder leiten Sie eine E-Mail weiter, und er wird im Ordner des Geschäfts abgelegt."
+ },
+ "KSeF invoices and bank statement checks": {
+  "pl": "Faktury z KSeF i kontrola wyciągów bankowych",
+  "de": "KSeF-Rechnungen und Abgleich mit dem Kontoauszug"
+ },
+ "Open Sampios Receipt Vault": {
+  "pl": "Otwórz Sampios Receipt Vault",
+  "de": "Sampios Receipt Vault öffnen"
+ },
+ "Reads the shop, date and total for you": {
+  "pl": "Odczytuje sklep, datę i kwotę za Ciebie",
+  "de": "Liest Geschäft, Datum und Summe für Sie aus"
+ },
+ "Receipts by email to your private address": {
+  "pl": "Paragony e-mailem na Twój prywatny adres",
+  "de": "Belege per E-Mail an Ihre private Adresse"
+ },
+ "Free tool for small and medium businesses": {
+  "pl": "Darmowe narzędzie dla małych i średnich firm",
+  "de": "Kostenloses Werkzeug für kleine und mittlere Unternehmen"
+ },
+ "Where is your business losing money?": {
+  "pl": "Gdzie Twoja firma traci pieniądze?",
+  "de": "Wo verliert Ihr Unternehmen Geld?"
+ },
+ "Five everyday leaks quietly drain small businesses: missed enquiries, unbilled work, unpaid invoices, manual admin and rework. Enter your own numbers and see what they cost you each year.": {
+  "pl": "Pięć codziennych wycieków po cichu drenuje małe firmy: nieobsłużone zapytania, niezafakturowana praca, niezapłacone faktury, ręczna administracja i poprawki. Wpisz własne liczby i zobacz, ile kosztują Cię co roku.",
+  "de": "Fünf alltägliche Lecks belasten kleine Unternehmen unbemerkt: verpasste Anfragen, nicht abgerechnete Arbeit, unbezahlte Rechnungen, manuelle Verwaltung und Nacharbeit. Geben Sie Ihre eigenen Zahlen ein und sehen Sie, was sie Sie jedes Jahr kosten."
+ },
+ "About your business": {
+  "pl": "O Twojej firmie",
+  "de": "Über Ihr Unternehmen"
+ },
+ "Company name (optional)": {
+  "pl": "Nazwa firmy (opcjonalnie)",
+  "de": "Firmenname (optional)"
+ },
+ "Sector": {
+  "pl": "Branża",
+  "de": "Branche"
+ },
+ "Professional services": {
+  "pl": "Usługi profesjonalne",
+  "de": "Freiberufliche Dienstleistungen"
+ },
+ "Manufacturing": {
+  "pl": "Produkcja",
+  "de": "Produktion"
+ },
+ "Logistics and transport": {
+  "pl": "Logistyka i transport",
+  "de": "Logistik und Transport"
+ },
+ "Retail": {
+  "pl": "Handel detaliczny",
+  "de": "Einzelhandel"
+ },
+ "E-commerce": {
+  "pl": "Handel internetowy",
+  "de": "Onlinehandel"
+ },
+ "Hospitality": {
+  "pl": "Gastronomia i hotelarstwo",
+  "de": "Gastgewerbe"
+ },
+ "Construction and trades": {
+  "pl": "Budownictwo i rzemiosło",
+  "de": "Bau und Handwerk"
+ },
+ "Health and beauty": {
+  "pl": "Zdrowie i uroda",
+  "de": "Gesundheit und Schönheit"
+ },
+ "Education and training": {
+  "pl": "Edukacja i szkolenia",
+  "de": "Bildung und Weiterbildung"
+ },
+ "Other": {
+  "pl": "Inna",
+  "de": "Sonstige"
+ },
+ "Yearly turnover": {
+  "pl": "Roczny obrót",
+  "de": "Jahresumsatz"
+ },
+ "Number of staff": {
+  "pl": "Liczba pracowników",
+  "de": "Anzahl der Mitarbeitenden"
+ },
+ "Missed enquiries": {
+  "pl": "Nieobsłużone zapytania",
+  "de": "Verpasste Anfragen"
+ },
+ "People who asked about your service but never heard back, or heard back too late.": {
+  "pl": "Osoby, które pytały o Twoją usługę, ale nie dostały odpowiedzi albo dostały ją za późno.",
+  "de": "Menschen, die nach Ihrer Leistung gefragt, aber keine oder eine zu späte Antwort erhalten haben."
+ },
+ "Enquiries missed or answered late, per month": {
+  "pl": "Zapytania pominięte lub obsłużone za późno, miesięcznie",
+  "de": "Verpasste oder zu spät beantwortete Anfragen pro Monat"
+ },
+ "Share that usually become customers (%)": {
+  "pl": "Odsetek, który zwykle zostaje klientami (%)",
+  "de": "Anteil, der normalerweise Kunde wird (%)"
+ },
+ "Average value of one new customer": {
+  "pl": "Średnia wartość jednego nowego klienta",
+  "de": "Durchschnittlicher Wert eines Neukunden"
+ },
+ "Yearly leak:": {
+  "pl": "Roczny wyciek:",
+  "de": "Jährliches Leck:"
+ },
+ "Unbilled work": {
+  "pl": "Niezafakturowana praca",
+  "de": "Nicht abgerechnete Arbeit"
+ },
+ "Work your team did but never invoiced: extra tasks, small jobs, time not recorded.": {
+  "pl": "Praca, którą zespół wykonał, ale której nigdy nie zafakturowano: dodatkowe zadania, drobne zlecenia, niezapisany czas.",
+  "de": "Arbeit, die Ihr Team erledigt, aber nie in Rechnung gestellt hat: Zusatzaufgaben, Kleinaufträge, nicht erfasste Zeit."
+ },
+ "Hours of unbilled work, per month": {
+  "pl": "Godziny niezafakturowanej pracy, miesięcznie",
+  "de": "Stunden nicht abgerechneter Arbeit pro Monat"
+ },
+ "Your hourly rate to clients": {
+  "pl": "Twoja stawka godzinowa dla klientów",
+  "de": "Ihr Stundensatz für Kunden"
+ },
+ "Unpaid invoices": {
+  "pl": "Niezapłacone faktury",
+  "de": "Unbezahlte Rechnungen"
+ },
+ "Money you invoiced but had to write off because the customer never paid.": {
+  "pl": "Pieniądze, które zafakturowałeś, ale musiałeś spisać na straty, bo klient nigdy nie zapłacił.",
+  "de": "Geld, das Sie in Rechnung gestellt, aber abschreiben mussten, weil der Kunde nie bezahlt hat."
+ },
+ "Amount written off as unpaid, per year": {
+  "pl": "Kwota spisana jako niezapłacona, rocznie",
+  "de": "Als unbezahlt abgeschriebener Betrag pro Jahr"
+ },
+ "Manual admin": {
+  "pl": "Ręczna administracja",
+  "de": "Manuelle Verwaltung"
+ },
+ "Staff time spent re-typing data, chasing people and fixing spreadsheets that a better process could remove. Count only the hours you think could be cut.": {
+  "pl": "Czas pracowników spędzony na przepisywaniu danych, ponaglaniu ludzi i poprawianiu arkuszy, który lepszy proces mógłby usunąć. Licz tylko godziny, które Twoim zdaniem da się odzyskać.",
+  "de": "Arbeitszeit für das erneute Eintippen von Daten, das Nachfassen bei Leuten und das Korrigieren von Tabellen, die ein besserer Ablauf einsparen könnte. Zählen Sie nur die Stunden, die sich Ihrer Meinung nach einsparen lassen."
+ },
+ "Hours that could be cut, per week (all staff)": {
+  "pl": "Godziny do odzyskania, tygodniowo (wszyscy pracownicy)",
+  "de": "Einsparbare Stunden pro Woche (alle Mitarbeitenden)"
+ },
+ "Cost of one staff hour (pay plus taxes)": {
+  "pl": "Koszt jednej godziny pracy (płaca z podatkami i składkami)",
+  "de": "Kosten einer Arbeitsstunde (Lohn plus Abgaben)"
+ },
+ "(48 working weeks)": {
+  "pl": "(48 tygodni pracy)",
+  "de": "(48 Arbeitswochen)"
+ },
+ "Errors and rework": {
+  "pl": "Błędy i poprawki",
+  "de": "Fehler und Nacharbeit"
+ },
+ "Jobs, orders or deliveries that had to be done again because something went wrong.": {
+  "pl": "Zlecenia, zamówienia lub dostawy, które trzeba było wykonać ponownie, bo coś poszło nie tak.",
+  "de": "Aufträge, Bestellungen oder Lieferungen, die wiederholt werden mussten, weil etwas schiefgelaufen ist."
+ },
+ "Jobs or orders redone, per month": {
+  "pl": "Zlecenia lub zamówienia wykonane ponownie, miesięcznie",
+  "de": "Wiederholte Aufträge oder Bestellungen pro Monat"
+ },
+ "Average cost of one redo": {
+  "pl": "Średni koszt jednej poprawki",
+  "de": "Durchschnittliche Kosten einer Wiederholung"
+ },
+ "Leave a section at zero if it does not apply. Nothing you type is sent anywhere until you ask for the email.": {
+  "pl": "Zostaw sekcję na zero, jeśli Cię nie dotyczy. Nic, co wpiszesz, nie jest nigdzie wysyłane, dopóki nie poprosisz o e-mail.",
+  "de": "Lassen Sie einen Abschnitt auf null, wenn er nicht zutrifft. Nichts, was Sie eingeben, wird gesendet, bevor Sie die E-Mail anfordern."
+ },
+ "Estimated money your business loses each year": {
+  "pl": "Szacunkowa kwota, którą Twoja firma traci co roku",
+  "de": "Geschätzter Betrag, den Ihr Unternehmen jedes Jahr verliert"
+ },
+ "lost each month": {
+  "pl": "tracone co miesiąc",
+  "de": "Verlust pro Monat"
+ },
+ "of yearly turnover": {
+  "pl": "rocznego obrotu",
+  "de": "des Jahresumsatzes"
+ },
+ "Biggest leak:": {
+  "pl": "Największy wyciek:",
+  "de": "Größtes Leck:"
+ },
+ "Get your breakdown by email": {
+  "pl": "Otrzymaj zestawienie e-mailem",
+  "de": "Aufstellung per E-Mail erhalten"
+ },
+ "We email you this breakdown and a short note on your biggest leak, then up to two follow-ups over the next week. Reply STOP at any time.": {
+  "pl": "Wyślemy Ci to zestawienie i krótką notatkę o największym wycieku, a potem najwyżej dwie wiadomości w ciągu tygodnia. W każdej chwili możesz odpowiedzieć STOP.",
+  "de": "Wir senden Ihnen diese Aufstellung und eine kurze Notiz zu Ihrem größten Leck per E-Mail, danach höchstens zwei Nachrichten innerhalb einer Woche. Sie können jederzeit mit STOP antworten."
+ },
+ "First name": {
+  "pl": "Imię",
+  "de": "Vorname"
+ },
+ "Work email": {
+  "pl": "Służbowy e-mail",
+  "de": "Geschäftliche E-Mail"
+ },
+ "I agree to receive my results and up to three emails from Sampios about them.": {
+  "pl": "Zgadzam się na otrzymanie wyników i najwyżej trzech e-maili od Sampios na ich temat.",
+  "de": "Ich bin damit einverstanden, meine Ergebnisse und höchstens drei E-Mails von Sampios dazu zu erhalten."
+ },
+ "Email me my breakdown": {
+  "pl": "Wyślij mi zestawienie",
+  "de": "Aufstellung per E-Mail senden"
+ },
+ "The emails are in English.": {
+  "pl": "E-maile są w języku angielskim.",
+  "de": "Die E-Mails sind auf Englisch."
+ },
+ "How is each leak worked out?": {
+  "pl": "Jak liczony jest każdy wyciek?",
+  "de": "Wie wird jedes Leck berechnet?"
+ },
+ "Missed enquiries: missed enquiries per month × share that become customers × value of one customer × 12. Unbilled work: unbilled hours per month × hourly rate × 12. Unpaid invoices: the yearly amount you enter. Manual admin: hours that could be cut per week × cost of one staff hour × 48 working weeks. Errors and rework: redos per month × cost of one redo × 12. The total is the sum of the five.": {
+  "pl": "Nieobsłużone zapytania: pominięte zapytania miesięcznie × odsetek, który zostaje klientami × wartość jednego klienta × 12. Niezafakturowana praca: niezafakturowane godziny miesięcznie × stawka godzinowa × 12. Niezapłacone faktury: wpisana kwota roczna. Ręczna administracja: godziny do odzyskania tygodniowo × koszt jednej godziny pracy × 48 tygodni pracy. Błędy i poprawki: poprawki miesięcznie × koszt jednej poprawki × 12. Suma to łączny wynik pięciu pozycji.",
+  "de": "Verpasste Anfragen: verpasste Anfragen pro Monat × Anteil, der Kunde wird × Wert eines Kunden × 12. Nicht abgerechnete Arbeit: nicht abgerechnete Stunden pro Monat × Stundensatz × 12. Unbezahlte Rechnungen: der eingegebene Jahresbetrag. Manuelle Verwaltung: einsparbare Stunden pro Woche × Kosten einer Arbeitsstunde × 48 Arbeitswochen. Fehler und Nacharbeit: Wiederholungen pro Monat × Kosten einer Wiederholung × 12. Die Summe ist der Gesamtbetrag der fünf Posten."
+ },
+ "Where do the numbers come from?": {
+  "pl": "Skąd pochodzą liczby?",
+  "de": "Woher kommen die Zahlen?"
+ },
+ "From you. The calculator adds no industry averages. The only pre-filled value is 20% for the share of enquiries that become customers; change it to your own figure.": {
+  "pl": "Od Ciebie. Kalkulator nie dodaje żadnych średnich branżowych. Jedyna wpisana z góry wartość to 20% dla odsetka zapytań, które zostają klientami; zmień ją na własną liczbę.",
+  "de": "Von Ihnen. Der Rechner fügt keine Branchendurchschnitte hinzu. Der einzige voreingestellte Wert sind 20 % für den Anteil der Anfragen, die Kunde werden; ändern Sie ihn auf Ihre eigene Zahl."
+ },
+ "It is an estimate built on your own estimates. Use it to find your biggest leak, then check that area with real records for a month.": {
+  "pl": "To szacunek oparty na Twoich własnych szacunkach. Użyj go, by znaleźć największy wyciek, a potem sprawdzaj ten obszar na prawdziwych danych przez miesiąc.",
+  "de": "Es ist eine Schätzung auf Grundlage Ihrer eigenen Schätzungen. Nutzen Sie sie, um Ihr größtes Leck zu finden, und prüfen Sie diesen Bereich dann einen Monat lang mit echten Zahlen."
+ },
+ "What happens to my details?": {
+  "pl": "Co dzieje się z moimi danymi?",
+  "de": "Was passiert mit meinen Angaben?"
+ },
+ "Nothing is sent while you type. If you ask for the email, we keep your name, email, company and numbers in our lead list to send your breakdown and up to two follow-ups. Reply STOP and you will not hear from us again.": {
+  "pl": "Podczas wpisywania nic nie jest wysyłane. Jeśli poprosisz o e-mail, zapiszemy Twoje imię, e-mail, firmę i liczby na naszej liście kontaktów, aby wysłać zestawienie i najwyżej dwie kolejne wiadomości. Odpowiedz STOP, a nie odezwiemy się więcej.",
+  "de": "Während Sie tippen, wird nichts gesendet. Wenn Sie die E-Mail anfordern, speichern wir Ihren Namen, Ihre E-Mail, Ihre Firma und Ihre Zahlen in unserer Kontaktliste, um Ihnen die Aufstellung und höchstens zwei weitere Nachrichten zu senden. Antworten Sie mit STOP, und Sie hören nicht mehr von uns."
+ },
+ "Want to know what slow replies alone cost you?": {
+  "pl": "Chcesz wiedzieć, ile kosztują Cię same wolne odpowiedzi?",
+  "de": "Möchten Sie wissen, was Sie allein langsame Antworten kosten?"
+ },
+ "Try the Revenue Leak Calculator": {
+  "pl": "Wypróbuj Kalkulator wycieku przychodu",
+  "de": "Probieren Sie den Umsatzleck-Rechner aus"
+ },
+ "Please enter a valid email address.": {
+  "pl": "Wpisz poprawny adres e-mail.",
+  "de": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+ },
+ "Please tick the box so we can email your results.": {
+  "pl": "Zaznacz pole, abyśmy mogli wysłać Ci wyniki.",
+  "de": "Bitte setzen Sie das Häkchen, damit wir Ihnen die Ergebnisse senden dürfen."
+ },
+ "Enter at least one leak above zero first.": {
+  "pl": "Najpierw wpisz co najmniej jeden wyciek większy od zera.",
+  "de": "Geben Sie zuerst mindestens ein Leck über null ein."
+ },
+ "Sending…": {
+  "pl": "Wysyłanie…",
+  "de": "Wird gesendet…"
+ },
+ "Thank you. Your breakdown is on its way. Check your inbox in a few minutes.": {
+  "pl": "Dziękujemy. Zestawienie jest w drodze. Sprawdź skrzynkę za kilka minut.",
+  "de": "Vielen Dank. Ihre Aufstellung ist unterwegs. Sehen Sie in ein paar Minuten in Ihr Postfach."
+ },
+ "Sorry, that did not send. Please try again or email support@sampios.com.": {
+  "pl": "Niestety nie udało się wysłać. Spróbuj ponownie lub napisz na support@sampios.com.",
+  "de": "Das hat leider nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie an support@sampios.com."
+ },
+ "We are very busy today. Please try again tomorrow.": {
+  "pl": "Mamy dziś bardzo dużo zgłoszeń. Spróbuj ponownie jutro.",
+  "de": "Heute ist sehr viel los. Bitte versuchen Sie es morgen erneut."
+ },
+ "You have sent enough results for today. Please try again tomorrow.": {
+  "pl": "Na dziś wysłano już wystarczająco dużo wyników. Spróbuj ponownie jutro.",
+  "de": "Sie haben heute genug Ergebnisse gesendet. Bitte versuchen Sie es morgen erneut."
+ },
+ "Find where your business loses money each year: missed enquiries, unbilled work, unpaid invoices, admin and rework.": {
+  "pl": "Sprawdź, gdzie Twoja firma traci pieniądze co roku: nieobsłużone zapytania, niezafakturowana praca, niezapłacone faktury, administracja i poprawki.",
+  "de": "Finden Sie heraus, wo Ihr Unternehmen jedes Jahr Geld verliert: verpasste Anfragen, nicht abgerechnete Arbeit, unbezahlte Rechnungen, Verwaltung und Nacharbeit."
+ },
+ "Yearly leak and share of turnover": {
+  "pl": "Roczny wyciek i jego udział w obrocie",
+  "de": "Jährliches Leck und Anteil am Umsatz"
+ },
+ "Your biggest leak, ranked": {
+  "pl": "Największy wyciek na pierwszym miejscu",
+  "de": "Ihr größtes Leck an erster Stelle"
+ },
+ "Breakdown sent to your inbox": {
+  "pl": "Zestawienie wysłane na Twoją skrzynkę",
+  "de": "Aufstellung direkt in Ihr Postfach"
+ },
+ "Last updated: 8 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 8 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 8. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ },
+ "Free tool for small and medium businesses. No sign-up.": {
+  "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
+  "de": "Kostenloses Werkzeug für kleine und mittlere Unternehmen. Ohne Anmeldung."
+ },
+ "Fix it with Sampios": {
+  "pl": "Napraw to z Sampios",
+  "de": "Mit Sampios beheben"
+ },
+ "Each leak has a practical fix. Your biggest leaks are shown first.": {
+  "pl": "Każdy wyciek ma praktyczne rozwiązanie. Największe wycieki są pokazane na początku.",
+  "de": "Für jedes Leck gibt es eine praktische Lösung. Ihre größten Lecks stehen oben."
+ },
+ "Your biggest leak": {
+  "pl": "Twój największy wyciek",
+  "de": "Ihr größtes Leck"
+ },
+ "Lead Recovery set-up": {
+  "pl": "Wdrożenie Lead Recovery",
+  "de": "Lead-Recovery-Einrichtung"
+ },
+ "Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.": {
+  "pl": "Każde zapytanie dostaje natychmiastową, osobistą odpowiedź, a uprzejme przypomnienia wysyłają się same, dopóki klient nie umówi się albo nie odmówi. O najlepszych kontaktach dostajesz powiadomienie na telefon.",
+  "de": "Jede Anfrage erhält sofort eine persönliche Antwort, und höfliche Nachfassungen gehen von selbst hinaus, bis die Person bucht oder absagt. Für Ihre besten Kontakte bekommen Sie eine Benachrichtigung aufs Handy."
+ },
+ "Time and billing tracking": {
+  "pl": "Śledzenie czasu i rozliczeń",
+  "de": "Zeit- und Abrechnungserfassung"
+ },
+ "A simple way for your team to log extra work as they do it, so it ends up on the invoice. Built in Excel or a tool you already use, with a short how-to for staff.": {
+  "pl": "Prosty sposób, by zespół zapisywał dodatkową pracę na bieżąco, tak aby trafiła na fakturę. W Excelu lub narzędziu, którego już używasz, z krótką instrukcją dla pracowników.",
+  "de": "Ein einfacher Weg, damit Ihr Team Zusatzarbeit gleich erfasst und sie auf der Rechnung landet. In Excel oder einem Werkzeug, das Sie schon nutzen, mit einer kurzen Anleitung für das Team."
+ },
+ "Automatic payment reminders": {
+  "pl": "Automatyczne przypomnienia o płatnościach",
+  "de": "Automatische Zahlungserinnerungen"
+ },
+ "Friendly reminders go out before and after the due date, so you stop chasing payments by hand and get paid sooner.": {
+  "pl": "Uprzejme przypomnienia wychodzą przed terminem płatności i po nim, więc przestajesz ręcznie ścigać należności i szybciej dostajesz pieniądze.",
+  "de": "Freundliche Erinnerungen gehen vor und nach dem Fälligkeitsdatum hinaus, sodass Sie Zahlungen nicht mehr von Hand hinterherlaufen und schneller bezahlt werden."
+ },
+ "Admin automation and dashboards": {
+  "pl": "Automatyzacja administracji i pulpity",
+  "de": "Verwaltungsautomatisierung und Dashboards"
+ },
+ "We connect your forms, email and spreadsheets so data is typed once, and build a dashboard in Excel or Power BI that shows the numbers you check every week.": {
+  "pl": "Łączymy Twoje formularze, e-mail i arkusze, aby dane wpisywać tylko raz, i budujemy pulpit w Excelu lub Power BI z liczbami, które sprawdzasz co tydzień.",
+  "de": "Wir verbinden Ihre Formulare, E-Mails und Tabellen, damit Daten nur einmal eingegeben werden, und bauen ein Dashboard in Excel oder Power BI mit den Zahlen, die Sie jede Woche prüfen."
+ },
+ "Checklists and short staff training": {
+  "pl": "Listy kontrolne i krótkie szkolenia",
+  "de": "Checklisten und kurze Schulungen"
+ },
+ "Clear step-by-step checklists and short online lessons (MiniLearning Suite) for the jobs that most often go wrong.": {
+  "pl": "Jasne listy kontrolne krok po kroku i krótkie lekcje online (MiniLearning Suite) dla zadań, które najczęściej idą źle.",
+  "de": "Klare Schritt-für-Schritt-Checklisten und kurze Online-Lektionen (MiniLearning Suite) für die Aufgaben, die am häufigsten schiefgehen."
+ },
+ "How Sampios helps": {
+  "pl": "Jak pomaga Sampios",
+  "de": "So hilft Sampios"
+ },
+ "Free: Business Leak Calculator": {
+  "pl": "Bezpłatnie: Business Leak Calculator",
+  "de": "Kostenlos: Business Leak Calculator"
+ },
+ "You are here. Find your biggest leaks in a few minutes.": {
+  "pl": "Jesteś tutaj. Znajdź największe wycieki w kilka minut.",
+  "de": "Hier sind Sie gerade. Finden Sie Ihre größten Lecks in wenigen Minuten."
+ },
+ "Leak Audit": {
+  "pl": "Audyt wycieków",
+  "de": "Leck-Audit"
+ },
+ "A session with Samuel and a short written plan: which leaks to fix first, how, and what each fix should save. Fixed price, agreed before we start.": {
+  "pl": "Spotkanie z Samuelem i krótki pisemny plan: które wycieki naprawić najpierw, jak to zrobić i ile każda poprawka powinna zaoszczędzić. Stała cena ustalona przed rozpoczęciem.",
+  "de": "Ein Termin mit Samuel und ein kurzer schriftlicher Plan: welche Lecks zuerst, wie, und was jede Lösung einsparen soll. Festpreis, vor Beginn vereinbart."
+ },
+ "Fix package": {
+  "pl": "Pakiet naprawczy",
+  "de": "Lösungspaket"
+ },
+ "We set up the fix for your biggest leak and show your team how to use it. Fixed price per fix, with optional monthly support.": {
+  "pl": "Wdrażamy rozwiązanie dla Twojego największego wycieku i pokazujemy zespołowi, jak z niego korzystać. Stała cena za rozwiązanie, z opcjonalnym wsparciem miesięcznym.",
+  "de": "Wir richten die Lösung für Ihr größtes Leck ein und zeigen Ihrem Team, wie es sie nutzt. Festpreis pro Lösung, mit optionaler monatlicher Betreuung."
+ },
+ "Book a free 20-minute call": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę",
+  "de": "Kostenloses 20-Minuten-Gespräch buchen"
+ },
+ "On the call we look at your numbers together and agree which fix is worth doing first. No obligation.": {
+  "pl": "Podczas rozmowy wspólnie przeglądamy Twoje liczby i ustalamy, które rozwiązanie warto wdrożyć najpierw. Bez zobowiązań.",
+  "de": "Im Gespräch sehen wir uns Ihre Zahlen gemeinsam an und vereinbaren, welche Lösung sich zuerst lohnt. Unverbindlich."
+ },
+ "A website hosting provider (hosting, forms and storage), an AI service (chat answers) and Stripe (payments). For the Sampios Business Leak Calculator emails: an email automation service, a spreadsheet service (our lead list), an email sending service, an AI service (drafting the first email from your numbers; your email address is not sent to it) and a messaging service (a notice to us about each new request). Some of these providers may process data outside the European Economic Area under the safeguards required by law. You can ask us for the names of these providers at any time by emailing support@sampios.com.": {
+  "pl": "Dostawca hostingu strony (hosting, formularze i przechowywanie danych), usługa AI (odpowiedzi czatu) oraz Stripe (płatności). Przy e-mailach z Sampios Business Leak Calculator: usługa automatyzacji e-maili, usługa arkuszy kalkulacyjnych (nasza lista kontaktów), usługa wysyłki e-maili, usługa AI (przygotowanie pierwszego e-maila na podstawie Twoich liczb; Twój adres e-mail nie jest tam przekazywany) oraz komunikator (powiadomienie dla nas o każdym nowym zgłoszeniu). Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, z zabezpieczeniami wymaganymi przez prawo. W każdej chwili możesz poprosić nas o nazwy tych dostawców, pisząc na support@sampios.com.",
+  "de": "Ein Website-Hosting-Anbieter (Hosting, Formulare und Speicherung), ein KI-Dienst (Chat-Antworten) und Stripe (Zahlungen). Für die E-Mails des Sampios Business Leak Calculator: ein E-Mail-Automatisierungsdienst, ein Tabellendienst (unsere Kontaktliste), ein E-Mail-Versanddienst, ein KI-Dienst (Entwurf der ersten E-Mail aus Ihren Zahlen; Ihre E-Mail-Adresse wird dorthin nicht gesendet) und ein Messaging-Dienst (eine Benachrichtigung an uns über jede neue Anfrage). Einige dieser Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, mit den gesetzlich vorgeschriebenen Garantien. Sie können uns jederzeit unter support@sampios.com nach den Namen dieser Anbieter fragen."
+ },
+ "<b>Sampios Business Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
+  "pl": "<b>Sampios Business Leak Calculator:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
+  "de": "<b>Sampios Business Leak Calculator:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
  }
 };
   var META = {
@@ -1564,6 +2288,20 @@
    "Sampios entwickelt einfache Werkzeuge: Faceless Video für Kurzvideo-Ersteller, MiniLearning Suite für Schulungsteams, Tutor Companion für private Nachhilfelehrkräfte und die digitale Treuekarte Sampios e-Loyalty Card für lokale Geschäfte."
   ]
  },
+ "/receipt-vault.html": {
+  "en": [
+   "Sampios Receipt Vault – keep receipts and invoices safe in one app",
+   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Free during early access, on the web and Android."
+  ],
+  "pl": [
+   "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
+   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. Bezpłatnie we wczesnym dostępie, w przeglądarce i na Androidzie."
+  ],
+  "de": [
+   "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
+   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. Kostenlos im frühen Zugang, im Browser und auf Android."
+  ]
+ },
  "/stamps.html": {
   "en": [
    "Sampios e-Loyalty Card – digital loyalty stamp cards for local businesses",
@@ -1576,6 +2314,20 @@
   "de": [
    "Sampios e-Loyalty Card – digitale Stempelkarten für lokale Geschäfte",
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
+  ]
+ },
+ "/business-leak-check.html": {
+  "en": [
+   "Sampios Business Leak Calculator – where is your business losing money?",
+   "Free calculator for small and medium businesses. Enter your own numbers for missed enquiries, unbilled work, unpaid invoices, manual admin and rework, see what they cost you each year, and find the fix for your biggest leak."
+  ],
+  "pl": [
+   "Sampios Business Leak Calculator – gdzie Twoja firma traci pieniądze?",
+   "Darmowy kalkulator dla małych i średnich firm. Wpisz własne liczby dotyczące nieobsłużonych zapytań, niezafakturowanej pracy, niezapłaconych faktur, ręcznej administracji i poprawek, zobacz, ile kosztują Cię co roku, i znajdź rozwiązanie dla największego wycieku."
+  ],
+  "de": [
+   "Sampios Business Leak Calculator – wo verliert Ihr Unternehmen Geld?",
+   "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein, sehen Sie, was sie Sie jedes Jahr kosten, und finden Sie die Lösung für Ihr größtes Leck."
   ]
  },
  "/revenue-leak-check.html": {
