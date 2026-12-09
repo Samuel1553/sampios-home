@@ -1720,6 +1720,14 @@
   "pl": "Wpisujesz sklep, datę i kwotę. To wystarczy, aby go zapisać.",
   "de": "Sie tippen Geschäft, Datum und Summe ein. Mehr braucht es zum Speichern nicht."
  },
+ "Is my receipt email address the same for everyone?": {
+  "pl": "Czy mój adres e-mail do paragonów jest taki sam dla wszystkich?",
+  "de": "Ist meine Belege-E-Mail-Adresse für alle gleich?"
+ },
+ "No. The first part of the address is shared, but the code after the + sign is yours alone: a random code made for your account. Receipt Vault uses that code to file each email in your account, so your receipts never go to anyone else, and emails with an unknown code are not saved. Keep your address private, like a phone number: anyone who has it could send emails into your vault, but nobody can see your receipts through it. Use Copy address in the app so the code is always complete.": {
+  "pl": "Nie. Pierwsza część adresu jest wspólna, ale kod po znaku + należy tylko do Ciebie: to losowy kod utworzony dla Twojego konta. Receipt Vault używa tego kodu, aby zapisać każdy e-mail na Twoim koncie, więc Twoje paragony nigdy nie trafiają do nikogo innego, a e-maile z nieznanym kodem nie są zapisywane. Chroń swój adres jak numer telefonu: każdy, kto go zna, mógłby wysłać e-mail do Twojego sejfu, ale nikt nie zobaczy przez niego Twoich paragonów. Używaj przycisku Kopiuj adres w aplikacji, aby kod był zawsze pełny.",
+  "de": "Nein. Der erste Teil der Adresse ist für alle gleich, aber der Code nach dem +-Zeichen gehört nur Ihnen: ein zufälliger Code, der für Ihr Konto erstellt wurde. Receipt Vault ordnet jede E-Mail anhand dieses Codes Ihrem Konto zu, sodass Ihre Belege nie bei jemand anderem landen; E-Mails mit unbekanntem Code werden nicht gespeichert. Behandeln Sie Ihre Adresse vertraulich wie eine Telefonnummer: Wer sie kennt, könnte E-Mails in Ihren Tresor schicken, aber niemand kann darüber Ihre Belege sehen. Nutzen Sie in der App Adresse kopieren, damit der Code immer vollständig ist."
+ },
  "Can I save invoices too?": {
   "pl": "Czy mogę zapisywać też faktury?",
   "de": "Kann ich auch Rechnungen speichern?"
