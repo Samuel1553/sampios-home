@@ -26,6 +26,12 @@ def motif(kind):
         return f'''<div style="position:relative;width:400px"><div style="border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{rows}</div>
         <div style="position:absolute;left:-26px;top:-56px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">XLOOKUP</div>
         <div style="position:absolute;right:-30px;bottom:-30px;width:80px;height:80px;border-radius:50%;border:9px solid {a};background:rgba(15,17,21,.35)"></div></div>'''
+    if kind == "conditional":
+        def row(v, on):
+            return f'<div style="display:flex;height:54px;border-bottom:1px solid #e5e7eb;font:800 24px/54px Inter;background:{"#ffc7ce" if on else "#fff"};color:{"#9c0006" if on else "#1f2430"}"><div style="width:110px;padding-left:18px">{v}</div><div style="flex:1;padding:16px 18px 0 8px"><div style="height:22px;border-radius:5px;width:{v}%;background:{"#e5636f" if on else "#93b4f5"}"></div></div></div>'
+        rows = "".join(row(v, v < 50) for v in (82, 45, 91, 38, 67))
+        return f'''<div style="position:relative;width:400px"><div style="border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{rows}</div>
+        <div style="position:absolute;right:-34px;top:-30px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 26px Inter">&lt; 50</div></div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -64,6 +70,7 @@ GUIDES = {  # slug -> (motif, tag)
   "track-employee-training-excel": ("tracker", "Excel"),
   "private-tutor-admin": ("tutor", "Tutor Companion"),
   "xlookup-excel-examples": ("xlookup", "Excel"),
+  "excel-conditional-formatting-beginners": ("conditional", "Excel"),
 }
 
 def thumb_html(kind):

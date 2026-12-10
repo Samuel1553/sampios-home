@@ -398,11 +398,11 @@ def xl_prices(lang):
     if lang != "en": prices = [p.replace(".", ",") for p in prices]
     return head, [[f"P10{i+1}", n, v] for i, (n, v) in enumerate(zip(items, prices))]
 
-def xl_win(lang, rows, ncols, cells, fbar, css=None):
+def xl_win(lang, rows, ncols, cells, fbar, css=None, name=None):
     css = css or {}
     head = "<tr><th></th>" + "".join(f"<th>{c}</th>" for c in "ABCDEFG"[:ncols]) + "</tr>"
     body = "".join(f'<tr><td class="rh">{r}</td>' + "".join(f'<td class="{cells.get((r,i),"")}" style="white-space:nowrap;{css.get((r,i),"")}">{v}</td>' for i, v in enumerate(row)) + "</tr>" for r, row in enumerate(rows, 1))
-    return f'''<div class="win" style="align-self:center"><div class="bar"><i></i><i></i><i></i><span>{L(lang,"Prices.xlsx","Ceny.xlsx","Preise.xlsx")}</span></div>
+    return f'''<div class="win" style="align-self:center"><div class="bar"><i></i><i></i><i></i><span>{name or L(lang,"Prices.xlsx","Ceny.xlsx","Preise.xlsx")}</span></div>
       <div style="background:#fff;color:#1f2430;font:600 21px 'DejaVu Sans Mono',monospace;padding:11px 16px;border-bottom:1px solid #d5d9e0"><span style="color:#9aa2b2">fx</span>&nbsp; {fbar}</div>
       <table class="sheet" style="font-size:19px;width:100%">{head}{body}</table></div>'''
 
@@ -465,6 +465,65 @@ def x_bands(lang):
         "25 steht nicht in Spalte A, also nimmt −1 den nächstkleineren Wert: 10."))
     return frame("Excel", L(lang,"Find the right discount band","Znajdź właściwy próg rabatu","Die passende Rabattstufe finden"), inner, lang)
 
+# ---------------- Conditional formatting ----------------
+CF_RED = "background:#ffc7ce;color:#9c0006;font-weight:800;"
+
+def cf_data(lang):
+    head = L(lang, ["Name", "Score", "Group"], ["Imię", "Wynik", "Grupa"], ["Name", "Punkte", "Gruppe"])
+    names = L(lang, ["Anna", "Ben", "Clara", "David", "Eva"], ["Anna", "Bartek", "Celina", "Dawid", "Ewa"], ["Anna", "Ben", "Clara", "David", "Eva"])
+    return head, [[n, s, g] for n, s, g in zip(names, [82, 45, 91, 38, 67], "ABABA")]
+
+def cf_file(lang):
+    return L(lang, "Scores.xlsx", "Wyniki.xlsx", "Punkte.xlsx")
+
+def cf_formula(lang, blank_safe=False):
+    if not blank_safe: return "=$B2&lt;50"
+    fn, sep = L(lang, ("AND", ", "), ("ORAZ", "; "), ("UND", "; "))
+    return f'={fn}($B2&lt;&gt;""{sep}$B2&lt;50)'
+
+def cf_win(lang, rows, css, fbar):
+    return xl_win(lang, rows, len(rows[0]), {(1, i): "hd" for i in range(len(rows[0]))}, fbar, css, cf_file(lang))
+
+def c_low(lang):
+    head, data = cf_data(lang)
+    css = {(r, 1): CF_RED for r in (3, 5)}
+    path = L(lang, "Home › Conditional Formatting › Highlight Cells Rules › Less Than",
+             "Narzędzia główne › Formatowanie warunkowe › Reguły wyróżniania komórek › Mniejsze niż",
+             "Start › Bedingte Formatierung › Regeln zum Hervorheben von Zellen › Kleiner als")
+    inner = cf_win(lang, [head] + data, css, "45") + xl_note(f'{path}<br><b class="acc">50</b> → ' + L(lang, "scores below 50 turn red", "wyniki poniżej 50 robią się czerwone", "Punkte unter 50 werden rot"))
+    return frame("Excel", L(lang, "Mark every score below 50", "Zaznacz każdy wynik poniżej 50", "Alle Punkte unter 50 markieren"), inner, lang)
+
+def c_visuals(lang):
+    head, data = cf_data(lang)
+    def card(title, text, style, icon=lambda v: ""):
+        rows = "".join(f'<div style="display:flex;align-items:center;height:44px;border-bottom:1px solid #e5e7eb;padding:0 14px;font:700 21px Inter;color:#1f2430;{style(v)}">{icon(v)}<span>{v}</span></div>' for _, v, _ in data)
+        return f'<div class="card" style="flex:1;padding:18px"><div style="font:800 24px Inter">{title}</div><div style="font:500 16px/1.4 Inter;color:#b8bfcc;margin:6px 0 14px;min-height:46px">{text}</div><div style="background:#fff;border-radius:8px;overflow:hidden">{rows}</div></div>'
+    bar = lambda v: f"background:linear-gradient(90deg,#93b4f5 {v}%,#fff {v}%);"
+    scale = lambda v: "background:" + ("#8fd19e;" if v >= 80 else "#ffe08a;" if v >= 60 else "#f8a5a5;")
+    icon = lambda v: f'<span style="margin-right:12px;font-size:20px;color:{"#16a34a" if v >= 80 else "#d97706" if v >= 60 else "#dc2626"}">{"▲" if v >= 80 else "▶" if v >= 60 else "▼"}</span>'
+    inner = '<div class="row">' + card(L(lang, "Data Bars", "Paski danych", "Datenbalken"), L(lang, "A longer bar means a bigger number.", "Dłuższy pasek to większa liczba.", "Je länger der Balken, desto größer die Zahl."), bar) + card(L(lang, "Color Scales", "Skale kolorów", "Farbskalen"), L(lang, "The colour shade follows the value.", "Odcień koloru zależy od wartości.", "Der Farbton richtet sich nach dem Wert."), scale) + card(L(lang, "Icon Sets", "Zestawy ikon", "Symbolsätze"), L(lang, "A small symbol marks high, middle or low.", "Mały symbol: wysoko, średnio, nisko.", "Ein Symbol zeigt hoch, mittel oder niedrig."), lambda v: "", icon) + '</div>'
+    return frame("Excel", L(lang, "Three ways to see numbers at a glance", "Trzy sposoby, by zobaczyć liczby od razu", "Drei Wege, Zahlen auf einen Blick zu sehen"), inner, lang)
+
+def c_row(lang):
+    head, data = cf_data(lang)
+    css = {(r, c): CF_RED for r in (3, 5) for c in (0, 1, 2)}
+    part = lambda k, c, text: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 28px Inter;color:{c}">{k}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{text}</div></div>'
+    cards = (part("$B", "#ff7a45", L(lang, "Always look in column B", "Zawsze patrz w kolumnę B", "Immer in Spalte B schauen"))
+             + part("2", "#60a5fa", L(lang, "No $: the row number moves down", "Bez $: numer wiersza się przesuwa", "Ohne $: Die Zeile wandert mit"))
+             + part("&lt;50", "#4ade80", L(lang, "The condition: below 50", "Warunek: poniżej 50", "Die Bedingung: unter 50")))
+    inner = cf_win(lang, [head] + data, css, f'<b style="color:#ea580c">{cf_formula(lang)}</b>' + L(lang, "&nbsp; (rule for A2:C6)", "&nbsp; (reguła dla A2:C6)", "&nbsp; (Regel für A2:C6)")) + f'<div class="row" style="margin-top:20px">{cards}</div>'
+    return frame("Excel", L(lang, "Colour the whole row with a formula", "Pokoloruj cały wiersz formułą", "Die ganze Zeile mit einer Formel färben"), inner, lang)
+
+def c_blank(lang):
+    head, data = cf_data(lang)
+    def side(title, color, formula, red_blank):
+        rows = [head[:2]] + [[d[0], d[1]] for d in data[:3]] + [[data[3][0], ""]]
+        css = {(r, c): CF_RED for r in ([3, 5] if red_blank else [3]) for c in (0, 1)}
+        return f'<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:14px"><div style="font:800 22px Inter;color:{color}">{title}</div>{cf_win(lang, rows, css, formula)}</div>'
+    inner = ('<div class="row">' + side(L(lang, "Empty cell turns red", "Pusta komórka robi się czerwona", "Leere Zelle wird rot"), "#f87171", cf_formula(lang), True)
+             + side(L(lang, "Empty cell stays plain", "Pusta komórka bez koloru", "Leere Zelle bleibt ohne Farbe"), "#4ade80", cf_formula(lang, True), False) + '</div>')
+    return frame("Excel", L(lang, "Stop empty cells turning red", "Puste komórki bez czerwonego koloru", "Leere Zellen nicht rot färben"), inner, lang)
+
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
@@ -476,5 +535,6 @@ FIGS = {
   "simple-lms-small-team": [("essentials", l_essentials)],
   "track-employee-training-excel": [("tracker-table", tr_table), ("summary", tr_summary)],
   "private-tutor-admin": [("weekly-schedule", tu_week), ("weekly-routine", tu_routine)],
+  "excel-conditional-formatting-beginners": [("low-scores", c_low), ("bars-and-scales", c_visuals), ("whole-row", c_row), ("blank-cells", c_blank)],
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
 }
