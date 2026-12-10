@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bedingte Formatierung in Excel: Anleitung für Einsteiger | Sampios</title>
+  <meta name="description" content="Bedingte Formatierung in Excel lernen: niedrige Werte hervorheben, Datenbalken einfügen, ganze Zeilen per Formel färben und typische Fehler beheben.">
+  <link rel="canonical" href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Bedingte Formatierung in Excel: Anleitung für Einsteiger | Sampios">
+  <meta property="og:description" content="Bedingte Formatierung in Excel lernen: niedrige Werte hervorheben, Datenbalken einfügen, ganze Zeilen per Formel färben und typische Fehler beheben.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--de.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Bedingte Formatierung in Excel: Anleitung für Einsteiger",
+      "description": "Bedingte Formatierung in Excel lernen: niedrige Werte hervorheben, Datenbalken einfügen, ganze Zeilen per Formel färben und typische Fehler beheben.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--de.jpg",
+      "mainEntityOfPage": "https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://sampios.com/de/ratgeber/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bedingte Formatierung in Excel: Anleitung für Einsteiger",
+          "item": "https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, Startseite"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Produkte</a><a href="/de/ratgeber/">Kostenlose Ratgeber</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-conditional-formatting-beginners.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html" hreflang="de" lang="de" aria-current="page"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Startseite</a> › <a href="/de/ratgeber/">Ratgeber</a></p>
+    <article>
+      <h1>Bedingte Formatierung in Excel: Anleitung für Einsteiger</h1>
+      <p class="meta">Von Samuel Sule · Aktualisiert am <time datetime="2026-12-10">10. Dezember 2026</time> · <a href="https://sampios.com/guides/excel-conditional-formatting-beginners.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">Mit der bedingten Formatierung färbt Excel eine Zelle automatisch, wenn sie Ihre Bedingung erfüllt, zum Beispiel bei weniger als 50 Punkten. Markieren Sie die Zellen, öffnen Sie <b>Start → Bedingte Formatierung</b>, wählen Sie eine Regel und eine Farbe. Ändert sich der Wert, passt sich die Farbe von selbst an.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/conditional-de-poster.jpg"><source src="/guides/media/conditional-de.mp4" type="video/mp4"></video><figcaption>▶ Ansehen: niedrige Punkte markieren, Datenbalken einfügen und ganze Zeilen färben (33 Sekunden, ohne Ton).</figcaption></figure>
+
+<h2>Was ist die bedingte Formatierung in Excel?</h2>
+<p>Eine Bedingung ist eine einfache Prüfung, zum Beispiel: „Ist diese Zahl kleiner als 50?“ Lautet die Antwort ja, wendet Excel Ihr Format an, etwa eine rote Füllung. Ihre Daten bleiben gleich. Nur das Aussehen ändert sich.</p>
+<p>Anders als beim Färben von Hand passt sich die Farbe von selbst an, wenn sich eine Zahl ändert. Die Beispiele verwenden diese kleine Liste mit Testergebnissen. Tippen Sie sie in die Spalten A bis C ein, wenn Sie mitmachen möchten.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Name</b></td><td><b>Punkte</b></td><td><b>Gruppe</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>A</td></tr><tr><td>3</td><td>Ben</td><td>45</td><td>B</td></tr><tr><td>4</td><td>Clara</td><td>91</td><td>A</td></tr><tr><td>5</td><td>David</td><td>38</td><td>B</td></tr><tr><td>6</td><td>Eva</td><td>67</td><td>A</td></tr></tbody></table>
+<p>Die Menünamen stammen aus dem deutschen Excel für Windows. In anderen Versionen, auf dem Mac oder in Excel für das Web können sie etwas abweichen.</p>
+
+<h2>Wie hebe ich Zellen unter einem Wert hervor?</h2>
+<ol>
+<li>Markieren Sie die Punkte, B2 bis B6, ohne die Überschrift.</li>
+<li>Klicken Sie auf der Registerkarte <b>Start</b> auf <b>Bedingte Formatierung</b>.</li>
+<li>Wählen Sie <b>Regeln zum Hervorheben von Zellen</b> und dann <b>Kleiner als</b>.</li>
+<li>Geben Sie <b>50</b> ein und wählen Sie in der Liste eine rote Füllung.</li>
+<li>Klicken Sie auf <b>OK</b>.</li>
+</ol>
+<p>Die Zellen von Ben (45) und David (38) werden rot. Genau 50 Punkte blieben ohne Farbe, weil das nicht kleiner als 50 ist.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--low-scores--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--low-scores--de.webp" alt="Die Regel „Kleiner als“ mit dem Wert 50 markiert die zwei niedrigen Werte rot." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Die Regel „Kleiner als“ mit dem Wert 50 markiert die zwei niedrigen Werte rot.</figcaption></figure>
+<p>Im selben Menü gibt es weitere fertige Regeln. <b>Größer als</b> markiert hohe Zahlen, <b>Textinhalt</b> findet ein Wort, <b>Datum</b> hebt bestimmte Termine hervor, und <b>Doppelte Werte</b> zeigt Einträge, die mehrfach vorkommen. Möchten Sie Wiederholungen lieber löschen, lesen Sie, wie Sie <a href="/de/ratgeber/excel-zeitsparende-funktionen.html">Duplikate entfernen und in Excel Zeit sparen</a>.</p>
+
+<h2>Wie füge ich Datenbalken, Farbskalen oder Symbole ein?</h2>
+<p>Markieren Sie wieder B2 bis B6, öffnen Sie <b>Bedingte Formatierung</b> und wählen Sie eine Möglichkeit:</p>
+<ul>
+<li><b>Datenbalken</b> zeichnen in jede Zelle einen Balken. Je länger er ist, desto größer die Zahl.</li>
+<li><b>Farbskalen</b> tönen die Zellen von niedrig nach hoch.</li>
+<li><b>Symbolsätze</b> ergänzen kleine Zeichen, zum Beispiel Pfeile.</li>
+</ul>
+<p>Nehmen Sie pro Spalte nur eine davon, sonst wird es unübersichtlich. Die Grenzen für Farben und Symbole legt Excel selbst fest. Prüfen Sie, ob sie das bedeuten, was Sie erwarten.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--de.webp" alt="Dieselben fünf Werte mit Datenbalken, Farbskala und Symbolen." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Dieselben fünf Werte mit Datenbalken, Farbskala und Symbolen.</figcaption></figure>
+
+<h2>Wie färbe ich eine ganze Zeile?</h2>
+<p>Dafür schreiben Sie die Bedingung selbst, als kurze Formel.</p>
+<ol>
+<li>Ziehen Sie von A2 bis C6, sodass die Markierung in A2 beginnt.</li>
+<li>Klicken Sie auf <b>Bedingte Formatierung</b> und dann auf <b>Neue Regel</b>.</li>
+<li>Wählen Sie <b>Formel zur Ermittlung der zu formatierenden Zellen verwenden</b>.</li>
+<li>Tippen Sie in das Feld die Formel unten ein.</li>
+<li>Klicken Sie auf <b>Formatieren</b>, wählen Sie auf der Registerkarte <b>Ausfüllen</b> eine Farbe und klicken Sie zweimal auf <b>OK</b>.</li>
+</ol>
+<pre><code>=$B2&lt;50</code></pre>
+<p>Lesen Sie das so: „Steht in dieser Zeile in Spalte B weniger als 50?“ Das Dollarzeichen hält die Spalte B fest. Vor der Zeilennummer 2 steht keines, deshalb wandert sie mit jeder Zeile nach unten. Wenn Sie eine Zelle anklicken, statt zu tippen, schreibt Excel eventuell <code>$B$2</code>. Löschen Sie dann das zweite Dollarzeichen.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--whole-row--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--whole-row--de.webp" alt="Das Dollarzeichen hält die Regel in Spalte B, so wird die ganze Zeile gefärbt." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Das Dollarzeichen hält die Regel in Spalte B, so wird die ganze Zeile gefärbt.</figcaption></figure>
+<p>Um alle Zeilen der Gruppe B zu markieren, verwenden Sie <code>=$C2="B"</code>.</p>
+
+<h2>Warum werden auch leere Zellen gefärbt?</h2>
+<p>Bei der Prüfung „kleiner als 50“ behandelt Excel eine leere Zelle wie eine Null. Hat jemand noch keine Punkte, nehmen Sie diese Formel, die zuerst prüft, ob die Zelle nicht leer ist:</p>
+<pre><code>=UND($B2&lt;&gt;""; $B2&lt;50)</code></pre>
+<p>Im englischen Excel heißt UND „AND“. Mit deutschen Einstellungen trennt ein Semikolon die beiden Prüfungen; bei anderen Einstellungen kann es ein Komma sein.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--blank-cells--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--blank-cells--de.webp" alt="Eine kleine Zusatzprüfung in der Formel lässt leere Zellen ohne Farbe." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Eine kleine Zusatzprüfung in der Formel lässt leere Zellen ohne Farbe.</figcaption></figure>
+
+<h2>Wie ändere oder lösche ich eine Regel?</h2>
+<ul>
+<li><b>Ändern:</b> Markieren Sie eine formatierte Zelle und wählen Sie <b>Bedingte Formatierung → Regeln verwalten</b>. Wählen Sie die Regel aus und bearbeiten Sie sie. Dort sehen Sie auch, für welche Zellen sie gilt.</li>
+<li><b>Löschen:</b> Markieren Sie die Zellen und wählen Sie <b>Bedingte Formatierung → Regeln löschen → Regeln in ausgewählten Zellen löschen</b>.</li>
+<li><b>Zwei Regeln widersprechen sich:</b> Es gewinnt die Regel, die in der Liste weiter oben steht.</li>
+</ul>
+<p>Beim Kopieren und Einfügen wandern die Regeln mit. Verhält sich ein Blatt seltsam, suchen Sie unter „Regeln verwalten“ nach doppelten Einträgen.</p>
+
+<h2>Checkliste, wenn eine Regel nicht funktioniert</h2>
+<ul>
+<li>Waren beim Erstellen die richtigen Zellen markiert?</li>
+<li>Passt die Zeilennummer in der Formel zur ersten markierten Zeile?</li>
+<li>Steht das Dollarzeichen nur vor dem Spaltenbuchstaben?</li>
+<li>Sind die Zahlen wirklich Zahlen und nicht als Text gespeichert?</li>
+</ul>
+<p>Die bedingte Formatierung hilft auch, wenn Sie <a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html">Mitarbeiterschulungen in Excel erfassen</a>, zum Beispiel um überfällige Kurse rot zu zeigen. Und wenn Sie einen Wert aus einer anderen Liste holen möchten, lesen Sie die <a href="/de/ratgeber/xverweis-excel-beispiele.html">Beispiele zum XVERWEIS</a>.</p>
+<aside class="cta">
+        <h2>Hilfe bei Ihrer eigenen Tabelle?</h2>
+        <p>Sampios Freelancing bietet Excel-Coaching online und vor Ort. Bringen Sie Ihre eigene Liste mit, und wir richten die Farbregeln gemeinsam darauf ein.</p>
+        <p><a class="button" href="/#contact">Kontakt aufnehmen</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Weitere Ratgeber</h2>
+      <ul>
+      <li><a href="/de/ratgeber/xverweis-excel-beispiele.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>XVERWEIS in Excel einfach erklärt, mit Beispielen</span></a></li>
+      <li><a href="/de/ratgeber/excel-zeitsparende-funktionen.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten</span></a></li>
+      <li><a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Mitarbeiterschulungen in Excel erfassen – und wann eine App besser ist</span></a></li>
+      <li><a href="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen</span></a></li>
+      <li><a href="/de/ratgeber/haeufige-englisch-fehler.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 häufige Englischfehler und wie Sie sie vermeiden</span></a></li>
+      <li><a href="/de/ratgeber/articulate-storyline-grundlagen.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM</span></a></li>
+      <li><a href="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Gesundheits-Shorts verantwortungsvoll erstellen: Quellen, Formulierungen und YouTubes Regeln</span></a></li>
+      <li><a href="/de/ratgeber/faceless-youtube-shorts-erstellen.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>YouTube Shorts ohne Gesicht erstellen: so geht&#x27;s</span></a></li>
+      <li><a href="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Ein einfaches LMS für ein kleines Team: was Sie wirklich brauchen</span></a></li>
+      <li><a href="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Verwaltungstipps für Nachhilfelehrkräfte: Stundenplan, Zahlungen und Elternberichte</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Startseite</a> · <a href="/de/ratgeber/">Ratgeber</a> · <a href="/website-privacy.html">Datenschutz der Website</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warschau, Polen</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

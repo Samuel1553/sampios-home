@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formatowanie warunkowe w Excelu dla początkujących | Sampios</title>
+  <meta name="description" content="Formatowanie warunkowe w Excelu krok po kroku: wyróżnij niskie wartości, dodaj paski danych, pokoloruj całe wiersze formułą i napraw typowe błędy.">
+  <link rel="canonical" href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Formatowanie warunkowe w Excelu dla początkujących | Sampios">
+  <meta property="og:description" content="Formatowanie warunkowe w Excelu krok po kroku: wyróżnij niskie wartości, dodaj paski danych, pokoloruj całe wiersze formułą i napraw typowe błędy.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--pl.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--pl.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Formatowanie warunkowe w Excelu dla początkujących",
+      "description": "Formatowanie warunkowe w Excelu krok po kroku: wyróżnij niskie wartości, dodaj paski danych, pokoloruj całe wiersze formułą i napraw typowe błędy.",
+      "inLanguage": "pl",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--pl.jpg",
+      "mainEntityOfPage": "https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Strona główna",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poradniki",
+          "item": "https://sampios.com/pl/poradniki/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Formatowanie warunkowe w Excelu dla początkujących",
+          "item": "https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Produkty</a><a href="/pl/poradniki/">Darmowe poradniki</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-conditional-formatting-beginners.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html" hreflang="pl" lang="pl" aria-current="page"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Strona główna</a> › <a href="/pl/poradniki/">Poradniki</a></p>
+    <article>
+      <h1>Formatowanie warunkowe w Excelu dla początkujących</h1>
+      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-12-10">10 grudnia 2026</time> · <a href="https://sampios.com/guides/excel-conditional-formatting-beginners.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">Formatowanie warunkowe sprawia, że Excel sam koloruje komórkę, gdy spełnia ona Twój warunek, na przykład wynik jest niższy niż 50. Zaznacz komórki, wybierz <b>Narzędzia główne → Formatowanie warunkowe</b>, wskaż regułę i kolor. Gdy wartość się zmieni, kolor zaktualizuje się sam.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/conditional-pl-poster.jpg"><source src="/guides/media/conditional-pl.mp4" type="video/mp4"></video><figcaption>▶ Zobacz: zaznaczanie niskich wyników, paski danych i kolorowanie całych wierszy (33 sekundy, bez dźwięku).</figcaption></figure>
+
+<h2>Czym jest formatowanie warunkowe w Excelu?</h2>
+<p>Warunek to prosty test, na przykład „czy ta liczba jest mniejsza niż 50?”. Gdy odpowiedź brzmi „tak”, Excel nakłada wybrany format, np. czerwone wypełnienie. Dane się nie zmieniają. Zmienia się tylko ich wygląd.</p>
+<p>To coś innego niż ręczne kolorowanie: gdy zmieni się liczba, kolor dopasuje się sam. Przykłady korzystają z tej małej listy wyników testu. Wpisz ją do kolumn od A do C, jeśli chcesz ćwiczyć.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Imię</b></td><td><b>Wynik</b></td><td><b>Grupa</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>A</td></tr><tr><td>3</td><td>Bartek</td><td>45</td><td>B</td></tr><tr><td>4</td><td>Celina</td><td>91</td><td>A</td></tr><tr><td>5</td><td>Dawid</td><td>38</td><td>B</td></tr><tr><td>6</td><td>Ewa</td><td>67</td><td>A</td></tr></tbody></table>
+<p>Nazwy poleceń pochodzą z polskiego Excela dla Windows. W innych wersjach, na komputerze Mac lub w Excelu dla sieci Web mogą się trochę różnić.</p>
+
+<h2>Jak wyróżnić komórki z wartością poniżej liczby?</h2>
+<ol>
+<li>Zaznacz wyniki, od B2 do B6, bez nagłówka.</li>
+<li>Na karcie <b>Narzędzia główne</b> kliknij <b>Formatowanie warunkowe</b>.</li>
+<li>Wybierz <b>Reguły wyróżniania komórek</b>, a potem <b>Mniejsze niż</b>.</li>
+<li>Wpisz <b>50</b> i wybierz z listy czerwone wypełnienie.</li>
+<li>Kliknij <b>OK</b>.</li>
+</ol>
+<p>Komórki Bartka (45) i Dawida (38) zrobią się czerwone. Wynik równy 50 zostałby bez koloru, bo nie jest mniejszy niż 50.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--low-scores--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--low-scores--pl.webp" alt="Reguła „Mniejsze niż” z wartością 50 zaznacza na czerwono dwa niskie wyniki." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Reguła „Mniejsze niż” z wartością 50 zaznacza na czerwono dwa niskie wyniki.</figcaption></figure>
+<p>W tym samym menu są inne gotowe reguły. <b>Większe niż</b> zaznacza wysokie liczby, <b>Tekst zawierający</b> znajduje słowo, <b>Data występująca</b> wskazuje daty, a <b>Duplikujące się wartości</b> pokazuje wpisy, które się powtarzają. Jeśli wolisz od razu usunąć powtórki, zobacz, jak <a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html">usuwać duplikaty i oszczędzać czas w Excelu</a>.</p>
+
+<h2>Jak dodać paski danych, skalę kolorów lub ikony?</h2>
+<p>Zaznacz ponownie B2:B6, otwórz <b>Formatowanie warunkowe</b> i wybierz jedną z opcji:</p>
+<ul>
+<li><b>Paski danych</b> rysują pasek w każdej komórce. Dłuższy pasek to większa liczba.</li>
+<li><b>Skale kolorów</b> cieniują komórki od niskich do wysokich wartości.</li>
+<li><b>Zestawy ikon</b> dodają małe symbole, na przykład strzałki.</li>
+</ul>
+<p>Wybierz jedną na kolumnę, bo kilka naraz trudno się czyta. Progi kolorów i ikon Excel ustala sam, więc sprawdź, czy oznaczają to, czego oczekujesz.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--pl.webp" alt="Te same pięć wyników z paskami danych, skalą kolorów i ikonami." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Te same pięć wyników z paskami danych, skalą kolorów i ikonami.</figcaption></figure>
+
+<h2>Jak pokolorować cały wiersz?</h2>
+<p>Tutaj warunek zapisujesz samodzielnie, jako krótką formułę.</p>
+<ol>
+<li>Przeciągnij od A2 do C6, tak aby zaznaczanie zaczęło się w A2.</li>
+<li>Kliknij <b>Formatowanie warunkowe</b>, a potem <b>Nowa reguła</b>.</li>
+<li>Wybierz <b>Użyj formuły do określenia komórek, które należy sformatować</b>.</li>
+<li>W polu wpisz formułę podaną niżej.</li>
+<li>Kliknij <b>Formatuj</b>, wybierz kolor na karcie <b>Wypełnienie</b> i dwa razy kliknij <b>OK</b>.</li>
+</ol>
+<pre><code>=$B2&lt;50</code></pre>
+<p>Przeczytaj to tak: „czy w tym wierszu wartość w kolumnie B jest mniejsza niż 50?”. Znak dolara blokuje kolumnę B. Przed numerem wiersza 2 nie ma dolara, więc numer przesuwa się w dół razem z wierszami. Jeśli zamiast pisać klikniesz komórkę, Excel może wstawić <code>$B$2</code>. Usuń wtedy drugi znak dolara.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--whole-row--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--whole-row--pl.webp" alt="Znak dolara trzyma regułę przy kolumnie B, więc koloruje się cały wiersz." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Znak dolara trzyma regułę przy kolumnie B, więc koloruje się cały wiersz.</figcaption></figure>
+<p>Aby zaznaczyć wszystkie wiersze grupy B, użyj formuły <code>=$C2="B"</code>.</p>
+
+<h2>Dlaczego puste komórki też się kolorują?</h2>
+<p>W teście „mniejsze niż 50” Excel traktuje pustą komórkę jak zero. Jeśli ktoś nie ma jeszcze wyniku, użyj formuły, która najpierw sprawdza, czy komórka nie jest pusta:</p>
+<pre><code>=ORAZ($B2&lt;&gt;""; $B2&lt;50)</code></pre>
+<p>W angielskim Excelu funkcja ORAZ nazywa się AND. Przy polskich ustawieniach części formuły oddziela zwykle średnik; przy innych może to być przecinek.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--blank-cells--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--blank-cells--pl.webp" alt="Krótki dodatkowy warunek w formule zostawia puste komórki bez koloru." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Krótki dodatkowy warunek w formule zostawia puste komórki bez koloru.</figcaption></figure>
+
+<h2>Jak zmienić lub usunąć regułę?</h2>
+<ul>
+<li><b>Zmiana:</b> zaznacz sformatowaną komórkę i wybierz <b>Formatowanie warunkowe → Zarządzaj regułami</b>. Wskaż regułę i ją edytuj. Możesz też sprawdzić, których komórek dotyczy.</li>
+<li><b>Usunięcie:</b> zaznacz komórki i wybierz <b>Formatowanie warunkowe → Wyczyść reguły → Wyczyść reguły z zaznaczonych komórek</b>.</li>
+<li><b>Dwie reguły się kłócą:</b> w oknie zarządzania wygrywa ta, która jest wyżej na liście.</li>
+</ul>
+<p>Kopiowanie i wklejanie komórek przenosi też ich reguły. Gdy arkusz zachowuje się dziwnie, poszukaj powtórzonych wpisów w oknie zarządzania regułami.</p>
+
+<h2>Lista kontrolna, gdy reguła nie działa</h2>
+<ul>
+<li>Czy przed utworzeniem reguły zaznaczone były właściwe komórki?</li>
+<li>Czy numer wiersza w formule zgadza się z pierwszym zaznaczonym wierszem?</li>
+<li>Czy znak dolara stoi tylko przed literą kolumny?</li>
+<li>Czy liczby to naprawdę liczby, a nie tekst?</li>
+</ul>
+<p>Formatowanie warunkowe przydaje się też, gdy prowadzisz <a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">ewidencję szkoleń pracowników w Excelu</a>, na przykład do oznaczania zaległych kursów na czerwono. Jeśli chcesz pobrać wartość z innej listy, przeczytaj, <a href="/pl/poradniki/x-wyszukaj-excel-przyklady.html">jak używać funkcji X.WYSZUKAJ</a>.</p>
+<aside class="cta">
+        <h2>Potrzebujesz pomocy z własnym arkuszem?</h2>
+        <p>Sampios Freelancing prowadzi zajęcia z Excela online i na miejscu. Pokaż listę, na której pracujesz, a razem ustawimy na niej reguły kolorowania.</p>
+        <p><a class="button" href="/#contact">Napisz do nas</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Więcej poradników</h2>
+      <ul>
+      <li><a href="/pl/poradniki/x-wyszukaj-excel-przyklady.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>X.WYSZUKAJ w Excelu: jak używać, proste przykłady</span></a></li>
+      <li><a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku</span></a></li>
+      <li><a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak prowadzić ewidencję szkoleń pracowników w Excelu i kiedy przejść na aplikację</span></a></li>
+      <li><a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny</span></a></li>
+      <li><a href="/pl/poradniki/czeste-bledy-w-angielskim.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 częstych błędów w angielskim i jak ich unikać</span></a></li>
+      <li><a href="/pl/poradniki/articulate-storyline-podstawy.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM</span></a></li>
+      <li><a href="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak odpowiedzialnie tworzyć Shorty o zdrowiu: źródła, słowa i zasady YouTube</span></a></li>
+      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Jak tworzyć filmy YouTube Shorts bez pokazywania twarzy</span></a></li>
+      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Proste LMS dla małego zespołu: czego naprawdę potrzebujesz</span></a></li>
+      <li><a href="/pl/poradniki/administracja-korepetytora.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Porady dla korepetytorów: grafik, płatności i raporty dla rodziców</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Strona główna</a> · <a href="/pl/poradniki/">Poradniki</a> · <a href="/website-privacy.html">Prywatność strony</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

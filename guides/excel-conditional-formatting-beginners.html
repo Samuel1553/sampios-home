@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel conditional formatting for beginners, step by step | Sampios</title>
+  <meta name="description" content="Learn Excel conditional formatting: highlight low values, add data bars, colour whole rows with a simple formula and fix the most common rule problems.">
+  <link rel="canonical" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/guides/excel-conditional-formatting-beginners.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Excel conditional formatting for beginners, step by step | Sampios">
+  <meta property="og:description" content="Learn Excel conditional formatting: highlight low values, add data bars, colour whole rows with a simple formula and fix the most common rule problems.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--en.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Excel conditional formatting for beginners, step by step",
+      "description": "Learn Excel conditional formatting: highlight low values, add data bars, colour whole rows with a simple formula and fix the most common rule problems.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://sampios.com/guides/img/excel-conditional-formatting-beginners--share--en.jpg",
+      "mainEntityOfPage": "https://sampios.com/guides/excel-conditional-formatting-beginners.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sampios.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Excel conditional formatting for beginners, step by step",
+          "item": "https://sampios.com/guides/excel-conditional-formatting-beginners.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Products</a><a href="/guides/">Free Guides</a><a href="/#contact">Contact</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-conditional-formatting-beginners.html" hreflang="en" lang="en" aria-current="page"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/bedingte-formatierung-excel.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></p>
+    <article>
+      <h1>Excel conditional formatting for beginners, step by step</h1>
+      <p class="meta">By Samuel Sule · Updated <time datetime="2026-12-10">10 December 2026</time> · <a href="https://sampios.com/pl/poradniki/formatowanie-warunkowe-excel.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Czytaj po polsku</a></p>
+      <p class="lead">Conditional formatting makes Excel colour a cell automatically when it meets your condition, such as a score below 50. Select the cells, open <b>Home → Conditional Formatting</b>, choose a rule and pick a colour. When the value changes, the colour updates by itself.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/conditional-en-poster.jpg"><source src="/guides/media/conditional-en.mp4" type="video/mp4"></video><figcaption>▶ Watch: mark low scores, add data bars and colour whole rows (33 seconds, no sound).</figcaption></figure>
+
+<h2>What is conditional formatting in Excel?</h2>
+<p>A condition is a simple test, such as "is this number below 50?". When the answer is yes, Excel applies your format, for example a red fill. Your data stays exactly the same. Only its look changes.</p>
+<p>This is different from colouring cells by hand: if a number changes, the colour follows by itself. The examples use this small list of test scores. Type it into columns A to C if you want to follow along.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Name</b></td><td><b>Score</b></td><td><b>Group</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>A</td></tr><tr><td>3</td><td>Ben</td><td>45</td><td>B</td></tr><tr><td>4</td><td>Clara</td><td>91</td><td>A</td></tr><tr><td>5</td><td>David</td><td>38</td><td>B</td></tr><tr><td>6</td><td>Eva</td><td>67</td><td>A</td></tr></tbody></table>
+<p>The menu names below are from Excel for Windows in English. They can differ a little by version, and on a Mac or in Excel for the web.</p>
+
+<h2>How do I highlight cells below a number?</h2>
+<ol>
+<li>Select the scores, B2 to B6. Leave out the heading.</li>
+<li>On the <b>Home</b> tab, click <b>Conditional Formatting</b>.</li>
+<li>Choose <b>Highlight Cells Rules</b>, then <b>Less Than</b>.</li>
+<li>Type <b>50</b> and pick a red fill from the list.</li>
+<li>Click <b>OK</b>.</li>
+</ol>
+<p>Ben (45) and David (38) turn red. A score of exactly 50 would stay plain, because it is not less than 50.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--low-scores--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--low-scores--en.webp" alt="A Less Than rule with the value 50 marks the two low scores in red." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>A Less Than rule with the value 50 marks the two low scores in red.</figcaption></figure>
+<p>The same menu has other ready-made rules. <b>Greater Than</b> marks high numbers, <b>Text that Contains</b> finds a word, <b>A Date Occurring</b> picks out dates, and <b>Duplicate Values</b> shows entries that appear twice. If you would rather delete the repeats, see <a href="/guides/excel-time-saving-features.html">how to remove duplicates and save time in Excel</a>.</p>
+
+<h2>How do I add data bars, colour scales or icons?</h2>
+<p>Select B2 to B6 again, open <b>Conditional Formatting</b> and choose one of these:</p>
+<ul>
+<li><b>Data Bars</b> draw a bar inside each cell. A longer bar means a bigger number.</li>
+<li><b>Color Scales</b> shade the cells from low to high.</li>
+<li><b>Icon Sets</b> add small symbols, such as arrows.</li>
+</ul>
+<p>Use one of them per column. Several at once are hard to read. Excel chooses the limits for colours and icons itself, so check that they mean what you expect.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--bars-and-scales--en.webp" alt="The same five scores shown with data bars, a colour scale and icons." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>The same five scores shown with data bars, a colour scale and icons.</figcaption></figure>
+
+<h2>How do I highlight a whole row?</h2>
+<p>For this you write the condition yourself, as a short formula.</p>
+<ol>
+<li>Drag from A2 to C6, so that A2 is the first cell you select.</li>
+<li>Click <b>Conditional Formatting</b>, then <b>New Rule</b>.</li>
+<li>Choose <b>Use a formula to determine which cells to format</b>.</li>
+<li>In the box, type the formula below.</li>
+<li>Click <b>Format</b>, choose a colour on the <b>Fill</b> tab, then click <b>OK</b> twice.</li>
+</ol>
+<pre><code>=$B2&lt;50</code></pre>
+<p>Read it as: "in this row, is column B below 50?". The dollar sign locks column B. The row number 2 has no dollar sign, so it moves down with each row. If you click a cell instead of typing, Excel may write <code>$B$2</code>. Remove the second dollar sign.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--whole-row--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--whole-row--en.webp" alt="The dollar sign keeps the rule on column B, so the whole row is coloured." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>The dollar sign keeps the rule on column B, so the whole row is coloured.</figcaption></figure>
+<p>To mark every row of group B instead, use <code>=$C2="B"</code>.</p>
+
+<h2>Why are my empty cells coloured?</h2>
+<p>For a "less than 50" test, Excel treats an empty cell as zero. If some people have no score yet, use this formula, which first checks that the cell is not empty:</p>
+<pre><code>=AND($B2&lt;&gt;"", $B2&lt;50)</code></pre>
+<p>If your computer uses a comma for decimals, Excel usually expects a semicolon (;) between the two tests.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-conditional-formatting-beginners--blank-cells--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-conditional-formatting-beginners--blank-cells--en.webp" alt="A short extra test in the formula leaves empty cells without colour." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>A short extra test in the formula leaves empty cells without colour.</figcaption></figure>
+
+<h2>How do I change or remove a rule?</h2>
+<ul>
+<li><b>Change it:</b> select a formatted cell, then <b>Conditional Formatting → Manage Rules</b>. Pick the rule and edit it. You can also check which cells it applies to.</li>
+<li><b>Remove it:</b> select the cells, then <b>Conditional Formatting → Clear Rules → Clear Rules from Selected Cells</b>.</li>
+<li><b>Two rules clash:</b> in Manage Rules, the rule higher in the list wins.</li>
+</ul>
+<p>Copying and pasting cells copies their rules too. If a sheet behaves oddly, look in Manage Rules for repeated entries.</p>
+
+<h2>Checklist when a rule does not work</h2>
+<ul>
+<li>Did you select the right cells before making the rule?</li>
+<li>Does the row number in the formula match the first selected row?</li>
+<li>Is the dollar sign in front of the column letter only?</li>
+<li>Are the numbers really numbers, and not stored as text?</li>
+</ul>
+<p>Conditional formatting is also useful when you <a href="/guides/track-employee-training-excel.html">track employee training in Excel</a>, for example to show overdue courses in red. And when you need to fetch a value from another list, read <a href="/guides/xlookup-excel-examples.html">how to use XLOOKUP with simple examples</a>.</p>
+<aside class="cta">
+        <h2>Want help with your own spreadsheet?</h2>
+        <p>Sampios Freelancing coaches Excel online and on site. Bring the list you work with and we can set up the colour rules on it together.</p>
+        <p><a class="button" href="/#contact">Get in touch</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>More guides</h2>
+      <ul>
+      <li><a href="/guides/xlookup-excel-examples.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to use XLOOKUP in Excel, with simple examples</span></a></li>
+      <li><a href="/guides/excel-time-saving-features.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel features that save time every day, with the steps</span></a></li>
+      <li><a href="/guides/track-employee-training-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to track employee training in Excel, and when to move to an app</span></a></li>
+      <li><a href="/guides/percentages-discounts-made-simple.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Percentages made simple: discounts, increases and how to check a price</span></a></li>
+      <li><a href="/guides/common-english-mistakes.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 common English mistakes and how to fix them</span></a></li>
+      <li><a href="/guides/articulate-storyline-basics.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline basics: triggers, states and publishing to SCORM</span></a></li>
+      <li><a href="/guides/health-tip-shorts-responsibly.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to make health-tip Shorts responsibly: sources, wording and YouTube&#x27;s rules</span></a></li>
+      <li><a href="/guides/faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to make faceless YouTube Shorts without showing your face</span></a></li>
+      <li><a href="/guides/simple-lms-small-team.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>A simple LMS for a small team: what you really need</span></a></li>
+      <li><a href="/guides/private-tutor-admin.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Admin tips for private tutors: scheduling, payments and parent reports</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
