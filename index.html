@@ -129,6 +129,8 @@
     .prod-panel a:hover, .prod-panel a:focus-visible { background:var(--panel-2); }
     .prod-panel a.all { color:var(--accent-2); border-top:1px solid var(--line); margin-top:4px; border-radius:0 0 7px 7px; }
     .product, section { scroll-margin-top:110px; }
+    .guides-dd .prod-panel { max-height:70vh; overflow-y:auto; }
+    @media (min-width:601px) { .guides-dd .prod-panel { left:auto; right:0; } }
     main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
     .hero { padding:70px 0 50px; text-align:center; }
     .eyebrow { color:var(--accent-2); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:13px; margin:0 0 12px; }
@@ -248,7 +250,7 @@
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="#p-faceless-video">Sampios Faceless Video</a><a href="#p-minilearning">Sampios MiniLearning Suite</a><a href="#p-tutor">Sampios Tutor Companion</a><a href="#p-e-loyalty">Sampios e-Loyalty Card</a><a href="#p-receipt-vault">Sampios Receipt Vault</a><a href="#p-revenue-leak">Revenue Leak Calculator</a><a href="#p-business-leak">Sampios Business Leak Calculator</a><a class="all" href="#products" data-t>All products</a></div></details><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="#about" data-t>About</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
+    <nav><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="#p-faceless-video">Sampios Faceless Video</a><a href="#p-minilearning">Sampios MiniLearning Suite</a><a href="#p-tutor">Sampios Tutor Companion</a><a href="#p-e-loyalty">Sampios e-Loyalty Card</a><a href="#p-receipt-vault">Sampios Receipt Vault</a><a href="#p-revenue-leak">Revenue Leak Calculator</a><a href="#p-business-leak">Sampios Business Leak Calculator</a><a class="all" href="#products" data-t>All products</a></div></details><details class="prod-dd guides-dd"><summary><span data-t>Free Guides</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/guides/xlookup-excel-examples.html" data-href-pl="/pl/poradniki/x-wyszukaj-excel-przyklady.html" data-href-de="/de/ratgeber/xverweis-excel-beispiele.html" data-t>XLOOKUP in Excel</a><a href="/guides/excel-time-saving-features.html" data-href-pl="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html" data-href-de="/de/ratgeber/excel-zeitsparende-funktionen.html" data-t>7 time-saving Excel features</a><a href="/guides/track-employee-training-excel.html" data-href-pl="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html" data-href-de="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html" data-t>Track employee training in Excel</a><a href="/guides/percentages-discounts-made-simple.html" data-href-pl="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html" data-href-de="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html" data-t>Percentages and discounts made simple</a><a href="/guides/common-english-mistakes.html" data-href-pl="/pl/poradniki/czeste-bledy-w-angielskim.html" data-href-de="/de/ratgeber/haeufige-englisch-fehler.html" data-t>5 common English mistakes</a><a href="/guides/articulate-storyline-basics.html" data-href-pl="/pl/poradniki/articulate-storyline-podstawy.html" data-href-de="/de/ratgeber/articulate-storyline-grundlagen.html" data-t>Articulate Storyline basics</a><a href="/guides/simple-lms-small-team.html" data-href-pl="/pl/poradniki/proste-lms-dla-malej-firmy.html" data-href-de="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html" data-t>A simple LMS for a small team</a><a href="/guides/private-tutor-admin.html" data-href-pl="/pl/poradniki/administracja-korepetytora.html" data-href-de="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html" data-t>Admin tips for private tutors</a><a href="/guides/faceless-youtube-shorts.html" data-href-pl="/pl/poradniki/filmy-faceless-youtube-shorts.html" data-href-de="/de/ratgeber/faceless-youtube-shorts-erstellen.html" data-t>Faceless YouTube Shorts</a><a href="/guides/health-tip-shorts-responsibly.html" data-href-pl="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html" data-href-de="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html" data-t>Health-tip Shorts, made responsibly</a><a class="all" href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>All free guides</a></div></details><a href="#about" data-t>About</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
   </header>
   <aside class="offer" id="offer" data-ends="2027-01-03T22:59:00Z" hidden>
     <p><b data-t>Year-End Sale until 3 January</b> · <span data-t>80% off advertising with code <b>SAMPIONS80</b></span> · <span data-t>50% off your first Faceless Video App payment with code <b>SAMPIONS50</b></span> <a href="/advertise.html#book" data-t>Book an ad →</a></p>
@@ -574,11 +576,16 @@
   </footer>
   <script>
     (function () {
-      var dd = document.querySelector('.prod-dd');
-      if (!dd) return;
-      dd.addEventListener('click', function (e) { if (e.target.closest('.prod-panel a')) dd.open = false; });
-      document.addEventListener('click', function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dd.open) { dd.open = false; dd.querySelector('summary').focus(); } });
+      var dds = Array.prototype.slice.call(document.querySelectorAll('.prod-dd'));
+      dds.forEach(function (dd) {
+        dd.addEventListener('toggle', function () { if (dd.open) dds.forEach(function (o) { if (o !== dd) o.open = false; }); });
+        dd.addEventListener('click', function (e) { if (e.target.closest('.prod-panel a')) dd.open = false; });
+      });
+      document.addEventListener('click', function (e) { dds.forEach(function (dd) { if (dd.open && !dd.contains(e.target)) dd.open = false; }); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        dds.forEach(function (dd) { if (dd.open) { dd.open = false; dd.querySelector('summary').focus(); } });
+      });
     })();
   </script>
   <script src="/i18n.js" defer></script>

@@ -148,6 +148,50 @@
   "pl": "Wszystkie produkty",
   "de": "Alle Produkte"
  },
+ "XLOOKUP in Excel": {
+  "pl": "X.WYSZUKAJ w Excelu",
+  "de": "XVERWEIS in Excel"
+ },
+ "7 time-saving Excel features": {
+  "pl": "7 funkcji Excela oszczędzających czas",
+  "de": "7 zeitsparende Excel-Funktionen"
+ },
+ "Track employee training in Excel": {
+  "pl": "Ewidencja szkoleń w Excelu",
+  "de": "Mitarbeiterschulungen in Excel"
+ },
+ "Percentages and discounts made simple": {
+  "pl": "Procenty i rabaty w prostych krokach",
+  "de": "Prozente und Rabatte einfach erklärt"
+ },
+ "5 common English mistakes": {
+  "pl": "5 częstych błędów w angielskim",
+  "de": "5 häufige Englischfehler"
+ },
+ "Articulate Storyline basics": {
+  "pl": "Articulate Storyline od podstaw",
+  "de": "Articulate Storyline Grundlagen"
+ },
+ "A simple LMS for a small team": {
+  "pl": "Proste LMS dla małego zespołu",
+  "de": "Ein einfaches LMS für kleine Teams"
+ },
+ "Admin tips for private tutors": {
+  "pl": "Porady dla korepetytorów",
+  "de": "Verwaltungstipps für Nachhilfelehrkräfte"
+ },
+ "Faceless YouTube Shorts": {
+  "pl": "YouTube Shorts bez pokazywania twarzy",
+  "de": "YouTube Shorts ohne Gesicht"
+ },
+ "Health-tip Shorts, made responsibly": {
+  "pl": "Odpowiedzialne Shorty o zdrowiu",
+  "de": "Gesundheits-Shorts verantwortungsvoll"
+ },
+ "All free guides": {
+  "pl": "Wszystkie darmowe poradniki",
+  "de": "Alle kostenlosen Ratgeber"
+ },
  "Products": {
   "pl": "Produkty",
   "de": "Produkte"
