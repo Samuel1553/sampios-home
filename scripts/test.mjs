@@ -238,8 +238,12 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
-  const cards = home.split('<div class="product">').slice(1);
+  const cards = home.split(/<div class="product"(?: id="[^"]+")?>/).slice(1);
   assert.ok(cards.length >= 7, "product cards found");
+  const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
+  const menuLinks = [...menu.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(menuLinks.length >= 8, "Products menu lists every product");
+  for (const id of menuLinks) assert.ok(home.includes(`id="${id}"`), "Products menu link has a target: " + id);
   for (const c of cards) {
     const img = c.match(/<img class="thumb" src="([^"]+)"[^>]*width="600" height="375"/) || c.match(/<figure class="pm"><img src="([^"]+)"[^>]*width="1200" height="750"/);
     assert.ok(img, "every product card has a thumbnail: " + (c.match(/<h3>(.*?)<\/h3>/) || [])[1]);

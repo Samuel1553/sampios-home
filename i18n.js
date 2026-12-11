@@ -144,6 +144,10 @@
   "pl": "Zamów reklamę →",
   "de": "Werbung buchen →"
  },
+ "All products": {
+  "pl": "Wszystkie produkty",
+  "de": "Alle Produkte"
+ },
  "Products": {
   "pl": "Produkty",
   "de": "Produkte"

@@ -118,6 +118,17 @@
     .offer{background:rgba(255,176,32,.12);border-bottom:1px solid #4a3a1a;color:#eef0f4;text-align:center;padding:10px 16px;font-size:15px}.offer[hidden]{display:none}.offer p{margin:0}.offer b{color:#ffb020}.offer a{color:#ffb020;font-weight:700;margin-left:6px;white-space:nowrap}
     nav a { color: var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
     nav a:hover { color: var(--text); }
+    .prod-dd { position:relative; display:inline-block; margin-left:22px; }
+    .prod-dd summary { list-style:none; display:inline-flex; align-items:center; gap:4px; color:var(--muted); font-size:15px; cursor:pointer; min-height:44px; }
+    .prod-dd summary::-webkit-details-marker { display:none; }
+    .prod-dd summary:hover, .prod-dd[open] summary { color:var(--text); }
+    .prod-dd summary:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; border-radius:6px; }
+    .prod-dd .caret { font-size:11px; opacity:.7; }
+    .prod-panel { position:absolute; left:0; top:calc(100% + 4px); min-width:250px; padding:6px; background:var(--panel); border:1px solid var(--line); border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.35); z-index:60; display:flex; flex-direction:column; }
+    .prod-panel a { margin:0; padding:10px 12px; border-radius:7px; color:var(--text); white-space:nowrap; font-size:15px; }
+    .prod-panel a:hover, .prod-panel a:focus-visible { background:var(--panel-2); }
+    .prod-panel a.all { color:var(--accent-2); border-top:1px solid var(--line); margin-top:4px; border-radius:0 0 7px 7px; }
+    .product, section { scroll-margin-top:110px; }
     main { max-width:1040px; margin:0 auto; padding:0 20px 60px; }
     .hero { padding:70px 0 50px; text-align:center; }
     .eyebrow { color:var(--accent-2); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:13px; margin:0 0 12px; }
@@ -217,7 +228,7 @@
     @media (max-width:760px) { .spot-card.house { grid-template-columns:1fr; } }
     @media (prefers-reduced-motion:reduce) { .house::after, .house .spot-go, .house small, .house-art, .house-mega { animation:none; } }
     .adv-cta { text-align:center; margin-top:18px; font-size:14px; color:var(--muted); }
-    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; overflow-x:auto; white-space:nowrap; } nav a:first-child { margin-left:0; } }
+    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; display:flex; flex-wrap:wrap; align-items:center; gap:2px 16px; } nav a, .prod-dd { margin-left:0; } .prod-panel { min-width:min(280px, calc(100vw - 32px)); } }
     @media (max-width:760px) { .spot-card { grid-template-columns:1fr; } .partner-grid { grid-template-columns:1fr; } }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
     .home-guides { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
@@ -237,7 +248,7 @@
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><a href="#products" data-t>Products</a><a href="#minilearning" data-t>MiniLearning</a><a href="#tutor" data-t>Tutor</a><a href="/stamps.html" data-t>e-Loyalty Card</a><a href="#about" data-t>About</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
+    <nav><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="#p-faceless-video">Sampios Faceless Video</a><a href="#p-minilearning">Sampios MiniLearning Suite</a><a href="#p-tutor">Sampios Tutor Companion</a><a href="#p-e-loyalty">Sampios e-Loyalty Card</a><a href="#p-receipt-vault">Sampios Receipt Vault</a><a href="#p-revenue-leak">Revenue Leak Calculator</a><a href="#p-business-leak">Sampios Business Leak Calculator</a><a class="all" href="#products" data-t>All products</a></div></details><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="#about" data-t>About</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
   </header>
   <aside class="offer" id="offer" data-ends="2027-01-03T22:59:00Z" hidden>
     <p><b data-t>Year-End Sale until 3 January</b> · <span data-t>80% off advertising with code <b>SAMPIONS80</b></span> · <span data-t>50% off your first Faceless Video App payment with code <b>SAMPIONS50</b></span> <a href="/advertise.html#book" data-t>Book an ad →</a></p>
@@ -261,7 +272,7 @@
       <h2 data-t>Our products</h2>
       <p class="sub" data-t>Each one does one job well.</p>
       <div class="products">
-        <div class="product">
+        <div class="product" id="p-faceless-video">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/faceless-video--overview--en.webp" data-lsrc="/img/products/faceless-video--overview--{l}.webp" alt="Faceless Video: a short vertical video and a long YouTube video with chapters" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/faceless-video--demo1--en.webp" data-lsrc="/img/products/faceless-video--demo1--{l}.webp" alt="Demo: from one topic to an AI script and a finished short video" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -282,7 +293,7 @@
             <a class="button ghost" href="https://video.sampios.com/#pricing" data-t>See prices</a>
           </div>
         </div>
-        <div class="product">
+        <div class="product" id="p-minilearning">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/minilearning--overview--en.webp" data-lsrc="/img/products/minilearning--overview--{l}.webp" alt="MiniLearning Suite: a team training dashboard with courses and progress" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/minilearning--demo1--en.webp" data-lsrc="/img/products/minilearning--demo1--{l}.webp" alt="Demo: assign a course to a team and see who has finished" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -311,7 +322,7 @@
             </div>
           </form>
         </div>
-        <div class="product">
+        <div class="product" id="p-tutor">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/tutor--overview--en.webp" data-lsrc="/img/products/tutor--overview--{l}.webp" alt="Tutor Companion: a weekly lesson schedule" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/tutor--demo1--en.webp" data-lsrc="/img/products/tutor--demo1--{l}.webp" alt="Demo: see which students have paid this month" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -330,7 +341,7 @@
             <a class="button" href="https://tutor.sampios.com/" data-t>Open Tutor Companion</a>
           </div>
         </div>
-        <div class="product">
+        <div class="product" id="p-e-loyalty">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/loyalty--overview--en.webp" data-lsrc="/img/products/loyalty--overview--{l}.webp" alt="e-Loyalty Card: a digital stamp card on a phone and a list of regular customers" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/loyalty--demo1--en.webp" data-lsrc="/img/products/loyalty--demo1--{l}.webp" alt="Demo: customers scan the shop's QR poster to open their card" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -350,7 +361,7 @@
             <a class="button ghost" href="/stamps.html" data-t>How it works</a>
           </div>
         </div>
-        <div class="product">
+        <div class="product" id="p-receipt-vault">
           <img class="thumb" src="/img/products/product-receipt-vault--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag soon" data-t>Early access</span>
           <h3>Sampios Receipt Vault</h3>
@@ -365,7 +376,7 @@
             <a class="button ghost" href="/receipt-vault.html" data-t>How it works</a>
           </div>
         </div>
-        <div class="product">
+        <div class="product" id="p-revenue-leak">
           <div class="pmedia">
             <figure class="pm"><img src="/img/products/revenue-leak--overview--en.webp" data-lsrc="/img/products/revenue-leak--overview--{l}.webp" alt="Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/revenue-leak--demo1--en.webp" data-lsrc="/img/products/revenue-leak--demo1--{l}.webp" alt="Demo: enter three numbers and see the result" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
@@ -384,7 +395,7 @@
             <a class="button" href="/revenue-leak-check.html" data-t>Open the calculator</a>
           </div>
         </div>
-        <div class="product">
+        <div class="product" id="p-business-leak">
           <img class="thumb" src="/img/products/product-business-leak--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag live" data-t>Free tool</span>
           <h3>Sampios Business Leak Calculator</h3>
@@ -561,6 +572,15 @@
     <p><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/pl/poradniki/" data-t>Poradniki (PL)</a> · <a href="/de/ratgeber/" lang="de">Ratgeber (DE)</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="https://video.sampios.com/terms.html" data-t>Terms</a> · <a href="/website-privacy.html" data-t>Website privacy</a> · <a href="https://video.sampios.com/privacy.html" data-t>App privacy</a></p>
     <p>© 2026 Sampios</p>
   </footer>
+  <script>
+    (function () {
+      var dd = document.querySelector('.prod-dd');
+      if (!dd) return;
+      dd.addEventListener('click', function (e) { if (e.target.closest('.prod-panel a')) dd.open = false; });
+      document.addEventListener('click', function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dd.open) { dd.open = false; dd.querySelector('summary').focus(); } });
+    })();
+  </script>
   <script src="/i18n.js" defer></script>
   <script src="/site.js" defer></script>
   <script src="/offer.js" defer></script>
