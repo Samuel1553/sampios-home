@@ -288,6 +288,18 @@
   "pl": "Dostępne już teraz",
   "de": "Jetzt verfügbar"
  },
+ "14 days free": {
+  "pl": "14 dni za darmo",
+  "de": "14 Tage kostenlos"
+ },
+ "25 zł <small>a month per shop</small>": {
+  "pl": "25 zł <small>miesięcznie za lokal</small>",
+  "de": "25 zł <small>im Monat pro Geschäft</small>"
+ },
+ "No card needed for the trial. Cancel any time.": {
+  "pl": "Okres próbny bez podawania karty. Możesz zrezygnować w każdej chwili.",
+  "de": "Testzeitraum ohne Karte. Jederzeit kündbar."
+ },
  "Early access": {
   "pl": "Wczesny dostęp",
   "de": "Früher Zugang"
