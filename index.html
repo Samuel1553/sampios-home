@@ -574,20 +574,6 @@
     <p><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/pl/poradniki/" data-t>Poradniki (PL)</a> · <a href="/de/ratgeber/" lang="de">Ratgeber (DE)</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="https://video.sampios.com/terms.html" data-t>Terms</a> · <a href="/website-privacy.html" data-t>Website privacy</a> · <a href="https://video.sampios.com/privacy.html" data-t>App privacy</a></p>
     <p>© 2026 Sampios</p>
   </footer>
-  <script>
-    (function () {
-      var dds = Array.prototype.slice.call(document.querySelectorAll('.prod-dd'));
-      dds.forEach(function (dd) {
-        dd.addEventListener('toggle', function () { if (dd.open) dds.forEach(function (o) { if (o !== dd) o.open = false; }); });
-        dd.addEventListener('click', function (e) { if (e.target.closest('.prod-panel a')) dd.open = false; });
-      });
-      document.addEventListener('click', function (e) { dds.forEach(function (dd) { if (dd.open && !dd.contains(e.target)) dd.open = false; }); });
-      document.addEventListener('keydown', function (e) {
-        if (e.key !== 'Escape') return;
-        dds.forEach(function (dd) { if (dd.open) { dd.open = false; dd.querySelector('summary').focus(); } });
-      });
-    })();
-  </script>
   <script src="/i18n.js" defer></script>
   <script src="/site.js" defer></script>
   <script src="/offer.js" defer></script>

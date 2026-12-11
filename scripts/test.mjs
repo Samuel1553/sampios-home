@@ -115,6 +115,9 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(graph.some((n) => n["@type"] === "Organization"), "structured data names the organisation");
   assert.equal(graph.filter((n) => n["@type"] === "SoftwareApplication").length, 5, "five products described");
   assert.ok(existsSync(new URL("../og-image.png", import.meta.url)), "share picture exists");
+  // The site's security rules (script-src 'self') block scripts written inside the page, so menus must work from site.js
+  assert.ok(!/<script>/.test(home), "home page has no inline script (it would be blocked)");
+  assert.ok(readFileSync(new URL("../site.js", import.meta.url), "utf8").includes('closest(".prod-panel a")'), "menus close after a choice");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   assert.ok(map.includes("<loc>https://sampios.com/</loc>"), "sitemap lists the home page");
 }
