@@ -292,9 +292,9 @@
   "pl": "14 dni za darmo",
   "de": "14 Tage kostenlos"
  },
- "20 zł <small>a month per shop</small>": {
-  "pl": "20 zł <small>miesięcznie za lokal</small>",
-  "de": "20 zł <small>im Monat pro Geschäft</small>"
+ "4 zł <small>a month per shop</small>": {
+  "pl": "4 zł <small>miesięcznie za lokal</small>",
+  "de": "4 zł <small>im Monat pro Geschäft</small>"
  },
  "No card needed for the trial. Cancel any time.": {
   "pl": "Okres próbny bez podawania karty. Możesz zrezygnować w każdej chwili.",
@@ -1824,9 +1824,9 @@
   "pl": "Otwórz Receipt Vault",
   "de": "Receipt Vault öffnen"
  },
- "14 days free, then 20 zł a month. Use it in any web browser, or install the Android app.": {
-  "pl": "14 dni za darmo, potem 20 zł miesięcznie. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
-  "de": "14 Tage kostenlos, danach 20 zł im Monat. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
+ "14 days free, then 4 zł a month. Use it in any web browser, or install the Android app.": {
+  "pl": "14 dni za darmo, potem 4 zł miesięcznie. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
+  "de": "14 Tage kostenlos, danach 4 zł im Monat. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
  },
  "Sign in with your email, and only you can see your receipts. The Android app also locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
   "pl": "Logujesz się adresem e-mail i tylko Ty widzisz swoje paragony. Aplikacja na Androida dodatkowo blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
@@ -1904,9 +1904,9 @@
   "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
   "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
  },
- "The first 14 days are free, with no card needed. After that it costs 20 zł a month, and you can cancel any time. Without a subscription you can still open and download every receipt you saved.": {
-  "pl": "Pierwsze 14 dni jest bezpłatnych i nie trzeba podawać karty. Potem kosztuje 20 zł miesięcznie i możesz zrezygnować w każdej chwili. Bez subskrypcji nadal możesz otworzyć i pobrać każdy zapisany paragon.",
-  "de": "Die ersten 14 Tage sind kostenlos, ohne Karte. Danach kostet sie 20 zł im Monat, und Sie können jederzeit kündigen. Ohne Abo können Sie alle gespeicherten Belege weiterhin öffnen und herunterladen."
+ "The first 14 days are free, with no card needed. After that it costs 4 zł a month, and you can cancel any time. Without a subscription you can still open and download every receipt you saved.": {
+  "pl": "Pierwsze 14 dni jest bezpłatnych i nie trzeba podawać karty. Potem kosztuje 4 zł miesięcznie i możesz zrezygnować w każdej chwili. Bez subskrypcji nadal możesz otworzyć i pobrać każdy zapisany paragon.",
+  "de": "Die ersten 14 Tage sind kostenlos, ohne Karte. Danach kostet sie 4 zł im Monat, und Sie können jederzeit kündigen. Ohne Abo können Sie alle gespeicherten Belege weiterhin öffnen und herunterladen."
  },
  "Which devices does it work on?": {
   "pl": "Na jakich urządzeniach działa?",
@@ -2359,15 +2359,15 @@
  "/receipt-vault.html": {
   "en": [
    "Sampios Receipt Vault – keep receipts and invoices safe in one app",
-   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. 14 days free, then 20 zł a month, on the web and Android."
+   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. 14 days free, then 4 zł a month, on the web and Android."
   ],
   "pl": [
    "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
-   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. 14 dni za darmo, potem 20 zł miesięcznie, w przeglądarce i na Androidzie."
+   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. 14 dni za darmo, potem 4 zł miesięcznie, w przeglądarce i na Androidzie."
   ],
   "de": [
    "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
-   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. 14 Tage kostenlos, danach 20 zł im Monat, im Browser und auf Android."
+   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. 14 Tage kostenlos, danach 4 zł im Monat, im Browser und auf Android."
   ]
  },
  "/stamps.html": {
