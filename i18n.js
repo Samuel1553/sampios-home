@@ -1696,6 +1696,62 @@
   "pl": "Cztery proste kroki.",
   "de": "Vier einfache Schritte."
  },
+ "New: complaint letters that get your money back": {
+  "pl": "Nowość: reklamacje, które odzyskują Twoje pieniądze",
+  "de": "Neu: Reklamationen, die Ihnen Ihr Geld zurückholen"
+ },
+ "New": {
+  "pl": "Nowość",
+  "de": "Neu"
+ },
+ "Something wrong with a purchase? Get your money back in one minute.": {
+  "pl": "Coś nie tak z zakupem? Odzyskaj pieniądze w minutę.",
+  "de": "Stimmt etwas mit einem Kauf nicht? Holen Sie sich Ihr Geld in einer Minute zurück."
+ },
+ "Open the receipt and tap <b>Make a complaint</b>. Receipt Vault writes a formal complaint letter based on Polish consumer law, and sends it to the shop for you with the receipt attached.": {
+  "pl": "Otwórz paragon i stuknij <b>Złóż reklamację</b>. Receipt Vault napisze formalną reklamację na podstawie polskiego prawa konsumenckiego i wyśle ją za Ciebie do sklepu z dołączonym paragonem.",
+  "de": "Öffnen Sie den Beleg und tippen Sie auf <b>Reklamation erstellen</b>. Receipt Vault schreibt eine formelle Reklamation nach polnischem Verbraucherrecht und sendet sie mit dem Beleg im Anhang für Sie an das Geschäft."
+ },
+ "<b>Ask for what you are owed:</b> repair, a new one, a lower price or your money back.": {
+  "pl": "<b>Żądaj tego, co Ci się należy:</b> naprawy, wymiany, obniżki ceny lub zwrotu pieniędzy.",
+  "de": "<b>Verlangen Sie, was Ihnen zusteht:</b> Reparatur, Austausch, Preisminderung oder Ihr Geld zurück."
+ },
+ "<b>A letter that shops take seriously:</b> it quotes the right articles of the Polish Consumer Rights Act, in Polish, English or German.": {
+  "pl": "<b>Pismo, które sklepy traktują poważnie:</b> powołuje się na właściwe artykuły ustawy o prawach konsumenta, po polsku, angielsku lub niemiecku.",
+  "de": "<b>Ein Schreiben, das Geschäfte ernst nehmen:</b> Es zitiert die richtigen Artikel des polnischen Verbraucherrechtegesetzes, auf Polnisch, Englisch oder Deutsch."
+ },
+ "<b>Sent for you, with the receipt attached.</b> The shop's reply comes straight to your own email, and you get a copy.": {
+  "pl": "<b>Wysłane za Ciebie, z dołączonym paragonem.</b> Odpowiedź sklepu trafia prosto na Twój e-mail, a Ty dostajesz kopię.",
+  "de": "<b>Für Sie gesendet, mit dem Beleg im Anhang.</b> Die Antwort des Geschäfts kommt direkt an Ihre eigene E-Mail-Adresse, und Sie erhalten eine Kopie."
+ },
+ "<b>14-day countdown.</b> The shop must answer within 14 days. The app shows the deadline, and if the shop stays silent, the complaint counts as accepted under Polish law.": {
+  "pl": "<b>Odliczanie 14 dni.</b> Sklep musi odpowiedzieć w ciągu 14 dni. Aplikacja pokazuje termin, a jeśli sklep milczy, zgodnie z polskim prawem reklamacja jest uznana.",
+  "de": "<b>14-Tage-Countdown.</b> Das Geschäft muss innerhalb von 14 Tagen antworten. Die App zeigt die Frist, und wenn das Geschäft schweigt, gilt die Reklamation nach polnischem Recht als anerkannt."
+ },
+ "<b>Prefer to send it yourself?</b> Print it, save it as a PDF, or open it in Gmail or Outlook.": {
+  "pl": "<b>Wolisz wysłać samodzielnie?</b> Wydrukuj pismo, zapisz je jako PDF albo otwórz w Gmailu lub Outlooku.",
+  "de": "<b>Lieber selbst senden?</b> Drucken Sie es, speichern Sie es als PDF oder öffnen Sie es in Gmail oder Outlook."
+ },
+ "Most receipt apps only store receipts. Receipt Vault helps you use them. The letter is a template, not legal advice.": {
+  "pl": "Większość aplikacji tylko przechowuje paragony. Receipt Vault pomaga z nich skorzystać. Pismo jest wzorem, a nie poradą prawną.",
+  "de": "Die meisten Beleg-Apps speichern Belege nur. Receipt Vault hilft Ihnen, sie zu nutzen. Das Schreiben ist eine Vorlage, keine Rechtsberatung."
+ },
+ "Complaint letters, sent for you": {
+  "pl": "Reklamacje wysyłane za Ciebie",
+  "de": "Reklamationen, für Sie gesendet"
+ },
+ "A faulty product? Get a ready complaint letter based on Polish consumer law, sent to the shop with your receipt attached, and a 14-day countdown for the shop's answer.": {
+  "pl": "Wadliwy produkt? Otrzymaj gotową reklamację na podstawie polskiego prawa konsumenckiego, wysłaną do sklepu z dołączonym paragonem, oraz odliczanie 14 dni na odpowiedź sklepu.",
+  "de": "Ein defektes Produkt? Erhalten Sie eine fertige Reklamation nach polnischem Verbraucherrecht, mit Ihrem Beleg an das Geschäft gesendet, und einen 14-Tage-Countdown für die Antwort des Geschäfts."
+ },
+ "How does the complaint letter work?": {
+  "pl": "Jak działa reklamacja?",
+  "de": "Wie funktioniert die Reklamation?"
+ },
+ "Open a receipt, tap Make a complaint, choose what is wrong and what you want (repair, a new one, a lower price or your money back), and add your name and address. The app writes the letter. Type the shop's complaints email and tap Send complaint: the letter goes with your receipt attached, the reply comes to your own email, and the receipt shows the date the shop must answer by. It is for purchases made as a private person in Poland, and it is a template, not legal advice.": {
+  "pl": "Otwórz paragon, stuknij Złóż reklamację, wybierz, co jest nie tak i czego żądasz (naprawy, wymiany, obniżki ceny lub zwrotu pieniędzy), i dodaj swoje imię, nazwisko i adres. Aplikacja napisze pismo. Wpisz e-mail sklepu do reklamacji i stuknij Wyślij reklamację: pismo pójdzie z dołączonym paragonem, odpowiedź przyjdzie na Twój e-mail, a przy paragonie zobaczysz termin odpowiedzi sklepu. Funkcja dotyczy zakupów prywatnych w Polsce, a pismo jest wzorem, a nie poradą prawną.",
+  "de": "Öffnen Sie einen Beleg, tippen Sie auf Reklamation erstellen, wählen Sie, was nicht stimmt und was Sie möchten (Reparatur, Austausch, Preisminderung oder Geld zurück), und geben Sie Namen und Adresse ein. Die App schreibt das Schreiben. Geben Sie die Reklamations-E-Mail des Geschäfts ein und tippen Sie auf Reklamation senden: Das Schreiben geht mit Ihrem Beleg im Anhang hinaus, die Antwort kommt an Ihre eigene E-Mail-Adresse, und beim Beleg sehen Sie die Antwortfrist des Geschäfts. Die Funktion gilt für private Käufe in Polen, und das Schreiben ist eine Vorlage, keine Rechtsberatung."
+ },
  "<b>Scan or forward.</b> Take a photo of a paper receipt, or forward the email to your private address in the app.": {
   "pl": "<b>Zeskanuj lub przekaż.</b> Zrób zdjęcie papierowego paragonu albo przekaż e-mail na swój prywatny adres z aplikacji.",
   "de": "<b>Scannen oder weiterleiten.</b> Fotografieren Sie einen Papierbeleg oder leiten Sie die E-Mail an Ihre private Adresse in der App weiter."
