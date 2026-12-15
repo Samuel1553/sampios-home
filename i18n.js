@@ -984,9 +984,9 @@
   "pl": "Przepraszam, coś poszło nie tak.",
   "de": "Entschuldigung, etwas ist schiefgelaufen."
  },
- "How it works": {
-  "pl": "Jak to działa",
-  "de": "So funktioniert es"
+ "About the app": {
+  "pl": "O aplikacji",
+  "de": "Über die App"
  },
  "Who it is for": {
   "pl": "Dla kogo",
