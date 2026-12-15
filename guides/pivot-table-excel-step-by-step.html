@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to make a pivot table in Excel, step by step | Sampios</title>
+  <meta name="description" content="Learn how to make a pivot table in Excel step by step: prepare your list, choose rows and values, add columns, refresh the results and fix common problems.">
+  <link rel="canonical" href="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="How to make a pivot table in Excel, step by step | Sampios">
+  <meta property="og:description" content="Learn how to make a pivot table in Excel step by step: prepare your list, choose rows and values, add columns, refresh the results and fix common problems.">
+  <meta property="og:image" content="https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--en.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make a pivot table in Excel, step by step",
+      "description": "Learn how to make a pivot table in Excel step by step: prepare your list, choose rows and values, add columns, refresh the results and fix common problems.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "image": "https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--en.jpg",
+      "mainEntityOfPage": "https://sampios.com/guides/pivot-table-excel-step-by-step.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sampios.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to make a pivot table in Excel, step by step",
+          "item": "https://sampios.com/guides/pivot-table-excel-step-by-step.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Products</a><a href="/guides/">Free Guides</a><a href="/#contact">Contact</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/pivot-table-excel-step-by-step.html" hreflang="en" lang="en" aria-current="page"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></p>
+    <article>
+      <h1>How to make a pivot table in Excel, step by step</h1>
+      <p class="meta">By Samuel Sule · Updated <time datetime="2026-12-15">15 December 2026</time> · <a href="https://sampios.com/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Czytaj po polsku</a></p>
+      <p class="lead">A pivot table (in Excel, a PivotTable) sums up a long list in a few clicks. You choose which column goes down the side and which numbers to add up, and Excel builds the summary for you. To start, click inside your list, choose <b>Insert</b> › <b>PivotTable</b> and press <b>OK</b>.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/pivot-table-en-poster.jpg"><source src="/guides/media/pivot-table-en.mp4" type="video/mp4"></video><figcaption>▶ Watch: the whole process in three steps (28 seconds, no sound).</figcaption></figure>
+
+<h2>What is a pivot table, and when do you need one?</h2>
+<p>Imagine a sales list with hundreds of rows, and you want to know how much each region sold. You could add the numbers by hand, or you can let a pivot table do it. The pivot table is a separate summary: it never changes your original list.</p>
+<p>Pivot tables exist in most desktop versions of Excel. Names of buttons and menus can differ a little between versions and languages. In Polish Excel the tool is called Tabela przestawna, in German Excel PivotTable.</p>
+
+<h2>How do I prepare my list?</h2>
+<p>A pivot table works best on a tidy list. All the examples below use this small one. Type it into columns A to C if you want to follow along.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Region</b></td><td><b>Product</b></td><td><b>Sales</b></td></tr><tr><td>2</td><td>North</td><td>Notebook</td><td>120</td></tr><tr><td>3</td><td>North</td><td>Pen</td><td>60</td></tr><tr><td>4</td><td>South</td><td>Notebook</td><td>90</td></tr><tr><td>5</td><td>South</td><td>Pen</td><td>40</td></tr><tr><td>6</td><td>South</td><td>Folder</td><td>70</td></tr><tr><td>7</td><td>East</td><td>Notebook</td><td>50</td></tr><tr><td>8</td><td>East</td><td>Folder</td><td>80</td></tr><tr><td>9</td><td>North</td><td>Folder</td><td>30</td></tr></tbody></table>
+<ul>
+<li>Give every column a heading, and make each heading different.</li>
+<li>Use one row for each sale (or each item you want to count).</li>
+<li>Leave no empty rows or columns inside the list, and avoid merged cells.</li>
+<li>Type numbers as numbers, not as text.</li>
+</ul>
+<p>Tip: turn the list into a table with Ctrl+T first. New rows are then included when you refresh the pivot table later. See <a href="/guides/excel-time-saving-features.html">7 Excel features that save time every day</a> for how.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--tidy-list--en.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--tidy-list--en.webp" alt="Illustration of a sales list with headings and a checklist: one heading per column, one row per sale, no empty rows, no merged cells." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>A tidy list: headings on top, one row per sale, no gaps.</figcaption></figure>
+
+<h2>How do I make a pivot table, step by step?</h2>
+<ol>
+<li>Click any cell inside your list, for example A2.</li>
+<li>On the <b>Insert</b> tab, click <b>PivotTable</b>.</li>
+<li>Excel shows the range of your list (here A1:C9). Keep <b>New Worksheet</b> and click <b>OK</b>.</li>
+<li>In the field list on the right, drag <b>Region</b> into <b>Rows</b>.</li>
+<li>Drag <b>Sales</b> into <b>Values</b>.</li>
+</ol>
+<p>Excel shows <b>Sum of Sales</b> for every region and a Grand Total: East 130, North 210, South 200, total 540. If you do not see the field list, right-click inside the pivot table and choose <b>Show Field List</b>.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--rows-values--en.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--rows-values--en.webp" alt="Illustration of the PivotTable field list with Region in Rows and Sales in Values, and the result: East 130, North 210, South 200, grand total 540." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Region in Rows and Sales in Values give the total for each region.</figcaption></figure>
+
+<h2>How do I compare two things in one table?</h2>
+<p>Drag <b>Product</b> into <b>Columns</b>. Now the regions run down the side and the products run across the top, with totals for every row and column. You see at once that Notebook sold 260 and Pen only 100.</p>
+<p>The empty cell for East and Pen is not a mistake: there was no such sale in the list. You can move fields between the boxes by dragging them. To remove one, drag it out of the box.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--columns--en.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--columns--en.webp" alt="Illustration of a PivotTable with Product added to Columns: regions down the side, Folder, Notebook and Pen across the top, with totals." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Product in Columns turns the summary into a table of regions and products.</figcaption></figure>
+
+<h2>Can I count or average instead of adding up?</h2>
+<p>Yes. Click the small arrow next to <b>Sum of Sales</b> in the Values box and choose <b>Value Field Settings</b>. Pick another way to summarise, such as Count (how many rows) or Average. This is useful for questions like "how many sales did each region make?".</p>
+<p>If you only need to look up one value, such as a price for a code, a formula is quicker. See <a href="/guides/xlookup-excel-examples.html">how to use XLOOKUP in Excel</a>. To count how many people finished each course, see <a href="/guides/track-employee-training-excel.html">how to track employee training in Excel</a>.</p>
+
+<h2>How do I update a pivot table when my data changes?</h2>
+<p>A pivot table does not update by itself. After you change numbers or add rows to the list, right-click inside the pivot table and choose <b>Refresh</b>. In the picture, a new row of 20 for East and Pen is added. After Refresh, East shows 150 and the total shows 560.</p>
+<p>If the new rows still do not appear, the pivot table may be reading only the old range. Using a table (Ctrl+T) as the source avoids this.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--refresh--en.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--refresh--en.webp" alt="Illustration: a new row of 20 is added to the list; the pivot table shows East 130 before Refresh and East 150 after Refresh." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>After you add a row to the list, Refresh brings the pivot table up to date.</figcaption></figure>
+
+<h2>Why does my pivot table not work?</h2>
+<ul>
+<li><b>Excel shows an error when you create it:</b> one of the headings is empty. Give every column a heading.</li>
+<li><b>You see Count of Sales instead of Sum of Sales:</b> some numbers are stored as text, or the column has empty cells. Fix the list, then refresh.</li>
+<li><b>The numbers are old:</b> use Refresh.</li>
+<li><b>New rows are missing:</b> the source range is too short. Use a table (Ctrl+T) or change the data source of the pivot table.</li>
+<li><b>The field list has disappeared:</b> click inside the pivot table. If it is still hidden, right-click and choose Show Field List.</li>
+</ul>
+<aside class="cta">
+        <h2>Want help with your own spreadsheet?</h2>
+        <p>Sampios Freelancing coaches Excel online and on site. Bring a list you work with and we can build the pivot table on it together.</p>
+        <p><a class="button" href="/#contact">Get in touch</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>More guides</h2>
+      <ul>
+      <li><a href="/guides/xlookup-excel-examples.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to use XLOOKUP in Excel, with simple examples</span></a></li>
+      <li><a href="/guides/excel-time-saving-features.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel features that save time every day, with the steps</span></a></li>
+      <li><a href="/guides/track-employee-training-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>How to track employee training in Excel, and when to move to an app</span></a></li>
+      <li><a href="/guides/percentages-discounts-made-simple.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Percentages made simple: discounts, increases and how to check a price</span></a></li>
+      <li><a href="/guides/private-tutor-admin.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Admin tips for private tutors: scheduling, payments and parent reports</span></a></li>
+      <li><a href="/guides/common-english-mistakes.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 common English mistakes and how to fix them</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

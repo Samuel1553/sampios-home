@@ -524,6 +524,112 @@ def c_blank(lang):
              + side(L(lang, "Empty cell stays plain", "Pusta komórka bez koloru", "Leere Zelle bleibt ohne Farbe"), "#4ade80", cf_formula(lang, True), False) + '</div>')
     return frame("Excel", L(lang, "Stop empty cells turning red", "Puste komórki bez czerwonego koloru", "Leere Zellen nicht rot färben"), inner, lang)
 
+# ---------------- Pivot table ----------------
+PV_ORD = {  # display order of items inside a pivot table (alphabetical in each language)
+  "en": (["East", "North", "South"], ["Folder", "Notebook", "Pen"]),
+  "pl": (["Południe", "Północ", "Wschód"], ["Długopis", "Segregator", "Zeszyt"]),
+  "de": (["Nord", "Ost", "Süd"], ["Heft", "Ordner", "Stift"]),
+}
+PV_EAST_PEN = {"en": ("East", "Pen"), "pl": ("Wschód", "Długopis"), "de": ("Ost", "Stift")}
+
+def pv_words(lang):
+    return {
+      "head": L(lang, ["Region", "Product", "Sales"], ["Region", "Produkt", "Sprzedaż"], ["Region", "Produkt", "Umsatz"]),
+      "sum": L(lang, "Sum of Sales", "Suma z Sprzedaż", "Summe von Umsatz"),
+      "grand": L(lang, "Grand Total", "Suma końcowa", "Gesamtergebnis"),
+      "rowl": L(lang, "Row Labels", "Etykiety wierszy", "Zeilenbeschriftungen"),
+      "coll": L(lang, "Column Labels", "Etykiety kolumn", "Spaltenbeschriftungen"),
+      "fields": L(lang, "PivotTable Fields", "Pola tabeli przestawnej", "PivotTable-Felder"),
+      "rows": L(lang, "Rows", "Wiersze", "Zeilen"), "cols": L(lang, "Columns", "Kolumny", "Spalten"),
+      "vals": L(lang, "Values", "Wartości", "Werte"), "filt": L(lang, "Filters", "Filtry", "Filter"),
+      "file": L(lang, "Sales.xlsx", "Sprzedaz.xlsx", "Umsatz.xlsx"),
+      "newws": L(lang, "New worksheet", "Nowy arkusz", "Neues Tabellenblatt"),
+    }
+
+def pv_data(lang):
+    reg, prod = {"en": (["North", "South", "East"], ["Notebook", "Pen", "Folder"]),
+                 "pl": (["Północ", "Południe", "Wschód"], ["Zeszyt", "Długopis", "Segregator"]),
+                 "de": (["Nord", "Süd", "Ost"], ["Heft", "Stift", "Ordner"])}[lang]
+    raw = [(0, 0, 120), (0, 1, 60), (1, 0, 90), (1, 1, 40), (1, 2, 70), (2, 0, 50), (2, 2, 80), (0, 2, 30)]
+    return [(reg[r], prod[p], v) for r, p, v in raw]
+
+def pv_list(lang, extra=None, small=False):
+    w = pv_words(lang); rows = pv_data(lang) + ([extra] if extra else [])
+    fs = "font-size:17px" if small else ""
+    body = ""
+    for i, (a, b, v) in enumerate(rows):
+        new = extra is not None and i == len(rows) - 1
+        st = ' class="hl" style="font-weight:800"' if new else ""
+        body += f'<tr><td class="rh">{i+2}</td><td{st}>{a}</td><td{st}>{b}</td><td{st} align="right">{v}</td></tr>'
+    head = '<tr><td class="rh">1</td>' + "".join(f'<td class="hd">{h}</td>' for h in w["head"]) + '</tr>'
+    return f'<table class="sheet" style="{fs}"><tr><th></th><th>A</th><th>B</th><th>C</th></tr>{head}{body}</table>'
+
+def pv_table(lang, mode, extra=0):
+    """mode 'rows': Region x Sum; 'matrix': Region x Product. extra = the 20 added to East / Pen."""
+    w = pv_words(lang); regs, prods = PV_ORD[lang]
+    data = {(a, b): v for a, b, v in pv_data(lang)}
+    if extra: data[PV_EAST_PEN[lang]] = extra
+    th = 'style="background:#dbe7f7;color:#1f2430;font:700 17px Inter;padding:8px 12px;text-align:left;border:1px solid #c5d3ea"'
+    tdr = 'style="text-align:right;border:1px solid #dfe3ea;padding:8px 12px"'
+    tdl = 'style="border:1px solid #dfe3ea;padding:8px 12px"'
+    tot = 'style="text-align:right;font-weight:800;background:#eef3fb;border:1px solid #c5d3ea;padding:8px 12px"'
+    totl = 'style="font-weight:800;background:#eef3fb;border:1px solid #c5d3ea;padding:8px 12px"'
+    base = 'border-collapse:collapse;background:#fff;color:#1f2430;font:500 19px Inter'
+    if mode == "rows":
+        sums = {r: sum(v for (a, b), v in data.items() if a == r) for r in regs}
+        body = "".join(f'<tr><td {tdl}>{r}</td><td {tdr}>{sums[r]}</td></tr>' for r in regs)
+        return f'<table style="{base}"><tr><td {th}>{w["rowl"]}</td><td {th}>{w["sum"]}</td></tr>{body}<tr><td {totl}>{w["grand"]}</td><td {tot}>{sum(sums.values())}</td></tr></table>'
+    head = f'<tr><td {th}>{w["sum"]}</td><td {th} colspan="{len(prods)+1}">{w["coll"]}</td></tr><tr><td {th}>{w["rowl"]}</td>' + "".join(f'<td {th}>{p}</td>' for p in prods) + f'<td {th}>{w["grand"]}</td></tr>'
+    body = ""
+    for r in regs:
+        body += f'<tr><td {tdl}>{r}</td>' + "".join(f'<td {tdr}>{data.get((r, p), "")}</td>' for p in prods) + f'<td {tot}>{sum(data.get((r, p), 0) for p in prods)}</td></tr>'
+    body += f'<tr><td {totl}>{w["grand"]}</td>' + "".join(f'<td {tot}>{sum(data.get((r, p), 0) for r in regs)}</td>' for p in prods) + f'<td {tot}>{sum(data.values())}</td></tr>'
+    return f'<table style="{base}">{head}{body}</table>'
+
+def pv_pane(lang, rows=(), cols=(), vals=()):
+    w = pv_words(lang); fields = w["head"]
+    chip = lambda t: f'<div style="padding:7px 12px;border-radius:7px;background:#ff7a45;color:#111;font:700 17px Inter;margin-bottom:6px">{t}</div>'
+    area = lambda lab, items: f'<div style="flex:1;background:#232834;border-radius:9px;padding:9px 10px;min-height:92px"><div style="font:700 13px Inter;color:#9aa2b2;text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px">{lab}</div>{"".join(chip(i) for i in items)}</div>'
+    used = rows + cols + vals
+    flist = "".join(f'<div style="display:flex;gap:10px;align-items:center;padding:6px 4px;font:600 18px Inter;color:#eef0f4"><span style="width:16px;height:16px;border-radius:4px;border:2px solid #6b7385;background:{"#ff7a45" if f in used else "transparent"}"></span>{f}</div>' for f in fields)
+    return f'''<div class="win" style="width:330px;flex:none"><div class="bar"><span style="margin-left:0">{w["fields"]}</span></div>
+      <div style="padding:12px 16px">{flist}</div>
+      <div style="display:flex;gap:8px;padding:0 12px 6px">{area(w["filt"], ())}{area(w["cols"], cols)}</div>
+      <div style="display:flex;gap:8px;padding:0 12px 14px">{area(w["rows"], rows)}{area(w["vals"], vals)}</div></div>'''
+
+def pv_prepare(lang):
+    w = pv_words(lang)
+    card = lambda ok, t: f'<div class="card" style="padding:12px 18px;font:600 20px/1.4 Inter;margin-bottom:12px;border-color:{"#2f5d3f" if ok else "#6b2f2f"}"><b class="{"ok" if ok else "bad"}">{"✓" if ok else "✕"}</b> {t}</div>'
+    tips = (card(True, L(lang, "One heading in every column", "Nagłówek w każdej kolumnie", "In jeder Spalte eine Überschrift"))
+          + card(True, L(lang, "One row for each sale", "Jeden wiersz na jedną sprzedaż", "Eine Zeile pro Verkauf"))
+          + card(False, L(lang, "No empty rows or columns", "Bez pustych wierszy i kolumn", "Keine leeren Zeilen oder Spalten"))
+          + card(False, L(lang, "No merged cells", "Bez scalonych komórek", "Keine verbundenen Zellen")))
+    inner = f'<div class="row" style="align-items:center;gap:36px"><div class="win" style="flex:none"><div class="bar"><i></i><i></i><i></i><span>{w["file"]}</span></div>{pv_list(lang, small=True)}</div><div style="flex:1">{tips}</div></div>'
+    return frame("Excel", L(lang, "Step 1: start with a tidy list", "Krok 1: zacznij od uporządkowanej listy", "Schritt 1: mit einer ordentlichen Liste beginnen"), inner, lang)
+
+def pv_build(lang):
+    w = pv_words(lang)
+    inner = f'''<div class="row" style="align-items:center;gap:22px;justify-content:center">{pv_pane(lang, rows=(w["head"][0],), vals=(w["head"][2],))}<div class="arrow" style="font-size:44px">→</div>
+      <div class="win" style="flex:none"><div class="bar"><span style="margin-left:0">{w["newws"]}</span></div>{pv_table(lang, "rows")}</div></div>
+      {xl_note(L(lang, "Drag Region to Rows and Sales to Values. Excel adds the totals for you.", "Przeciągnij Region do Wierszy, a Sprzedaż do Wartości. Excel sam policzy sumy.", "Ziehen Sie Region in Zeilen und Umsatz in Werte. Excel rechnet die Summen selbst aus."))}'''
+    return frame("Excel", L(lang, "Step 2: choose rows and values", "Krok 2: wybierz wiersze i wartości", "Schritt 2: Zeilen und Werte wählen"), inner, lang)
+
+def pv_columns(lang):
+    w = pv_words(lang)
+    inner = f'''<div class="row" style="align-items:center;gap:22px;justify-content:center">{pv_pane(lang, rows=(w["head"][0],), cols=(w["head"][1],), vals=(w["head"][2],))}<div class="arrow" style="font-size:44px">→</div>
+      <div class="win" style="flex:none"><div class="bar"><span style="margin-left:0">{w["newws"]}</span></div>{pv_table(lang, "matrix")}</div></div>
+      {xl_note(L(lang, "Add Product to Columns to compare regions and products in one table.", "Dodaj Produkt do Kolumn, aby porównać regiony i produkty w jednej tabeli.", "Fügen Sie Produkt zu Spalten hinzu, um Regionen und Produkte in einer Tabelle zu vergleichen."))}'''
+    return frame("Excel", L(lang, "Step 3: add columns to compare", "Krok 3: dodaj kolumny do porównania", "Schritt 3: Spalten zum Vergleichen ergänzen"), inner, lang)
+
+def pv_refresh(lang):
+    ep = PV_EAST_PEN[lang]
+    lab = lambda c, t: f'<div style="font:800 15px Inter;letter-spacing:.08em;color:{c};text-transform:uppercase;margin-bottom:8px">{t}</div>'
+    inner = f'''<div class="row" style="align-items:center;gap:26px;justify-content:center">
+      <div class="win" style="flex:none"><div class="bar"><span style="margin-left:0">{L(lang, "Your list: a new row was added", "Twoja lista: dodano nowy wiersz", "Ihre Liste: neue Zeile ergänzt")}</span></div>{pv_list(lang, (ep[0], ep[1], 20), small=True)}</div>
+      <div class="col" style="gap:20px"><div>{lab("#f87171", L(lang, "Before Refresh", "Przed odświeżeniem", "Vor dem Aktualisieren"))}{pv_table(lang, "rows")}</div>
+      <div>{lab("#4ade80", L(lang, "After Refresh", "Po odświeżeniu", "Nach dem Aktualisieren"))}{pv_table(lang, "rows", extra=20)}</div></div></div>'''
+    return frame("Excel", L(lang, "Step 4: refresh after you change the list", "Krok 4: odśwież po zmianie listy", "Schritt 4: nach Änderungen aktualisieren"), inner, lang)
+
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
@@ -536,5 +642,6 @@ FIGS = {
   "track-employee-training-excel": [("tracker-table", tr_table), ("summary", tr_summary)],
   "private-tutor-admin": [("weekly-schedule", tu_week), ("weekly-routine", tu_routine)],
   "excel-conditional-formatting-beginners": [("low-scores", c_low), ("bars-and-scales", c_visuals), ("whole-row", c_row), ("blank-cells", c_blank)],
+  "pivot-table-excel-step-by-step": [("tidy-list", pv_prepare), ("rows-values", pv_build), ("columns", pv_columns), ("refresh", pv_refresh)],
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
 }

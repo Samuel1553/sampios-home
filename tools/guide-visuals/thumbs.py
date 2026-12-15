@@ -32,6 +32,13 @@ def motif(kind):
         rows = "".join(row(v, v < 50) for v in (82, 45, 91, 38, 67))
         return f'''<div style="position:relative;width:400px"><div style="border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{rows}</div>
         <div style="position:absolute;right:-34px;top:-30px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 26px Inter">&lt; 50</div></div>'''
+    if kind == "pivot":
+        cell = lambda v, hd=False, tot=False: f'<div style="background:{"#dbe7f7" if hd else "#eef3fb" if tot else "#fff"};border:1px solid #dfe3ea;height:46px;font:{800 if (hd or tot) else 600} 20px/46px Inter;color:#1f2430;padding:0 12px;text-align:right">{v}</div>'
+        rows = [["", "Folder", "Notebook", "Total"], ["East", "80", "50", "130"], ["North", "30", "120", "210"], ["South", "70", "90", "200"]]
+        g = "".join(cell(v, r == 0 or c == 0 and False, c == 3 and r > 0) for r, row in enumerate(rows) for c, v in enumerate(row))
+        return f'''<div style="position:relative;width:440px"><div style="display:grid;grid-template-columns:1fr 1.3fr 1.5fr 1.1fr;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{g}</div>
+        <div style="position:absolute;left:-26px;top:-56px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">PivotTable</div>
+        <div style="position:absolute;right:-30px;bottom:-34px;width:78px;height:78px;border-radius:50%;background:#181b22;border:3px solid {a};color:{a};font:800 44px/72px Inter;text-align:center">Σ</div></div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -71,6 +78,7 @@ GUIDES = {  # slug -> (motif, tag)
   "private-tutor-admin": ("tutor", "Tutor Companion"),
   "xlookup-excel-examples": ("xlookup", "Excel"),
   "excel-conditional-formatting-beginners": ("conditional", "Excel"),
+  "pivot-table-excel-step-by-step": ("pivot", "Excel"),
 }
 
 def thumb_html(kind):

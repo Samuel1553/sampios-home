@@ -115,6 +115,9 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(graph.some((n) => n["@type"] === "Organization"), "structured data names the organisation");
   assert.equal(graph.filter((n) => n["@type"] === "SoftwareApplication").length, 5, "five products described");
   assert.ok(existsSync(new URL("../og-image.png", import.meta.url)), "share picture exists");
+  // The site's security rules (script-src 'self') block scripts written inside the page, so menus must work from site.js
+  assert.ok(!/<script>/.test(home), "home page has no inline script (it would be blocked)");
+  assert.ok(readFileSync(new URL("../site.js", import.meta.url), "utf8").includes('closest(".prod-panel a")'), "menus close after a choice");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   assert.ok(map.includes("<loc>https://sampios.com/</loc>"), "sitemap lists the home page");
 }
@@ -238,8 +241,16 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
-  const cards = home.split('<div class="product">').slice(1);
+  const cards = home.split(/<div class="product"(?: id="[^"]+")?>/).slice(1);
   assert.ok(cards.length >= 7, "product cards found");
+  const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
+  const menuLinks = [...menu.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(menuLinks.length >= 8, "Products menu lists every product");
+  for (const id of menuLinks) assert.ok(home.includes(`id="${id}"`), "Products menu link has a target: " + id);
+  const guidesMenu = (home.match(/<details class="prod-dd guides-dd">([\s\S]*?)<\/details>/) || [])[1] || "";
+  const guideLinks = [...guidesMenu.matchAll(/(?:href|data-href-pl|data-href-de)="(\/[^"]+\.html)"/g)].map((m) => m[1]);
+  assert.ok(guideLinks.length >= 30, "Free Guides menu lists every guide in three languages");
+  for (const p of guideLinks) assert.ok(existsSync(new URL(".." + p, import.meta.url)), "Free Guides menu page exists: " + p);
   for (const c of cards) {
     const img = c.match(/<img class="thumb" src="([^"]+)"[^>]*width="600" height="375"/) || c.match(/<figure class="pm"><img src="([^"]+)"[^>]*width="1200" height="750"/);
     assert.ok(img, "every product card has a thumbnail: " + (c.match(/<h3>(.*?)<\/h3>/) || [])[1]);

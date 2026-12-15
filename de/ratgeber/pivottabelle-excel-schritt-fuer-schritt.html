@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PivotTable in Excel erstellen: Schritt für Schritt erklärt | Sampios</title>
+  <meta name="description" content="So erstellen Sie eine PivotTable in Excel: Liste vorbereiten, Zeilen und Werte wählen, Spalten ergänzen, aktualisieren und typische Fehler beheben.">
+  <link rel="canonical" href="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/pivot-table-excel-step-by-step.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="PivotTable in Excel erstellen: Schritt für Schritt erklärt | Sampios">
+  <meta property="og:description" content="So erstellen Sie eine PivotTable in Excel: Liste vorbereiten, Zeilen und Werte wählen, Spalten ergänzen, aktualisieren und typische Fehler beheben.">
+  <meta property="og:image" content="https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--de.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "PivotTable in Excel erstellen: Schritt für Schritt erklärt",
+      "description": "So erstellen Sie eine PivotTable in Excel: Liste vorbereiten, Zeilen und Werte wählen, Spalten ergänzen, aktualisieren und typische Fehler beheben.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "image": "https://sampios.com/guides/img/pivot-table-excel-step-by-step--share--de.jpg",
+      "mainEntityOfPage": "https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://sampios.com/de/ratgeber/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PivotTable in Excel erstellen: Schritt für Schritt erklärt",
+          "item": "https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, Startseite"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a href="/#products">Produkte</a><a href="/de/ratgeber/">Kostenlose Ratgeber</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/pivot-table-excel-step-by-step.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html" hreflang="de" lang="de" aria-current="page"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Startseite</a> › <a href="/de/ratgeber/">Ratgeber</a></p>
+    <article>
+      <h1>PivotTable in Excel erstellen: Schritt für Schritt erklärt</h1>
+      <p class="meta">Von Samuel Sule · Aktualisiert am <time datetime="2026-12-15">15. Dezember 2026</time> · <a href="https://sampios.com/guides/pivot-table-excel-step-by-step.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">Eine PivotTable (auch Pivot-Tabelle genannt) fasst eine lange Liste mit wenigen Klicks zusammen. Sie wählen, welche Spalte an der Seite stehen soll und welche Zahlen addiert werden, und Excel baut die Übersicht für Sie. Klicken Sie zum Start in Ihre Liste, wählen Sie <b>Einfügen</b> › <b>PivotTable</b> und drücken Sie <b>OK</b>.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/pivot-table-de-poster.jpg"><source src="/guides/media/pivot-table-de.mp4" type="video/mp4"></video><figcaption>▶ Ansehen: der ganze Ablauf in drei Schritten (28 Sekunden, ohne Ton).</figcaption></figure>
+
+<h2>Was ist eine PivotTable, und wann brauche ich sie?</h2>
+<p>Stellen Sie sich eine Verkaufsliste mit hundert Zeilen vor. Sie möchten wissen, wie viel jede Region verkauft hat. Sie können die Zahlen von Hand addieren, oder Sie lassen eine PivotTable rechnen. Sie ist eine eigene Übersicht und verändert Ihre ursprüngliche Liste nie.</p>
+<p>PivotTables gibt es in den meisten Desktop-Versionen von Excel. Die Namen von Schaltflächen und Menüs können sich je nach Version und Sprache etwas unterscheiden. In englischem Excel heißt das Werkzeug ebenfalls PivotTable.</p>
+
+<h2>Wie bereite ich meine Liste vor?</h2>
+<p>Eine PivotTable funktioniert am besten mit einer ordentlichen Liste. Alle Beispiele unten nutzen diese kleine Liste. Tippen Sie sie in die Spalten A bis C, wenn Sie mitmachen möchten.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>1</td><td><b>Region</b></td><td><b>Produkt</b></td><td><b>Umsatz</b></td></tr><tr><td>2</td><td>Nord</td><td>Heft</td><td>120</td></tr><tr><td>3</td><td>Nord</td><td>Stift</td><td>60</td></tr><tr><td>4</td><td>Süd</td><td>Heft</td><td>90</td></tr><tr><td>5</td><td>Süd</td><td>Stift</td><td>40</td></tr><tr><td>6</td><td>Süd</td><td>Ordner</td><td>70</td></tr><tr><td>7</td><td>Ost</td><td>Heft</td><td>50</td></tr><tr><td>8</td><td>Ost</td><td>Ordner</td><td>80</td></tr><tr><td>9</td><td>Nord</td><td>Ordner</td><td>30</td></tr></tbody></table>
+<ul>
+<li>Geben Sie jeder Spalte eine Überschrift, und jede Überschrift sollte anders lauten.</li>
+<li>Verwenden Sie eine Zeile pro Verkauf (oder pro Sache, die Sie zählen möchten).</li>
+<li>Lassen Sie keine leeren Zeilen oder Spalten in der Liste, und vermeiden Sie verbundene Zellen.</li>
+<li>Tippen Sie Zahlen als Zahlen, nicht als Text.</li>
+</ul>
+<p>Tipp: Machen Sie die Liste zuerst mit Strg+T zu einer Tabelle. Neue Zeilen werden dann beim späteren Aktualisieren der PivotTable berücksichtigt. Wie das geht, steht in <a href="/de/ratgeber/excel-zeitsparende-funktionen.html">7 Excel-Funktionen, die jeden Tag Zeit sparen</a>.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--tidy-list--de.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--tidy-list--de.webp" alt="Illustration einer Verkaufsliste mit Überschriften und Checkliste: eine Überschrift pro Spalte, eine Zeile pro Verkauf, keine leeren Zeilen, keine verbundenen Zellen." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Eine ordentliche Liste: Überschriften oben, eine Zeile pro Verkauf, keine Lücken.</figcaption></figure>
+
+<h2>Wie erstelle ich eine PivotTable, Schritt für Schritt?</h2>
+<ol>
+<li>Klicken Sie in eine beliebige Zelle Ihrer Liste, zum Beispiel A2.</li>
+<li>Klicken Sie auf der Registerkarte <b>Einfügen</b> auf <b>PivotTable</b>.</li>
+<li>Excel zeigt den Bereich Ihrer Liste (hier A1:C9). Lassen Sie <b>Neues Arbeitsblatt</b> gewählt und klicken Sie auf <b>OK</b>.</li>
+<li>Ziehen Sie in der Feldliste rechts <b>Region</b> in den Bereich <b>Zeilen</b>.</li>
+<li>Ziehen Sie <b>Umsatz</b> in den Bereich <b>Werte</b>.</li>
+</ol>
+<p>Excel zeigt <b>Summe von Umsatz</b> für jede Region und ein Gesamtergebnis: Nord 210, Ost 130, Süd 200, zusammen 540. Wenn Sie die Feldliste nicht sehen, klicken Sie mit der rechten Maustaste in die PivotTable und lassen Sie die Feldliste anzeigen.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--rows-values--de.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--rows-values--de.webp" alt="Illustration der PivotTable-Feldliste mit Region in Zeilen und Umsatz in Werte sowie das Ergebnis: Nord 210, Ost 130, Süd 200, Gesamtergebnis 540." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Region in Zeilen und Umsatz in Werte ergeben die Summe je Region.</figcaption></figure>
+
+<h2>Wie vergleiche ich zwei Dinge in einer Tabelle?</h2>
+<p>Ziehen Sie <b>Produkt</b> in den Bereich <b>Spalten</b>. Jetzt stehen die Regionen an der Seite und die Produkte oben, mit Summen für jede Zeile und Spalte. Sie sehen sofort: Hefte brachten 260, Stifte nur 100.</p>
+<p>Die leere Zelle für Ost und Stift ist kein Fehler: In der Liste gibt es diesen Verkauf nicht. Sie können Felder per Ziehen zwischen den Bereichen verschieben. Um ein Feld zu entfernen, ziehen Sie es aus dem Bereich heraus.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--columns--de.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--columns--de.webp" alt="Illustration einer PivotTable mit Produkt in Spalten: Regionen an der Seite, Heft, Ordner und Stift oben, mit Summen." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Produkt in Spalten macht aus der Übersicht eine Tabelle aus Regionen und Produkten.</figcaption></figure>
+
+<h2>Kann ich zählen oder den Mittelwert bilden statt zu addieren?</h2>
+<p>Ja. Klicken Sie im Bereich Werte auf den kleinen Pfeil neben <b>Summe von Umsatz</b> und wählen Sie die <b>Wertfeldeinstellungen</b>. Dort können Sie eine andere Berechnung wählen, zum Beispiel Anzahl (wie viele Zeilen) oder Mittelwert. Das hilft bei Fragen wie „Wie viele Verkäufe hatte jede Region?“.</p>
+<p>Wenn Sie nur einen einzelnen Wert brauchen, etwa einen Preis zu einem Code, geht eine Formel schneller. Lesen Sie dazu <a href="/de/ratgeber/xverweis-excel-beispiele.html">XVERWEIS in Excel einfach erklärt</a>. Und wie Sie zählen, wer welchen Kurs abgeschlossen hat, steht in <a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html">Mitarbeiterschulungen in Excel erfassen</a>.</p>
+
+<h2>Wie aktualisiere ich die PivotTable nach Änderungen?</h2>
+<p>Eine PivotTable aktualisiert sich nicht von selbst. Nachdem Sie Zahlen geändert oder Zeilen ergänzt haben, klicken Sie mit der rechten Maustaste in die PivotTable und wählen <b>Aktualisieren</b>. Im Bild kommt eine neue Zeile mit 20 für Ost und Stift hinzu. Nach dem Aktualisieren zeigt Ost 150 und das Gesamtergebnis 560.</p>
+<p>Erscheinen neue Zeilen trotzdem nicht, liest die PivotTable vielleicht nur den alten Bereich. Eine Tabelle (Strg+T) als Quelle verhindert das.</p>
+<figure class="guide-fig"><a href="/guides/img/pivot-table-excel-step-by-step--refresh--de.webp" target="_blank" rel="noopener"><img src="/guides/img/pivot-table-excel-step-by-step--refresh--de.webp" alt="Illustration: In der Liste wird eine neue Zeile mit 20 ergänzt; die PivotTable zeigt Ost 130 vor dem Aktualisieren und Ost 150 danach." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Nach einer neuen Zeile in der Liste aktualisiert „Aktualisieren“ die PivotTable.</figcaption></figure>
+
+<h2>Warum funktioniert meine PivotTable nicht?</h2>
+<ul>
+<li><b>Excel meldet beim Erstellen einen Fehler:</b> Eine Überschrift ist leer. Geben Sie jeder Spalte eine Überschrift.</li>
+<li><b>Sie sehen „Anzahl von Umsatz“ statt „Summe von Umsatz“:</b> Einige Zahlen sind als Text gespeichert, oder die Spalte hat leere Zellen. Korrigieren Sie die Liste und aktualisieren Sie.</li>
+<li><b>Die Zahlen sind alt:</b> Wählen Sie Aktualisieren.</li>
+<li><b>Neue Zeilen fehlen:</b> Der Quellbereich ist zu kurz. Nutzen Sie eine Tabelle (Strg+T) oder ändern Sie die Datenquelle der PivotTable.</li>
+<li><b>Die Feldliste ist verschwunden:</b> Klicken Sie in die PivotTable. Ist sie noch versteckt, klicken Sie mit der rechten Maustaste und lassen Sie die Feldliste anzeigen.</li>
+</ul>
+<aside class="cta">
+        <h2>Hilfe bei Ihrer eigenen Tabelle?</h2>
+        <p>Sampios Freelancing bietet Excel-Coaching online und vor Ort. Bringen Sie eine Liste mit, mit der Sie arbeiten, und wir bauen die PivotTable gemeinsam darauf auf.</p>
+        <p><a class="button" href="/#contact">Kontakt aufnehmen</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Weitere Ratgeber</h2>
+      <ul>
+      <li><a href="/de/ratgeber/xverweis-excel-beispiele.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>XVERWEIS in Excel einfach erklärt, mit Beispielen</span></a></li>
+      <li><a href="/de/ratgeber/excel-zeitsparende-funktionen.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten</span></a></li>
+      <li><a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Mitarbeiterschulungen in Excel erfassen – und wann eine App besser ist</span></a></li>
+      <li><a href="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen</span></a></li>
+      <li><a href="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Verwaltungstipps für Nachhilfelehrkräfte: Stundenplan, Zahlungen und Elternberichte</span></a></li>
+      <li><a href="/de/ratgeber/haeufige-englisch-fehler.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 häufige Englischfehler und wie Sie sie vermeiden</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Startseite</a> · <a href="/de/ratgeber/">Ratgeber</a> · <a href="/website-privacy.html">Datenschutz der Website</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warschau, Polen</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

@@ -144,6 +144,54 @@
   "pl": "Zamów reklamę →",
   "de": "Werbung buchen →"
  },
+ "All products": {
+  "pl": "Wszystkie produkty",
+  "de": "Alle Produkte"
+ },
+ "XLOOKUP in Excel": {
+  "pl": "X.WYSZUKAJ w Excelu",
+  "de": "XVERWEIS in Excel"
+ },
+ "7 time-saving Excel features": {
+  "pl": "7 funkcji Excela oszczędzających czas",
+  "de": "7 zeitsparende Excel-Funktionen"
+ },
+ "Track employee training in Excel": {
+  "pl": "Ewidencja szkoleń w Excelu",
+  "de": "Mitarbeiterschulungen in Excel"
+ },
+ "Percentages and discounts made simple": {
+  "pl": "Procenty i rabaty w prostych krokach",
+  "de": "Prozente und Rabatte einfach erklärt"
+ },
+ "5 common English mistakes": {
+  "pl": "5 częstych błędów w angielskim",
+  "de": "5 häufige Englischfehler"
+ },
+ "Articulate Storyline basics": {
+  "pl": "Articulate Storyline od podstaw",
+  "de": "Articulate Storyline Grundlagen"
+ },
+ "A simple LMS for a small team": {
+  "pl": "Proste LMS dla małego zespołu",
+  "de": "Ein einfaches LMS für kleine Teams"
+ },
+ "Admin tips for private tutors": {
+  "pl": "Porady dla korepetytorów",
+  "de": "Verwaltungstipps für Nachhilfelehrkräfte"
+ },
+ "Faceless YouTube Shorts": {
+  "pl": "YouTube Shorts bez pokazywania twarzy",
+  "de": "YouTube Shorts ohne Gesicht"
+ },
+ "Health-tip Shorts, made responsibly": {
+  "pl": "Odpowiedzialne Shorty o zdrowiu",
+  "de": "Gesundheits-Shorts verantwortungsvoll"
+ },
+ "All free guides": {
+  "pl": "Wszystkie darmowe poradniki",
+  "de": "Alle kostenlosen Ratgeber"
+ },
  "Products": {
   "pl": "Produkty",
   "de": "Produkte"
@@ -239,6 +287,18 @@
  "Available now": {
   "pl": "Dostępne już teraz",
   "de": "Jetzt verfügbar"
+ },
+ "14 days free": {
+  "pl": "14 dni za darmo",
+  "de": "14 Tage kostenlos"
+ },
+ "9.99 zł <small>one-time, per shop</small>": {
+  "pl": "9,99 zł <small>jednorazowo, za lokal</small>",
+  "de": "9,99 zł <small>einmalig, pro Geschäft</small>"
+ },
+ "No card needed for the trial. Pay once, no subscription.": {
+  "pl": "Okres próbny bez podawania karty. Płacisz raz, bez subskrypcji.",
+  "de": "Testzeitraum ohne Karte. Einmal zahlen, kein Abo."
  },
  "Early access": {
   "pl": "Wczesny dostęp",
@@ -1704,9 +1764,9 @@
   "pl": "Sampios Receipt Vault pomaga prowadzić dokumentację. Nie jest poradą podatkową, prawną ani księgową.",
   "de": "Sampios Receipt Vault hilft Ihnen, Unterlagen zu ordnen. Es ist keine Steuer-, Rechts- oder Buchhaltungsberatung."
  },
- "Is it free?": {
-  "pl": "Czy jest darmowa?",
-  "de": "Ist sie kostenlos?"
+ "What does it cost?": {
+  "pl": "Ile to kosztuje?",
+  "de": "Was kostet es?"
  },
  "Where are my receipts stored?": {
   "pl": "Gdzie są przechowywane moje paragony?",
@@ -1756,17 +1816,17 @@
   "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
   "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
  },
- "Open it in your browser, or install it on your phone in one tap. Early access is free.": {
-  "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Wczesny dostęp jest bezpłatny.",
-  "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Der frühe Zugang ist kostenlos."
+ "Open it in your browser, or install it on your phone in one tap. The first 14 days are free.": {
+  "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Pierwsze 14 dni jest bezpłatnych.",
+  "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Die ersten 14 Tage sind kostenlos."
  },
  "Open Receipt Vault": {
   "pl": "Otwórz Receipt Vault",
   "de": "Receipt Vault öffnen"
  },
- "Early access, free. Use it in any web browser, or install the Android app.": {
-  "pl": "Wczesny dostęp, bezpłatnie. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
-  "de": "Früher Zugang, kostenlos. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
+ "14 days free, then a one-time payment of 9.99 zł. No subscription. Use it in any web browser, or install the Android app.": {
+  "pl": "14 dni za darmo, potem jednorazowo 9,99 zł. Bez subskrypcji. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
+  "de": "14 Tage kostenlos, danach einmalig 9,99 zł. Kein Abo. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
  },
  "Sign in with your email, and only you can see your receipts. The Android app also locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
   "pl": "Logujesz się adresem e-mail i tylko Ty widzisz swoje paragony. Aplikacja na Androida dodatkowo blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
@@ -1784,9 +1844,9 @@
   "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić, i pokazuje, co wkrótce mija. Aplikacja na Androida wysyła też przypomnienia. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
   "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können, und zeigt, was bald fällig ist. Die Android-App sendet zusätzlich Erinnerungen. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
  },
- "Early access is free. Choose the way that suits your device. One account works everywhere.": {
-  "pl": "Wczesny dostęp jest bezpłatny. Wybierz sposób dopasowany do Twojego urządzenia. Jedno konto działa wszędzie.",
-  "de": "Der frühe Zugang ist kostenlos. Wählen Sie den Weg, der zu Ihrem Gerät passt. Ein Konto funktioniert überall."
+ "The first 14 days are free. Choose the way that suits your device. One account works everywhere.": {
+  "pl": "Pierwsze 14 dni jest bezpłatnych. Wybierz sposób dopasowany do Twojego urządzenia. Jedno konto działa wszędzie.",
+  "de": "Die ersten 14 Tage sind kostenlos. Wählen Sie den Weg, der zu Ihrem Gerät passt. Ein Konto funktioniert überall."
  },
  "Any device": {
   "pl": "Każde urządzenie",
@@ -1844,9 +1904,9 @@
   "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
   "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
  },
- "It is free during early access. We will tell you well in advance before any paid plan starts.": {
-  "pl": "W okresie wczesnego dostępu jest bezpłatna. Z dużym wyprzedzeniem poinformujemy Cię, zanim zacznie obowiązywać płatny plan.",
-  "de": "Während des frühen Zugangs ist sie kostenlos. Bevor ein kostenpflichtiger Tarif startet, informieren wir Sie rechtzeitig."
+ "The first 14 days are free, with no card needed. After that you unlock it for good with a one-time payment of 9.99 zł. There is no subscription. Without buying it you can still open and download every receipt you saved.": {
+  "pl": "Pierwsze 14 dni jest bezpłatnych i nie trzeba podawać karty. Potem odblokujesz aplikację na zawsze jednorazową płatnością 9,99 zł. Nie ma subskrypcji. Bez zakupu nadal możesz otworzyć i pobrać każdy zapisany paragon.",
+  "de": "Die ersten 14 Tage sind kostenlos, ohne Karte. Danach schalten Sie sie mit einer einmaligen Zahlung von 9,99 zł dauerhaft frei. Es gibt kein Abo. Ohne Kauf können Sie alle gespeicherten Belege weiterhin öffnen und herunterladen."
  },
  "Which devices does it work on?": {
   "pl": "Na jakich urządzeniach działa?",
@@ -2299,15 +2359,15 @@
  "/receipt-vault.html": {
   "en": [
    "Sampios Receipt Vault – keep receipts and invoices safe in one app",
-   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. Free during early access, on the web and Android."
+   "Photograph a receipt or forward an email. The app reads it and files it in a folder for each shop, so you can find it when you need to return, claim or prove a purchase. 14 days free, then 9.99 zł once, on the web and Android."
   ],
   "pl": [
    "Sampios Receipt Vault – paragony i faktury bezpiecznie w jednej aplikacji",
-   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. Bezpłatnie we wczesnym dostępie, w przeglądarce i na Androidzie."
+   "Zrób zdjęcie paragonu albo przekaż e-mail. Aplikacja go odczyta i zapisze w folderze każdego sklepu, żebyś znalazł go, gdy trzeba zwrócić, zareklamować lub udowodnić zakup. 14 dni za darmo, potem jednorazowo 9,99 zł, w przeglądarce i na Androidzie."
   ],
   "de": [
    "Sampios Receipt Vault – Belege und Rechnungen sicher in einer App",
-   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. Kostenlos im frühen Zugang, im Browser und auf Android."
+   "Fotografieren Sie einen Beleg oder leiten Sie eine E-Mail weiter. Die App liest ihn aus und legt ihn in einem Ordner je Geschäft ab, damit Sie ihn bei Rückgabe, Reklamation oder Kaufnachweis finden. 14 Tage kostenlos, danach einmalig 9,99 zł, im Browser und auf Android."
   ]
  },
  "/stamps.html": {
