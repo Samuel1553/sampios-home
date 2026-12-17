@@ -39,6 +39,13 @@ def motif(kind):
         return f'''<div style="position:relative;width:440px"><div style="display:grid;grid-template-columns:1fr 1.3fr 1.5fr 1.1fr;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{g}</div>
         <div style="position:absolute;left:-26px;top:-56px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">PivotTable</div>
         <div style="position:absolute;right:-30px;bottom:-34px;width:78px;height:78px;border-radius:50%;background:#181b22;border:3px solid {a};color:{a};font:800 44px/72px Inter;text-align:center">Σ</div></div>'''
+    if kind == "if":
+        box = lambda txt, c, st: f'<div style="position:absolute;{st};padding:16px 24px;border-radius:16px;background:#181b22;border:3px solid {c};font:800 30px Inter;color:{c};box-shadow:0 14px 30px rgba(0,0,0,.4)">{txt}</div>'
+        line = lambda st: f'<div style="position:absolute;{st};width:4px;height:74px;background:#5b6272;border-radius:2px"></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">
+        <div style="position:absolute;left:110px;top:0;padding:18px 0;width:200px;text-align:center;border-radius:18px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 40px Inter">B2≥50?</div>
+        {line("left:130px;top:96px;transform:rotate(32deg)")}{line("left:286px;top:96px;transform:rotate(-32deg)")}
+        {box("✓ Pass", "#4ade80", "left:20px;top:186px")}{box("✕ Fail", "#f87171", "right:20px;top:186px")}</div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -79,6 +86,7 @@ GUIDES = {  # slug -> (motif, tag)
   "xlookup-excel-examples": ("xlookup", "Excel"),
   "excel-conditional-formatting-beginners": ("conditional", "Excel"),
   "pivot-table-excel-step-by-step": ("pivot", "Excel"),
+  "excel-if-function-explained": ("if", "Excel"),
 }
 
 def thumb_html(kind):
