@@ -631,6 +631,73 @@ def pv_refresh(lang):
     return frame("Excel", L(lang, "Step 4: refresh after you change the list", "Krok 4: odśwież po zmianie listy", "Schritt 4: nach Änderungen aktualisieren"), inner, lang)
 
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
+# ---------------- IF function ----------------
+IF_NAME = {"en": "IF", "pl": "JEŻELI", "de": "WENN"}
+IF_AND = {"en": "AND", "pl": "ORAZ", "de": "UND"}
+
+def if_data(lang):
+    head = L(lang, ["Name", "Score", "Lessons", "Result"], ["Imię", "Punkty", "Lekcje", "Wynik"], ["Name", "Punkte", "Stunden", "Ergebnis"])
+    names = L(lang, ["Anna", "Ben", "Carla", "David"], ["Anna", "Bartek", "Celina", "Dawid"], ["Anna", "Ben", "Clara", "David"])
+    return head, [[n, s, l] for n, s, l in zip(names, ["82", "45", "50", "38"], ["9", "10", "8", "6"])]
+
+def if_words(lang):
+    return {"pass": L(lang, "Pass", "Zaliczone", "Bestanden"), "fail": L(lang, "Fail", "Niezaliczone", "Nicht bestanden"),
+            "merit": L(lang, "Merit", "Bardzo dobrze", "Sehr gut"), "cert": L(lang, "Certificate", "Certyfikat", "Zertifikat"),
+            "wait": L(lang, "Not yet", "Jeszcze nie", "Noch nicht")}
+
+def if_f(lang, kind):
+    """The formula for row 2, as typed in that language."""
+    sep = ", " if lang == "en" else "; "
+    w = if_words(lang); q = lambda k: f'"{w[k]}"'
+    fn = lambda *a: f'{IF_NAME[lang]}({sep.join(a)})'
+    if kind == "pass": return "=" + fn("B2>=50", q("pass"), q("fail"))
+    if kind == "merit": return "=" + fn("B2>=75", q("merit"), fn("B2>=50", q("pass"), q("fail")))
+    return "=" + fn(f'{IF_AND[lang]}(B2>=50{sep}C2>=8)', q("cert"), q("wait"))
+
+def if_table(lang, keys, ncols=4, tinted=()):
+    head, data = if_data(lang); w = if_words(lang)
+    rows = [head[:ncols-1] + [head[3]]] + [r[:ncols-1] + [f"<b>{w[k]}</b>"] for r, k in zip(data, keys)]
+    cells = {(1, i): "hd" for i in range(ncols)} | {(2, ncols-1): "sel"}
+    css = {(r, c): xl_tint(XL_BLUE) for r in range(2, 6) for c in tinted}
+    for r, k in enumerate(keys, 2):
+        css[(r, ncols-1)] = "color:#15803d;background:#dcfce7;" if k in ("pass", "merit", "cert") else "color:#b91c1c;background:#fee2e2;"
+    return rows, cells, css
+
+def if_win(lang, keys, fbar, ncols=4, tinted=(), css_extra=None):
+    rows, cells, css = if_table(lang, keys, ncols, tinted)
+    return xl_win(lang, rows, ncols, cells, fbar, css, L(lang, "Results.xlsx", "Wyniki.xlsx", "Ergebnisse.xlsx"))
+
+def i_parts(lang):
+    f = if_f(lang, "pass"); w = if_words(lang)
+    part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
+    show = lambda k: {"en": f"Show “{w[k]}”", "pl": f"Pokaż „{w[k]}”", "de": f"Zeige „{w[k]}“"}[lang]
+    cards = (part(1, "#ff7a45", L(lang,"The test","Warunek","Die Prüfung"), L(lang,"Is B2 50 or more?","Czy B2 to co najmniej 50?","Ist B2 mindestens 50?"))
+           + part(2, "#4ade80", L(lang,"If it is true","Gdy prawda","Wenn wahr"), show("pass"))
+           + part(3, "#f87171", L(lang,"If it is false","Gdy fałsz","Wenn falsch"), show("fail")))
+    inner = if_win(lang, ["pass", "fail", "pass", "fail"], f)
+    return frame("Excel", L(lang,"IF has three parts","JEŻELI ma trzy części","WENN hat drei Teile"), inner + f'<div class="row" style="margin-top:20px">{cards}</div>', lang)
+
+def i_copy(lang):
+    inner = if_win(lang, ["pass", "fail", "pass", "fail"], if_f(lang, "pass"), tinted=(1,)) + xl_note(L(lang,
+        "Write the formula once in D2, then drag it down to D5.",
+        "Wpisz formułę raz w D2, potem przeciągnij ją w dół do D5.",
+        "Formel einmal in D2 eingeben und dann bis D5 nach unten ziehen."))
+    return frame("Excel", L(lang,"One formula for the whole list","Jedna formuła dla całej listy","Eine Formel für die ganze Liste"), inner, lang)
+
+def i_three(lang):
+    inner = if_win(lang, ["merit", "fail", "pass", "fail"], if_f(lang, "merit"), tinted=(1,)) + xl_note(L(lang,
+        "Excel checks 75 first. Only if that is false does it check 50.",
+        "Excel najpierw sprawdza 75. Dopiero gdy to fałsz, sprawdza 50.",
+        "Excel prüft zuerst 75. Nur wenn das falsch ist, prüft es 50."))
+    return frame("Excel", L(lang,"Three results: an IF inside an IF","Trzy wyniki: JEŻELI w JEŻELI","Drei Ergebnisse: WENN in WENN"), inner, lang)
+
+def i_and(lang):
+    inner = if_win(lang, ["cert", "wait", "cert", "wait"], if_f(lang, "and"), tinted=(1, 2)) + xl_note(L(lang,
+        "Both must be true: a score of 50 or more and at least 8 lessons.",
+        "Oba warunki muszą być spełnione: minimum 50 punktów i 8 lekcji.",
+        "Beides muss stimmen: mindestens 50 Punkte und mindestens 8 Stunden."))
+    return frame("Excel", L(lang,"Two conditions with " + IF_AND[lang],"Dwa warunki z ORAZ","Zwei Bedingungen mit UND"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -644,4 +711,5 @@ FIGS = {
   "excel-conditional-formatting-beginners": [("low-scores", c_low), ("bars-and-scales", c_visuals), ("whole-row", c_row), ("blank-cells", c_blank)],
   "pivot-table-excel-step-by-step": [("tidy-list", pv_prepare), ("rows-values", pv_build), ("columns", pv_columns), ("refresh", pv_refresh)],
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
+  "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
 }
