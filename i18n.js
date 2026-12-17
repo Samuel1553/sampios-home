@@ -1028,9 +1028,9 @@
   "pl": "Otwórz Sampios e-Loyalty Card",
   "de": "Sampios e-Loyalty Card öffnen"
  },
- "No app to download. Works on any smartphone. English and Polish.": {
-  "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku i po polsku.",
-  "de": "Keine App zum Herunterladen. Funktioniert auf jedem Smartphone. Auf Englisch und Polnisch."
+ "No app to download. Works on any smartphone. English, Polish and German.": {
+  "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku, polsku i niemiecku.",
+  "de": "Keine App zum Herunterladen. Funktioniert auf jedem Smartphone. Auf Englisch, Polnisch und Deutsch."
  },
  "Collect stamps and get a free coffee": {
   "pl": "Zbieraj pieczątki i odbierz darmową kawę",
@@ -1184,9 +1184,9 @@
   "pl": "<b>Usuń klienta</b> jednym kliknięciem, gdy o to poprosi.",
   "de": "<b>Kunden löschen</b> mit einem Klick, wenn er darum bittet."
  },
- "<b>English and Polish</b> for you, your staff and your customers.": {
-  "pl": "<b>Po angielsku i po polsku</b> dla Ciebie, Twojej obsługi i klientów.",
-  "de": "<b>Englisch und Polnisch</b> für Sie, Ihr Personal und Ihre Kunden."
+ "<b>English, Polish and German</b> for you, your staff and your customers.": {
+  "pl": "<b>Angielski, polski i niemiecki</b> dla Ciebie, Twojej obsługi i klientów.",
+  "de": "<b>Englisch, Polnisch und Deutsch</b> für Sie, Ihr Personal und Ihre Kunden."
  },
  "A short guide for each person who uses Sampios e-Loyalty Card.": {
   "pl": "Krótka instrukcja dla każdej osoby, która korzysta z Sampios e-Loyalty Card.",
@@ -1348,9 +1348,9 @@
   "pl": "Jakie języki są dostępne?",
   "de": "Welche Sprachen werden unterstützt?"
  },
- "English and Polish. Each person can switch language with one tap.": {
-  "pl": "Angielski i polski. Każdy może zmienić język jednym stuknięciem.",
-  "de": "Englisch und Polnisch. Jede Person kann die Sprache mit einem Tippen wechseln."
+ "English, Polish and German. Each person can switch language with one tap.": {
+  "pl": "Angielski, polski i niemiecki. Każdy może zmienić język jednym stuknięciem.",
+  "de": "Englisch, Polnisch und Deutsch. Jede Person kann die Sprache mit einem Tippen wechseln."
  },
  "Ready to replace your paper cards?": {
   "pl": "Gotowy, by zastąpić papierowe karty?",
@@ -1703,6 +1703,90 @@
  "New": {
   "pl": "Nowość",
   "de": "Neu"
+ },
+ "New: automatic emails that bring customers back": {
+  "pl": "Nowość: automatyczne e-maile, które przyprowadzają klientów z powrotem",
+  "de": "Neu: automatische E-Mails, die Kunden zurückholen"
+ },
+ "A customer stopped coming? The app invites them back for you.": {
+  "pl": "Klient przestał przychodzić? Aplikacja zaprosi go z powrotem za Ciebie.",
+  "de": "Ein Kunde kommt nicht mehr? Die App lädt ihn für Sie wieder ein."
+ },
+ "When a customer has not visited for 30 days, Sampios e-Loyalty Card sends them a friendly \"We miss you\" email in your shop's name. It shows the stamps they already have and your offer, so coming back feels worth it. It runs by itself every day.": {
+  "pl": "Gdy klient nie odwiedził Cię od 30 dni, Sampios e-Loyalty Card wysyła mu w imieniu Twojego lokalu przyjazny e-mail „Tęsknimy za Tobą”. Pokazuje zebrane już pieczątki i Twoją ofertę, więc powrót naprawdę się opłaca. Działa samo, codziennie.",
+  "de": "Wenn ein Kunde 30 Tage nicht da war, sendet ihm Sampios e-Loyalty Card im Namen Ihres Geschäfts eine freundliche „Wir vermissen Sie“-E-Mail. Sie zeigt seine bisherigen Stempel und Ihr Angebot, damit sich die Rückkehr lohnt. Das läuft jeden Tag von selbst."
+ },
+ "<b>Their progress, in the email:</b> \"You have 7 of 10 stamps.\" A reward that is close is a strong reason to return.": {
+  "pl": "<b>Postęp klienta w e-mailu:</b> „Masz 7 z 10 pieczątek”. Bliska nagroda to mocny powód, by wrócić.",
+  "de": "<b>Sein Fortschritt in der E-Mail:</b> „Sie haben 7 von 10 Stempeln.“ Eine nahe Prämie ist ein starker Grund zurückzukommen."
+ },
+ "<b>Your own offer:</b> add a short line such as \"Double stamps this week\", and see a preview of the email before you save.": {
+  "pl": "<b>Twoja własna oferta:</b> dodaj krótkie zdanie, np. „W tym tygodniu podwójne pieczątki”, i zobacz podgląd e-maila przed zapisaniem.",
+  "de": "<b>Ihr eigenes Angebot:</b> Fügen Sie eine kurze Zeile hinzu, etwa „Diese Woche doppelte Stempel“, und sehen Sie vor dem Speichern eine Vorschau der E-Mail."
+ },
+ "<b>Never too many emails:</b> at most 2 reminders per absence, 30 days apart. The second one is the last.": {
+  "pl": "<b>Nigdy za dużo e-maili:</b> najwyżej 2 przypomnienia na jedną nieobecność, co 30 dni. Drugie jest ostatnie.",
+  "de": "<b>Nie zu viele E-Mails:</b> höchstens 2 Erinnerungen pro Abwesenheit, im Abstand von 30 Tagen. Die zweite ist die letzte."
+ },
+ "<b>Stops when they come back:</b> any visit, stamp or reward ends the reminders straight away.": {
+  "pl": "<b>Koniec, gdy klient wraca:</b> każda wizyta, pieczątka lub nagroda od razu zatrzymuje przypomnienia.",
+  "de": "<b>Schluss, sobald er zurückkommt:</b> Jeder Besuch, Stempel oder jede Prämie beendet die Erinnerungen sofort."
+ },
+ "<b>Respectful by design:</b> only customers who gave an email and agreed to receive offers get it, and every email has a one-click unsubscribe link.": {
+  "pl": "<b>Z szacunkiem dla klienta:</b> e-mail dostają tylko osoby, które podały adres i zgodziły się na oferty, a w każdej wiadomości jest link do wypisania się jednym kliknięciem.",
+  "de": "<b>Respektvoll von Anfang an:</b> Nur Kunden, die eine E-Mail-Adresse angegeben und Angeboten zugestimmt haben, erhalten sie, und jede E-Mail enthält einen Abmeldelink für einen Klick."
+ },
+ "On by default for new shops. Switch it off or change your offer any time in <b>Settings</b>. Your Customers list shows when each customer was last emailed.": {
+  "pl": "Domyślnie włączone dla nowych lokali. Wyłącz je lub zmień ofertę w każdej chwili w <b>Ustawieniach</b>. Lista klientów pokazuje, kiedy każdy klient dostał ostatni e-mail.",
+  "de": "Für neue Geschäfte standardmäßig an. Schalten Sie es jederzeit in den <b>Einstellungen</b> aus oder ändern Sie Ihr Angebot. Ihre Kundenliste zeigt, wann jeder Kunde zuletzt angeschrieben wurde."
+ },
+ "Coming soon": {
+  "pl": "Wkrótce",
+  "de": "Demnächst"
+ },
+ "Save the card to Google Wallet": {
+  "pl": "Zapisz kartę w Portfelu Google",
+  "de": "Karte in Google Wallet speichern"
+ },
+ "Customers will be able to tap <b>Add to Google Wallet</b> and keep their stamp card in their phone's wallet, next to their bank and boarding cards, so it is always one tap away.": {
+  "pl": "Klienci będą mogli stuknąć <b>Dodaj do Portfela Google</b> i trzymać kartę z pieczątkami w portfelu telefonu, obok kart płatniczych i biletów, zawsze pod ręką.",
+  "de": "Kunden können dann auf <b>Zu Google Wallet hinzufügen</b> tippen und ihre Stempelkarte im Wallet ihres Handys aufbewahren, neben Bank- und Bordkarten, immer nur einen Tipp entfernt."
+ },
+ "<b>New: \"We miss you\" emails</b> invite those customers back automatically, at most 2 per absence.": {
+  "pl": "<b>Nowość: e-maile „Tęsknimy za Tobą”</b> automatycznie zapraszają tych klientów z powrotem, najwyżej 2 na jedną nieobecność.",
+  "de": "<b>Neu: „Wir vermissen Sie“-E-Mails</b> laden diese Kunden automatisch wieder ein, höchstens 2 pro Abwesenheit."
+ },
+ "<b>Coming soon: Google Wallet.</b> Customers keep their card in their phone's wallet.": {
+  "pl": "<b>Wkrótce: Portfel Google.</b> Klienci trzymają kartę w portfelu telefonu.",
+  "de": "<b>Demnächst: Google Wallet.</b> Kunden bewahren ihre Karte im Wallet ihres Handys auf."
+ },
+ "In <b>Settings</b>, keep <b>\"We miss you\" emails</b> on and add a short offer for customers who stop coming.": {
+  "pl": "W <b>Ustawieniach</b> zostaw włączone <b>e-maile „Tęsknimy za Tobą”</b> i dodaj krótką ofertę dla klientów, którzy przestali przychodzić.",
+  "de": "Lassen Sie in den <b>Einstellungen</b> die <b>„Wir vermissen Sie“-E-Mails</b> an und fügen Sie ein kurzes Angebot für Kunden hinzu, die nicht mehr kommen."
+ },
+ "How do the \"We miss you\" emails work?": {
+  "pl": "Jak działają e-maile „Tęsknimy za Tobą”?",
+  "de": "Wie funktionieren die „Wir vermissen Sie“-E-Mails?"
+ },
+ "Every day the app looks for customers who have not visited for 30 days, gave an email address and agreed to receive offers. Each gets a friendly email with their stamps and your offer. If they still do not come, one last reminder follows 30 days later. A visit stops the emails at once, and customers can unsubscribe with one click. Emails stop after 180 days without a visit.": {
+  "pl": "Codziennie aplikacja szuka klientów, którzy nie byli u Ciebie od 30 dni, podali adres e-mail i zgodzili się na oferty. Każdy dostaje przyjazny e-mail ze swoimi pieczątkami i Twoją ofertą. Jeśli nadal nie przyjdzie, 30 dni później wysyłane jest jedno, ostatnie przypomnienie. Wizyta od razu zatrzymuje e-maile, a klient może wypisać się jednym kliknięciem. Po 180 dniach bez wizyty e-maile nie są już wysyłane.",
+  "de": "Jeden Tag sucht die App nach Kunden, die seit 30 Tagen nicht da waren, eine E-Mail-Adresse angegeben und Angeboten zugestimmt haben. Jeder erhält eine freundliche E-Mail mit seinen Stempeln und Ihrem Angebot. Kommt er trotzdem nicht, folgt 30 Tage später eine letzte Erinnerung. Ein Besuch stoppt die E-Mails sofort, und Kunden können sich mit einem Klick abmelden. Nach 180 Tagen ohne Besuch werden keine E-Mails mehr gesendet."
+ },
+ "Can customers save their card to Google Wallet?": {
+  "pl": "Czy klienci mogą zapisać kartę w Portfelu Google?",
+  "de": "Können Kunden ihre Karte in Google Wallet speichern?"
+ },
+ "This is coming soon. Customers will tap <b>Add to Google Wallet</b> on their card. Until then, they can add the card to their phone's home screen.": {
+  "pl": "Ta funkcja pojawi się wkrótce. Klienci stukną <b>Dodaj do Portfela Google</b> na swojej karcie. Do tego czasu mogą dodać kartę do ekranu głównego telefonu.",
+  "de": "Das kommt demnächst. Kunden tippen dann auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>. Bis dahin können sie die Karte zum Startbildschirm ihres Handys hinzufügen."
+ },
+ "<b>New:</b> automatic \"We miss you\" emails bring lost customers back": {
+  "pl": "<b>Nowość:</b> automatyczne e-maile „Tęsknimy za Tobą” przyprowadzają utraconych klientów z powrotem",
+  "de": "<b>Neu:</b> automatische „Wir vermissen Sie“-E-Mails holen verlorene Kunden zurück"
+ },
+ "<b>New:</b> one click turns your video into Polish and German versions": {
+  "pl": "<b>Nowość:</b> jedno kliknięcie zamienia Twój film w wersję polską i niemiecką",
+  "de": "<b>Neu:</b> Ein Klick macht aus Ihrem Video eine polnische und eine deutsche Fassung"
  },
  "Something wrong with a purchase? Get your money back in one minute.": {
   "pl": "Coś nie tak z zakupem? Odzyskaj pieniądze w minutę.",
