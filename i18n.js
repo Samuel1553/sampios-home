@@ -812,9 +812,9 @@
   "pl": "Jakie dane zbieramy i dlaczego",
   "de": "Was wir erheben und warum"
  },
- "<b>Contact and early-access forms:</b> your name, email and message, to reply to you. Kept until the conversation is finished, and at most 2 years.": {
-  "pl": "<b>Formularze kontaktowe i wczesnego dostępu:</b> Twoje imię i nazwisko, e-mail i wiadomość, aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
-  "de": "<b>Kontakt- und Früh-Zugang-Formulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht, um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
+ "<b>Contact, early-access and training sign-up forms:</b> your name, email and message (for training also your phone number if you give it, and the course, level and place you choose), to reply to you. Kept until the conversation is finished, and at most 2 years.": {
+  "pl": "<b>Formularze kontaktowe, wczesnego dostępu i zapisu na szkolenia:</b> Twoje imię i nazwisko, e-mail i wiadomość (przy szkoleniach także numer telefonu, jeśli go podasz, oraz wybrany kurs, poziom i miejsce zajęć), aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
+  "de": "<b>Kontakt-, Früh-Zugang- und Schulungsanmeldeformulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht (bei Schulungen auch Ihre Telefonnummer, falls angegeben, sowie der gewählte Kurs, das Niveau und der Ort), um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
  },
  "<b>Sampi, the chat assistant:</b> your questions are sent to a specialised AI service that works on our behalf to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
   "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do wyspecjalizowanej usługi AI, która działa w naszym imieniu, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać danych osobowych w czacie.",
@@ -2479,9 +2479,602 @@
  "<b>Sampios Business Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
   "pl": "<b>Sampios Business Leak Calculator:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
   "de": "<b>Sampios Business Leak Calculator:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
+ },
+ "Courses": {
+  "pl": "Kursy",
+  "de": "Kurse"
+ },
+ "For companies": {
+  "pl": "Dla firm",
+  "de": "Für Unternehmen"
+ },
+ "Sign up": {
+  "pl": "Zapisz się",
+  "de": "Anmelden"
+ },
+ "Training": {
+  "pl": "Szkolenia",
+  "de": "Schulungen"
+ },
+ "Sampios Studio Training": {
+  "pl": "Szkolenia Sampios Studio",
+  "de": "Sampios Studio Schulungen"
+ },
+ "Practical training in Excel, Storyline, English, Maths and Physics": {
+  "pl": "Praktyczne szkolenia z Excela, Storyline, angielskiego, matematyki i fizyki",
+  "de": "Praxisnahe Schulungen in Excel, Storyline, Englisch, Mathematik und Physik"
+ },
+ "One-to-one lessons, small groups and in-house company training with Dr Samuel Sule. Online or on site in Warsaw, at your level and pace.": {
+  "pl": "Lekcje indywidualne, małe grupy i szkolenia zamknięte dla firm z dr. Samuelem Sule. Online lub stacjonarnie w Warszawie, w Twoim tempie i na Twoim poziomie.",
+  "de": "Einzelunterricht, kleine Gruppen und Inhouse-Schulungen für Unternehmen mit Dr. Samuel Sule. Online oder vor Ort in Warschau, auf Ihrem Niveau und in Ihrem Tempo."
+ },
+ "Sign up for training": {
+  "pl": "Zapisz się na szkolenie",
+  "de": "Zur Schulung anmelden"
+ },
+ "The first call is free, with no commitment. We agree your goals, level and price before the first lesson.": {
+  "pl": "Pierwsza rozmowa jest bezpłatna i do niczego nie zobowiązuje. Cele, poziom i cenę ustalamy przed pierwszą lekcją.",
+  "de": "Das erste Gespräch ist kostenlos und unverbindlich. Ziele, Niveau und Preis vereinbaren wir vor der ersten Stunde."
+ },
+ "Choose your subject": {
+  "pl": "Wybierz przedmiot",
+  "de": "Wählen Sie Ihr Fach"
+ },
+ "Beginner to advanced": {
+  "pl": "Od podstaw do zaawansowanego",
+  "de": "Von Grundlagen bis Fortgeschritten"
+ },
+ "E-learning design": {
+  "pl": "Projektowanie e-learningu",
+  "de": "E-Learning-Gestaltung"
+ },
+ "English": {
+  "pl": "Angielski",
+  "de": "Englisch"
+ },
+ "General and business": {
+  "pl": "Ogólny i biznesowy",
+  "de": "Allgemein und Business"
+ },
+ "Mathematics": {
+  "pl": "Matematyka",
+  "de": "Mathematik"
+ },
+ "School, exams and work": {
+  "pl": "Szkoła, egzaminy i praca",
+  "de": "Schule, Prüfungen und Beruf"
+ },
+ "Physics": {
+  "pl": "Fizyka",
+  "de": "Physik"
+ },
+ "School and exams": {
+  "pl": "Szkoła i egzaminy",
+  "de": "Schule und Prüfungen"
+ },
+ "Online · On site in Warsaw": {
+  "pl": "Online · Stacjonarnie w Warszawie",
+  "de": "Online · Vor Ort in Warschau"
+ },
+ "How it works": {
+  "pl": "Jak to działa",
+  "de": "So funktioniert es"
+ },
+ "<b>Free call.</b> Book 20 minutes and tell us what you want to learn and why.": {
+  "pl": "<b>Bezpłatna rozmowa.</b> Zarezerwuj 20 minut i powiedz, czego chcesz się nauczyć i dlaczego.",
+  "de": "<b>Kostenloses Gespräch.</b> Buchen Sie 20 Minuten und erzählen Sie, was Sie lernen möchten und warum."
+ },
+ "<b>Level check.</b> A short task or chat shows where you are now, so no time is wasted.": {
+  "pl": "<b>Sprawdzenie poziomu.</b> Krótkie zadanie lub rozmowa pokazuje, gdzie jesteś teraz, więc nie tracimy czasu.",
+  "de": "<b>Einstufung.</b> Eine kurze Aufgabe oder ein Gespräch zeigt, wo Sie stehen, damit keine Zeit verloren geht."
+ },
+ "<b>Your plan.</b> You get a written plan: topics, number of lessons, schedule and price.": {
+  "pl": "<b>Twój plan.</b> Dostajesz pisemny plan: tematy, liczbę lekcji, harmonogram i cenę.",
+  "de": "<b>Ihr Plan.</b> Sie erhalten einen schriftlichen Plan: Themen, Anzahl der Stunden, Zeitplan und Preis."
+ },
+ "<b>Learn and practise.</b> Lessons online or on site, with practice files and notes after each session.": {
+  "pl": "<b>Nauka i ćwiczenia.</b> Lekcje online lub stacjonarnie, z plikami do ćwiczeń i notatkami po każdych zajęciach.",
+  "de": "<b>Lernen und üben.</b> Unterricht online oder vor Ort, mit Übungsdateien und Notizen nach jeder Stunde."
+ },
+ "Courses and programmes": {
+  "pl": "Kursy i programy",
+  "de": "Kurse und Programme"
+ },
+ "Every programme is adjusted to your level. These are the typical topics.": {
+  "pl": "Każdy program dopasowujemy do Twojego poziomu. Poniżej typowe tematy.",
+  "de": "Jedes Programm wird an Ihr Niveau angepasst. Das sind die typischen Themen."
+ },
+ "Individuals and teams": {
+  "pl": "Osoby indywidualne i zespoły",
+  "de": "Einzelpersonen und Teams"
+ },
+ "Microsoft Excel: from basics to dashboards": {
+  "pl": "Microsoft Excel: od podstaw do dashboardów",
+  "de": "Microsoft Excel: von den Grundlagen bis zu Dashboards"
+ },
+ "Work faster with your data and build reports people can read.": {
+  "pl": "Pracuj szybciej z danymi i twórz raporty, które łatwo czytać.",
+  "de": "Arbeiten Sie schneller mit Ihren Daten und erstellen Sie gut lesbare Berichte."
+ },
+ "Formulas, cell references and tidy tables": {
+  "pl": "Formuły, odwołania do komórek i uporządkowane tabele",
+  "de": "Formeln, Zellbezüge und saubere Tabellen"
+ },
+ "XLOOKUP, IF, SUMIFS and other everyday functions": {
+  "pl": "X.WYSZUKAJ, JEŻELI, SUMA.WARUNKÓW i inne codzienne funkcje",
+  "de": "XVERWEIS, WENN, SUMMEWENNS und andere Alltagsfunktionen"
+ },
+ "PivotTables (summary tables) and charts": {
+  "pl": "Tabele przestawne i wykresy",
+  "de": "PivotTables (Zusammenfassungstabellen) und Diagramme"
+ },
+ "Conditional formatting and data checks": {
+  "pl": "Formatowanie warunkowe i sprawdzanie danych",
+  "de": "Bedingte Formatierung und Datenprüfung"
+ },
+ "Simple dashboards for reports": {
+  "pl": "Proste dashboardy do raportów",
+  "de": "Einfache Dashboards für Berichte"
+ },
+ "Levels: beginner, intermediate, advanced.": {
+  "pl": "Poziomy: podstawowy, średnio zaawansowany, zaawansowany.",
+  "de": "Niveaus: Anfänger, Mittelstufe, Fortgeschrittene."
+ },
+ "Sign up for this course →": {
+  "pl": "Zapisz się na ten kurs →",
+  "de": "Für diesen Kurs anmelden →"
+ },
+ "Trainers and learning teams": {
+  "pl": "Trenerzy i zespoły szkoleniowe",
+  "de": "Trainer und Lernteams"
+ },
+ "Articulate Storyline: build interactive e-learning": {
+  "pl": "Articulate Storyline: twórz interaktywny e-learning",
+  "de": "Articulate Storyline: interaktives E-Learning erstellen"
+ },
+ "Design courses that learners click through, not just read.": {
+  "pl": "Projektuj kursy, w których uczestnicy działają, a nie tylko czytają.",
+  "de": "Gestalten Sie Kurse, in denen Lernende aktiv klicken, statt nur zu lesen."
+ },
+ "Slides, layers, triggers and states": {
+  "pl": "Slajdy, warstwy, wyzwalacze i stany",
+  "de": "Folien, Ebenen, Trigger und Zustände"
+ },
+ "Variables, quizzes and results slides": {
+  "pl": "Zmienne, quizy i slajdy z wynikami",
+  "de": "Variablen, Quizze und Ergebnisfolien"
+ },
+ "Clear course structure and accessible design": {
+  "pl": "Przejrzysta struktura kursu i dostępny projekt",
+  "de": "Klare Kursstruktur und barrierefreies Design"
+ },
+ "Publishing to SCORM and xAPI (the formats a learning management system, or LMS, reads)": {
+  "pl": "Publikowanie w SCORM i xAPI (formatach, które odczytuje platforma e-learningowa, czyli LMS – system zarządzania nauczaniem)",
+  "de": "Veröffentlichen in SCORM und xAPI (die Formate, die ein Lernmanagementsystem, kurz LMS, liest)"
+ },
+ "Examples from real company projects": {
+  "pl": "Przykłady z prawdziwych projektów firmowych",
+  "de": "Beispiele aus echten Unternehmensprojekten"
+ },
+ "Levels: first course, confident user.": {
+  "pl": "Poziomy: pierwszy kurs, pewny użytkownik.",
+  "de": "Niveaus: erster Kurs, sicherer Anwender."
+ },
+ "Adults and professionals": {
+  "pl": "Dorośli i specjaliści",
+  "de": "Erwachsene und Berufstätige"
+ },
+ "English: general and business": {
+  "pl": "Angielski: ogólny i biznesowy",
+  "de": "Englisch: allgemein und Business"
+ },
+ "Speak with more confidence at work and in daily life.": {
+  "pl": "Mów pewniej w pracy i na co dzień.",
+  "de": "Sprechen Sie sicherer im Beruf und im Alltag."
+ },
+ "Speaking and listening practice": {
+  "pl": "Ćwiczenie mówienia i słuchania",
+  "de": "Sprech- und Hörübungen"
+ },
+ "Emails, reports and presentations": {
+  "pl": "E-maile, raporty i prezentacje",
+  "de": "E-Mails, Berichte und Präsentationen"
+ },
+ "Meetings, calls and small talk": {
+  "pl": "Spotkania, rozmowy telefoniczne i small talk",
+  "de": "Meetings, Telefonate und Small Talk"
+ },
+ "CV and job interview practice": {
+  "pl": "CV i ćwiczenie rozmów kwalifikacyjnych",
+  "de": "Lebenslauf und Übung für Vorstellungsgespräche"
+ },
+ "Grammar and common mistakes": {
+  "pl": "Gramatyka i częste błędy",
+  "de": "Grammatik und häufige Fehler"
+ },
+ "Taught by a native speaker. Levels A2 to C1 (Common European Framework of Reference).": {
+  "pl": "Prowadzi native speaker. Poziomy od A2 do C1 (według Europejskiego Systemu Opisu Kształcenia Językowego).",
+  "de": "Unterricht durch einen Muttersprachler. Niveaus A2 bis C1 (Gemeinsamer Europäischer Referenzrahmen)."
+ },
+ "School students and adults": {
+  "pl": "Uczniowie i dorośli",
+  "de": "Schüler und Erwachsene"
+ },
+ "Clear explanations, step by step, until it makes sense.": {
+  "pl": "Jasne wyjaśnienia krok po kroku, aż wszystko stanie się zrozumiałe.",
+  "de": "Klare Erklärungen, Schritt für Schritt, bis alles verständlich ist."
+ },
+ "Primary and secondary school maths": {
+  "pl": "Matematyka w szkole podstawowej i średniej",
+  "de": "Mathematik für Grund- und weiterführende Schulen"
+ },
+ "Exam preparation, including the Polish matura (school-leaving exam)": {
+  "pl": "Przygotowanie do egzaminów, w tym do matury",
+  "de": "Prüfungsvorbereitung, auch für die polnische Matura (Abiturprüfung)"
+ },
+ "Percentages, ratios and everyday money maths": {
+  "pl": "Procenty, proporcje i codzienna matematyka finansowa",
+  "de": "Prozente, Verhältnisse und Alltagsrechnen mit Geld"
+ },
+ "Basic statistics for work": {
+  "pl": "Podstawy statystyki w pracy",
+  "de": "Grundlagen der Statistik für den Beruf"
+ },
+ "Help with homework and difficult topics": {
+  "pl": "Pomoc w zadaniach domowych i trudnych tematach",
+  "de": "Hilfe bei Hausaufgaben und schwierigen Themen"
+ },
+ "A parent or guardian books lessons for students under 18.": {
+  "pl": "Lekcje dla uczniów poniżej 18 lat rezerwuje rodzic lub opiekun.",
+  "de": "Für Schüler unter 18 Jahren bucht ein Elternteil oder Erziehungsberechtigter."
+ },
+ "School students": {
+  "pl": "Uczniowie",
+  "de": "Schüler"
+ },
+ "Understand the ideas behind the formulas, then solve the problems.": {
+  "pl": "Zrozum idee stojące za wzorami, a potem rozwiązuj zadania.",
+  "de": "Verstehen Sie die Ideen hinter den Formeln und lösen Sie dann die Aufgaben."
+ },
+ "Motion, forces and energy": {
+  "pl": "Ruch, siły i energia",
+  "de": "Bewegung, Kräfte und Energie"
+ },
+ "Electricity and circuits": {
+  "pl": "Elektryczność i obwody",
+  "de": "Elektrizität und Stromkreise"
+ },
+ "Waves, light and sound": {
+  "pl": "Fale, światło i dźwięk",
+  "de": "Wellen, Licht und Schall"
+ },
+ "Units, graphs and data from experiments": {
+  "pl": "Jednostki, wykresy i dane z doświadczeń",
+  "de": "Einheiten, Diagramme und Messdaten aus Experimenten"
+ },
+ "Exam problems, step by step": {
+  "pl": "Zadania egzaminacyjne krok po kroku",
+  "de": "Prüfungsaufgaben Schritt für Schritt"
+ },
+ "Not sure where to start?": {
+  "pl": "Nie wiesz, od czego zacząć?",
+  "de": "Nicht sicher, wo Sie anfangen sollen?"
+ },
+ "Talk to us first": {
+  "pl": "Najpierw porozmawiajmy",
+  "de": "Sprechen Sie zuerst mit uns"
+ },
+ "Tell us what you need in a free 20-minute call. We will suggest the right subject, level and number of lessons.": {
+  "pl": "Powiedz nam, czego potrzebujesz, w bezpłatnej 20-minutowej rozmowie. Doradzimy odpowiedni przedmiot, poziom i liczbę lekcji.",
+  "de": "Erzählen Sie uns in einem kostenlosen 20-Minuten-Gespräch, was Sie brauchen. Wir empfehlen das passende Fach, Niveau und die Anzahl der Stunden."
+ },
+ "Book a free 20-minute call →": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę →",
+  "de": "Kostenloses 20-Minuten-Gespräch buchen →"
+ },
+ "Upcoming group sessions": {
+  "pl": "Najbliższe zajęcia grupowe",
+  "de": "Kommende Gruppentermine"
+ },
+ "Small groups, online or in Warsaw. Places are limited.": {
+  "pl": "Małe grupy, online lub w Warszawie. Liczba miejsc ograniczona.",
+  "de": "Kleine Gruppen, online oder in Warschau. Die Plätze sind begrenzt."
+ },
+ "<b>New group dates will be posted here soon.</b> One-to-one lessons can start any week.": {
+  "pl": "<b>Nowe terminy zajęć grupowych pojawią się tu wkrótce.</b> Lekcje indywidualne możesz zacząć w dowolnym tygodniu.",
+  "de": "<b>Neue Gruppentermine erscheinen hier bald.</b> Einzelunterricht kann jede Woche beginnen."
+ },
+ "Want to hear first? Tick <b>Tell me when new group dates are set</b> in the sign-up form below.": {
+  "pl": "Chcesz dowiedzieć się pierwszy? Zaznacz <b>Powiadom mnie o nowych terminach grupowych</b> w formularzu poniżej.",
+  "de": "Möchten Sie es als Erstes erfahren? Kreuzen Sie im Formular unten <b>Benachrichtigen Sie mich über neue Gruppentermine</b> an."
+ },
+ "Training for companies": {
+  "pl": "Szkolenia dla firm",
+  "de": "Schulungen für Unternehmen"
+ },
+ "In-house programmes for your team, built around your work.": {
+  "pl": "Szkolenia zamknięte dla Twojego zespołu, zbudowane wokół Waszej pracy.",
+  "de": "Inhouse-Programme für Ihr Team, abgestimmt auf Ihre Arbeit."
+ },
+ "Built around your work": {
+  "pl": "Dopasowane do Waszej pracy",
+  "de": "Abgestimmt auf Ihre Arbeit"
+ },
+ "We start with a short needs check: what your team does, where time is lost and what they need to do better. Exercises use examples from your field.": {
+  "pl": "Zaczynamy od krótkiej analizy potrzeb: czym zajmuje się zespół, gdzie traci czas i co musi robić lepiej. Ćwiczenia opieramy na przykładach z Waszej branży.",
+  "de": "Wir beginnen mit einer kurzen Bedarfsanalyse: was Ihr Team macht, wo Zeit verloren geht und was besser werden soll. Die Übungen nutzen Beispiele aus Ihrer Branche."
+ },
+ "Online, on site or both": {
+  "pl": "Online, stacjonarnie lub łącznie",
+  "de": "Online, vor Ort oder beides"
+ },
+ "Sessions at your office in the Warsaw area, online for teams in other cities, or a mix of both.": {
+  "pl": "Zajęcia w Waszym biurze w okolicach Warszawy, online dla zespołów z innych miast albo w formie mieszanej.",
+  "de": "Termine in Ihrem Büro im Raum Warschau, online für Teams in anderen Städten oder eine Mischung aus beidem."
+ },
+ "Progress you can see": {
+  "pl": "Widoczne postępy",
+  "de": "Sichtbare Fortschritte"
+ },
+ "Attendance, quiz results and skills can be tracked in <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a>, so you can report on the training.": {
+  "pl": "Obecność, wyniki quizów i umiejętności można śledzić w <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a>, dzięki czemu łatwo raportować wyniki szkolenia.",
+  "de": "Anwesenheit, Quizergebnisse und Kompetenzen lassen sich in <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a> verfolgen, sodass Sie über die Schulung berichten können."
+ },
+ "Excel for reporting and analysis": {
+  "pl": "Excel do raportowania i analiz",
+  "de": "Excel für Berichte und Analysen"
+ },
+ "Articulate Storyline for in-house trainers": {
+  "pl": "Articulate Storyline dla trenerów wewnętrznych",
+  "de": "Articulate Storyline für interne Trainer"
+ },
+ "Business English for meetings and email": {
+  "pl": "Angielski biznesowy na spotkania i do korespondencji",
+  "de": "Business-Englisch für Meetings und E-Mails"
+ },
+ "Advice on e-learning and learning management systems (LMS)": {
+  "pl": "Doradztwo w zakresie e-learningu i platform LMS (systemów zarządzania nauczaniem)",
+  "de": "Beratung zu E-Learning und Lernmanagementsystemen (LMS)"
+ },
+ "Request a company offer": {
+  "pl": "Poproś o ofertę dla firmy",
+  "de": "Firmenangebot anfordern"
+ },
+ "Your trainer": {
+  "pl": "Twój trener",
+  "de": "Ihr Trainer"
+ },
+ "Dr Samuel Sule, founder of Sampios Studio": {
+  "pl": "Dr Samuel Sule, założyciel Sampios Studio",
+  "de": "Dr. Samuel Sule, Gründer von Sampios Studio"
+ },
+ "Samuel has a long background in learning and development, across corporate training, higher education, international development and English language teaching.": {
+  "pl": "Samuel ma wieloletnie doświadczenie w szkoleniach i rozwoju: w szkoleniach korporacyjnych, szkolnictwie wyższym, rozwoju międzynarodowym i nauczaniu języka angielskiego.",
+  "de": "Samuel hat langjährige Erfahrung in Aus- und Weiterbildung: in Unternehmensschulungen, Hochschulbildung, internationaler Entwicklungsarbeit und im Englischunterricht."
+ },
+ "PhD in Production Engineering": {
+  "pl": "Doktor nauk w dziedzinie inżynierii produkcji",
+  "de": "Promotion (PhD) in Produktionstechnik"
+ },
+ "PGCE (Postgraduate Certificate in Education), University of Warwick": {
+  "pl": "PGCE (podyplomowe kwalifikacje pedagogiczne), University of Warwick",
+  "de": "PGCE (pädagogisches Aufbaustudium), University of Warwick"
+ },
+ "Experienced in managing enterprise LMS ecosystems supporting 50,000+ learners": {
+  "pl": "Doświadczenie w zarządzaniu korporacyjnymi ekosystemami LMS obsługującymi ponad 50 000 uczestników",
+  "de": "Erfahren in der Verwaltung von Unternehmens-LMS-Ökosystemen mit über 50.000 Lernenden"
+ },
+ "Builds interactive e-learning with Articulate Storyline and learning dashboards with Power BI": {
+  "pl": "Tworzy interaktywne kursy w Articulate Storyline i dashboardy szkoleniowe w Power BI",
+  "de": "Erstellt interaktives E-Learning mit Articulate Storyline und Lern-Dashboards mit Power BI"
+ },
+ "Former Director of Academic Planning": {
+  "pl": "Były dyrektor ds. planowania dydaktycznego",
+  "de": "Ehemaliger Direktor für akademische Planung"
+ },
+ "Native English speaker, also speaks Polish (advanced, C1)": {
+  "pl": "Rodzimy użytkownik angielskiego, mówi też po polsku (poziom zaawansowany, C1)",
+  "de": "Englisch als Muttersprache, spricht auch Polnisch (fortgeschritten, C1)"
+ },
+ "Tell us what you need and we will reply by email.": {
+  "pl": "Napisz, czego potrzebujesz, a odpowiemy e-mailem.",
+  "de": "Schreiben Sie uns, was Sie brauchen, und wir antworten per E-Mail."
+ },
+ "Phone (optional)": {
+  "pl": "Telefon (opcjonalnie)",
+  "de": "Telefon (optional)"
+ },
+ "I am": {
+  "pl": "Jestem",
+  "de": "Ich bin"
+ },
+ "An individual learner": {
+  "pl": "Osobą uczącą się indywidualnie",
+  "de": "Einzelne/r Lernende/r"
+ },
+ "A parent or guardian booking for a student": {
+  "pl": "Rodzicem lub opiekunem zapisującym ucznia",
+  "de": "Elternteil oder Erziehungsberechtigte/r, der/die für einen Schüler bucht"
+ },
+ "A company or organisation": {
+  "pl": "Firmą lub organizacją",
+  "de": "Ein Unternehmen oder eine Organisation"
+ },
+ "Course": {
+  "pl": "Kurs",
+  "de": "Kurs"
+ },
+ "Not sure yet": {
+  "pl": "Jeszcze nie wiem",
+  "de": "Noch nicht sicher"
+ },
+ "Your level": {
+  "pl": "Twój poziom",
+  "de": "Ihr Niveau"
+ },
+ "Beginner": {
+  "pl": "Początkujący",
+  "de": "Anfänger"
+ },
+ "Intermediate": {
+  "pl": "Średnio zaawansowany",
+  "de": "Mittelstufe"
+ },
+ "Advanced": {
+  "pl": "Zaawansowany",
+  "de": "Fortgeschritten"
+ },
+ "Not sure": {
+  "pl": "Nie wiem",
+  "de": "Nicht sicher"
+ },
+ "Where": {
+  "pl": "Gdzie",
+  "de": "Wo"
+ },
+ "Online": {
+  "pl": "Online",
+  "de": "Online"
+ },
+ "On site in Warsaw": {
+  "pl": "Stacjonarnie w Warszawie",
+  "de": "Vor Ort in Warschau"
+ },
+ "Either is fine": {
+  "pl": "Obojętnie",
+  "de": "Beides ist möglich"
+ },
+ "What would you like to achieve?": {
+  "pl": "Co chcesz osiągnąć?",
+  "de": "Was möchten Sie erreichen?"
+ },
+ "Tell me when new group dates are set": {
+  "pl": "Powiadom mnie o nowych terminach grupowych",
+  "de": "Benachrichtigen Sie mich über neue Gruppentermine"
+ },
+ "I agree that Sampios uses these details to reply to me about training. See <a href=\"/website-privacy.html\">Website privacy</a>.": {
+  "pl": "Zgadzam się, aby Sampios wykorzystał te dane do odpowiedzi w sprawie szkolenia. Zobacz <a href=\"/website-privacy.html\">Prywatność strony</a>.",
+  "de": "Ich bin einverstanden, dass Sampios diese Angaben nutzt, um mir zur Schulung zu antworten. Siehe <a href=\"/website-privacy.html\">Datenschutz der Website</a>."
+ },
+ "Send sign-up": {
+  "pl": "Wyślij zgłoszenie",
+  "de": "Anmeldung senden"
+ },
+ "Prefer to talk first? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Book a free 20-minute call</a> or email <a href=\"mailto:support@sampios.com\">support@sampios.com</a>.": {
+  "pl": "Wolisz najpierw porozmawiać? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Umów bezpłatną 20-minutową rozmowę</a> albo napisz na <a href=\"mailto:support@sampios.com\">support@sampios.com</a>.",
+  "de": "Lieber erst sprechen? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Buchen Sie ein kostenloses 20-Minuten-Gespräch</a> oder schreiben Sie an <a href=\"mailto:support@sampios.com\">support@sampios.com</a>."
+ },
+ "Free learning materials": {
+  "pl": "Bezpłatne materiały edukacyjne",
+  "de": "Kostenlose Lernmaterialien"
+ },
+ "Start now with our free step-by-step guides.": {
+  "pl": "Zacznij już teraz z naszymi bezpłatnymi poradnikami krok po kroku.",
+  "de": "Starten Sie jetzt mit unseren kostenlosen Schritt-für-Schritt-Ratgebern."
+ },
+ "Sampios tools for trainers and tutors": {
+  "pl": "Narzędzia Sampios dla trenerów i korepetytorów",
+  "de": "Sampios-Werkzeuge für Trainer und Nachhilfelehrkräfte"
+ },
+ "The tools we build and use ourselves.": {
+  "pl": "Narzędzia, które sami tworzymy i których używamy.",
+  "de": "Die Werkzeuge, die wir selbst entwickeln und nutzen."
+ },
+ "Assign courses, run quizzes and track the skills of your team.": {
+  "pl": "Przypisuj kursy, prowadź quizy i śledź umiejętności zespołu.",
+  "de": "Kurse zuweisen, Quizze durchführen und die Kompetenzen Ihres Teams verfolgen."
+ },
+ "Open MiniLearning Suite": {
+  "pl": "Otwórz MiniLearning Suite",
+  "de": "MiniLearning Suite öffnen"
+ },
+ "Keep students, lessons and payments in one place if you teach privately.": {
+  "pl": "Uczniowie, lekcje i płatności w jednym miejscu, jeśli uczysz prywatnie.",
+  "de": "Schüler, Stunden und Zahlungen an einem Ort, wenn Sie privat unterrichten."
+ },
+ "How much do lessons cost?": {
+  "pl": "Ile kosztują lekcje?",
+  "de": "Was kosten die Stunden?"
+ },
+ "The price depends on the subject, level, number of lessons and whether lessons are online or on site. After the free call you get the price in writing, before you pay anything.": {
+  "pl": "Cena zależy od przedmiotu, poziomu, liczby lekcji i tego, czy zajęcia są online, czy stacjonarne. Po bezpłatnej rozmowie dostajesz cenę na piśmie, zanim cokolwiek zapłacisz.",
+  "de": "Der Preis hängt von Fach, Niveau, Anzahl der Stunden und davon ab, ob der Unterricht online oder vor Ort stattfindet. Nach dem kostenlosen Gespräch erhalten Sie den Preis schriftlich, bevor Sie etwas bezahlen."
+ },
+ "Where do online lessons take place?": {
+  "pl": "Gdzie odbywają się lekcje online?",
+  "de": "Wo findet der Online-Unterricht statt?"
+ },
+ "On Google Meet, Zoom or Microsoft Teams, whichever suits you. You only need a computer with a camera and a microphone.": {
+  "pl": "W Google Meet, Zoom lub Microsoft Teams – jak Ci wygodniej. Potrzebujesz tylko komputera z kamerą i mikrofonem.",
+  "de": "Über Google Meet, Zoom oder Microsoft Teams, wie es Ihnen passt. Sie brauchen nur einen Computer mit Kamera und Mikrofon."
+ },
+ "Do I need my own Excel or Storyline?": {
+  "pl": "Czy potrzebuję własnego Excela lub Storyline?",
+  "de": "Brauche ich ein eigenes Excel oder Storyline?"
+ },
+ "Yes. For Excel lessons you need Microsoft Excel on your computer. For Storyline lessons you need Articulate Storyline. If you do not have it yet, ask us in the free call how to start.": {
+  "pl": "Tak. Na lekcje Excela potrzebujesz programu Microsoft Excel na komputerze. Na lekcje Storyline potrzebujesz Articulate Storyline. Jeśli jeszcze go nie masz, zapytaj podczas bezpłatnej rozmowy, jak zacząć.",
+  "de": "Ja. Für den Excel-Unterricht brauchen Sie Microsoft Excel auf Ihrem Computer. Für den Storyline-Unterricht brauchen Sie Articulate Storyline. Wenn Sie es noch nicht haben, fragen Sie uns im kostenlosen Gespräch, wie Sie anfangen."
+ },
+ "Do you teach children?": {
+  "pl": "Czy uczycie dzieci?",
+  "de": "Unterrichten Sie Kinder?"
+ },
+ "We teach Mathematics and Physics to school students. A parent or guardian books the lessons and is the contact for anyone under 18.": {
+  "pl": "Uczymy matematyki i fizyki uczniów. W przypadku osób poniżej 18 lat lekcje rezerwuje rodzic lub opiekun i to on jest osobą kontaktową.",
+  "de": "Wir unterrichten Mathematik und Physik für Schüler. Bei Personen unter 18 Jahren bucht ein Elternteil oder Erziehungsberechtigter und ist unser Ansprechpartner."
+ },
+ "What language are lessons in?": {
+  "pl": "W jakim języku są lekcje?",
+  "de": "In welcher Sprache ist der Unterricht?"
+ },
+ "English. Explanations in Polish can be added when that helps.": {
+  "pl": "Po angielsku. Gdy to pomaga, możliwe są też wyjaśnienia po polsku.",
+  "de": "Auf Englisch. Erklärungen auf Polnisch sind möglich, wenn das hilft."
+ },
+ "Can you train a whole team?": {
+  "pl": "Czy możecie przeszkolić cały zespół?",
+  "de": "Können Sie ein ganzes Team schulen?"
+ },
+ "Yes. Use the form above and choose <b>A company or organisation</b>. We will arrange a short call about your team, then send a written offer.": {
+  "pl": "Tak. Wypełnij formularz powyżej i wybierz <b>Firmą lub organizacją</b>. Umówimy krótką rozmowę o Twoim zespole, a potem wyślemy pisemną ofertę.",
+  "de": "Ja. Nutzen Sie das Formular oben und wählen Sie <b>Ein Unternehmen oder eine Organisation</b>. Wir vereinbaren ein kurzes Gespräch über Ihr Team und senden dann ein schriftliches Angebot."
+ },
+ "Ready to start?": {
+  "pl": "Gotowy, żeby zacząć?",
+  "de": "Bereit zu starten?"
+ },
+ "Book a free 20-minute call, or send the sign-up form. We will agree a plan that fits your goals.": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę albo wyślij formularz zgłoszeniowy. Ustalimy plan dopasowany do Twoich celów.",
+  "de": "Buchen Sie ein kostenloses 20-Minuten-Gespräch oder senden Sie das Anmeldeformular. Wir vereinbaren einen Plan, der zu Ihren Zielen passt."
+ },
+ "Length": {
+  "pl": "Czas trwania",
+  "de": "Dauer"
+ },
+ "Places left": {
+  "pl": "Wolne miejsca",
+  "de": "Freie Plätze"
+ },
+ "Full": {
+  "pl": "Brak miejsc",
+  "de": "Ausgebucht"
+ },
+ "Chosen session": {
+  "pl": "Wybrany termin",
+  "de": "Gewählter Termin"
+ },
+ "See training and courses →": {
+  "pl": "Zobacz szkolenia i kursy →",
+  "de": "Schulungen und Kurse ansehen →"
  }
 };
   var META = {
+ "/training.html": {
+  "en": ["Sampios Studio Training – Excel, Storyline, English, Maths and Physics", "One-to-one lessons, small groups and in-house company training with Dr Samuel Sule: Excel, Articulate Storyline, English, Mathematics and Physics. Online or on site in Warsaw. Book a free 20-minute call."],
+  "pl": ["Szkolenia Sampios Studio – Excel, Storyline, angielski, matematyka i fizyka", "Lekcje indywidualne, małe grupy i szkolenia dla firm z dr. Samuelem Sule: Excel, Articulate Storyline, angielski, matematyka i fizyka. Online lub stacjonarnie w Warszawie. Umów bezpłatną 20-minutową rozmowę."],
+  "de": ["Sampios Studio Schulungen – Excel, Storyline, Englisch, Mathematik und Physik", "Einzelunterricht, kleine Gruppen und Inhouse-Schulungen mit Dr. Samuel Sule: Excel, Articulate Storyline, Englisch, Mathematik und Physik. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch buchen."]
+ },
  "/": {
   "en": [
    "Sampios – practical AI tools for creators, trainers and learning teams",

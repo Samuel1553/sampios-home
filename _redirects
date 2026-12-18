@@ -5,4 +5,7 @@
 /learn         https://learn.sampios.com/              301
 /tutor         https://tutor.sampios.com/              301
 /operational-leak-check.html  /business-leak-check.html  301
+/training     /training.html             301
+/szkolenia    /training.html?lang=pl     301
+/schulungen   /training.html?lang=de     301
 /tools/*  /404  404
