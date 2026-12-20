@@ -260,7 +260,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(home.includes('href="/business-leak-check.html"'), "home links to the operational calculator");
   assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
   assert.ok(!page.includes("n8n"), "the n8n address is never in the page");
-  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("<h3>Sampios Business Leak Calculator</h3>"), "named Sampios Business Leak Calculator");
+  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("Sampios Business Leak Calculator shows where") && !home.includes("<h3>Sampios Business Leak Calculator</h3>"), "calculator is the free first step on the Business Lead Recovery card, not a separate card");
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
@@ -268,7 +268,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(cards.length >= 7, "product cards found");
   const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
   const menuLinks = [...menu.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
-  assert.ok(menuLinks.length >= 8, "Products menu lists every product");
+  assert.ok(menuLinks.length >= 7, "Products menu lists every product");
   for (const id of menuLinks) assert.ok(home.includes(`id="${id}"`), "Products menu link has a target: " + id);
   const guidesMenu = (home.match(/<details class="prod-dd guides-dd">([\s\S]*?)<\/details>/) || [])[1] || "";
   const guideLinks = [...guidesMenu.matchAll(/(?:href|data-href-pl|data-href-de)="(\/[^"]+\.html)"/g)].map((m) => m[1]);

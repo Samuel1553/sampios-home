@@ -8,6 +8,14 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Free first step: the Sampios Business Leak Calculator shows where your business loses money each year and which leak to fix first.": {
+  "pl": "Darmowy pierwszy krok: Sampios Business Leak Calculator pokazuje, gdzie Twoja firma traci pieniądze w ciągu roku i który wyciek naprawić najpierw.",
+  "de": "Kostenloser erster Schritt: Der Sampios Business Leak Calculator zeigt, wo Ihr Unternehmen jedes Jahr Geld verliert und welches Leck Sie zuerst beheben sollten."
+ },
+ "Free leak check": {
+  "pl": "Darmowy test wycieków",
+  "de": "Kostenloser Leck-Check"
+ },
  "Every enquiry answered in under a minute. Even at night.": {
   "pl": "Odpowiedź na każde zapytanie w niecałą minutę. Nawet w nocy.",
   "de": "Jede Anfrage in unter einer Minute beantwortet. Auch nachts."
