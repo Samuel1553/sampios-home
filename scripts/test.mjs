@@ -225,6 +225,14 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.equal(els["r-cust"].textContent, "17.6");
   assert.equal(els["h-leak"].value, "8820 USD a month");
 }
+// 12a. Ask Sampi knows the Lead Recovery service and its pilot, without prices
+{
+  const { readFileSync } = await import("node:fs");
+  const kn = readFileSync(new URL("../netlify/lib/knowledge.mjs", import.meta.url), "utf8");
+  assert.ok(kn.includes("Service: Sampios Lead Recovery") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
+  assert.ok(!/989|2,?499|289\.99|449\.99/.test(kn), "Sampi notes carry no pilot prices");
+}
+
 // 12. Sampios Business Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
 {
   const { readFileSync } = await import("node:fs");
