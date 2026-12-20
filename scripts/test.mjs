@@ -229,8 +229,23 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
 {
   const { readFileSync } = await import("node:fs");
   const kn = readFileSync(new URL("../netlify/lib/knowledge.mjs", import.meta.url), "utf8");
-  assert.ok(kn.includes("Service: Sampios Lead Recovery") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
+  assert.ok(kn.includes("Service: Sampios Business Lead Recovery") && kn.includes("lead-recovery.html") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
   assert.ok(!/989|2,?499|289\.99|449\.99/.test(kn), "Sampi notes carry no pilot prices");
+  const lr = readFileSync(new URL("../lead-recovery.html", import.meta.url), "utf8");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  assert.ok(lr.includes('<link rel="canonical" href="https://sampios.com/lead-recovery.html">') && map.includes("<loc>https://sampios.com/lead-recovery.html</loc>"), "Lead Recovery page canonical and in sitemap");
+  assert.ok(home.includes('href="/lead-recovery.html"') && home.includes("<h3>Sampios Business Lead Recovery</h3>"), "home card for Business Lead Recovery");
+  assert.ok(!/<script>(?!\s*$)/.test(lr) && !/n8n|openai|brevo|zapier/i.test(lr) && !/989|2,?499|449\.99/.test(lr), "page: no inline script, no tool names, no prices");
+  const ld = lr.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "Lead Recovery structured data");
+  const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
+  const norm = (s) => s.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const m of lr.matchAll(/<(\w+)[^>]*\sdata-t[\s>]([^]*?)(?=<\/\1>)/g)) {
+    const k = norm(m[2].replace(/^[^>]*>/, ""));
+    assert.ok(text[k] && text[k].pl && text[k].de, "Lead Recovery text translated: " + k);
+  }
+  assert.ok(i18n.includes('"/lead-recovery.html": {'), "Lead Recovery page title translated");
 }
 
 // 12. Sampios Business Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n

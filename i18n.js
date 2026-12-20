@@ -8,6 +8,190 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Every enquiry answered in under a minute. Even at night.": {
+  "pl": "Odpowiedź na każde zapytanie w niecałą minutę. Nawet w nocy.",
+  "de": "Jede Anfrage in unter einer Minute beantwortet. Auch nachts."
+ },
+ "Sampios Business Lead Recovery replies to new enquiries for you, follows up politely by itself, and tells you the moment a lead is worth a call. You win the customers who would otherwise go to a faster competitor.": {
+  "pl": "Sampios Business Lead Recovery odpowiada za Ciebie na nowe zapytania, sam uprzejmie przypomina się klientom i daje Ci znać, gdy warto zadzwonić. Zdobywasz klientów, którzy inaczej trafiliby do szybszej konkurencji.",
+  "de": "Sampios Business Lead Recovery beantwortet neue Anfragen für Sie, fasst von selbst freundlich nach und sagt Ihnen sofort, wenn sich ein Anruf lohnt. So gewinnen Sie die Kunden, die sonst zu einem schnelleren Mitbewerber gehen würden."
+ },
+ "A done-for-you service, set up in your own website form, email and calendar.": {
+  "pl": "Usługa w pełni po naszej stronie, skonfigurowana w Twoim formularzu na stronie, poczcie i kalendarzu.",
+  "de": "Ein Rundum-Service, eingerichtet in Ihrem eigenen Website-Formular, E-Mail-Postfach und Kalender."
+ },
+ "See what slow replies cost you": {
+  "pl": "Zobacz, ile kosztują Cię wolne odpowiedzi",
+  "de": "Sehen Sie, was langsame Antworten Sie kosten"
+ },
+ "An enquiry arrives": {
+  "pl": "Przychodzi zapytanie",
+  "de": "Eine Anfrage kommt an"
+ },
+ "From your website form or by email, at any hour.": {
+  "pl": "Z formularza na stronie lub e-mailem, o każdej porze.",
+  "de": "Über Ihr Website-Formular oder per E-Mail, zu jeder Uhrzeit."
+ },
+ "A personal reply in about a minute": {
+  "pl": "Osobista odpowiedź w około minutę",
+  "de": "Eine persönliche Antwort in etwa einer Minute"
+ },
+ "Written for that person and their request, signed with your name, with a link to book a call.": {
+  "pl": "Napisana dla tej osoby i jej sprawy, podpisana Twoim imieniem, z linkiem do umówienia rozmowy.",
+  "de": "Für diese Person und ihr Anliegen geschrieben, mit Ihrem Namen unterschrieben und mit einem Link zur Terminbuchung."
+ },
+ "Polite follow-ups": {
+  "pl": "Uprzejme przypomnienia",
+  "de": "Freundliches Nachfassen"
+ },
+ "No reply? A short follow-up goes out on day 3 and a last one on day 7. Anyone who replies, books or says STOP hears nothing more.": {
+  "pl": "Brak odpowiedzi? Krótkie przypomnienie wychodzi 3. dnia, a ostatnie 7. dnia. Kto odpowie, umówi się lub napisze STOP, nie dostaje już nic więcej.",
+  "de": "Keine Antwort? Am 3. Tag geht eine kurze Nachfrage raus, am 7. Tag eine letzte. Wer antwortet, bucht oder STOP schreibt, hört nichts mehr."
+ },
+ "An alert on your phone": {
+  "pl": "Powiadomienie na telefon",
+  "de": "Eine Meldung auf Ihr Handy"
+ },
+ "For your most promising leads, and the moment someone clicks your booking link or replies.": {
+  "pl": "O najbardziej obiecujących klientach i w chwili, gdy ktoś kliknie link do rezerwacji lub odpowie.",
+  "de": "Für Ihre vielversprechendsten Interessenten und sobald jemand Ihren Buchungslink anklickt oder antwortet."
+ },
+ "Every lead in one list": {
+  "pl": "Wszystkie zapytania na jednej liście",
+  "de": "Alle Interessenten in einer Liste"
+ },
+ "A simple spreadsheet you own: who they are, what they asked and where they are in the follow-up.": {
+  "pl": "Prosty arkusz, który należy do Ciebie: kto pisał, o co pytał i na jakim jest etapie.",
+  "de": "Eine einfache Tabelle, die Ihnen gehört: wer es ist, was gefragt wurde und wo die Person im Nachfassen steht."
+ },
+ "A Monday summary": {
+  "pl": "Poniedziałkowe podsumowanie",
+  "de": "Eine Montags-Zusammenfassung"
+ },
+ "A short email each week: new leads, replies, bookings and who needs a call.": {
+  "pl": "Krótki e-mail co tydzień: nowe zapytania, odpowiedzi, rezerwacje i do kogo warto zadzwonić.",
+  "de": "Jede Woche eine kurze E-Mail: neue Anfragen, Antworten, Buchungen und wer einen Anruf braucht."
+ },
+ "Your wording, your name": {
+  "pl": "Twoje słowa, Twoje imię",
+  "de": "Ihre Worte, Ihr Name"
+ },
+ "We agree the tone and wording of the replies with you before anything goes live.": {
+  "pl": "Ton i treść odpowiedzi ustalamy z Tobą, zanim cokolwiek zostanie uruchomione.",
+  "de": "Ton und Wortlaut der Antworten stimmen wir mit Ihnen ab, bevor etwas live geht."
+ },
+ "Set up and looked after": {
+  "pl": "Konfiguracja i opieka",
+  "de": "Eingerichtet und betreut"
+ },
+ "We connect it, test it with you and keep it running. Your team does not need to learn a new system.": {
+  "pl": "Podłączamy wszystko, testujemy razem z Tobą i dbamy o działanie. Twój zespół nie musi uczyć się nowego systemu.",
+  "de": "Wir verbinden alles, testen es mit Ihnen und halten es am Laufen. Ihr Team muss kein neues System lernen."
+ },
+ "Businesses that receive enquiries by website form or email and cannot always reply quickly, for example tradespeople, clinics, tutoring and training providers, accountants, agencies and estate agents.": {
+  "pl": "Firmy, które dostają zapytania przez formularz na stronie lub e-mailem i nie zawsze mogą szybko odpowiedzieć, na przykład fachowcy, gabinety i kliniki, szkoły i firmy szkoleniowe, biura rachunkowe, agencje i biura nieruchomości.",
+  "de": "Unternehmen, die Anfragen über ein Website-Formular oder per E-Mail erhalten und nicht immer schnell antworten können, zum Beispiel Handwerker, Praxen und Kliniken, Nachhilfe- und Schulungsanbieter, Steuerbüros, Agenturen und Immobilienmakler."
+ },
+ "At least 5 new enquiries a month": {
+  "pl": "Co najmniej 5 nowych zapytań miesięcznie",
+  "de": "Mindestens 5 neue Anfragen pro Monat"
+ },
+ "Each new customer is worth a few hundred złoty or more": {
+  "pl": "Każdy nowy klient jest wart kilkaset złotych lub więcej",
+  "de": "Jeder neue Kunde ist ein paar hundert Złoty oder mehr wert"
+ },
+ "Enquiries sometimes wait until the evening or the next day for a reply": {
+  "pl": "Zapytania czasem czekają na odpowiedź do wieczora lub do następnego dnia",
+  "de": "Anfragen warten manchmal bis zum Abend oder bis zum nächsten Tag auf eine Antwort"
+ },
+ "Pilot: 3 places from January 2027": {
+  "pl": "Pilotaż: 3 miejsca od stycznia 2027",
+  "de": "Pilotphase: 3 Plätze ab Januar 2027"
+ },
+ "We are looking for three businesses to try Sampios Business Lead Recovery for 3 months at a reduced pilot price. We measure reply times, replies and booked calls before and after, and share the results with you. No long contract.": {
+  "pl": "Szukamy trzech firm, które przez 3 miesiące wypróbują Sampios Business Lead Recovery w obniżonej cenie pilotażowej. Mierzymy czas odpowiedzi, odpowiedzi klientów i umówione rozmowy przed i po wdrożeniu oraz dzielimy się z Tobą wynikami. Bez długiej umowy.",
+  "de": "Wir suchen drei Unternehmen, die Sampios Business Lead Recovery 3 Monate lang zu einem reduzierten Pilotpreis testen. Wir messen Antwortzeiten, Antworten und gebuchte Gespräche vorher und nachher und teilen die Ergebnisse mit Ihnen. Kein langer Vertrag."
+ },
+ "Your customers' data": {
+  "pl": "Dane Twoich klientów",
+  "de": "Die Daten Ihrer Kunden"
+ },
+ "We only write to people who contacted you first, never to bought lists.": {
+  "pl": "Piszemy tylko do osób, które pierwsze się z Tobą skontaktowały, nigdy do kupionych list.",
+  "de": "Wir schreiben nur Menschen an, die Sie zuerst kontaktiert haben, niemals gekaufte Listen."
+ },
+ "Every email has an easy opt-out, and anyone who says STOP is never contacted again.": {
+  "pl": "Każdy e-mail ma prostą możliwość rezygnacji, a z osobą, która napisze STOP, nie kontaktujemy się już nigdy.",
+  "de": "Jede E-Mail hat eine einfache Abmeldung, und wer STOP schreibt, wird nie wieder kontaktiert."
+ },
+ "Your lead list stays in a spreadsheet you own; you can export or delete it at any time.": {
+  "pl": "Lista zapytań zostaje w arkuszu, który należy do Ciebie; możesz ją w każdej chwili wyeksportować lub usunąć.",
+  "de": "Ihre Interessentenliste bleibt in einer Tabelle, die Ihnen gehört; Sie können sie jederzeit exportieren oder löschen."
+ },
+ "We sign a data processing agreement with you before going live.": {
+  "pl": "Przed uruchomieniem podpisujemy z Tobą umowę powierzenia przetwarzania danych.",
+  "de": "Vor dem Start schließen wir mit Ihnen einen Auftragsverarbeitungsvertrag ab."
+ },
+ "Do I need to install anything?": {
+  "pl": "Czy muszę coś instalować?",
+  "de": "Muss ich etwas installieren?"
+ },
+ "No. We set it up in your existing website form, email address and booking calendar. Your team keeps working as before.": {
+  "pl": "Nie. Konfigurujemy wszystko w Twoim obecnym formularzu, adresie e-mail i kalendarzu rezerwacji. Twój zespół pracuje tak jak dotąd.",
+  "de": "Nein. Wir richten alles in Ihrem bestehenden Website-Formular, Ihrer E-Mail-Adresse und Ihrem Buchungskalender ein. Ihr Team arbeitet weiter wie bisher."
+ },
+ "Will the replies sound automatic?": {
+  "pl": "Czy odpowiedzi będą brzmiały automatycznie?",
+  "de": "Klingen die Antworten automatisch?"
+ },
+ "Each reply is written automatically for that person and what they asked, following wording and a tone you approve, and signed with your name. You can read every reply that went out.": {
+  "pl": "Każda odpowiedź jest pisana automatycznie dla tej osoby i jej pytania, zgodnie z treścią i tonem, które zatwierdzisz, i podpisana Twoim imieniem. Możesz przeczytać każdą wysłaną odpowiedź.",
+  "de": "Jede Antwort wird automatisch für diese Person und ihre Frage geschrieben, nach Wortlaut und Ton, die Sie freigeben, und mit Ihrem Namen unterschrieben. Sie können jede gesendete Antwort lesen."
+ },
+ "How long does set-up take?": {
+  "pl": "Ile trwa konfiguracja?",
+  "de": "Wie lange dauert die Einrichtung?"
+ },
+ "Usually one week: a one-hour call with you, then we connect everything and send test enquiries together before switching it on.": {
+  "pl": "Zwykle tydzień: godzinna rozmowa z Tobą, potem podłączamy wszystko i przed uruchomieniem razem wysyłamy testowe zapytania.",
+  "de": "Meist eine Woche: ein einstündiges Gespräch mit Ihnen, dann verbinden wir alles und senden vor dem Start gemeinsam Testanfragen."
+ },
+ "A one-off set-up fee and a monthly fee for running and support. The price depends on your form and volume and is agreed with you before we start. Pilot businesses pay a reduced price.": {
+  "pl": "Jednorazowa opłata za konfigurację i miesięczna opłata za działanie i wsparcie. Cena zależy od Twojego formularza i liczby zapytań i ustalamy ją z Tobą przed startem. Firmy w pilotażu płacą mniej.",
+  "de": "Eine einmalige Einrichtungsgebühr und eine monatliche Gebühr für Betrieb und Support. Der Preis hängt von Ihrem Formular und Ihrem Anfragevolumen ab und wird vor dem Start mit Ihnen vereinbart. Pilotunternehmen zahlen einen reduzierten Preis."
+ },
+ "Not sure yet? Find out what your business loses first:": {
+  "pl": "Jeszcze nie wiesz? Najpierw sprawdź, ile traci Twoja firma:",
+  "de": "Noch unsicher? Finden Sie zuerst heraus, was Ihr Unternehmen verliert:"
+ },
+ "Every enquiry from your website or email gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call.": {
+  "pl": "Każde zapytanie ze strony lub e-maila dostaje osobistą odpowiedź w około minutę, przypomnienia wychodzą same, a Ty dostajesz powiadomienie, gdy warto zadzwonić.",
+  "de": "Jede Anfrage von Ihrer Website oder per E-Mail erhält in etwa einer Minute eine persönliche Antwort, Nachfassen läuft von selbst, und Sie erhalten eine Meldung, wenn sich ein Anruf lohnt."
+ },
+ "Replies in about a minute, day or night": {
+  "pl": "Odpowiedzi w około minutę, w dzień i w nocy",
+  "de": "Antworten in etwa einer Minute, Tag und Nacht"
+ },
+ "Follow-ups on day 3 and day 7": {
+  "pl": "Przypomnienia 3. i 7. dnia",
+  "de": "Nachfassen am 3. und 7. Tag"
+ },
+ "Phone alerts and a Monday summary": {
+  "pl": "Powiadomienia na telefon i poniedziałkowe podsumowanie",
+  "de": "Handy-Meldungen und eine Montags-Zusammenfassung"
+ },
+ "Service": {
+  "pl": "Usługa",
+  "de": "Service"
+ },
+ "Business Lead Recovery set-up": {
+  "pl": "Wdrożenie Business Lead Recovery",
+  "de": "Einrichtung von Business Lead Recovery"
+ },
+ "See how Business Lead Recovery works": {
+  "pl": "Zobacz, jak działa Business Lead Recovery",
+  "de": "So funktioniert Business Lead Recovery"
+ },
  "Overview": {
   "pl": "Przegląd",
   "de": "Überblick"
@@ -3127,6 +3311,20 @@
   "de": [
    "Sampios e-Loyalty Card – digitale Stempelkarten für lokale Geschäfte",
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
+  ]
+ },
+ "/lead-recovery.html": {
+  "en": [
+   "Sampios Business Lead Recovery – every enquiry answered in under a minute",
+   "A done-for-you service for small businesses: every new enquiry gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call."
+  ],
+  "pl": [
+   "Sampios Business Lead Recovery – odpowiedź na każde zapytanie w niecałą minutę",
+   "Usługa dla małych firm: każde nowe zapytanie dostaje osobistą odpowiedź w około minutę, uprzejme przypomnienia wychodzą same, a Ty dostajesz powiadomienie, gdy warto zadzwonić."
+  ],
+  "de": [
+   "Sampios Business Lead Recovery – jede Anfrage in unter einer Minute beantwortet",
+   "Ein Rundum-Service für kleine Unternehmen: Jede neue Anfrage erhält in etwa einer Minute eine persönliche Antwort, Nachfassen läuft von selbst, und Sie erhalten eine Meldung, wenn sich ein Anruf lohnt."
   ]
  },
  "/business-leak-check.html": {
