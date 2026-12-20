@@ -302,6 +302,9 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   r = await lead(post("/api/lead", { ...body, website: "http://spam" }), { ip: "9.9.9.2" });
   assert.equal(r.status, 200); assert.equal(calls.length, 0, "spam trap: nothing sent to n8n");
   r = await lead(post("/api/lead", { ...body, email: "nope" }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
+  for (const bad of ["sam+test9@gmail.com.", "sam@gmail..com", "sam.@gmail.com", "sam@gmail", "sa m@gmail.com"]) {
+    r = await lead(post("/api/lead", { ...body, email: bad }), { ip: "9.9.9.3" }); assert.equal(r.status, 400, "rejects " + bad);
+  }
   r = await lead(post("/api/lead", { ...body, consent: false }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
   r = await lead(post("/api/lead", { ...body, leak_value_annual: 0 }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
   r = await lead(post("/api/lead", body, { origin: "https://evil.example" }), { ip: "9.9.9.4" }); assert.equal(r.status, 403);
