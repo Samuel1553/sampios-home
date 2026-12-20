@@ -104,9 +104,9 @@
   "pl": "Demo: personel wpisuje krótki PIN, aby dodać pieczątkę",
   "de": "Demo: Das Personal gibt eine kurze PIN ein, um einen Stempel hinzuzufügen"
  },
- "Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies": {
-  "pl": "Revenue Leak Calculator: miesięczny i roczny przychód tracony przez wolne odpowiedzi",
-  "de": "Revenue Leak Calculator: monatlicher und jährlicher Umsatzverlust durch langsame Antworten"
+ "Monetary Cost of Delayed Responses to your Business: the monthly and yearly revenue lost to slow replies": {
+  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy: miesięczny i roczny przychód tracony przez wolne odpowiedzi",
+  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen: monatlicher und jährlicher Umsatzverlust durch langsame Antworten"
  },
  "Demo: enter three numbers and see the result": {
   "pl": "Demo: wpisz trzy liczby i zobacz wynik",
@@ -2324,9 +2324,21 @@
   "pl": "Chcesz wiedzieć, ile kosztują Cię same wolne odpowiedzi?",
   "de": "Möchten Sie wissen, was Sie allein langsame Antworten kosten?"
  },
- "Try the Revenue Leak Calculator": {
-  "pl": "Wypróbuj Kalkulator wycieku przychodu",
-  "de": "Probieren Sie den Umsatzleck-Rechner aus"
+ "A one-minute check of one leak: how much revenue slow replies to enquiries cost you each month. For all five leaks, use the Sampios Business Leak Calculator.": {
+  "pl": "Szybki, jednominutowy test jednego wycieku: ile przychodu kosztują Cię miesięcznie wolne odpowiedzi na zapytania. Wszystkie pięć wycieków sprawdzisz w Sampios Business Leak Calculator.",
+  "de": "Ein Ein-Minuten-Check für ein Leck: wie viel Umsatz Sie langsame Antworten auf Anfragen jeden Monat kosten. Alle fünf Lecks prüfen Sie mit dem Sampios Business Leak Calculator."
+ },
+ "The full check: find where your whole business loses money each year across five areas, from missed enquiries and unbilled work to unpaid invoices, admin and rework.": {
+  "pl": "Pełny test: sprawdź, gdzie cała Twoja firma traci pieniądze w ciągu roku w pięciu obszarach – od utraconych zapytań i niezafakturowanej pracy po niezapłacone faktury, administrację i poprawki.",
+  "de": "Der vollständige Check: Finden Sie heraus, wo Ihr ganzes Unternehmen jedes Jahr in fünf Bereichen Geld verliert – von verpassten Anfragen und nicht abgerechneter Arbeit bis zu offenen Rechnungen, Verwaltung und Nacharbeit."
+ },
+ "Monetary Cost of Delayed Responses to your Business": {
+  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy",
+  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen"
+ },
+ "Check the monetary cost of delayed responses": {
+  "pl": "Sprawdź pieniężny koszt opóźnionych odpowiedzi",
+  "de": "Prüfen Sie die finanziellen Kosten verspäteter Antworten"
  },
  "Please enter a valid email address.": {
   "pl": "Wpisz poprawny adres e-mail.",
@@ -3133,15 +3145,15 @@
  },
  "/revenue-leak-check.html": {
   "en": [
-   "Revenue Leak Calculator – how much do slow replies cost your business? | Sampios",
+   "Monetary Cost of Delayed Responses to your Business – free calculator | Sampios",
    "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue slow replies cost you each month and each year."
   ],
   "pl": [
-   "Kalkulator wycieku przychodu – ile kosztują Twoją firmę wolne odpowiedzi? | Sampios",
+   "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy – darmowy kalkulator | Sampios",
    "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez wolne odpowiedzi co miesiąc i co rok."
   ],
   "de": [
-   "Umsatzleck-Rechner – was kosten langsame Antworten Ihr Unternehmen? | Sampios",
+   "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen – kostenloser Rechner | Sampios",
    "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch langsame Antworten pro Monat und Jahr verlieren."
   ]
  },
