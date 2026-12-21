@@ -353,6 +353,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const f of pages) {
     const h = rf(root + f, "utf8");
     assert.ok(/<header[\s\S]*?<nav><a class="home-link" href="\/"/.test(h), f + " has a Home link first in the menu");
+    assert.ok(/<header[\s\S]*?href="\/training\.html"[\s\S]*?<\/header>/.test(h), f + " links to the Training page in the header");
   }
 }
 console.log("All checks passed.");
