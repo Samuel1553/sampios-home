@@ -28,9 +28,9 @@
   "pl": "Usługa w pełni po naszej stronie, skonfigurowana w Twoim formularzu na stronie, poczcie i kalendarzu.",
   "de": "Ein Rundum-Service, eingerichtet in Ihrem eigenen Website-Formular, E-Mail-Postfach und Kalender."
  },
- "See what slow replies cost you": {
-  "pl": "Zobacz, ile kosztują Cię wolne odpowiedzi",
-  "de": "Sehen Sie, was langsame Antworten Sie kosten"
+ "See what delayed replies cost you": {
+  "pl": "Zobacz, ile kosztują Cię opóźnione odpowiedzi",
+  "de": "Sehen Sie, was verspätete Antworten Sie kosten"
  },
  "An enquiry arrives": {
   "pl": "Przychodzi zapytanie",
@@ -296,9 +296,9 @@
   "pl": "Demo: personel wpisuje krótki PIN, aby dodać pieczątkę",
   "de": "Demo: Das Personal gibt eine kurze PIN ein, um einen Stempel hinzuzufügen"
  },
- "Monetary Cost of Delayed Responses to your Business: the monthly and yearly revenue lost to slow replies": {
-  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy: miesięczny i roczny przychód tracony przez wolne odpowiedzi",
-  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen: monatlicher und jährlicher Umsatzverlust durch langsame Antworten"
+ "Monetary Cost of Delayed Responses to your Business: the monthly and yearly revenue lost to delayed replies": {
+  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy: miesięczny i roczny przychód tracony przez opóźnione odpowiedzi",
+  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen: monatlicher und jährlicher Umsatzverlust durch verspätete Antworten"
  },
  "Demo: enter three numbers and see the result": {
   "pl": "Demo: wpisz trzy liczby i zobacz wynik",
@@ -1572,9 +1572,9 @@
   "pl": "Darmowe narzędzie dla lokalnych firm usługowych",
   "de": "Kostenloses Werkzeug für lokale Dienstleister"
  },
- "How much are slow replies costing you?": {
-  "pl": "Ile kosztują Cię wolne odpowiedzi?",
-  "de": "Was kosten Sie langsame Antworten?"
+ "How much are delayed replies costing you?": {
+  "pl": "Ile kosztują Cię opóźnione odpowiedzi?",
+  "de": "Was kosten Sie verspätete Antworten?"
  },
  "Most new customers go with the first business that answers. Enter three numbers and see how much revenue you lose each month by replying late to enquiries.": {
   "pl": "Większość nowych klientów wybiera firmę, która odpowie pierwsza. Wpisz trzy liczby i zobacz, ile przychodu tracisz co miesiąc przez spóźnione odpowiedzi na zapytania.",
@@ -1772,17 +1772,17 @@
   "pl": "Darmowe narzędzie",
   "de": "Kostenloses Werkzeug"
  },
- "See how much revenue slow replies to enquiries cost a local business each month. Three numbers, one minute.": {
-  "pl": "Zobacz, ile przychodu lokalna firma traci co miesiąc przez wolne odpowiedzi na zapytania. Trzy liczby, jedna minuta.",
-  "de": "Sehen Sie, wie viel Umsatz ein lokales Unternehmen jeden Monat durch langsame Antworten auf Anfragen verliert. Drei Zahlen, eine Minute."
+ "See how much revenue delayed replies to enquiries cost a local business each month. Three numbers, one minute.": {
+  "pl": "Zobacz, ile przychodu lokalna firma traci co miesiąc przez opóźnione odpowiedzi na zapytania. Trzy liczby, jedna minuta.",
+  "de": "Sehen Sie, wie viel Umsatz ein lokales Unternehmen jeden Monat durch verspätete Antworten auf Anfragen verliert. Drei Zahlen, eine Minute."
  },
  "Monthly and yearly revenue leak": {
   "pl": "Miesięczny i roczny wyciek przychodu",
   "de": "Monatliches und jährliches Umsatzleck"
  },
- "Customers lost to slower replies": {
-  "pl": "Klienci utraceni przez wolniejsze odpowiedzi",
-  "de": "Durch langsame Antworten verlorene Kunden"
+ "Customers lost to delayed replies": {
+  "pl": "Klienci utraceni przez opóźnione odpowiedzi",
+  "de": "Durch verspätete Antworten verlorene Kunden"
  },
  "Three simple fixes to close the gap": {
   "pl": "Trzy proste sposoby, by zamknąć lukę",
@@ -2512,13 +2512,13 @@
   "pl": "Podczas wpisywania nic nie jest wysyłane. Jeśli poprosisz o e-mail, zapiszemy Twoje imię, e-mail, firmę i liczby na naszej liście kontaktów, aby wysłać zestawienie i najwyżej dwie kolejne wiadomości. Odpowiedz STOP, a nie odezwiemy się więcej.",
   "de": "Während Sie tippen, wird nichts gesendet. Wenn Sie die E-Mail anfordern, speichern wir Ihren Namen, Ihre E-Mail, Ihre Firma und Ihre Zahlen in unserer Kontaktliste, um Ihnen die Aufstellung und höchstens zwei weitere Nachrichten zu senden. Antworten Sie mit STOP, und Sie hören nicht mehr von uns."
  },
- "Want to know what slow replies alone cost you?": {
-  "pl": "Chcesz wiedzieć, ile kosztują Cię same wolne odpowiedzi?",
-  "de": "Möchten Sie wissen, was Sie allein langsame Antworten kosten?"
+ "Want to know what delayed replies alone cost you?": {
+  "pl": "Chcesz wiedzieć, ile kosztują Cię same opóźnione odpowiedzi?",
+  "de": "Möchten Sie wissen, was Sie allein verspätete Antworten kosten?"
  },
- "A one-minute check of one leak: how much revenue slow replies to enquiries cost you each month. For all five leaks, use the Sampios Business Leak Calculator.": {
-  "pl": "Szybki, jednominutowy test jednego wycieku: ile przychodu kosztują Cię miesięcznie wolne odpowiedzi na zapytania. Wszystkie pięć wycieków sprawdzisz w Sampios Business Leak Calculator.",
-  "de": "Ein Ein-Minuten-Check für ein Leck: wie viel Umsatz Sie langsame Antworten auf Anfragen jeden Monat kosten. Alle fünf Lecks prüfen Sie mit dem Sampios Business Leak Calculator."
+ "A one-minute check of one leak: how much revenue delayed replies to enquiries cost you each month. For all five leaks, use the Sampios Business Leak Calculator.": {
+  "pl": "Szybki, jednominutowy test jednego wycieku: ile przychodu kosztują Cię miesięcznie opóźnione odpowiedzi na zapytania. Wszystkie pięć wycieków sprawdzisz w Sampios Business Leak Calculator.",
+  "de": "Ein Ein-Minuten-Check für ein Leck: wie viel Umsatz Sie verspätete Antworten auf Anfragen jeden Monat kosten. Alle fünf Lecks prüfen Sie mit dem Sampios Business Leak Calculator."
  },
  "The full check: find where your whole business loses money each year across five areas, from missed enquiries and unbilled work to unpaid invoices, admin and rework.": {
   "pl": "Pełny test: sprawdź, gdzie cała Twoja firma traci pieniądze w ciągu roku w pięciu obszarach – od utraconych zapytań i niezafakturowanej pracy po niezapłacone faktury, administrację i poprawki.",
@@ -3348,15 +3348,15 @@
  "/revenue-leak-check.html": {
   "en": [
    "Monetary Cost of Delayed Responses to your Business – free calculator | Sampios",
-   "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue slow replies cost you each month and each year."
+   "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue delayed replies cost you each month and each year."
   ],
   "pl": [
    "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy – darmowy kalkulator | Sampios",
-   "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez wolne odpowiedzi co miesiąc i co rok."
+   "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez opóźnione odpowiedzi co miesiąc i co rok."
   ],
   "de": [
    "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen – kostenloser Rechner | Sampios",
-   "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch langsame Antworten pro Monat und Jahr verlieren."
+   "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch verspätete Antworten pro Monat und Jahr verlieren."
   ]
  },
  "/thanks.html": {
