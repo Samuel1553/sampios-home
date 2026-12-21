@@ -20,9 +20,9 @@
   "pl": "Odpowiedź na każde zapytanie w niecałą minutę. Nawet w nocy.",
   "de": "Jede Anfrage in unter einer Minute beantwortet. Auch nachts."
  },
- "Sampios Business Lead Recovery replies to new enquiries for you, follows up politely by itself, and tells you the moment a lead is worth a call. You win the customers who would otherwise go to a faster competitor.": {
-  "pl": "Sampios Business Lead Recovery odpowiada za Ciebie na nowe zapytania, sam uprzejmie przypomina się klientom i daje Ci znać, gdy warto zadzwonić. Zdobywasz klientów, którzy inaczej trafiliby do szybszej konkurencji.",
-  "de": "Sampios Business Lead Recovery beantwortet neue Anfragen für Sie, fasst von selbst freundlich nach und sagt Ihnen sofort, wenn sich ein Anruf lohnt. So gewinnen Sie die Kunden, die sonst zu einem schnelleren Mitbewerber gehen würden."
+ "Sampios Business Assistant replies to new enquiries for you, follows up politely by itself, and tells you the moment a lead is worth a call. You win the customers who would otherwise go to a faster competitor.": {
+  "pl": "Sampios Business Assistant odpowiada za Ciebie na nowe zapytania, sam uprzejmie przypomina się klientom i daje Ci znać, gdy warto zadzwonić. Zdobywasz klientów, którzy inaczej trafiliby do szybszej konkurencji.",
+  "de": "Sampios Business Assistant beantwortet neue Anfragen für Sie, fasst von selbst freundlich nach und sagt Ihnen sofort, wenn sich ein Anruf lohnt. So gewinnen Sie die Kunden, die sonst zu einem schnelleren Mitbewerber gehen würden."
  },
  "A done-for-you service, set up in your own website form, email and calendar.": {
   "pl": "Usługa w pełni po naszej stronie, skonfigurowana w Twoim formularzu na stronie, poczcie i kalendarzu.",
@@ -116,9 +116,9 @@
   "pl": "Pilotaż: 3 miejsca od stycznia 2027",
   "de": "Pilotphase: 3 Plätze ab Januar 2027"
  },
- "We are looking for three businesses to try Sampios Business Lead Recovery for 3 months at a reduced pilot price. We measure reply times, replies and booked calls before and after, and share the results with you. No long contract.": {
-  "pl": "Szukamy trzech firm, które przez 3 miesiące wypróbują Sampios Business Lead Recovery w obniżonej cenie pilotażowej. Mierzymy czas odpowiedzi, odpowiedzi klientów i umówione rozmowy przed i po wdrożeniu oraz dzielimy się z Tobą wynikami. Bez długiej umowy.",
-  "de": "Wir suchen drei Unternehmen, die Sampios Business Lead Recovery 3 Monate lang zu einem reduzierten Pilotpreis testen. Wir messen Antwortzeiten, Antworten und gebuchte Gespräche vorher und nachher und teilen die Ergebnisse mit Ihnen. Kein langer Vertrag."
+ "We are looking for three businesses to try Sampios Business Assistant for 3 months at a reduced pilot price. We measure reply times, replies and booked calls before and after, and share the results with you. No long contract.": {
+  "pl": "Szukamy trzech firm, które przez 3 miesiące wypróbują Sampios Business Assistant w obniżonej cenie pilotażowej. Mierzymy czas odpowiedzi, odpowiedzi klientów i umówione rozmowy przed i po wdrożeniu oraz dzielimy się z Tobą wynikami. Bez długiej umowy.",
+  "de": "Wir suchen drei Unternehmen, die Sampios Business Assistant 3 Monate lang zu einem reduzierten Pilotpreis testen. Wir messen Antwortzeiten, Antworten und gebuchte Gespräche vorher und nachher und teilen die Ergebnisse mit Ihnen. Kein langer Vertrag."
  },
  "Your customers' data": {
   "pl": "Dane Twoich klientów",
@@ -192,13 +192,13 @@
   "pl": "Usługa",
   "de": "Service"
  },
- "Business Lead Recovery set-up": {
-  "pl": "Wdrożenie Business Lead Recovery",
-  "de": "Einrichtung von Business Lead Recovery"
+ "Business Assistant set-up": {
+  "pl": "Wdrożenie Business Assistant",
+  "de": "Einrichtung des Business Assistant"
  },
- "See how Business Lead Recovery works": {
-  "pl": "Zobacz, jak działa Business Lead Recovery",
-  "de": "So funktioniert Business Lead Recovery"
+ "See how the Business Assistant works": {
+  "pl": "Zobacz, jak działa Business Assistant",
+  "de": "So funktioniert der Business Assistant"
  },
  "Overview": {
   "pl": "Przegląd",
@@ -2600,10 +2600,6 @@
   "pl": "Twój największy wyciek",
   "de": "Ihr größtes Leck"
  },
- "Lead Recovery set-up": {
-  "pl": "Wdrożenie Lead Recovery",
-  "de": "Lead-Recovery-Einrichtung"
- },
  "Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.": {
   "pl": "Każde zapytanie dostaje natychmiastową, osobistą odpowiedź, a uprzejme przypomnienia wysyłają się same, dopóki klient nie umówi się albo nie odmówi. O najlepszych kontaktach dostajesz powiadomienie na telefon.",
   "de": "Jede Anfrage erhält sofort eine persönliche Antwort, und höfliche Nachfassungen gehen von selbst hinaus, bis die Person bucht oder absagt. Für Ihre besten Kontakte bekommen Sie eine Benachrichtigung aufs Handy."
@@ -3321,17 +3317,17 @@
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
   ]
  },
- "/lead-recovery.html": {
+ "/business-assistant.html": {
   "en": [
-   "Sampios Business Lead Recovery – every enquiry answered in under a minute",
+   "Sampios Business Assistant – every enquiry answered in under a minute",
    "A done-for-you service for small businesses: every new enquiry gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call."
   ],
   "pl": [
-   "Sampios Business Lead Recovery – odpowiedź na każde zapytanie w niecałą minutę",
+   "Sampios Business Assistant – odpowiedź na każde zapytanie w niecałą minutę",
    "Usługa dla małych firm: każde nowe zapytanie dostaje osobistą odpowiedź w około minutę, uprzejme przypomnienia wychodzą same, a Ty dostajesz powiadomienie, gdy warto zadzwonić."
   ],
   "de": [
-   "Sampios Business Lead Recovery – jede Anfrage in unter einer Minute beantwortet",
+   "Sampios Business Assistant – jede Anfrage in unter einer Minute beantwortet",
    "Ein Rundum-Service für kleine Unternehmen: Jede neue Anfrage erhält in etwa einer Minute eine persönliche Antwort, Nachfassen läuft von selbst, und Sie erhalten eine Meldung, wenn sich ein Anruf lohnt."
   ]
  },

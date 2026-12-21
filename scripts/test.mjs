@@ -229,14 +229,16 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
 {
   const { readFileSync } = await import("node:fs");
   const kn = readFileSync(new URL("../netlify/lib/knowledge.mjs", import.meta.url), "utf8");
-  assert.ok(kn.includes("Service: Sampios Business Lead Recovery") && kn.includes("lead-recovery.html") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
+  assert.ok(kn.includes("Service: Sampios Business Assistant") && kn.includes("business-assistant.html") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
   assert.ok(!/989|2,?499|289\.99|449\.99/.test(kn), "Sampi notes carry no pilot prices");
-  const lr = readFileSync(new URL("../lead-recovery.html", import.meta.url), "utf8");
+  const lr = readFileSync(new URL("../business-assistant.html", import.meta.url), "utf8");
   const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
   const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
   const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
-  assert.ok(lr.includes('<link rel="canonical" href="https://sampios.com/lead-recovery.html">') && map.includes("<loc>https://sampios.com/lead-recovery.html</loc>"), "Lead Recovery page canonical and in sitemap");
-  assert.ok(home.includes('href="/lead-recovery.html"') && home.includes("<h3>Sampios Business Lead Recovery</h3>"), "home card for Business Lead Recovery");
+  assert.ok(lr.includes('<link rel="canonical" href="https://sampios.com/business-assistant.html">') && map.includes("<loc>https://sampios.com/business-assistant.html</loc>"), "Lead Recovery page canonical and in sitemap");
+  assert.ok(/^\/lead-recovery\.html\s+\/business-assistant\.html\s+301$/m.test(readFileSync(new URL("../_redirects", import.meta.url), "utf8")), "old Lead Recovery address redirects");
+  assert.ok(!/Lead Recovery/.test(home + lr), "old name gone from home and service page");
+  assert.ok(home.includes('href="/business-assistant.html"') && home.includes("<h3>Sampios Business Assistant</h3>"), "home card for Business Assistant");
   assert.ok(!/<script>(?!\s*$)/.test(lr) && !/n8n|openai|brevo|zapier/i.test(lr) && !/989|2,?499|449\.99/.test(lr), "page: no inline script, no tool names, no prices");
   const ld = lr.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "Lead Recovery structured data");
   const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
@@ -245,7 +247,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     const k = norm(m[2].replace(/^[^>]*>/, ""));
     assert.ok(text[k] && text[k].pl && text[k].de, "Lead Recovery text translated: " + k);
   }
-  assert.ok(i18n.includes('"/lead-recovery.html": {'), "Lead Recovery page title translated");
+  assert.ok(i18n.includes('"/business-assistant.html": {'), "Lead Recovery page title translated");
 }
 
 // 12. Sampios Business Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
@@ -260,7 +262,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(home.includes('href="/business-leak-check.html"'), "home links to the operational calculator");
   assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
   assert.ok(!page.includes("n8n"), "the n8n address is never in the page");
-  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("Sampios Business Leak Calculator shows where") && !home.includes("<h3>Sampios Business Leak Calculator</h3>"), "calculator is the free first step on the Business Lead Recovery card, not a separate card");
+  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("Sampios Business Leak Calculator shows where") && !home.includes("<h3>Sampios Business Leak Calculator</h3>"), "calculator is the free first step on the Business Assistant card, not a separate card");
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
