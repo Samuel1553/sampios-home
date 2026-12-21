@@ -3283,6 +3283,14 @@
  "See training and courses →": {
   "pl": "Zobacz szkolenia i kursy →",
   "de": "Schulungen und Kurse ansehen →"
+ },
+ "What you will learn": {
+  "pl": "Czego się nauczysz",
+  "de": "Was Sie lernen werden"
+ },
+ "Other subjects": {
+  "pl": "Inne przedmioty",
+  "de": "Andere Fächer"
  }
 };
   var META = {
@@ -3290,6 +3298,31 @@
   "en": ["Sampios Studio Training – Excel, Storyline, English, Maths and Physics", "One-to-one lessons, small groups and in-house company training with Dr Samuel Sule: Excel, Articulate Storyline, English, Mathematics and Physics. Online or on site in Warsaw. Book a free 20-minute call."],
   "pl": ["Szkolenia Sampios Studio – Excel, Storyline, angielski, matematyka i fizyka", "Lekcje indywidualne, małe grupy i szkolenia dla firm z dr. Samuelem Sule: Excel, Articulate Storyline, angielski, matematyka i fizyka. Online lub stacjonarnie w Warszawie. Umów bezpłatną 20-minutową rozmowę."],
   "de": ["Sampios Studio Schulungen – Excel, Storyline, Englisch, Mathematik und Physik", "Einzelunterricht, kleine Gruppen und Inhouse-Schulungen mit Dr. Samuel Sule: Excel, Articulate Storyline, Englisch, Mathematik und Physik. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch buchen."]
+ },
+ "/training-excel.html": {
+  "en": ["Excel Training in Warsaw and Online – Sampios Studio", "Learn Microsoft Excel from basics to dashboards: formulas, XLOOKUP, PivotTables and charts. One-to-one or small groups with Dr Samuel Sule, online or in Warsaw. Free 20-minute call."],
+  "pl": ["Szkolenia z Excela w Warszawie i online – Sampios Studio", "Naucz się Microsoft Excela od podstaw do dashboardów: formuły, XLOOKUP, tabele przestawne i wykresy. Lekcje indywidualne lub w małych grupach z dr. Samuelem Sule, online lub w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Excel-Schulung in Warschau und online – Sampios Studio", "Lernen Sie Microsoft Excel von den Grundlagen bis zu Dashboards: Formeln, XLOOKUP, PivotTables und Diagramme. Einzelunterricht oder Kleingruppen mit Dr. Samuel Sule, online oder in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-storyline.html": {
+  "en": ["Articulate Storyline Training – Build Interactive E-learning – Sampios Studio", "Learn Articulate Storyline: slides, layers, triggers, states, variables, quizzes and publishing to SCORM and xAPI. Lessons with Dr Samuel Sule, online or in Warsaw. Free 20-minute call."],
+  "pl": ["Szkolenia z Articulate Storyline – interaktywny e-learning – Sampios Studio", "Naucz się Articulate Storyline: slajdy, warstwy, wyzwalacze, stany, zmienne, quizy i publikowanie do SCORM i xAPI. Lekcje z dr. Samuelem Sule, online lub w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Articulate-Storyline-Schulung – interaktives E-Learning – Sampios Studio", "Lernen Sie Articulate Storyline: Folien, Ebenen, Trigger, Zustände, Variablen, Quizze und Veröffentlichung als SCORM und xAPI. Unterricht mit Dr. Samuel Sule, online oder in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-english.html": {
+  "en": ["English Lessons – General and Business English – Sampios Studio", "English lessons with a native speaker: speaking, emails, meetings, presentations and job interviews, levels A2 to C1. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje angielskiego – ogólny i biznesowy – Sampios Studio", "Lekcje angielskiego z native speakerem: mówienie, e-maile, spotkania, prezentacje i rozmowy kwalifikacyjne, poziomy A2–C1. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Englischunterricht – Allgemein- und Business-Englisch – Sampios Studio", "Englischunterricht mit Muttersprachler: Sprechen, E-Mails, Meetings, Präsentationen und Vorstellungsgespräche, Niveau A2 bis C1. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-maths.html": {
+  "en": ["Mathematics Lessons – School, Matura and Everyday Maths – Sampios Studio", "Mathematics lessons explained step by step: school maths, matura exam preparation and everyday maths for work. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje matematyki – szkoła, matura i matematyka na co dzień – Sampios Studio", "Lekcje matematyki wyjaśniane krok po kroku: matematyka szkolna, przygotowanie do matury i matematyka w pracy. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Mathematikunterricht – Schule, Matura und Alltagsmathe – Sampios Studio", "Mathematikunterricht Schritt für Schritt: Schulmathematik, Vorbereitung auf die Matura und Alltagsmathe für den Beruf. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-physics.html": {
+  "en": ["Physics Lessons for School Students – Sampios Studio", "Physics lessons that explain the ideas behind the formulas: motion, forces, energy, electricity, waves and exam problems. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje fizyki dla uczniów – Sampios Studio", "Lekcje fizyki, które tłumaczą idee stojące za wzorami: ruch, siły, energia, elektryczność, fale i zadania egzaminacyjne. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Physikunterricht für Schüler – Sampios Studio", "Physikunterricht, der die Ideen hinter den Formeln erklärt: Bewegung, Kräfte, Energie, Elektrizität, Wellen und Prüfungsaufgaben. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
  },
  "/": {
   "en": [
