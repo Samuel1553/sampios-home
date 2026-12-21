@@ -9,3 +9,7 @@
 /szkolenia    /training.html?lang=pl     301
 /schulungen   /training.html?lang=de     301
 /tools/*  /404  404
+
+# Business Lead Recovery was renamed Sampios Business Assistant (21 Dec 2026).
+/lead-recovery.html  /business-assistant.html  301
+/lead-recovery       /business-assistant.html  301
