@@ -2696,6 +2696,18 @@
   "pl": "Zapisz się",
   "de": "Anmelden"
  },
+ "Excel": {
+  "pl": "Excel",
+  "de": "Excel"
+ },
+ "Articulate Storyline": {
+  "pl": "Articulate Storyline",
+  "de": "Articulate Storyline"
+ },
+ "All training": {
+  "pl": "Wszystkie szkolenia",
+  "de": "Alle Schulungen"
+ },
  "Training": {
   "pl": "Szkolenia",
   "de": "Schulungen"
