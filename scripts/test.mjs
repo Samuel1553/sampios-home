@@ -356,4 +356,21 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     assert.ok(/<header[\s\S]*?href="\/training\.html"[\s\S]*?<\/header>/.test(h), f + " links to the Training page in the header");
   }
 }
+// Training course pages: each has canonical, sitemap entry, a link from the home dropdown, translated title.
+{
+  const { readFileSync } = await import("node:fs");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  for (const f of ["excel", "storyline", "english", "maths", "physics"]) {
+    const page = readFileSync(new URL(`../training-${f}.html`, import.meta.url), "utf8");
+    assert.ok(page.includes(`<link rel="canonical" href="https://sampios.com/training-${f}.html">`), f + " canonical");
+    assert.ok(map.includes(`<loc>https://sampios.com/training-${f}.html</loc>`), f + " in sitemap");
+    assert.ok(home.includes(`href="/training-${f}.html"`), f + " linked from home dropdown");
+    assert.ok(i18n.includes(`"/training-${f}.html": {`), f + " title translated");
+    assert.ok(page.includes('class="home-link"'), f + " has Home link");
+    assert.ok(!/We are the Sampions/i.test(page), f + " no banned phrase");
+  }
+}
+
 console.log("All checks passed.");
