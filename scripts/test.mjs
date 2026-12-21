@@ -342,4 +342,17 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   r = await lead(post("/api/lead", body), { ip: "9.9.9.7" }); assert.equal(r.status, 502, "n8n down is reported");
   process.env.N8N_LEAD_WEBHOOK_URL = "https://n8n.example/webhook/sampios-lead";
 }
+
+// Every public page has a Home link as the first item of the header menu
+{
+  const { execSync } = await import("node:child_process");
+  const { readFileSync: rf } = await import("node:fs");
+  const root = new URL("../", import.meta.url).pathname;
+  const pages = execSync("git ls-files '*.html'", { cwd: root, encoding: "utf8" }).split("\n").filter(Boolean);
+  assert.ok(pages.length > 40, "found the site pages");
+  for (const f of pages) {
+    const h = rf(root + f, "utf8");
+    assert.ok(/<header[\s\S]*?<nav><a class="home-link" href="\/"/.test(h), f + " has a Home link first in the menu");
+  }
+}
 console.log("All checks passed.");

@@ -71,3 +71,7 @@ html[data-theme="light"] .fixes .n{background:#fff3e0}
 header .theme-dd{order:1}
 header .lang-dd{order:2}
 @media (max-width:600px){header .theme-dd{order:0;margin-left:auto}header .lang-dd{order:1;margin-left:8px}header nav{order:2}}
+/* Home link: first item in the header menu on every page */
+.home-link{font-weight:700;color:var(--text)!important}
+.home-link::before{content:"⌂ ";font-weight:400}
+nav>.home-link:first-child{margin-left:0}
