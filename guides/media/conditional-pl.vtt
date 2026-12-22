@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.253
+Formatowanie warunkowe w Excelu, w trzech krokach.
+
+00:00:03.620 --> 00:00:06.624
+Krok pierwszy. Zaznacz wyniki.
+
+00:00:06.995 --> 00:00:11.607
+Otwórz Formatowanie warunkowe, potem Reguły wyróżniania komórek i Mniejsze niż.
+
+00:00:11.995 --> 00:00:14.318
+Wpisz 50 i kliknij OK.
+
+00:00:14.703 --> 00:00:17.945
+Każdy wynik poniżej 50 jest teraz czerwony.
+
+00:00:18.328 --> 00:00:23.251
+Krok drugi. Przy tych samych zaznaczonych komórkach wybierz Paski danych.
+
+00:00:23.620 --> 00:00:25.993
+Dłuższy pasek oznacza wyższy wynik.
+
+00:00:27.453 --> 00:00:33.460
+Krok trzeci. Aby pokolorować całe wiersze, zaznacz wszystkie dane, bez nagłówków.
+
+00:00:33.828 --> 00:00:35.616
+Potem wybierz Nowa reguła.
+
+00:00:35.995 --> 00:00:42.251
+Wybierz opcję z użyciem formuły. Znak dolara sprawia, że reguła zawsze sprawdza kolumnę B.
+
+00:00:42.620 --> 00:00:46.611
+Cały wiersz robi się czerwony, gdy wynik jest niższy niż 50.
+
+00:00:46.995 --> 00:00:50.655
+Zmień wynik na 72, a kolor zniknie sam.
+
+00:00:51.037 --> 00:00:55.127
+Wszystkie kroki znajdziesz w darmowym poradniku na stronie sampios.com.

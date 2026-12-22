@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:05.753
+Bauen wir Ihre erste Interaktion in Articulate Storyline, in fünf einfachen Schritten.
+
+00:00:06.120 --> 00:00:12.991
+Schritt eins. Erst planen. Jede Folie bekommt eine Idee und eine Aktion.
+
+00:00:13.370 --> 00:00:21.596
+Schritt zwei. Fügen Sie einen Trigger hinzu. Wählen Sie die Schaltfläche und klicken Sie auf: Create a new trigger.
+
+00:00:21.953 --> 00:00:31.664
+Wählen Sie die Aktion: Jump to slide. Wählen Sie die Folie. Legen Sie dann fest, wann es passiert: wenn der Nutzer auf Weiter klickt.
+
+00:00:32.037 --> 00:00:35.100
+Klicken Sie auf OK, und der Trigger ist fertig.
+
+00:00:35.453 --> 00:00:41.603
+Testen Sie ihn jetzt in der Vorschau. Ein Klick auf Weiter, und Sie sind auf der nächsten Folie.
+
+00:00:41.995 --> 00:00:46.607
+Schritt drei. Zustände ändern das Aussehen eines Objekts.
+
+00:00:46.995 --> 00:00:49.216
+Hover, wenn die Maus darüber ist.
+
+00:00:49.578 --> 00:00:51.670
+Down, während geklickt wird.
+
+00:00:52.037 --> 00:00:55.192
+Und Visited, wenn die Schaltfläche schon benutzt wurde.
+
+00:00:55.578 --> 00:00:59.217
+Schritt vier. Nutzen Sie Ebenen für Feedback.
+
+00:00:59.578 --> 00:01:03.435
+Wird die Antwort geprüft, erscheint eine Ebene über der Folie.
+
+00:01:03.787 --> 00:01:07.985
+Ergänzen Sie eine Schaltfläche zum Schließen, damit es weitergehen kann.
+
+00:01:08.370 --> 00:01:18.087
+Schritt fünf. Veröffentlichen. Öffnen Sie die Registerkarte LMS. Das ist die Abkürzung für Lernmanagementsystem.
+
+00:01:18.453 --> 00:01:25.101
+Wählen Sie die SCORM-Version. Wenn Sie unsicher sind, fragen Sie Ihre LMS-Administration.
+
+00:01:25.453 --> 00:01:35.018
+Storyline erstellt eine ZIP-Datei. Laden Sie sie ins LMS hoch und testen Sie den Kurs aus Sicht der Lernenden, bevor andere ihn sehen.
+
+00:01:35.370 --> 00:01:39.302
+Den ganzen kostenlosen Ratgeber finden Sie auf sampios.com.
