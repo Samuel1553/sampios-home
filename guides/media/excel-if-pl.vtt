@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:02.877
+Funkcja JEŻELI w Excelu, w trzech krokach.
+
+00:00:03.245 --> 00:00:08.083
+Krok pierwszy. Kliknij komórkę D2 i wpisz formułę JEŻELI.
+
+00:00:08.453 --> 00:00:15.329
+Najpierw warunek: czy jest co najmniej 50 punktów? Potem wynik, gdy tak, i wynik, gdy nie.
+
+00:00:15.703 --> 00:00:20.909
+Naciśnij Enter. Anna ma 82 punkty, więc ma zaliczone.
+
+00:00:21.287 --> 00:00:25.517
+Teraz przeciągnij róg komórki w dół, a Excel sprawdzi całą listę.
+
+00:00:25.870 --> 00:00:31.214
+Krok drugi. Aby mieć trzy wyniki, wstaw drugą funkcję JEŻELI do pierwszej.
+
+00:00:31.578 --> 00:00:38.316
+Excel najpierw sprawdza wyższy próg, czyli 75 punktów. Dopiero potem 50.
+
+00:00:38.745 --> 00:00:43.748
+Teraz lista pokazuje trzy wyniki: bardzo dobrze, zaliczone i niezaliczone.
+
+00:00:44.120 --> 00:00:49.479
+Krok trzeci. Gdy oba warunki muszą być spełnione, dodaj funkcję ORAZ.
+
+00:00:49.870 --> 00:00:54.802
+Tutaj certyfikat wymaga co najmniej 50 punktów i co najmniej 8 lekcji.
+
+00:00:55.620 --> 00:01:01.834
+Bartek ma 10 lekcji, ale tylko 45 punktów. Dlatego widzi: Jeszcze nie.
+
+00:01:02.203 --> 00:01:06.546
+Więcej przykładów znajdziesz w darmowym poradniku na stronie sampios.com.
