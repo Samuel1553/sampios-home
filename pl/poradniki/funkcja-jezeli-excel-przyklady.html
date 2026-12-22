@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funkcja JEŻELI w Excelu: niech Excel decyduje za Ciebie | Sampios</title>
+  <meta name="description" content="Funkcja JEŻELI w Excelu na prostych przykładach: zaliczone czy nie, obliczenia, trzy wyniki, dwa warunki z ORAZ lub LUB i naprawa typowych błędów.">
+  <link rel="canonical" href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Funkcja JEŻELI w Excelu: niech Excel decyduje za Ciebie | Sampios">
+  <meta property="og:description" content="Funkcja JEŻELI w Excelu na prostych przykładach: zaliczone czy nie, obliczenia, trzy wyniki, dwa warunki z ORAZ lub LUB i naprawa typowych błędów.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--pl.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--pl.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Funkcja JEŻELI w Excelu: niech Excel decyduje za Ciebie",
+      "description": "Funkcja JEŻELI w Excelu na prostych przykładach: zaliczone czy nie, obliczenia, trzy wyniki, dwa warunki z ORAZ lub LUB i naprawa typowych błędów.",
+      "inLanguage": "pl",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "image": "https://sampios.com/guides/img/excel-if-function-explained--share--pl.jpg",
+      "mainEntityOfPage": "https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Strona główna",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poradniki",
+          "item": "https://sampios.com/pl/poradniki/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Funkcja JEŻELI w Excelu: niech Excel decyduje za Ciebie",
+          "item": "https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+  <script src="/dropdown.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a class="home-link" href="/">Strona główna</a><details class="prod-dd"><summary><span>Produkty</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html">Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy</a><a class="all" href="/#products">Wszystkie produkty</a></div></details><a href="/training.html">Szkolenia</a><a href="/pl/poradniki/">Darmowe poradniki</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-if-function-explained.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html" hreflang="pl" lang="pl" aria-current="page"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Strona główna</a> › <a href="/pl/poradniki/">Poradniki</a></p>
+    <article>
+      <h1>Funkcja JEŻELI w Excelu: niech Excel decyduje za Ciebie</h1>
+      <p class="meta">Autor: Samuel Sule · Aktualizacja <time datetime="2026-12-23">23 grudnia 2026</time> · <a href="https://sampios.com/guides/excel-if-function-explained.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">Funkcja JEŻELI (po angielsku IF) sprawdza, czy warunek jest prawdziwy. Jeśli tak, daje jeden wynik, a jeśli nie, inny. Zapis to <code>=JEŻELI(warunek; wynik gdy prawda; wynik gdy fałsz)</code>. Na przykład <code>=JEŻELI(B2&gt;=50; "Zaliczone"; "Niezaliczone")</code> pokazuje „Zaliczone”, gdy w B2 jest co najmniej 50.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/excel-if-pl-poster.jpg"><source src="/guides/media/excel-if-pl.mp4" type="video/mp4"></video><figcaption>▶ Zobacz: zaliczone czy nie, trzy wyniki i dwa warunki (37 sekund, bez dźwięku).</figcaption></figure>
+
+<h2>Do czego służy funkcja JEŻELI?</h2>
+<p>JEŻELI podejmuje za Ciebie prostą decyzję, wiersz po wierszu. Nie musisz czytać każdej liczby i ręcznie wpisywać odpowiedzi.</p>
+<p>Wszystkie przykłady korzystają z tej małej listy punktów z testu i liczby lekcji. Jeśli chcesz ćwiczyć, wpisz ją do kolumn od A do C.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody><tr><td>1</td><td><b>Imię</b></td><td><b>Punkty</b></td><td><b>Lekcje</b></td><td><b>Wynik</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>9</td><td></td></tr><tr><td>3</td><td>Bartek</td><td>45</td><td>10</td><td></td></tr><tr><td>4</td><td>Celina</td><td>50</td><td>8</td><td></td></tr><tr><td>5</td><td>Dawid</td><td>38</td><td>6</td><td></td></tr></tbody></table>
+
+<h2>Jak napisać formułę JEŻELI krok po kroku?</h2>
+<ol>
+<li>Kliknij komórkę D2.</li>
+<li>Wpisz <code>=JEŻELI(</code></li>
+<li>Wpisz warunek <code>B2&gt;=50</code> i średnik.</li>
+<li>Wpisz w cudzysłowie wynik dla prawdy, <code>"Zaliczone"</code>, i średnik.</li>
+<li>Wpisz wynik dla fałszu, <code>"Niezaliczone"</code>, zamknij nawias i naciśnij <b>Enter</b>.</li>
+</ol>
+<pre><code>=JEŻELI(B2&gt;=50; "Zaliczone"; "Niezaliczone")</code></pre>
+<p>Anna ma 82 punkty, więc w D2 pojawi się <b>Zaliczone</b>. Przy polskich ustawieniach części formuły oddziela się zwykle średnikiem; przy innych ustawieniach może to być przecinek.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-parts--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-parts--pl.webp" alt="JEŻELI potrzebuje warunku, wyniku dla prawdy i wyniku dla fałszu." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>JEŻELI potrzebuje warunku, wyniku dla prawdy i wyniku dla fałszu.</figcaption></figure>
+
+<h2>Jak użyć formuły dla całej listy?</h2>
+<p>Kliknij ponownie D2. Przeciągnij mały kwadrat w prawym dolnym rogu komórki w dół do D5. Excel sam zmieni B2 na B3, B4 i B5.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--fill-down--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--fill-down--pl.webp" alt="Wpisz formułę raz i skopiuj ją do pozostałych wierszy." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Wpisz formułę raz i skopiuj ją do pozostałych wierszy.</figcaption></figure>
+<p>Jeśli chcesz też pokolorować wyniki, zobacz <a href="/pl/poradniki/formatowanie-warunkowe-excel.html">formatowanie warunkowe w Excelu dla początkujących</a>.</p>
+
+<h2>Jakich znaków porównania można użyć w warunku?</h2>
+<table><thead><tr><th>Znak</th><th>Znaczenie</th></tr></thead><tbody><tr><td><code>=</code></td><td>równe</td></tr><tr><td><code>&lt;&gt;</code></td><td>różne od</td></tr><tr><td><code>&gt;</code></td><td>większe niż</td></tr><tr><td><code>&lt;</code></td><td>mniejsze niż</td></tr><tr><td><code>&gt;=</code></td><td>większe lub równe</td></tr><tr><td><code>&lt;=</code></td><td>mniejsze lub równe</td></tr></tbody></table>
+<p>Tekst w warunku też piszemy w cudzysłowie, na przykład <code>A2="Anna"</code>.</p>
+
+<h2>Czy JEŻELI może liczyć?</h2>
+<p>Tak. Wynikiem może być obliczenie zamiast słowa. Załóżmy, że w innym arkuszu w B2 jest wartość sprzedaży, a premia 5% należy się od 1000:</p>
+<pre><code>=JEŻELI(B2&gt;=1000; B2*0,05; 0)</code></pre>
+<p>Sprzedaż 1200 daje 60. Sprzedaż 800 daje 0.</p>
+
+<h2>Jak uzyskać trzy różne wyniki?</h2>
+<p>W miejsce wyniku dla fałszu wstaw drugą funkcję JEŻELI. Nazywa się to zagnieżdżaniem funkcji.</p>
+<pre><code>=JEŻELI(B2&gt;=75; "Bardzo dobrze"; JEŻELI(B2&gt;=50; "Zaliczone"; "Niezaliczone"))</code></pre>
+<p>Excel najpierw sprawdza wyższy próg. Zachowaj tę kolejność, bo inaczej wynik 82 zatrzymałby się na „Zaliczone”.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-results--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-results--pl.webp" alt="Druga funkcja JEŻELI wewnątrz pierwszej daje trzeci wynik." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Druga funkcja JEŻELI wewnątrz pierwszej daje trzeci wynik.</figcaption></figure>
+<p>Excel 2019, 2021, 2024, Microsoft 365 i Excel dla sieci Web mają też funkcję WARUNKI, w której warunki wymienia się po kolei:</p>
+<pre><code>=WARUNKI(B2&gt;=75; "Bardzo dobrze"; B2&gt;=50; "Zaliczone"; PRAWDA; "Niezaliczone")</code></pre>
+<p>Gdy progów cen lub ocen jest dużo, łatwiej utrzymać małą tabelę i użyć funkcji <a href="/pl/poradniki/x-wyszukaj-excel-przyklady.html">X.WYSZUKAJ do znalezienia właściwego progu</a>.</p>
+
+<h2>Jak sprawdzić dwa warunki?</h2>
+<p>Użyj ORAZ, gdy oba warunki muszą być prawdziwe. Tutaj certyfikat wymaga co najmniej 50 punktów i co najmniej 8 lekcji:</p>
+<pre><code>=JEŻELI(ORAZ(B2&gt;=50; C2&gt;=8); "Certyfikat"; "Jeszcze nie")</code></pre>
+<p>Użyj LUB, gdy wystarczy jeden z nich:</p>
+<pre><code>=JEŻELI(LUB(B2&gt;=50; C2&gt;=8); "Certyfikat"; "Jeszcze nie")</code></pre>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--two-conditions--pl.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--two-conditions--pl.webp" alt="Przy funkcji ORAZ oba warunki muszą być spełnione." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Przy funkcji ORAZ oba warunki muszą być spełnione.</figcaption></figure>
+
+<h2>Dlaczego formuła JEŻELI nie działa?</h2>
+<ul>
+<li><b>#NAZWA?</b> Sprawdź pisownię i wstaw słowa w cudzysłów.</li>
+<li><b>W komórce widać FAŁSZ:</b> brakuje trzeciej części, czyli wyniku dla fałszu.</li>
+<li><b>Błędne wyniki przy liczbach:</b> nie wpisuj progu w cudzysłowie. Napisz 50, a nie "50".</li>
+<li><b>Puste wiersze mają „Niezaliczone”:</b> pusta komórka liczy się tu jak 0. Użyj <code>=JEŻELI(B2=""; ""; JEŻELI(B2&gt;=50; "Zaliczone"; "Niezaliczone"))</code>.</li>
+<li><b>Excel odrzuca formułę:</b> policz nawiasy i sprawdź, czy między częściami są średniki.</li>
+</ul>
+<p>JEŻELI przydaje się też w pracy, na przykład do oznaczania zaległych kursów, gdy prowadzisz <a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html">ewidencję szkoleń w Excelu</a>.</p>
+<aside class="cta">
+        <h2>Potrzebujesz pomocy z własnymi formułami?</h2>
+        <p>Sampios Freelancing prowadzi zajęcia z Excela online i na miejscu. Pokaż listę, na której pracujesz, a razem zbudujemy na niej formuły.</p>
+        <p><a class="button" href="/#contact">Napisz do nas</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Więcej poradników</h2>
+      <ul>
+      <li><a href="/pl/poradniki/x-wyszukaj-excel-przyklady.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>X.WYSZUKAJ w Excelu: koniec z szukaniem w długich listach</span></a></li>
+      <li><a href="/pl/poradniki/formatowanie-warunkowe-excel.html"><img class="rel-thumb" src="/guides/img/excel-conditional-formatting-beginners--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Formatowanie warunkowe w Excelu: problemy widać od razu</span></a></li>
+      <li><a href="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 trików w Excelu, które codziennie oszczędzają czas</span></a></li>
+      <li><a href="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Ewidencja szkoleń w Excelu: od razu widać, kto zalega</span></a></li>
+      <li><a href="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Procenty w prostych krokach: czy ten rabat się opłaca?</span></a></li>
+      <li><a href="/pl/poradniki/czeste-bledy-w-angielskim.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 częstych błędów w angielskim, które łatwo poprawić</span></a></li>
+      <li><a href="/pl/poradniki/articulate-storyline-podstawy.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline: Twój pierwszy kurs w 5 krokach</span></a></li>
+      <li><a href="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Shorty o zdrowiu: jak radzić i nie wprowadzać w błąd</span></a></li>
+      <li><a href="/pl/poradniki/filmy-faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>YouTube Shorts bez pokazywania twarzy: 7 prostych kroków</span></a></li>
+      <li><a href="/pl/poradniki/proste-lms-dla-malej-firmy.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>LMS dla małego zespołu: co jest potrzebne, a co zbędne</span></a></li>
+      <li><a href="/pl/poradniki/administracja-korepetytora.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Organizacja pracy korepetytora: 7 nawyków na wolne wieczory</span></a></li>
+      <li><a href="/pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html"><img class="rel-thumb" src="/guides/img/pivot-table-excel-step-by-step--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Tabela przestawna w Excelu: długa lista w kilka kliknięć</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Strona główna</a> · <a href="/pl/poradniki/">Poradniki</a> · <a href="/website-privacy.html">Prywatność strony</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

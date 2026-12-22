@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel IF function: let Excel decide for you | Sampios</title>
+  <meta name="description" content="Learn the Excel IF function with simple examples: pass or fail, calculations, three results, two conditions with AND or OR, and how to fix common errors.">
+  <link rel="canonical" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/guides/excel-if-function-explained.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Excel IF function: let Excel decide for you | Sampios">
+  <meta property="og:description" content="Learn the Excel IF function with simple examples: pass or fail, calculations, three results, two conditions with AND or OR, and how to fix common errors.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--en.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Excel IF function: let Excel decide for you",
+      "description": "Learn the Excel IF function with simple examples: pass or fail, calculations, three results, two conditions with AND or OR, and how to fix common errors.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "image": "https://sampios.com/guides/img/excel-if-function-explained--share--en.jpg",
+      "mainEntityOfPage": "https://sampios.com/guides/excel-if-function-explained.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sampios.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Excel IF function: let Excel decide for you",
+          "item": "https://sampios.com/guides/excel-if-function-explained.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+  <script src="/dropdown.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a class="home-link" href="/">Home</a><details class="prod-dd"><summary><span>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html">Monetary Cost of Delayed Responses to your Business</a><a class="all" href="/#products">All products</a></div></details><a href="/training.html">Training</a><a href="/guides/">Free Guides</a><a href="/#contact">Contact</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-if-function-explained.html" hreflang="en" lang="en" aria-current="page"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></p>
+    <article>
+      <h1>Excel IF function: let Excel decide for you</h1>
+      <p class="meta">By Samuel Sule · Updated <time datetime="2026-12-23">23 December 2026</time> · <a href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Czytaj po polsku</a></p>
+      <p class="lead">The Excel IF function checks whether something is true. It gives one result if it is, and another if it is not. You write <code>=IF(test, result if true, result if false)</code>. For example, <code>=IF(B2&gt;=50, "Pass", "Fail")</code> shows Pass when the score in B2 is 50 or more.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/excel-if-en-poster.jpg"><source src="/guides/media/excel-if-en.mp4" type="video/mp4"></video><figcaption>▶ Watch: pass or fail, three results and two conditions (37 seconds, no sound).</figcaption></figure>
+
+<h2>What does the IF function do?</h2>
+<p>IF makes a simple decision for you, row by row. You no longer need to read each number and type the answer by hand.</p>
+<p>All the examples use this small list of test scores and lessons attended. Type it into columns A to C if you want to follow along.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody><tr><td>1</td><td><b>Name</b></td><td><b>Score</b></td><td><b>Lessons</b></td><td><b>Result</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>9</td><td></td></tr><tr><td>3</td><td>Ben</td><td>45</td><td>10</td><td></td></tr><tr><td>4</td><td>Carla</td><td>50</td><td>8</td><td></td></tr><tr><td>5</td><td>David</td><td>38</td><td>6</td><td></td></tr></tbody></table>
+
+<h2>How do I write an IF formula, step by step?</h2>
+<ol>
+<li>Click cell D2.</li>
+<li>Type <code>=IF(</code></li>
+<li>Type the test, <code>B2&gt;=50</code>, then a comma.</li>
+<li>Type the result for "true" in quotation marks, <code>"Pass"</code>, then a comma.</li>
+<li>Type the result for "false", <code>"Fail"</code>, close the bracket and press <b>Enter</b>.</li>
+</ol>
+<pre><code>=IF(B2&gt;=50, "Pass", "Fail")</code></pre>
+<p>Anna has 82, so D2 shows <b>Pass</b>. If your computer uses a comma for decimals, Excel usually expects semicolons (;) instead of commas inside formulas.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-parts--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-parts--en.webp" alt="IF needs a test, a result if it is true and a result if it is false." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>IF needs a test, a result if it is true and a result if it is false.</figcaption></figure>
+
+<h2>How do I use the formula for the whole list?</h2>
+<p>Click D2 again. Drag the small square in its bottom-right corner down to D5. Excel changes B2 to B3, B4 and B5 for you.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--fill-down--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--fill-down--en.webp" alt="Write the formula once and copy it down to the other rows." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Write the formula once and copy it down to the other rows.</figcaption></figure>
+<p>To colour the results as well, see <a href="/guides/excel-conditional-formatting-beginners.html">conditional formatting in Excel for beginners</a>.</p>
+
+<h2>Which comparison signs can I use in the test?</h2>
+<table><thead><tr><th>Sign</th><th>Meaning</th></tr></thead><tbody><tr><td><code>=</code></td><td>equal to</td></tr><tr><td><code>&lt;&gt;</code></td><td>not equal to</td></tr><tr><td><code>&gt;</code></td><td>greater than</td></tr><tr><td><code>&lt;</code></td><td>less than</td></tr><tr><td><code>&gt;=</code></td><td>greater than or equal to</td></tr><tr><td><code>&lt;=</code></td><td>less than or equal to</td></tr></tbody></table>
+<p>Text in a test needs quotation marks too, for example <code>A2="Anna"</code>.</p>
+
+<h2>Can IF calculate a number?</h2>
+<p>Yes. A result can be a calculation instead of a word. Say B2 on another sheet holds a sales amount, and a 5% bonus starts at 1000:</p>
+<pre><code>=IF(B2&gt;=1000, B2*0.05, 0)</code></pre>
+<p>A sale of 1200 gives 60. A sale of 800 gives 0.</p>
+
+<h2>How do I get three results?</h2>
+<p>Put a second IF where the "false" result goes. This is called a nested IF.</p>
+<pre><code>=IF(B2&gt;=75, "Merit", IF(B2&gt;=50, "Pass", "Fail"))</code></pre>
+<p>Excel checks the higher limit first. Keep this order, or a score of 82 would stop at Pass.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-results--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-results--en.webp" alt="A second IF inside the first one gives a third result." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>A second IF inside the first one gives a third result.</figcaption></figure>
+<p>Excel 2019, 2021, 2024, Microsoft 365 and Excel for the web also have IFS, which lists the tests one after another:</p>
+<pre><code>=IFS(B2&gt;=75, "Merit", B2&gt;=50, "Pass", TRUE, "Fail")</code></pre>
+<p>If you have many price or grade levels, a small table and <a href="/guides/xlookup-excel-examples.html">XLOOKUP to find the right band</a> is easier to maintain.</p>
+
+<h2>How do I check two conditions?</h2>
+<p>Use AND when both things must be true. Here a certificate needs at least 50 points and at least 8 lessons:</p>
+<pre><code>=IF(AND(B2&gt;=50, C2&gt;=8), "Certificate", "Not yet")</code></pre>
+<p>Use OR when one of the two is enough:</p>
+<pre><code>=IF(OR(B2&gt;=50, C2&gt;=8), "Certificate", "Not yet")</code></pre>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--two-conditions--en.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--two-conditions--en.webp" alt="With AND, both conditions must be true." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>With AND, both conditions must be true.</figcaption></figure>
+
+<h2>Why does my IF formula not work?</h2>
+<ul>
+<li><b>#NAME?</b> Check the spelling, and put quotation marks around words.</li>
+<li><b>The cell shows FALSE:</b> you left out the third part, the result for "false".</li>
+<li><b>Wrong results with numbers:</b> do not put the limit in quotation marks. Write 50, not "50".</li>
+<li><b>Empty rows show Fail:</b> a blank score counts as 0 here. Use <code>=IF(B2="", "", IF(B2&gt;=50, "Pass", "Fail"))</code>.</li>
+<li><b>Excel rejects the formula:</b> count the brackets, and try semicolons instead of commas.</li>
+</ul>
+<p>IF is also useful at work, for example to mark overdue courses when you <a href="/guides/track-employee-training-excel.html">track employee training in Excel</a>.</p>
+<aside class="cta">
+        <h2>Want help with your own formulas?</h2>
+        <p>Sampios Freelancing coaches Excel online and on site. Bring the list you work with and we can build the formulas on it together.</p>
+        <p><a class="button" href="/#contact">Get in touch</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>More guides</h2>
+      <ul>
+      <li><a href="/guides/xlookup-excel-examples.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>XLOOKUP in Excel: stop searching through long lists</span></a></li>
+      <li><a href="/guides/excel-conditional-formatting-beginners.html"><img class="rel-thumb" src="/guides/img/excel-conditional-formatting-beginners--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Excel conditional formatting: spot problems at a glance</span></a></li>
+      <li><a href="/guides/excel-time-saving-features.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel tricks that save you time every day</span></a></li>
+      <li><a href="/guides/track-employee-training-excel.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Track employee training in Excel: see who is overdue</span></a></li>
+      <li><a href="/guides/percentages-discounts-made-simple.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Percentages made simple: is that discount a good deal?</span></a></li>
+      <li><a href="/guides/common-english-mistakes.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 common English mistakes even good speakers make</span></a></li>
+      <li><a href="/guides/articulate-storyline-basics.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline: your first course in 5 steps</span></a></li>
+      <li><a href="/guides/health-tip-shorts-responsibly.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Health-tip Shorts: give advice without misleading anyone</span></a></li>
+      <li><a href="/guides/faceless-youtube-shorts.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Faceless YouTube Shorts: 7 steps, no camera needed</span></a></li>
+      <li><a href="/guides/simple-lms-small-team.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>LMS for small teams: what you need and what to skip</span></a></li>
+      <li><a href="/guides/private-tutor-admin.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Private tutor admin: 7 habits to win back your evenings</span></a></li>
+      <li><a href="/guides/pivot-table-excel-step-by-step.html"><img class="rel-thumb" src="/guides/img/pivot-table-excel-step-by-step--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Pivot tables in Excel: sum up a long list in a few clicks</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/website-privacy.html">Website privacy</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warsaw, Poland</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

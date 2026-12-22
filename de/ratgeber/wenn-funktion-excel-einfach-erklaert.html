@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WENN-Funktion in Excel: Lassen Sie Excel entscheiden | Sampios</title>
+  <meta name="description" content="Die WENN-Funktion in Excel mit einfachen Beispielen: bestanden oder nicht, rechnen, drei Ergebnisse, zwei Bedingungen mit UND oder ODER, Fehler beheben.">
+  <link rel="canonical" href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html">
+  <link rel="alternate" hreflang="en" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <link rel="alternate" hreflang="pl" href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html">
+  <link rel="alternate" hreflang="de" href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html">
+  <link rel="alternate" hreflang="x-default" href="https://sampios.com/guides/excel-if-function-explained.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="WENN-Funktion in Excel: Lassen Sie Excel entscheiden | Sampios">
+  <meta property="og:description" content="Die WENN-Funktion in Excel mit einfachen Beispielen: bestanden oder nicht, rechnen, drei Ergebnisse, zwei Bedingungen mit UND oder ODER, Fehler beheben.">
+  <meta property="og:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sampios.com/guides/img/excel-if-function-explained--share--de.jpg">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "WENN-Funktion in Excel: Lassen Sie Excel entscheiden",
+      "description": "Die WENN-Funktion in Excel mit einfachen Beispielen: bestanden oder nicht, rechnen, drei Ergebnisse, zwei Bedingungen mit UND oder ODER, Fehler beheben.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "image": "https://sampios.com/guides/img/excel-if-function-explained--share--de.jpg",
+      "mainEntityOfPage": "https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html",
+      "author": {
+        "@type": "Person",
+        "name": "Samuel Sule",
+        "url": "https://www.linkedin.com/in/samuel-sule-9854906a"
+      },
+      "publisher": {
+        "@id": "https://sampios.com/#org",
+        "@type": "Organization",
+        "name": "Sampios",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sampios.com/favicon.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://sampios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://sampios.com/de/ratgeber/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WENN-Funktion in Excel: Lassen Sie Excel entscheiden",
+          "item": "https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+  <script src="/dropdown.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, Startseite"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a class="home-link" href="/">Startseite</a><details class="prod-dd"><summary><span>Produkte</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html">Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen</a><a class="all" href="/#products">Alle Produkte</a></div></details><a href="/training.html">Schulungen</a><a href="/de/ratgeber/">Kostenlose Ratgeber</a><a href="/#contact">Kontakt</a></nav><details class="lang-dd"><summary aria-label="Language / Język / Sprache"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch <span class="caret" aria-hidden="true">▾</span></summary><ul><li><a href="https://sampios.com/guides/excel-if-function-explained.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> English</a></li><li><a href="https://sampios.com/pl/poradniki/funkcja-jezeli-excel-przyklady.html" hreflang="pl" lang="pl"><img class="flag" src="/flags/pl.svg" alt="" width="20" height="14"> Polski</a></li><li><a href="https://sampios.com/de/ratgeber/wenn-funktion-excel-einfach-erklaert.html" hreflang="de" lang="de" aria-current="page"><img class="flag" src="/flags/de.svg" alt="" width="20" height="14"> Deutsch</a></li></ul></details>
+  </header>
+  <main class="article">
+    <p class="crumbs"><a href="/">Startseite</a> › <a href="/de/ratgeber/">Ratgeber</a></p>
+    <article>
+      <h1>WENN-Funktion in Excel: Lassen Sie Excel entscheiden</h1>
+      <p class="meta">Von Samuel Sule · Aktualisiert am <time datetime="2026-12-23">23. Dezember 2026</time> · <a href="https://sampios.com/guides/excel-if-function-explained.html" hreflang="en" lang="en"><img class="flag" src="/flags/gb.svg" alt="" width="20" height="14"> Read in English</a></p>
+      <p class="lead">Die WENN-Funktion (englisch IF) prüft, ob eine Bedingung wahr ist. Dann liefert sie ein Ergebnis, sonst ein anderes. Sie schreiben <code>=WENN(Prüfung; Ergebnis wenn wahr; Ergebnis wenn falsch)</code>. Zum Beispiel zeigt <code>=WENN(B2&gt;=50; "Bestanden"; "Nicht bestanden")</code> „Bestanden“, wenn in B2 mindestens 50 steht.</p>
+<figure class="guide-fig guide-video"><video controls muted playsinline preload="metadata" width="1280" height="720" poster="/guides/media/excel-if-de-poster.jpg"><source src="/guides/media/excel-if-de.mp4" type="video/mp4"></video><figcaption>▶ Ansehen: bestanden oder nicht, drei Ergebnisse und zwei Bedingungen (37 Sekunden, ohne Ton).</figcaption></figure>
+
+<h2>Was macht die WENN-Funktion?</h2>
+<p>WENN trifft für Sie eine einfache Entscheidung, Zeile für Zeile. Sie müssen nicht mehr jede Zahl lesen und die Antwort von Hand eintippen.</p>
+<p>Alle Beispiele nutzen diese kleine Liste mit Testpunkten und besuchten Unterrichtsstunden. Wenn Sie mitmachen möchten, tippen Sie sie in die Spalten A bis C ein.</p>
+<table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody><tr><td>1</td><td><b>Name</b></td><td><b>Punkte</b></td><td><b>Stunden</b></td><td><b>Ergebnis</b></td></tr><tr><td>2</td><td>Anna</td><td>82</td><td>9</td><td></td></tr><tr><td>3</td><td>Ben</td><td>45</td><td>10</td><td></td></tr><tr><td>4</td><td>Clara</td><td>50</td><td>8</td><td></td></tr><tr><td>5</td><td>David</td><td>38</td><td>6</td><td></td></tr></tbody></table>
+
+<h2>Wie schreibe ich eine WENN-Formel Schritt für Schritt?</h2>
+<ol>
+<li>Klicken Sie auf die Zelle D2.</li>
+<li>Tippen Sie <code>=WENN(</code></li>
+<li>Tippen Sie die Prüfung <code>B2&gt;=50</code> und ein Semikolon.</li>
+<li>Tippen Sie in Anführungszeichen das Ergebnis für „wahr“, <code>"Bestanden"</code>, und ein Semikolon.</li>
+<li>Tippen Sie das Ergebnis für „falsch“, <code>"Nicht bestanden"</code>, schließen Sie die Klammer und drücken Sie die <b>Eingabetaste</b>.</li>
+</ol>
+<pre><code>=WENN(B2&gt;=50; "Bestanden"; "Nicht bestanden")</code></pre>
+<p>Anna hat 82 Punkte, also steht in D2 <b>Bestanden</b>. Mit deutschen Einstellungen trennt man die Teile meist mit Semikolons; bei anderen Einstellungen können es Kommas sein.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-parts--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-parts--de.webp" alt="WENN braucht eine Prüfung, ein Ergebnis für wahr und eines für falsch." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>WENN braucht eine Prüfung, ein Ergebnis für wahr und eines für falsch.</figcaption></figure>
+
+<h2>Wie nutze ich die Formel für die ganze Liste?</h2>
+<p>Klicken Sie wieder auf D2. Ziehen Sie das kleine Quadrat unten rechts an der Zelle bis D5 nach unten. Excel ändert B2 selbst in B3, B4 und B5.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--fill-down--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--fill-down--de.webp" alt="Die Formel einmal schreiben und in die anderen Zeilen kopieren." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Die Formel einmal schreiben und in die anderen Zeilen kopieren.</figcaption></figure>
+<p>Wenn Sie die Ergebnisse auch farbig hervorheben möchten, lesen Sie <a href="/de/ratgeber/bedingte-formatierung-excel.html">bedingte Formatierung in Excel für Einsteiger</a>.</p>
+
+<h2>Welche Vergleichszeichen kann ich in der Prüfung nutzen?</h2>
+<table><thead><tr><th>Zeichen</th><th>Bedeutung</th></tr></thead><tbody><tr><td><code>=</code></td><td>gleich</td></tr><tr><td><code>&lt;&gt;</code></td><td>ungleich</td></tr><tr><td><code>&gt;</code></td><td>größer als</td></tr><tr><td><code>&lt;</code></td><td>kleiner als</td></tr><tr><td><code>&gt;=</code></td><td>größer oder gleich</td></tr><tr><td><code>&lt;=</code></td><td>kleiner oder gleich</td></tr></tbody></table>
+<p>Auch Text in einer Prüfung steht in Anführungszeichen, zum Beispiel <code>A2="Anna"</code>.</p>
+
+<h2>Kann WENN auch rechnen?</h2>
+<p>Ja. Statt eines Wortes kann das Ergebnis eine Rechnung sein. Angenommen, in einem anderen Tabellenblatt steht in B2 ein Umsatz, und ab 1000 gibt es 5 % Bonus:</p>
+<pre><code>=WENN(B2&gt;=1000; B2*0,05; 0)</code></pre>
+<p>Ein Umsatz von 1200 ergibt 60. Ein Umsatz von 800 ergibt 0.</p>
+
+<h2>Wie erhalte ich drei Ergebnisse?</h2>
+<p>Setzen Sie eine zweite WENN-Funktion an die Stelle des Ergebnisses für „falsch“. Das nennt man verschachtelte WENN-Funktion.</p>
+<pre><code>=WENN(B2&gt;=75; "Sehr gut"; WENN(B2&gt;=50; "Bestanden"; "Nicht bestanden"))</code></pre>
+<p>Excel prüft zuerst die höhere Grenze. Behalten Sie diese Reihenfolge bei, sonst würde ein Wert von 82 schon bei „Bestanden“ enden.</p>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--three-results--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--three-results--de.webp" alt="Eine zweite WENN-Funktion in der ersten liefert ein drittes Ergebnis." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Eine zweite WENN-Funktion in der ersten liefert ein drittes Ergebnis.</figcaption></figure>
+<p>Excel 2019, 2021, 2024, Microsoft 365 und Excel für das Web haben außerdem WENNS. Dort stehen die Prüfungen nacheinander:</p>
+<pre><code>=WENNS(B2&gt;=75; "Sehr gut"; B2&gt;=50; "Bestanden"; WAHR; "Nicht bestanden")</code></pre>
+<p>Bei vielen Preis- oder Notenstufen ist eine kleine Tabelle mit <a href="/de/ratgeber/xverweis-excel-beispiele.html">XVERWEIS zum Finden der richtigen Stufe</a> leichter zu pflegen.</p>
+
+<h2>Wie prüfe ich zwei Bedingungen?</h2>
+<p>Nutzen Sie UND, wenn beides stimmen muss. Hier gibt es ein Zertifikat erst ab 50 Punkten und mindestens 8 Stunden:</p>
+<pre><code>=WENN(UND(B2&gt;=50; C2&gt;=8); "Zertifikat"; "Noch nicht")</code></pre>
+<p>Nutzen Sie ODER, wenn eines von beiden reicht:</p>
+<pre><code>=WENN(ODER(B2&gt;=50; C2&gt;=8); "Zertifikat"; "Noch nicht")</code></pre>
+<figure class="guide-fig"><a href="/guides/img/excel-if-function-explained--two-conditions--de.webp" target="_blank" rel="noopener"><img src="/guides/img/excel-if-function-explained--two-conditions--de.webp" alt="Bei UND müssen beide Bedingungen erfüllt sein." width="1200" height="675" loading="lazy" decoding="async"></a><figcaption>Bei UND müssen beide Bedingungen erfüllt sein.</figcaption></figure>
+
+<h2>Warum funktioniert meine WENN-Formel nicht?</h2>
+<ul>
+<li><b>#NAME?</b> Prüfen Sie die Schreibweise und setzen Sie Wörter in Anführungszeichen.</li>
+<li><b>In der Zelle steht FALSCH:</b> Der dritte Teil fehlt, also das Ergebnis für „falsch“.</li>
+<li><b>Falsche Ergebnisse bei Zahlen:</b> Setzen Sie die Grenze nicht in Anführungszeichen. Schreiben Sie 50, nicht "50".</li>
+<li><b>Leere Zeilen zeigen „Nicht bestanden“:</b> Eine leere Zelle zählt hier wie 0. Nutzen Sie <code>=WENN(B2=""; ""; WENN(B2&gt;=50; "Bestanden"; "Nicht bestanden"))</code>.</li>
+<li><b>Excel lehnt die Formel ab:</b> Zählen Sie die Klammern und prüfen Sie, ob zwischen den Teilen Semikolons stehen.</li>
+</ul>
+<p>WENN hilft auch im Arbeitsalltag, zum Beispiel um überfällige Kurse zu markieren, wenn Sie <a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html">Mitarbeiterschulungen in Excel erfassen</a>.</p>
+<aside class="cta">
+        <h2>Brauchen Sie Hilfe mit Ihren eigenen Formeln?</h2>
+        <p>Sampios Freelancing bietet Excel-Coaching online und vor Ort. Bringen Sie Ihre Liste mit, und wir bauen die Formeln gemeinsam darauf auf.</p>
+        <p><a class="button" href="/#contact">Kontakt aufnehmen</a></p>
+      </aside>
+    </article>
+    <section class="related">
+      <h2>Weitere Ratgeber</h2>
+      <ul>
+      <li><a href="/de/ratgeber/xverweis-excel-beispiele.html"><img class="rel-thumb" src="/guides/img/xlookup-excel-examples--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>XVERWEIS in Excel: Schluss mit der Suche in langen Listen</span></a></li>
+      <li><a href="/de/ratgeber/bedingte-formatierung-excel.html"><img class="rel-thumb" src="/guides/img/excel-conditional-formatting-beginners--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Bedingte Formatierung in Excel: Probleme sofort sehen</span></a></li>
+      <li><a href="/de/ratgeber/excel-zeitsparende-funktionen.html"><img class="rel-thumb" src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>7 Excel-Tricks, die Ihnen jeden Tag Zeit sparen</span></a></li>
+      <li><a href="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html"><img class="rel-thumb" src="/guides/img/track-employee-training-excel--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Schulungen in Excel erfassen: sofort sehen, wer im Verzug ist</span></a></li>
+      <li><a href="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html"><img class="rel-thumb" src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Prozente einfach erklärt: Lohnt sich der Rabatt wirklich?</span></a></li>
+      <li><a href="/de/ratgeber/haeufige-englisch-fehler.html"><img class="rel-thumb" src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>5 häufige Englischfehler, die Sie leicht vermeiden</span></a></li>
+      <li><a href="/de/ratgeber/articulate-storyline-grundlagen.html"><img class="rel-thumb" src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Articulate Storyline: Ihr erster Kurs in 5 Schritten</span></a></li>
+      <li><a href="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html"><img class="rel-thumb" src="/guides/img/health-tip-shorts-responsibly--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Gesundheits-Shorts: Tipps geben, ohne in die Irre zu führen</span></a></li>
+      <li><a href="/de/ratgeber/faceless-youtube-shorts-erstellen.html"><img class="rel-thumb" src="/guides/img/faceless-youtube-shorts--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>YouTube Shorts ohne Gesicht: 7 Schritte, keine Kamera nötig</span></a></li>
+      <li><a href="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html"><img class="rel-thumb" src="/guides/img/simple-lms-small-team--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>LMS für kleine Teams: was Sie brauchen und was nicht</span></a></li>
+      <li><a href="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html"><img class="rel-thumb" src="/guides/img/private-tutor-admin--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>Nachhilfe organisieren: 7 Gewohnheiten für freie Abende</span></a></li>
+      <li><a href="/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html"><img class="rel-thumb" src="/guides/img/pivot-table-excel-step-by-step--thumb.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span>PivotTable in Excel: lange Listen mit wenigen Klicks</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p><a href="/">Startseite</a> · <a href="/de/ratgeber/">Ratgeber</a> · <a href="/website-privacy.html">Datenschutz der Website</a> · support@sampios.com</p><p>© 2026 Sampios · Sampios Freelancing, Warschau, Polen</p></footer>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>
