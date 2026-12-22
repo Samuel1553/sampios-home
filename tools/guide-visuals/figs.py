@@ -631,6 +631,56 @@ def pv_refresh(lang):
     return frame("Excel", L(lang, "Step 4: refresh after you change the list", "Krok 4: odśwież po zmianie listy", "Schritt 4: nach Änderungen aktualisieren"), inner, lang)
 
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
+
+# ---------------- Polite email in English ----------------
+def em_kicker(lang):
+    return L(lang, "English · Email", "Angielski · e-mail", "Englisch · E-Mail")
+
+def em_badge(n):
+    return f'<span style="display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ff7a45,#ffb020);color:#111;font:800 16px/30px Inter;text-align:center">{n}</span>'
+
+def em_win(lang, rows, width=700):
+    """rows: [(badge or '', html)]. A simplified mail window (illustration, not a real program)."""
+    r = "".join(f'<div style="display:flex;gap:14px;align-items:flex-start;padding:7px 0;font:500 22px/1.4 Inter;color:#1f2430"><div style="width:30px;flex:none">{em_badge(b) if b else ""}</div><div style="flex:1">{h}</div></div>' for b, h in rows)
+    bar = L(lang, "New message", "Nowa wiadomość", "Neue Nachricht")
+    return f'<div class="win" style="width:{width}px"><div class="bar"><i></i><i></i><i></i><span>{bar}</span></div><div style="background:#fff;padding:16px 22px 14px">{r}</div></div>'
+
+def em_parts(lang):
+    legend = [L(lang, "Subject line", "Temat", "Betreff"), L(lang, "Greeting", "Powitanie", "Anrede"), L(lang, "Reason for writing", "Powód pisania", "Anlass"),
+              L(lang, "Request", "Prośba", "Bitte"), L(lang, "Closing", "Zakończenie", "Schluss")]
+    sub = L(lang, "Subject", "Temat", "Betreff")
+    win = em_win(lang, [(1, f'<span style="color:#7d8596">{sub}:</span> <b>Question about Friday&#39;s meeting</b>'), (2, "Dear Ms Brown,"),
+        (3, "I am writing about the training on Friday."), (4, "Could you please send me the agenda by Thursday?"),
+        (5, "Thank you for your help.<br>Kind regards,<br>Anna")], 720)
+    leg = "".join(f'<div class="card" style="padding:11px 16px;display:flex;gap:12px;align-items:center;font:700 21px Inter">{em_badge(i+1)}{x}</div>' for i, x in enumerate(legend))
+    inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:10px">{leg}</div></div>'
+    return frame(em_kicker(lang), L(lang, "The five parts of a polite email", "Pięć części grzecznego maila", "Die fünf Teile einer höflichen E-Mail"), inner, lang)
+
+def em_polite(lang):
+    pairs = [("Send me the file.", "Could you send me the file, please?"),
+             ("I need the report today.", "Would it be possible to get the report today?"),
+             ("Answer by Friday.", "I would be grateful for a reply by Friday."),
+             ("You made a mistake.", "I think there may be a small mistake here. Could you check it?")]
+    head = lambda txt, c: f'<div class="tag" style="color:{c};font-size:16px">{txt}</div>'
+    rows = "".join(f'<div class="row" style="align-items:stretch;gap:14px"><div class="card" style="flex:1;padding:14px 20px;border-color:#5b2a2a;font:600 22px/1.35 Inter"><span class="bad">✕</span> {a}</div><div class="arrow" style="font-size:26px">→</div><div class="card" style="flex:1.25;padding:14px 20px;border-color:#245a3a;font:600 22px/1.35 Inter"><span class="ok">✓</span> {b}</div></div>' for a, b in pairs)
+    labels = f'<div class="row" style="gap:14px"><div style="flex:1">{head(L(lang, "Too direct", "Zbyt bezpośrednio", "Zu direkt"), "#f87171")}</div><div style="width:34px"></div><div style="flex:1.25">{head(L(lang, "More polite", "Grzeczniej", "Höflicher"), "#4ade80")}</div></div>'
+    inner = f'<div class="col" style="gap:12px">{labels}{rows}</div>'
+    return frame(em_kicker(lang), L(lang, "Make a request sound polite", "Grzeczniejsza prośba", "Eine Bitte höflicher formulieren"), inner, lang)
+
+def em_template(lang):
+    ph = lambda x: f'<span style="color:#d9480f;font-weight:700">[{x}]</span>'
+    win = em_win(lang, [("", f'<span style="color:#7d8596">{L(lang, "Subject", "Temat", "Betreff")}:</span> <b>Reminder: {ph("topic")}</b>'),
+        ("", f"Hello {ph('Name')},"),
+        ("", f"I hope you are well. I am following up on my email from {ph('day')}. Could you let me know {ph('what you need')} by {ph('date')}?"),
+        ("", "If you have already sent it, please ignore this message."),
+        ("", f"Thank you.<br>Kind regards,<br>{ph('Your name')}")], 720)
+    tips = [L(lang, "Replace every [bracket] with your own words.", "Zastąp każdy [nawias] własnymi słowami.", "Ersetzen Sie jede [Klammer] durch Ihre Worte."),
+            L(lang, "One clear request, with a date.", "Jedna jasna prośba, z terminem.", "Eine klare Bitte, mit Datum."),
+            L(lang, "Give an easy way out: “please ignore this message”.", "Zostaw wygodne wyjście: „please ignore this message”.", "Lassen Sie einen Ausweg: „please ignore this message“.")]
+    leg = "".join(f'<div class="card" style="padding:14px 18px;font:600 20px/1.4 Inter">{x}</div>' for x in tips)
+    inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:12px">{leg}</div></div>'
+    return frame(em_kicker(lang), L(lang, "Template: a friendly reminder", "Wzór: uprzejme przypomnienie", "Vorlage: eine freundliche Erinnerung"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -644,4 +694,5 @@ FIGS = {
   "excel-conditional-formatting-beginners": [("low-scores", c_low), ("bars-and-scales", c_visuals), ("whole-row", c_row), ("blank-cells", c_blank)],
   "pivot-table-excel-step-by-step": [("tidy-list", pv_prepare), ("rows-values", pv_build), ("columns", pv_columns), ("refresh", pv_refresh)],
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
+  "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
 }
