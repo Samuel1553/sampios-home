@@ -230,7 +230,7 @@
     @media (max-width:760px) { .spot-card.house { grid-template-columns:1fr; } }
     @media (prefers-reduced-motion:reduce) { .house::after, .house .spot-go, .house small, .house-art, .house-mega { animation:none; } }
     .adv-cta { text-align:center; margin-top:18px; font-size:14px; color:var(--muted); }
-    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; display:flex; flex-wrap:wrap; align-items:center; gap:2px 16px; } nav a, .prod-dd { margin-left:0; } .prod-panel { min-width:min(280px, calc(100vw - 32px)); } }
+    @media (max-width:600px) { header { flex-wrap:wrap; gap:8px; padding:12px 16px; } nav { width:100%; display:flex; flex-wrap:wrap; align-items:center; gap:2px 16px; } nav a, header nav .prod-dd { margin-left:0; } .prod-panel { min-width:min(280px, calc(100vw - 32px)); } }
     @media (max-width:760px) { .spot-card { grid-template-columns:1fr; } .partner-grid { grid-template-columns:1fr; } }
     @media (max-width:760px) { .contact-form .two, .field-row { grid-template-columns:1fr; flex-direction:column; } }
     .home-guides { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
@@ -250,7 +250,7 @@
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="#p-faceless-video">Sampios Faceless Video</a><a href="#p-minilearning">Sampios MiniLearning Suite</a><a href="#p-tutor">Sampios Tutor Companion</a><a href="#p-e-loyalty">Sampios e-Loyalty Card</a><a href="#p-receipt-vault">Sampios Receipt Vault</a><a href="#p-revenue-leak">Revenue Leak Calculator</a><a href="#p-business-leak">Sampios Business Leak Calculator</a><a class="all" href="#products" data-t>All products</a></div></details><details class="prod-dd guides-dd"><summary><span data-t>Free Guides</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/guides/xlookup-excel-examples.html" data-href-pl="/pl/poradniki/x-wyszukaj-excel-przyklady.html" data-href-de="/de/ratgeber/xverweis-excel-beispiele.html" data-t>XLOOKUP in Excel</a><a href="/guides/excel-time-saving-features.html" data-href-pl="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html" data-href-de="/de/ratgeber/excel-zeitsparende-funktionen.html" data-t>7 time-saving Excel features</a><a href="/guides/track-employee-training-excel.html" data-href-pl="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html" data-href-de="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html" data-t>Track employee training in Excel</a><a href="/guides/percentages-discounts-made-simple.html" data-href-pl="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html" data-href-de="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html" data-t>Percentages and discounts made simple</a><a href="/guides/common-english-mistakes.html" data-href-pl="/pl/poradniki/czeste-bledy-w-angielskim.html" data-href-de="/de/ratgeber/haeufige-englisch-fehler.html" data-t>5 common English mistakes</a><a href="/guides/articulate-storyline-basics.html" data-href-pl="/pl/poradniki/articulate-storyline-podstawy.html" data-href-de="/de/ratgeber/articulate-storyline-grundlagen.html" data-t>Articulate Storyline basics</a><a href="/guides/simple-lms-small-team.html" data-href-pl="/pl/poradniki/proste-lms-dla-malej-firmy.html" data-href-de="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html" data-t>A simple LMS for a small team</a><a href="/guides/private-tutor-admin.html" data-href-pl="/pl/poradniki/administracja-korepetytora.html" data-href-de="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html" data-t>Admin tips for private tutors</a><a href="/guides/faceless-youtube-shorts.html" data-href-pl="/pl/poradniki/filmy-faceless-youtube-shorts.html" data-href-de="/de/ratgeber/faceless-youtube-shorts-erstellen.html" data-t>Faceless YouTube Shorts</a><a href="/guides/health-tip-shorts-responsibly.html" data-href-pl="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html" data-href-de="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html" data-t>Health-tip Shorts, made responsibly</a><a class="all" href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>All free guides</a></div></details><a href="#about" data-t>About</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
+    <nav><a class="home-link" href="/" data-t>Home</a><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html" data-t>Monetary Cost of Delayed Responses to your Business</a><a class="all" href="#products" data-t>All products</a></div></details><details class="prod-dd guides-dd"><summary><span data-t>Free Guides</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/guides/xlookup-excel-examples.html" data-href-pl="/pl/poradniki/x-wyszukaj-excel-przyklady.html" data-href-de="/de/ratgeber/xverweis-excel-beispiele.html" data-t>XLOOKUP in Excel</a><a href="/guides/excel-time-saving-features.html" data-href-pl="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html" data-href-de="/de/ratgeber/excel-zeitsparende-funktionen.html" data-t>7 time-saving Excel features</a><a href="/guides/track-employee-training-excel.html" data-href-pl="/pl/poradniki/ewidencja-szkolen-pracownikow-excel.html" data-href-de="/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html" data-t>Track employee training in Excel</a><a href="/guides/percentages-discounts-made-simple.html" data-href-pl="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html" data-href-de="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html" data-t>Percentages and discounts made simple</a><a href="/guides/common-english-mistakes.html" data-href-pl="/pl/poradniki/czeste-bledy-w-angielskim.html" data-href-de="/de/ratgeber/haeufige-englisch-fehler.html" data-t>5 common English mistakes</a><a href="/guides/articulate-storyline-basics.html" data-href-pl="/pl/poradniki/articulate-storyline-podstawy.html" data-href-de="/de/ratgeber/articulate-storyline-grundlagen.html" data-t>Articulate Storyline basics</a><a href="/guides/simple-lms-small-team.html" data-href-pl="/pl/poradniki/proste-lms-dla-malej-firmy.html" data-href-de="/de/ratgeber/einfaches-lms-fuer-kleine-teams.html" data-t>A simple LMS for a small team</a><a href="/guides/private-tutor-admin.html" data-href-pl="/pl/poradniki/administracja-korepetytora.html" data-href-de="/de/ratgeber/verwaltung-fuer-nachhilfelehrer.html" data-t>Admin tips for private tutors</a><a href="/guides/faceless-youtube-shorts.html" data-href-pl="/pl/poradniki/filmy-faceless-youtube-shorts.html" data-href-de="/de/ratgeber/faceless-youtube-shorts-erstellen.html" data-t>Faceless YouTube Shorts</a><a href="/guides/health-tip-shorts-responsibly.html" data-href-pl="/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html" data-href-de="/de/ratgeber/gesundheits-shorts-verantwortungsvoll.html" data-t>Health-tip Shorts, made responsibly</a><a class="all" href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>All free guides</a></div></details><details class="prod-dd"><summary><span data-t>Training</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/training-excel.html" data-t>Excel</a><a href="/training-storyline.html" data-t>Articulate Storyline</a><a href="/training-english.html" data-t>English</a><a href="/training-maths.html" data-t>Mathematics</a><a href="/training-physics.html" data-t>Physics</a><a href="/training.html#companies" data-t>Training for companies</a><a href="/training.html#signup" data-t>Sign up for training</a><a class="all" href="/training.html" data-t>All training</a></div></details><a href="#about" data-t>About</a><a href="/advertise.html" data-t>Advertise</a><a href="#contact" data-t>Contact</a></nav>
   </header>
   <aside class="offer" id="offer" data-ends="2027-01-03T22:59:00Z" hidden>
     <p><b data-t>Year-End Sale until 3 January</b> · <span data-t>80% off advertising with code <b>SAMPIONS80</b></span> · <span data-t>50% off your first Faceless Video App payment with code <b>SAMPIONS50</b></span> <a href="/advertise.html#book" data-t>Book an ad →</a></p>
@@ -289,9 +289,10 @@
             <li data-t>Natural AI voices, pictures and captions</li>
             <li data-t>Moving and talking scenes, and your own style</li>
             <li data-t>Long 8–15 minute YouTube videos with chapters</li>
+            <li data-t><b>New:</b> one click turns your video into Polish and German versions</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://video.sampios.com/" data-t>Open the app</a>
+            <a class="button" href="https://video.sampios.com/" data-t target="_blank" rel="noopener">Open the app</a>
             <a class="button ghost" href="https://video.sampios.com/#pricing" data-t>See prices</a>
           </div>
         </div>
@@ -311,7 +312,7 @@
             <li data-t>AI scripts and text-to-video for learning content</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://learn.sampios.com/" data-t>Open the app</a>
+            <a class="button" href="https://learn.sampios.com/" data-t target="_blank" rel="noopener">Open the app</a>
           </div>
           <form class="inline-form" name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="early-access">
@@ -340,7 +341,7 @@
             <li data-t>Progress notes and parent reports</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://tutor.sampios.com/" data-t>Open Tutor Companion</a>
+            <a class="button" href="https://tutor.sampios.com/" data-t target="_blank" rel="noopener">Open Tutor Companion</a>
           </div>
         </div>
         <div class="product" id="p-e-loyalty">
@@ -357,9 +358,11 @@
             <li data-t>Printable QR poster for your till</li>
             <li data-t>Staff add stamps with a short PIN</li>
             <li data-t>See your regulars and who has stopped coming</li>
+            <li data-t><b>New:</b> automatic "We miss you" emails bring lost customers back</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://stamps.sampios.com/" data-t>Open Sampios e-Loyalty Card</a>
+            <a class="button" href="https://stamps.sampios.com/" data-t target="_blank" rel="noopener">Open Sampios e-Loyalty Card</a>
+            <a class="button ghost" href="https://play.google.com/store/apps/details?id=com.sampios.eloyalty" rel="noopener" data-t>Android app (early access)</a>
             <a class="button ghost" href="/stamps.html" data-t>About the app</a>
           </div>
         </div>
@@ -374,41 +377,44 @@
             <li data-t>KSeF invoices and bank statement checks</li>
           </ul>
           <div class="row">
-            <a class="button" href="https://vault.sampios.com/app/" data-t>Open Sampios Receipt Vault</a>
+            <a class="button" href="https://vault.sampios.com/app/" data-t target="_blank" rel="noopener">Open Sampios Receipt Vault</a>
+            <a class="button ghost" href="https://vault.sampios.com/#install" data-t>Install on Android</a>
             <a class="button ghost" href="/receipt-vault.html" data-t>About the app</a>
+          </div>
+        </div>
+        <div class="product" id="p-business-assistant">
+          <img class="thumb" src="/img/products/product-lead-recovery--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
+          <span class="tag live" data-t>Service</span>
+          <h3>Sampios Business Assistant</h3>
+          <p data-t>Every enquiry from your website or email gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call.</p>
+          <ul>
+            <li data-t>Replies in about a minute, day or night</li>
+            <li data-t>Follow-ups on day 3 and day 7</li>
+            <li data-t>Phone alerts and a Monday summary</li>
+          </ul>
+          <p class="small" data-t>Free first step: the Sampios Business Leak Calculator shows where your business loses money each year and which leak to fix first.</p>
+          <div class="row">
+            <a class="button" href="/business-assistant.html" data-t>How it works</a>
+            <a class="button ghost" href="/business-leak-check.html" data-t>Free leak check</a>
           </div>
         </div>
         <div class="product" id="p-revenue-leak">
           <div class="pmedia">
-            <figure class="pm"><img src="/img/products/revenue-leak--overview--en.webp" data-lsrc="/img/products/revenue-leak--overview--{l}.webp" alt="Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies" data-ta="alt" width="1200" height="750" decoding="async"></figure>
+            <figure class="pm"><img src="/img/products/revenue-leak--overview--en.webp" data-lsrc="/img/products/revenue-leak--overview--{l}.webp" alt="Monetary Cost of Delayed Responses to your Business: the monthly and yearly revenue lost to delayed replies" data-ta="alt" width="1200" height="750" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/revenue-leak--demo1--en.webp" data-lsrc="/img/products/revenue-leak--demo1--{l}.webp" alt="Demo: enter three numbers and see the result" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
             <figure class="pm"><img src="/img/products/revenue-leak--demo2--en.webp" data-lsrc="/img/products/revenue-leak--demo2--{l}.webp" alt="Demo: three simple fixes to reply faster" data-ta="alt" width="1200" height="750" loading="lazy" decoding="async"></figure>
-            <div class="pm-tabs" role="group" aria-label="Revenue Leak Calculator"><button type="button" data-t>Overview</button><button type="button" data-t>Three numbers</button><button type="button" data-t>Three fixes</button></div>
+            <div class="pm-tabs" role="group" aria-label="Monetary Cost of Delayed Responses to your Business"><button type="button" data-t>Overview</button><button type="button" data-t>Three numbers</button><button type="button" data-t>Three fixes</button></div>
           </div>
           <span class="tag live" data-t>Free tool</span>
-          <h3>Revenue Leak Calculator</h3>
-          <p data-t>See how much revenue slow replies to enquiries cost a local business each month. Three numbers, one minute.</p>
+          <h3 data-t>Monetary Cost of Delayed Responses to your Business</h3>
+          <p data-t>A one-minute check of one leak: how much revenue delayed replies to enquiries cost you each month. For all five leaks, use the Sampios Business Leak Calculator.</p>
           <ul>
             <li data-t>Monthly and yearly revenue leak</li>
-            <li data-t>Customers lost to slower replies</li>
+            <li data-t>Customers lost to delayed replies</li>
             <li data-t>Three simple fixes to close the gap</li>
           </ul>
           <div class="row">
             <a class="button" href="/revenue-leak-check.html" data-t>Open the calculator</a>
-          </div>
-        </div>
-        <div class="product" id="p-business-leak">
-          <img class="thumb" src="/img/products/product-business-leak--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
-          <span class="tag live" data-t>Free tool</span>
-          <h3>Sampios Business Leak Calculator</h3>
-          <p data-t>Find where your business loses money each year: missed enquiries, unbilled work, unpaid invoices, admin and rework.</p>
-          <ul>
-            <li data-t>Yearly leak and share of turnover</li>
-            <li data-t>Your biggest leak, ranked</li>
-            <li data-t>Breakdown sent to your inbox</li>
-          </ul>
-          <div class="row">
-            <a class="button" href="/business-leak-check.html" data-t>Open the calculator</a>
           </div>
         </div>
       </div>
@@ -423,7 +429,7 @@
           <p data-t>That is why I created Sampios MiniLearning Suite: a simple, affordable training solution for startups, small businesses and departmental teams.</p>
           <p data-t>Whether you are growing a small team or managing training inside a larger organisation, it can be tailored to your needs. I built it drawing on experience of managing enterprise LMS ecosystems supporting 50,000+ learners.</p>
           <div class="row">
-            <a class="button" href="https://learn.sampios.com/" data-t>Try the app</a>
+            <a class="button" href="https://learn.sampios.com/" data-t target="_blank" rel="noopener">Try the app</a>
             <a class="button ghost" href="/?topic=MiniLearning%20Suite#contact" data-t>Request a demo</a>
           </div>
           <a class="linkedin" href="https://www.linkedin.com/in/samuel-sule-9854906a" target="_blank" rel="noopener" data-t>Or message me on LinkedIn</a>
@@ -451,7 +457,7 @@
           <p data-t>Sampios Tutor Companion puts everything a private tutor or small tutoring business needs in one calm place: every learner, your week, who has paid, and what to work on next.</p>
           <p data-t>It is made for private tutors and small tutoring businesses: quick to use between lessons, and clear enough to share with parents.</p>
           <div class="row">
-            <a class="button" href="https://tutor.sampios.com/" data-t>Try Tutor Companion</a>
+            <a class="button" href="https://tutor.sampios.com/" data-t target="_blank" rel="noopener">Try Tutor Companion</a>
             <a class="button ghost" href="/?topic=Tutor%20Companion#contact" data-t>Ask a question</a>
           </div>
         </div>
@@ -477,25 +483,25 @@
         <a class="home-guide" href="/guides/excel-time-saving-features.html" data-href-pl="/pl/poradniki/excel-funkcje-oszczedzajace-czas.html" data-href-de="/de/ratgeber/excel-zeitsparende-funktionen.html">
           <img src="/guides/img/excel-time-saving-features--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag" data-t>Excel coaching</span>
-          <h3 data-t>7 Excel features that save time every day, with the steps</h3>
+          <h3 data-t>7 Excel tricks that save you time every day</h3>
           <span class="more" data-t>Read the guide →</span>
         </a>
         <a class="home-guide" href="/guides/common-english-mistakes.html" data-href-pl="/pl/poradniki/czeste-bledy-w-angielskim.html" data-href-de="/de/ratgeber/haeufige-englisch-fehler.html">
           <img src="/guides/img/common-english-mistakes--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag" data-t>English coaching</span>
-          <h3 data-t>5 common English mistakes and how to fix them</h3>
+          <h3 data-t>5 common English mistakes even good speakers make</h3>
           <span class="more" data-t>Read the guide →</span>
         </a>
         <a class="home-guide" href="/guides/percentages-discounts-made-simple.html" data-href-pl="/pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html" data-href-de="/de/ratgeber/prozente-und-rabatte-einfach-erklaert.html">
           <img src="/guides/img/percentages-discounts-made-simple--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag" data-t>Maths coaching</span>
-          <h3 data-t>Percentages made simple: discounts, increases and how to check a price</h3>
+          <h3 data-t>Percentages made simple: is that discount a good deal?</h3>
           <span class="more" data-t>Read the guide →</span>
         </a>
         <a class="home-guide" href="/guides/articulate-storyline-basics.html" data-href-pl="/pl/poradniki/articulate-storyline-podstawy.html" data-href-de="/de/ratgeber/articulate-storyline-grundlagen.html">
           <img src="/guides/img/articulate-storyline-basics--thumb.webp" alt="" width="600" height="375" loading="lazy" decoding="async">
           <span class="tag" data-t>Storyline coaching</span>
-          <h3 data-t>Articulate Storyline basics: triggers, states and publishing to SCORM</h3>
+          <h3 data-t>Articulate Storyline: your first course in 5 steps</h3>
           <span class="more" data-t>Read the guide →</span>
         </a>
       </div>
@@ -510,6 +516,7 @@
           <h3 data-t>Who we are</h3>
           <p data-t>Sampios is a small independent company based in Warsaw, Poland, run by Dr Samuel Sule (Sampios Freelancing). We build simple, practical tools for creators, trainers and tutors, and we coach Excel, Articulate Storyline, English, Mathematics and Physics online and on site.</p>
           <p data-t>Our products grow out of real work. Samuel has spent years in learning and development, including managing enterprise LMS ecosystems supporting 50,000+ learners, and builds each tool to solve a problem he has seen first-hand.</p>
+          <p><a class="button ghost" href="/training.html" data-t>See training and courses →</a></p>
         </div>
         <div>
           <h3 data-t>Vision</h3>
@@ -556,8 +563,10 @@
             <option value="Tutor Companion">Tutor Companion</option>
             <option value="Sampios e-Loyalty Card">Sampios e-Loyalty Card</option>
             <option value="Sampios Receipt Vault">Sampios Receipt Vault</option>
+            <option value="Business Assistant">Business Assistant</option>
             <option value="Business Leak Calculator">Business Leak Calculator</option>
-            <option value="Revenue Leak Calculator">Revenue Leak Calculator</option>
+            <option value="Cost of Delayed Responses">Cost of Delayed Responses</option>
+            <option value="Training" data-t>Training</option>
             <option value="Partnership" data-t>Partnership</option>
             <option value="Something else" data-t>Something else</option>
           </select>
@@ -571,7 +580,7 @@
   </main>
 
   <footer>
-    <p><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/pl/poradniki/" data-t>Poradniki (PL)</a> · <a href="/de/ratgeber/" lang="de">Ratgeber (DE)</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="https://video.sampios.com/terms.html" data-t>Terms</a> · <a href="/website-privacy.html" data-t>Website privacy</a> · <a href="https://video.sampios.com/privacy.html" data-t>App privacy</a></p>
+    <p><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/pl/poradniki/" data-t>Poradniki (PL)</a> · <a href="/de/ratgeber/" lang="de">Ratgeber (DE)</a> · <a href="/training.html" data-t>Training</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="https://video.sampios.com/terms.html" data-t>Terms</a> · <a href="/website-privacy.html" data-t>Website privacy</a> · <a href="https://video.sampios.com/privacy.html" data-t>App privacy</a></p>
     <p>© 2026 Sampios</p>
   </footer>
   <script src="/i18n.js" defer></script>

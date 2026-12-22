@@ -5,4 +5,70 @@
 /learn         https://learn.sampios.com/              301
 /tutor         https://tutor.sampios.com/              301
 /operational-leak-check.html  /business-leak-check.html  301
+/training     /training.html             301!
+/szkolenia    /training.html?lang=pl     301
+/schulungen   /training.html?lang=de     301
 /tools/*  /404  404
+
+# Business Lead Recovery was renamed Sampios Business Assistant (21 Dec 2026).
+/lead-recovery.html  /business-assistant.html  301
+/lead-recovery       /business-assistant.html  301
+
+# One address per page (22 Dec 2026): Google was listing some pages twice,
+# with and without .html, which splits their ranking. These send the short
+# address to the .html page (the canonical one). The ! makes the rule apply
+# even though Netlify could also serve the page at the short address.
+/advertise                                                 /advertise.html                                                 301!
+/business-assistant                                        /business-assistant.html                                        301!
+/business-leak-check                                       /business-leak-check.html                                       301!
+/receipt-vault                                             /receipt-vault.html                                             301!
+/revenue-leak-check                                        /revenue-leak-check.html                                        301!
+/stamps                                                    /stamps.html                                                    301!
+/training-english                                          /training-english.html                                          301!
+/training-excel                                            /training-excel.html                                            301!
+/training-maths                                            /training-maths.html                                            301!
+/training-physics                                          /training-physics.html                                          301!
+/training-storyline                                        /training-storyline.html                                        301!
+/website-privacy                                           /website-privacy.html                                           301!
+/guides/articulate-storyline-basics                        /guides/articulate-storyline-basics.html                        301!
+/guides/common-english-mistakes                            /guides/common-english-mistakes.html                            301!
+/guides/excel-conditional-formatting-beginners             /guides/excel-conditional-formatting-beginners.html             301!
+/guides/excel-time-saving-features                         /guides/excel-time-saving-features.html                         301!
+/guides/faceless-youtube-shorts                            /guides/faceless-youtube-shorts.html                            301!
+/guides/health-tip-shorts-responsibly                      /guides/health-tip-shorts-responsibly.html                      301!
+/guides/percentages-discounts-made-simple                  /guides/percentages-discounts-made-simple.html                  301!
+/guides/pivot-table-excel-step-by-step                     /guides/pivot-table-excel-step-by-step.html                     301!
+/guides/polite-email-english-templates                     /guides/polite-email-english-templates.html                     301!
+/guides/private-tutor-admin                                /guides/private-tutor-admin.html                                301!
+/guides/simple-lms-small-team                              /guides/simple-lms-small-team.html                              301!
+/guides/track-employee-training-excel                      /guides/track-employee-training-excel.html                      301!
+/guides/xlookup-excel-examples                             /guides/xlookup-excel-examples.html                             301!
+/pl/poradniki/administracja-korepetytora                   /pl/poradniki/administracja-korepetytora.html                   301!
+/pl/poradniki/articulate-storyline-podstawy                /pl/poradniki/articulate-storyline-podstawy.html                301!
+/pl/poradniki/czeste-bledy-w-angielskim                    /pl/poradniki/czeste-bledy-w-angielskim.html                    301!
+/pl/poradniki/ewidencja-szkolen-pracownikow-excel          /pl/poradniki/ewidencja-szkolen-pracownikow-excel.html          301!
+/pl/poradniki/excel-funkcje-oszczedzajace-czas             /pl/poradniki/excel-funkcje-oszczedzajace-czas.html             301!
+/pl/poradniki/filmy-faceless-youtube-shorts                /pl/poradniki/filmy-faceless-youtube-shorts.html                301!
+/pl/poradniki/formatowanie-warunkowe-excel                 /pl/poradniki/formatowanie-warunkowe-excel.html                 301!
+/pl/poradniki/grzeczny-mail-po-angielsku-wzory             /pl/poradniki/grzeczny-mail-po-angielsku-wzory.html             301!
+/pl/poradniki/odpowiedzialne-shorty-o-zdrowiu              /pl/poradniki/odpowiedzialne-shorty-o-zdrowiu.html              301!
+/pl/poradniki/procenty-i-rabaty-w-prostych-krokach         /pl/poradniki/procenty-i-rabaty-w-prostych-krokach.html         301!
+/pl/poradniki/proste-lms-dla-malej-firmy                   /pl/poradniki/proste-lms-dla-malej-firmy.html                   301!
+/pl/poradniki/tabela-przestawna-excel-krok-po-kroku        /pl/poradniki/tabela-przestawna-excel-krok-po-kroku.html        301!
+/pl/poradniki/x-wyszukaj-excel-przyklady                   /pl/poradniki/x-wyszukaj-excel-przyklady.html                   301!
+/de/ratgeber/articulate-storyline-grundlagen               /de/ratgeber/articulate-storyline-grundlagen.html               301!
+/de/ratgeber/bedingte-formatierung-excel                   /de/ratgeber/bedingte-formatierung-excel.html                   301!
+/de/ratgeber/einfaches-lms-fuer-kleine-teams               /de/ratgeber/einfaches-lms-fuer-kleine-teams.html               301!
+/de/ratgeber/excel-zeitsparende-funktionen                 /de/ratgeber/excel-zeitsparende-funktionen.html                 301!
+/de/ratgeber/faceless-youtube-shorts-erstellen             /de/ratgeber/faceless-youtube-shorts-erstellen.html             301!
+/de/ratgeber/gesundheits-shorts-verantwortungsvoll         /de/ratgeber/gesundheits-shorts-verantwortungsvoll.html         301!
+/de/ratgeber/haeufige-englisch-fehler                      /de/ratgeber/haeufige-englisch-fehler.html                      301!
+/de/ratgeber/hoefliche-e-mail-englisch-vorlagen            /de/ratgeber/hoefliche-e-mail-englisch-vorlagen.html            301!
+/de/ratgeber/mitarbeiterschulungen-in-excel-erfassen       /de/ratgeber/mitarbeiterschulungen-in-excel-erfassen.html       301!
+/de/ratgeber/pivottabelle-excel-schritt-fuer-schritt       /de/ratgeber/pivottabelle-excel-schritt-fuer-schritt.html       301!
+/de/ratgeber/prozente-und-rabatte-einfach-erklaert         /de/ratgeber/prozente-und-rabatte-einfach-erklaert.html         301!
+/de/ratgeber/verwaltung-fuer-nachhilfelehrer               /de/ratgeber/verwaltung-fuer-nachhilfelehrer.html               301!
+/de/ratgeber/xverweis-excel-beispiele                      /de/ratgeber/xverweis-excel-beispiele.html                      301!
+/guides/excel-if-function-explained                        /guides/excel-if-function-explained.html                        301!
+/pl/poradniki/funkcja-jezeli-excel-przyklady               /pl/poradniki/funkcja-jezeli-excel-przyklady.html               301!
+/de/ratgeber/wenn-funktion-excel-einfach-erklaert          /de/ratgeber/wenn-funktion-excel-einfach-erklaert.html          301!

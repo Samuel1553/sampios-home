@@ -29,7 +29,7 @@
         "url": "https://stamps.sampios.com/",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web browser",
-        "description": "Digital loyalty stamp cards for local businesses: customers scan a QR code and collect stamps on their phone, staff add stamps with a PIN, owners see visits and regulars on a dashboard.",
+        "description": "Digital loyalty stamp cards for local businesses: customers scan a QR code and collect stamps on their phone, staff add stamps with a PIN, owners see visits and regulars on a dashboard, and customers who stop coming get an automatic \"We miss you\" email.",
         "publisher": { "@type": "Organization", "name": "Sampios", "url": "https://sampios.com/" }
       },
       {
@@ -37,6 +37,7 @@
         "mainEntity": [
           { "@type": "Question", "name": "Do my customers need to download an app?", "acceptedAnswer": { "@type": "Answer", "text": "No. They scan the QR code with their phone camera and the card opens in their web browser. They can add it to their home screen if they like." } },
           { "@type": "Question", "name": "Can customers add stamps to their own card?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every stamp needs the staff PIN. A card can get only one stamp in a set time (60 minutes by default), and after 10 wrong PINs stamping pauses for 15 minutes." } },
+          { "@type": "Question", "name": "How do the \"We miss you\" emails work?", "acceptedAnswer": { "@type": "Answer", "text": "Every day the app looks for customers who have not visited for 30 days, gave an email address and agreed to receive offers. Each gets a friendly email with their stamps and your offer. If they still do not come, one last reminder follows 30 days later. A visit stops the emails at once, and customers can unsubscribe with one click." } },
           { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Every shop gets 14 days free, with no card needed. After that you unlock it with a one-time payment of 9.99 zł per shop. There is no subscription." } }
         ]
       }
@@ -86,15 +87,20 @@
     .faq details p{margin:10px 0 0;color:#d6dae2}
     .final{text-align:center}
     .final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+    .newbox{margin-top:22px;border:2px solid #e8590c;background:linear-gradient(135deg,rgba(232,89,12,.14),rgba(232,89,12,.03))}
+    .newbox h3{font-size:22px}.newbox .tag{color:#e8590c;font-size:13px;margin-bottom:6px}
+    .newbox ul li{margin:0 0 6px}.hero-new{display:inline-block;margin:0 0 14px;padding:6px 12px;border-radius:999px;border:1px solid #e8590c;color:#e8590c;font-weight:700;font-size:14px;text-decoration:none}
+    .soonbox{margin-top:14px;border:1px dashed #6b4a1f}.soonbox .tag{color:var(--accent-2);font-size:13px;margin-bottom:6px}
     @media(max-width:900px){.s-hero{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.uses,.guide{grid-template-columns:1fr}.checks{grid-template-columns:1fr}}
   </style>
   <link rel="stylesheet" href="/theme.css">
   <script src="/theme.js"></script>
+  <script src="/dropdown.js" defer></script>
 </head>
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><a href="/#products" data-t>Products</a><a href="https://stamps.sampios.com/" data-t>Open the app</a><a href="/?topic=Sampios%20e-Loyalty%20Card#contact" data-t>Contact</a></nav>
+    <nav><a class="home-link" href="/" data-t>Home</a><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html" data-t>Monetary Cost of Delayed Responses to your Business</a><a class="all" href="/#products" data-t>All products</a></div></details><a href="/training.html" data-t>Training</a><a href="https://stamps.sampios.com/" data-t target="_blank" rel="noopener">Open the app</a><a href="/?topic=Sampios%20e-Loyalty%20Card#contact" data-t>Contact</a></nav>
   </header>
 
   <main>
@@ -111,13 +117,15 @@
     <div class="s-hero">
       <div>
         <p class="eyebrow">Sampios e-Loyalty Card</p>
+        <a class="hero-new" href="#winback" data-t>New: automatic emails that bring customers back</a>
         <h1 data-t>Digital loyalty stamp cards for local businesses</h1>
         <p class="lead" data-t>Replace paper stamp cards that customers lose. Customers scan a QR code and get a card on their phone, staff add a stamp with a short PIN, and you finally see who your regular customers are.</p>
         <div class="row">
-          <a class="button" href="https://stamps.sampios.com/" data-t>Open Sampios e-Loyalty Card</a>
+          <a class="button" href="https://stamps.sampios.com/" data-t target="_blank" rel="noopener">Open Sampios e-Loyalty Card</a>
+          <a class="button ghost" href="https://play.google.com/store/apps/details?id=com.sampios.eloyalty" rel="noopener" data-t>Android app (early access)</a>
           <a class="button ghost" href="/?topic=Sampios%20e-Loyalty%20Card#contact" data-t>Request a demo</a>
         </div>
-        <p class="small" data-t>No app to download. Works on any smartphone. English and Polish.</p>
+        <p class="small" data-t>No app to download. Works on any smartphone. English, Polish and German.</p>
       </div>
       <div class="phone" aria-hidden="true">
         <div class="shop">Kawiarnia Demo</div>
@@ -138,6 +146,24 @@
         <li data-t><b>Staff add a stamp</b> at each visit by typing a short PIN on the customer's phone.</li>
         <li data-t><b>Give the reward</b> when the card is full, and follow visits on your dashboard.</li>
       </ol>
+      <div class="card newbox" id="winback">
+        <p class="tag" data-t>New</p>
+        <h3 data-t>A customer stopped coming? The app invites them back for you.</h3>
+        <p data-t>When a customer has not visited for 30 days, Sampios e-Loyalty Card sends them a friendly "We miss you" email in your shop's name. It shows the stamps they already have and your offer, so coming back feels worth it. It runs by itself every day.</p>
+        <ul>
+          <li data-t><b>Their progress, in the email:</b> "You have 7 of 10 stamps." A reward that is close is a strong reason to return.</li>
+          <li data-t><b>Your own offer:</b> add a short line such as "Double stamps this week", and see a preview of the email before you save.</li>
+          <li data-t><b>Never too many emails:</b> at most 2 reminders per absence, 30 days apart. The second one is the last.</li>
+          <li data-t><b>Stops when they come back:</b> any visit, stamp or reward ends the reminders straight away.</li>
+          <li data-t><b>Respectful by design:</b> only customers who gave an email and agreed to receive offers get it, and every email has a one-click unsubscribe link.</li>
+        </ul>
+        <p class="small" data-t>On by default for new shops. Switch it off or change your offer any time in <b>Settings</b>. Your Customers list shows when each customer was last emailed.</p>
+      </div>
+      <div class="card soonbox">
+        <p class="tag" data-t>New</p>
+        <h3 data-t>Save the card to Google Wallet</h3>
+        <p data-t>On Android phones, customers tap <b>Add to Google Wallet</b> on their card and keep it in their phone's wallet, next to their bank and boarding cards. New stamps show up there by themselves.</p>
+      </div>
     </section>
 
     <section id="uses">
@@ -164,9 +190,11 @@
         <li data-t><b>Your own reward</b> and number of stamps (from 3 to 20). Change them any time.</li>
         <li data-t><b>Simple dashboard:</b> customers, stamps in the last 7 days, rewards given and stamps per day.</li>
         <li data-t><b>See who has stopped coming:</b> customers not seen for 30 days are marked.</li>
+        <li data-t><b>New: "We miss you" emails</b> invite those customers back automatically, at most 2 per absence.</li>
+        <li data-t><b>New: Google Wallet.</b> On Android, customers keep their card in their phone's wallet, and new stamps show up there by themselves.</li>
         <li data-t><b>Customer list</b> you can download, showing who agreed to receive offers.</li>
         <li data-t><b>Delete a customer</b> in one click when they ask.</li>
-        <li data-t><b>English and Polish</b> for you, your staff and your customers.</li>
+        <li data-t><b>English, Polish and German</b> for you, your staff and your customers.</li>
       </ul>
     </section>
 
@@ -182,6 +210,7 @@
             <li data-t>Enter your shop name, your reward, the number of stamps and a staff PIN of 4 to 6 digits.</li>
             <li data-t>Open the <b>QR poster</b> tab, print the poster and place it where customers pay.</li>
             <li data-t>In <b>Settings</b>, choose the minimum time between stamps (60 minutes is a good start).</li>
+            <li data-t>In <b>Settings</b>, keep <b>"We miss you" emails</b> on and add a short offer for customers who stop coming.</li>
             <li data-t>Check <b>Overview</b> and <b>Customers</b> to see visits, rewards and who has not come back.</li>
           </ol>
         </div>
@@ -203,6 +232,7 @@
             <li data-t>Point your phone camera at the shop's QR poster and open the link.</li>
             <li data-t>Type your first name and tap <b>Get my card</b>. Phone or email is optional.</li>
             <li data-t>Show your card at each visit so the staff can add a stamp.</li>
+            <li data-t>Android: tap <b>Add to Google Wallet</b> on your card to keep it in your phone's wallet.</li>
             <li data-t>Android (Chrome): tap <b>⋮</b> then <b>Add to home screen</b>.</li>
             <li data-t>iPhone (Safari): tap <b>Share</b> then <b>Add to Home Screen</b>.</li>
           </ol>
@@ -232,14 +262,16 @@
       <details><summary data-t>What customer data is stored?</summary><p data-t>A first name, an optional phone number or email, whether they agreed to receive offers, and their stamps and visit dates. The data is stored in the European Union. The shop owns its customer list and can delete any customer.</p></details>
       <details><summary data-t>Can I change my reward or the number of stamps?</summary><p data-t>Yes. Open <b>Settings</b> on your dashboard. You can change the shop name, reward, number of stamps, time between stamps and the staff PIN.</p></details>
       <details><summary data-t>I have more than one shop. Can I use it?</summary><p data-t>Right now each account has one shop. For more branches, contact us and we will help you set it up.</p></details>
-      <details><summary data-t>Which languages does it support?</summary><p data-t>English and Polish. Each person can switch language with one tap.</p></details>
+      <details><summary data-t>How do the "We miss you" emails work?</summary><p data-t>Every day the app looks for customers who have not visited for 30 days, gave an email address and agreed to receive offers. Each gets a friendly email with their stamps and your offer. If they still do not come, one last reminder follows 30 days later. A visit stops the emails at once, and customers can unsubscribe with one click. Emails stop after 180 days without a visit.</p></details>
+      <details><summary data-t>Can customers save their card to Google Wallet?</summary><p data-t>Yes, on Android phones. Customers tap <b>Add to Google Wallet</b> on their card, and new stamps show up there by themselves. On iPhone, they can add the card to their home screen instead.</p></details>
+      <details><summary data-t>Which languages does it support?</summary><p data-t>English, Polish and German. Each person can switch language with one tap.</p></details>
     </section>
 
     <section id="start" class="final">
       <h2 data-t>Ready to replace your paper cards?</h2>
       <p class="muted" data-t>Set up your shop in five minutes, or ask us to help you with a short demo.</p>
       <div class="row">
-        <a class="button" href="https://stamps.sampios.com/" data-t>Open Sampios e-Loyalty Card</a>
+        <a class="button" href="https://stamps.sampios.com/" data-t target="_blank" rel="noopener">Open Sampios e-Loyalty Card</a>
         <a class="button ghost" href="/?topic=Sampios%20e-Loyalty%20Card#contact" data-t>Request a demo</a>
       </div>
     </section>

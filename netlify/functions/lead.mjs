@@ -13,7 +13,8 @@ const SECTORS = ["professional services", "manufacturing", "logistics", "retail"
   "construction and trades", "health and beauty", "education and training", "other"];
 const BANDS = ["under_250k", "250k_1m", "1m_5m", "5m_plus"];
 const CATEGORIES = ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"];
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+// No spaces, no double or trailing dots, a real-looking domain (catches "gmail.com.").
+const EMAIL = /^[^\s@.]+(\.[^\s@.]+)*@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i;
 
 const pick = (v, list, fallback) => (list.includes(v) ? v : fallback);
 const num = (v, max) => {

@@ -8,6 +8,198 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Free first step: the Sampios Business Leak Calculator shows where your business loses money each year and which leak to fix first.": {
+  "pl": "Darmowy pierwszy krok: Sampios Business Leak Calculator pokazuje, gdzie Twoja firma traci pieniądze w ciągu roku i który wyciek naprawić najpierw.",
+  "de": "Kostenloser erster Schritt: Der Sampios Business Leak Calculator zeigt, wo Ihr Unternehmen jedes Jahr Geld verliert und welches Leck Sie zuerst beheben sollten."
+ },
+ "Free leak check": {
+  "pl": "Darmowy test wycieków",
+  "de": "Kostenloser Leck-Check"
+ },
+ "Every enquiry answered in under a minute. Even at night.": {
+  "pl": "Odpowiedź na każde zapytanie w niecałą minutę. Nawet w nocy.",
+  "de": "Jede Anfrage in unter einer Minute beantwortet. Auch nachts."
+ },
+ "Sampios Business Assistant replies to new enquiries for you, follows up politely by itself, and tells you the moment a lead is worth a call. You win the customers who would otherwise go to a faster competitor.": {
+  "pl": "Sampios Business Assistant odpowiada za Ciebie na nowe zapytania, sam uprzejmie przypomina się klientom i daje Ci znać, gdy warto zadzwonić. Zdobywasz klientów, którzy inaczej trafiliby do szybszej konkurencji.",
+  "de": "Sampios Business Assistant beantwortet neue Anfragen für Sie, fasst von selbst freundlich nach und sagt Ihnen sofort, wenn sich ein Anruf lohnt. So gewinnen Sie die Kunden, die sonst zu einem schnelleren Mitbewerber gehen würden."
+ },
+ "A done-for-you service, set up in your own website form, email and calendar.": {
+  "pl": "Usługa w pełni po naszej stronie, skonfigurowana w Twoim formularzu na stronie, poczcie i kalendarzu.",
+  "de": "Ein Rundum-Service, eingerichtet in Ihrem eigenen Website-Formular, E-Mail-Postfach und Kalender."
+ },
+ "See what delayed replies cost you": {
+  "pl": "Zobacz, ile kosztują Cię opóźnione odpowiedzi",
+  "de": "Sehen Sie, was verspätete Antworten Sie kosten"
+ },
+ "An enquiry arrives": {
+  "pl": "Przychodzi zapytanie",
+  "de": "Eine Anfrage kommt an"
+ },
+ "From your website form or by email, at any hour.": {
+  "pl": "Z formularza na stronie lub e-mailem, o każdej porze.",
+  "de": "Über Ihr Website-Formular oder per E-Mail, zu jeder Uhrzeit."
+ },
+ "A personal reply in about a minute": {
+  "pl": "Osobista odpowiedź w około minutę",
+  "de": "Eine persönliche Antwort in etwa einer Minute"
+ },
+ "Written for that person and their request, signed with your name, with a link to book a call.": {
+  "pl": "Napisana dla tej osoby i jej sprawy, podpisana Twoim imieniem, z linkiem do umówienia rozmowy.",
+  "de": "Für diese Person und ihr Anliegen geschrieben, mit Ihrem Namen unterschrieben und mit einem Link zur Terminbuchung."
+ },
+ "Polite follow-ups": {
+  "pl": "Uprzejme przypomnienia",
+  "de": "Freundliches Nachfassen"
+ },
+ "No reply? A short follow-up goes out on day 3 and a last one on day 7. Anyone who replies, books or says STOP hears nothing more.": {
+  "pl": "Brak odpowiedzi? Krótkie przypomnienie wychodzi 3. dnia, a ostatnie 7. dnia. Kto odpowie, umówi się lub napisze STOP, nie dostaje już nic więcej.",
+  "de": "Keine Antwort? Am 3. Tag geht eine kurze Nachfrage raus, am 7. Tag eine letzte. Wer antwortet, bucht oder STOP schreibt, hört nichts mehr."
+ },
+ "An alert on your phone": {
+  "pl": "Powiadomienie na telefon",
+  "de": "Eine Meldung auf Ihr Handy"
+ },
+ "For your most promising leads, and the moment someone clicks your booking link or replies.": {
+  "pl": "O najbardziej obiecujących klientach i w chwili, gdy ktoś kliknie link do rezerwacji lub odpowie.",
+  "de": "Für Ihre vielversprechendsten Interessenten und sobald jemand Ihren Buchungslink anklickt oder antwortet."
+ },
+ "Every lead in one list": {
+  "pl": "Wszystkie zapytania na jednej liście",
+  "de": "Alle Interessenten in einer Liste"
+ },
+ "A simple spreadsheet you own: who they are, what they asked and where they are in the follow-up.": {
+  "pl": "Prosty arkusz, który należy do Ciebie: kto pisał, o co pytał i na jakim jest etapie.",
+  "de": "Eine einfache Tabelle, die Ihnen gehört: wer es ist, was gefragt wurde und wo die Person im Nachfassen steht."
+ },
+ "A Monday summary": {
+  "pl": "Poniedziałkowe podsumowanie",
+  "de": "Eine Montags-Zusammenfassung"
+ },
+ "A short email each week: new leads, replies, bookings and who needs a call.": {
+  "pl": "Krótki e-mail co tydzień: nowe zapytania, odpowiedzi, rezerwacje i do kogo warto zadzwonić.",
+  "de": "Jede Woche eine kurze E-Mail: neue Anfragen, Antworten, Buchungen und wer einen Anruf braucht."
+ },
+ "Your wording, your name": {
+  "pl": "Twoje słowa, Twoje imię",
+  "de": "Ihre Worte, Ihr Name"
+ },
+ "We agree the tone and wording of the replies with you before anything goes live.": {
+  "pl": "Ton i treść odpowiedzi ustalamy z Tobą, zanim cokolwiek zostanie uruchomione.",
+  "de": "Ton und Wortlaut der Antworten stimmen wir mit Ihnen ab, bevor etwas live geht."
+ },
+ "Set up and looked after": {
+  "pl": "Konfiguracja i opieka",
+  "de": "Eingerichtet und betreut"
+ },
+ "We connect it, test it with you and keep it running. Your team does not need to learn a new system.": {
+  "pl": "Podłączamy wszystko, testujemy razem z Tobą i dbamy o działanie. Twój zespół nie musi uczyć się nowego systemu.",
+  "de": "Wir verbinden alles, testen es mit Ihnen und halten es am Laufen. Ihr Team muss kein neues System lernen."
+ },
+ "Businesses that receive enquiries by website form or email and cannot always reply quickly, for example tradespeople, clinics, tutoring and training providers, accountants, agencies and estate agents.": {
+  "pl": "Firmy, które dostają zapytania przez formularz na stronie lub e-mailem i nie zawsze mogą szybko odpowiedzieć, na przykład fachowcy, gabinety i kliniki, szkoły i firmy szkoleniowe, biura rachunkowe, agencje i biura nieruchomości.",
+  "de": "Unternehmen, die Anfragen über ein Website-Formular oder per E-Mail erhalten und nicht immer schnell antworten können, zum Beispiel Handwerker, Praxen und Kliniken, Nachhilfe- und Schulungsanbieter, Steuerbüros, Agenturen und Immobilienmakler."
+ },
+ "At least 5 new enquiries a month": {
+  "pl": "Co najmniej 5 nowych zapytań miesięcznie",
+  "de": "Mindestens 5 neue Anfragen pro Monat"
+ },
+ "Each new customer is worth a few hundred złoty or more": {
+  "pl": "Każdy nowy klient jest wart kilkaset złotych lub więcej",
+  "de": "Jeder neue Kunde ist ein paar hundert Złoty oder mehr wert"
+ },
+ "Enquiries sometimes wait until the evening or the next day for a reply": {
+  "pl": "Zapytania czasem czekają na odpowiedź do wieczora lub do następnego dnia",
+  "de": "Anfragen warten manchmal bis zum Abend oder bis zum nächsten Tag auf eine Antwort"
+ },
+ "Pilot: 3 places from January 2027": {
+  "pl": "Pilotaż: 3 miejsca od stycznia 2027",
+  "de": "Pilotphase: 3 Plätze ab Januar 2027"
+ },
+ "We are looking for three businesses to try Sampios Business Assistant for 3 months at a reduced pilot price. We measure reply times, replies and booked calls before and after, and share the results with you. No long contract.": {
+  "pl": "Szukamy trzech firm, które przez 3 miesiące wypróbują Sampios Business Assistant w obniżonej cenie pilotażowej. Mierzymy czas odpowiedzi, odpowiedzi klientów i umówione rozmowy przed i po wdrożeniu oraz dzielimy się z Tobą wynikami. Bez długiej umowy.",
+  "de": "Wir suchen drei Unternehmen, die Sampios Business Assistant 3 Monate lang zu einem reduzierten Pilotpreis testen. Wir messen Antwortzeiten, Antworten und gebuchte Gespräche vorher und nachher und teilen die Ergebnisse mit Ihnen. Kein langer Vertrag."
+ },
+ "Your customers' data": {
+  "pl": "Dane Twoich klientów",
+  "de": "Die Daten Ihrer Kunden"
+ },
+ "We only write to people who contacted you first, never to bought lists.": {
+  "pl": "Piszemy tylko do osób, które pierwsze się z Tobą skontaktowały, nigdy do kupionych list.",
+  "de": "Wir schreiben nur Menschen an, die Sie zuerst kontaktiert haben, niemals gekaufte Listen."
+ },
+ "Every email has an easy opt-out, and anyone who says STOP is never contacted again.": {
+  "pl": "Każdy e-mail ma prostą możliwość rezygnacji, a z osobą, która napisze STOP, nie kontaktujemy się już nigdy.",
+  "de": "Jede E-Mail hat eine einfache Abmeldung, und wer STOP schreibt, wird nie wieder kontaktiert."
+ },
+ "Your lead list stays in a spreadsheet you own; you can export or delete it at any time.": {
+  "pl": "Lista zapytań zostaje w arkuszu, który należy do Ciebie; możesz ją w każdej chwili wyeksportować lub usunąć.",
+  "de": "Ihre Interessentenliste bleibt in einer Tabelle, die Ihnen gehört; Sie können sie jederzeit exportieren oder löschen."
+ },
+ "We sign a data processing agreement with you before going live.": {
+  "pl": "Przed uruchomieniem podpisujemy z Tobą umowę powierzenia przetwarzania danych.",
+  "de": "Vor dem Start schließen wir mit Ihnen einen Auftragsverarbeitungsvertrag ab."
+ },
+ "Do I need to install anything?": {
+  "pl": "Czy muszę coś instalować?",
+  "de": "Muss ich etwas installieren?"
+ },
+ "No. We set it up in your existing website form, email address and booking calendar. Your team keeps working as before.": {
+  "pl": "Nie. Konfigurujemy wszystko w Twoim obecnym formularzu, adresie e-mail i kalendarzu rezerwacji. Twój zespół pracuje tak jak dotąd.",
+  "de": "Nein. Wir richten alles in Ihrem bestehenden Website-Formular, Ihrer E-Mail-Adresse und Ihrem Buchungskalender ein. Ihr Team arbeitet weiter wie bisher."
+ },
+ "Will the replies sound automatic?": {
+  "pl": "Czy odpowiedzi będą brzmiały automatycznie?",
+  "de": "Klingen die Antworten automatisch?"
+ },
+ "Each reply is written automatically for that person and what they asked, following wording and a tone you approve, and signed with your name. You can read every reply that went out.": {
+  "pl": "Każda odpowiedź jest pisana automatycznie dla tej osoby i jej pytania, zgodnie z treścią i tonem, które zatwierdzisz, i podpisana Twoim imieniem. Możesz przeczytać każdą wysłaną odpowiedź.",
+  "de": "Jede Antwort wird automatisch für diese Person und ihre Frage geschrieben, nach Wortlaut und Ton, die Sie freigeben, und mit Ihrem Namen unterschrieben. Sie können jede gesendete Antwort lesen."
+ },
+ "How long does set-up take?": {
+  "pl": "Ile trwa konfiguracja?",
+  "de": "Wie lange dauert die Einrichtung?"
+ },
+ "Usually one week: a one-hour call with you, then we connect everything and send test enquiries together before switching it on.": {
+  "pl": "Zwykle tydzień: godzinna rozmowa z Tobą, potem podłączamy wszystko i przed uruchomieniem razem wysyłamy testowe zapytania.",
+  "de": "Meist eine Woche: ein einstündiges Gespräch mit Ihnen, dann verbinden wir alles und senden vor dem Start gemeinsam Testanfragen."
+ },
+ "A one-off set-up fee and a monthly fee for running and support. The price depends on your form and volume and is agreed with you before we start. Pilot businesses pay a reduced price.": {
+  "pl": "Jednorazowa opłata za konfigurację i miesięczna opłata za działanie i wsparcie. Cena zależy od Twojego formularza i liczby zapytań i ustalamy ją z Tobą przed startem. Firmy w pilotażu płacą mniej.",
+  "de": "Eine einmalige Einrichtungsgebühr und eine monatliche Gebühr für Betrieb und Support. Der Preis hängt von Ihrem Formular und Ihrem Anfragevolumen ab und wird vor dem Start mit Ihnen vereinbart. Pilotunternehmen zahlen einen reduzierten Preis."
+ },
+ "Not sure yet? Find out what your business loses first:": {
+  "pl": "Jeszcze nie wiesz? Najpierw sprawdź, ile traci Twoja firma:",
+  "de": "Noch unsicher? Finden Sie zuerst heraus, was Ihr Unternehmen verliert:"
+ },
+ "Every enquiry from your website or email gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call.": {
+  "pl": "Każde zapytanie ze strony lub e-maila dostaje osobistą odpowiedź w około minutę, przypomnienia wychodzą same, a Ty dostajesz powiadomienie, gdy warto zadzwonić.",
+  "de": "Jede Anfrage von Ihrer Website oder per E-Mail erhält in etwa einer Minute eine persönliche Antwort, Nachfassen läuft von selbst, und Sie erhalten eine Meldung, wenn sich ein Anruf lohnt."
+ },
+ "Replies in about a minute, day or night": {
+  "pl": "Odpowiedzi w około minutę, w dzień i w nocy",
+  "de": "Antworten in etwa einer Minute, Tag und Nacht"
+ },
+ "Follow-ups on day 3 and day 7": {
+  "pl": "Przypomnienia 3. i 7. dnia",
+  "de": "Nachfassen am 3. und 7. Tag"
+ },
+ "Phone alerts and a Monday summary": {
+  "pl": "Powiadomienia na telefon i poniedziałkowe podsumowanie",
+  "de": "Handy-Meldungen und eine Montags-Zusammenfassung"
+ },
+ "Service": {
+  "pl": "Usługa",
+  "de": "Service"
+ },
+ "Business Assistant set-up": {
+  "pl": "Wdrożenie Business Assistant",
+  "de": "Einrichtung des Business Assistant"
+ },
+ "See how the Business Assistant works": {
+  "pl": "Zobacz, jak działa Business Assistant",
+  "de": "So funktioniert der Business Assistant"
+ },
  "Overview": {
   "pl": "Przegląd",
   "de": "Überblick"
@@ -104,9 +296,9 @@
   "pl": "Demo: personel wpisuje krótki PIN, aby dodać pieczątkę",
   "de": "Demo: Das Personal gibt eine kurze PIN ein, um einen Stempel hinzuzufügen"
  },
- "Revenue Leak Calculator: the monthly and yearly revenue lost to slow replies": {
-  "pl": "Revenue Leak Calculator: miesięczny i roczny przychód tracony przez wolne odpowiedzi",
-  "de": "Revenue Leak Calculator: monatlicher und jährlicher Umsatzverlust durch langsame Antworten"
+ "Monetary Cost of Delayed Responses to your Business: the monthly and yearly revenue lost to delayed replies": {
+  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy: miesięczny i roczny przychód tracony przez opóźnione odpowiedzi",
+  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen: monatlicher und jährlicher Umsatzverlust durch verspätete Antworten"
  },
  "Demo: enter three numbers and see the result": {
   "pl": "Demo: wpisz trzy liczby i zobacz wynik",
@@ -812,9 +1004,9 @@
   "pl": "Jakie dane zbieramy i dlaczego",
   "de": "Was wir erheben und warum"
  },
- "<b>Contact and early-access forms:</b> your name, email and message, to reply to you. Kept until the conversation is finished, and at most 2 years.": {
-  "pl": "<b>Formularze kontaktowe i wczesnego dostępu:</b> Twoje imię i nazwisko, e-mail i wiadomość, aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
-  "de": "<b>Kontakt- und Früh-Zugang-Formulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht, um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
+ "<b>Contact, early-access and training sign-up forms:</b> your name, email and message (for training also your phone number if you give it, and the course, level and place you choose), to reply to you. Kept until the conversation is finished, and at most 2 years.": {
+  "pl": "<b>Formularze kontaktowe, wczesnego dostępu i zapisu na szkolenia:</b> Twoje imię i nazwisko, e-mail i wiadomość (przy szkoleniach także numer telefonu, jeśli go podasz, oraz wybrany kurs, poziom i miejsce zajęć), aby Ci odpowiedzieć. Przechowywane do zakończenia rozmowy, najdłużej 2 lata.",
+  "de": "<b>Kontakt-, Früh-Zugang- und Schulungsanmeldeformulare:</b> Ihr Name, Ihre E-Mail und Ihre Nachricht (bei Schulungen auch Ihre Telefonnummer, falls angegeben, sowie der gewählte Kurs, das Niveau und der Ort), um Ihnen zu antworten. Aufbewahrt bis zum Abschluss des Gesprächs, höchstens 2 Jahre."
  },
  "<b>Sampi, the chat assistant:</b> your questions are sent to a specialised AI service that works on our behalf to write the answer. We do not save the conversation. To prevent abuse we count questions per visitor per day using a one-way code made from your IP address (we never store the address itself); these counts are deleted after 2 days. Please don't share personal details in the chat.": {
   "pl": "<b>Sampi, asystent czatu:</b> Twoje pytania są wysyłane do wyspecjalizowanej usługi AI, która działa w naszym imieniu, aby przygotować odpowiedź. Nie zapisujemy rozmowy. Aby zapobiegać nadużyciom, liczymy pytania na odwiedzającego dziennie przy użyciu jednokierunkowego kodu utworzonego z Twojego adresu IP (samego adresu nigdy nie przechowujemy); te liczniki są usuwane po 2 dniach. Prosimy nie podawać danych osobowych w czacie.",
@@ -1028,9 +1220,9 @@
   "pl": "Otwórz Sampios e-Loyalty Card",
   "de": "Sampios e-Loyalty Card öffnen"
  },
- "No app to download. Works on any smartphone. English and Polish.": {
-  "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku i po polsku.",
-  "de": "Keine App zum Herunterladen. Funktioniert auf jedem Smartphone. Auf Englisch und Polnisch."
+ "No app to download. Works on any smartphone. English, Polish and German.": {
+  "pl": "Bez pobierania aplikacji. Działa na każdym smartfonie. Po angielsku, polsku i niemiecku.",
+  "de": "Keine App zum Herunterladen. Funktioniert auf jedem Smartphone. Auf Englisch, Polnisch und Deutsch."
  },
  "Collect stamps and get a free coffee": {
   "pl": "Zbieraj pieczątki i odbierz darmową kawę",
@@ -1184,9 +1376,9 @@
   "pl": "<b>Usuń klienta</b> jednym kliknięciem, gdy o to poprosi.",
   "de": "<b>Kunden löschen</b> mit einem Klick, wenn er darum bittet."
  },
- "<b>English and Polish</b> for you, your staff and your customers.": {
-  "pl": "<b>Po angielsku i po polsku</b> dla Ciebie, Twojej obsługi i klientów.",
-  "de": "<b>Englisch und Polnisch</b> für Sie, Ihr Personal und Ihre Kunden."
+ "<b>English, Polish and German</b> for you, your staff and your customers.": {
+  "pl": "<b>Angielski, polski i niemiecki</b> dla Ciebie, Twojej obsługi i klientów.",
+  "de": "<b>Englisch, Polnisch und Deutsch</b> für Sie, Ihr Personal und Ihre Kunden."
  },
  "A short guide for each person who uses Sampios e-Loyalty Card.": {
   "pl": "Krótka instrukcja dla każdej osoby, która korzysta z Sampios e-Loyalty Card.",
@@ -1268,6 +1460,10 @@
   "pl": "Pokazuj kartę przy każdej wizycie, aby obsługa mogła dodać pieczątkę.",
   "de": "Zeigen Sie Ihre Karte bei jedem Besuch, damit das Personal einen Stempel setzen kann."
  },
+ "Android: tap <b>Add to Google Wallet</b> on your card to keep it in your phone's wallet.": {
+  "pl": "Android: stuknij <b>Dodaj do Portfela Google</b> na swojej karcie, aby trzymać ją w portfelu telefonu.",
+  "de": "Android: Tippen Sie auf Ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>, um sie im Wallet Ihres Handys aufzubewahren."
+ },
  "Android (Chrome): tap <b>⋮</b> then <b>Add to home screen</b>.": {
   "pl": "Android (Chrome): stuknij <b>⋮</b>, a potem <b>Dodaj do ekranu głównego</b>.",
   "de": "Android (Chrome): Tippen Sie auf <b>⋮</b> und dann auf <b>Zum Startbildschirm hinzufügen</b>."
@@ -1348,9 +1544,9 @@
   "pl": "Jakie języki są dostępne?",
   "de": "Welche Sprachen werden unterstützt?"
  },
- "English and Polish. Each person can switch language with one tap.": {
-  "pl": "Angielski i polski. Każdy może zmienić język jednym stuknięciem.",
-  "de": "Englisch und Polnisch. Jede Person kann die Sprache mit einem Tippen wechseln."
+ "English, Polish and German. Each person can switch language with one tap.": {
+  "pl": "Angielski, polski i niemiecki. Każdy może zmienić język jednym stuknięciem.",
+  "de": "Englisch, Polnisch und Deutsch. Jede Person kann die Sprache mit einem Tippen wechseln."
  },
  "Ready to replace your paper cards?": {
   "pl": "Gotowy, by zastąpić papierowe karty?",
@@ -1380,9 +1576,9 @@
   "pl": "Darmowe narzędzie dla lokalnych firm usługowych",
   "de": "Kostenloses Werkzeug für lokale Dienstleister"
  },
- "How much are slow replies costing you?": {
-  "pl": "Ile kosztują Cię wolne odpowiedzi?",
-  "de": "Was kosten Sie langsame Antworten?"
+ "How much are delayed replies costing you?": {
+  "pl": "Ile kosztują Cię opóźnione odpowiedzi?",
+  "de": "Was kosten Sie verspätete Antworten?"
  },
  "Most new customers go with the first business that answers. Enter three numbers and see how much revenue you lose each month by replying late to enquiries.": {
   "pl": "Większość nowych klientów wybiera firmę, która odpowie pierwsza. Wpisz trzy liczby i zobacz, ile przychodu tracisz co miesiąc przez spóźnione odpowiedzi na zapytania.",
@@ -1580,17 +1776,17 @@
   "pl": "Darmowe narzędzie",
   "de": "Kostenloses Werkzeug"
  },
- "See how much revenue slow replies to enquiries cost a local business each month. Three numbers, one minute.": {
-  "pl": "Zobacz, ile przychodu lokalna firma traci co miesiąc przez wolne odpowiedzi na zapytania. Trzy liczby, jedna minuta.",
-  "de": "Sehen Sie, wie viel Umsatz ein lokales Unternehmen jeden Monat durch langsame Antworten auf Anfragen verliert. Drei Zahlen, eine Minute."
+ "See how much revenue delayed replies to enquiries cost a local business each month. Three numbers, one minute.": {
+  "pl": "Zobacz, ile przychodu lokalna firma traci co miesiąc przez opóźnione odpowiedzi na zapytania. Trzy liczby, jedna minuta.",
+  "de": "Sehen Sie, wie viel Umsatz ein lokales Unternehmen jeden Monat durch verspätete Antworten auf Anfragen verliert. Drei Zahlen, eine Minute."
  },
  "Monthly and yearly revenue leak": {
   "pl": "Miesięczny i roczny wyciek przychodu",
   "de": "Monatliches und jährliches Umsatzleck"
  },
- "Customers lost to slower replies": {
-  "pl": "Klienci utraceni przez wolniejsze odpowiedzi",
-  "de": "Durch langsame Antworten verlorene Kunden"
+ "Customers lost to delayed replies": {
+  "pl": "Klienci utraceni przez opóźnione odpowiedzi",
+  "de": "Durch verspätete Antworten verlorene Kunden"
  },
  "Three simple fixes to close the gap": {
   "pl": "Trzy proste sposoby, by zamknąć lukę",
@@ -1604,33 +1800,33 @@
   "pl": "Excel",
   "de": "Excel-Coaching"
  },
- "7 Excel features that save time every day, with the steps": {
-  "pl": "7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku",
-  "de": "7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten"
+ "7 Excel tricks that save you time every day": {
+  "pl": "7 trików w Excelu, które codziennie oszczędzają czas",
+  "de": "7 Excel-Tricks, die Ihnen jeden Tag Zeit sparen"
  },
  "English coaching": {
   "pl": "Angielski",
   "de": "Englisch-Coaching"
  },
- "5 common English mistakes and how to fix them": {
-  "pl": "5 częstych błędów w angielskim i jak ich unikać",
-  "de": "5 häufige Englischfehler und wie Sie sie vermeiden"
+ "5 common English mistakes even good speakers make": {
+  "pl": "5 częstych błędów w angielskim, które łatwo poprawić",
+  "de": "5 häufige Englischfehler, die Sie leicht vermeiden"
  },
  "Maths coaching": {
   "pl": "Matematyka",
   "de": "Mathe-Coaching"
  },
- "Percentages made simple: discounts, increases and how to check a price": {
-  "pl": "Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny",
-  "de": "Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen"
+ "Percentages made simple: is that discount a good deal?": {
+  "pl": "Procenty w prostych krokach: czy ten rabat się opłaca?",
+  "de": "Prozente einfach erklärt: Lohnt sich der Rabatt wirklich?"
  },
  "Storyline coaching": {
   "pl": "Storyline",
   "de": "Storyline-Coaching"
  },
- "Articulate Storyline basics: triggers, states and publishing to SCORM": {
-  "pl": "Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM",
-  "de": "Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM"
+ "Articulate Storyline: your first course in 5 steps": {
+  "pl": "Articulate Storyline: Twój pierwszy kurs w 5 krokach",
+  "de": "Articulate Storyline: Ihr erster Kurs in 5 Schritten"
  },
  "Free guides": {
   "pl": "Darmowe poradniki",
@@ -1703,6 +1899,90 @@
  "New": {
   "pl": "Nowość",
   "de": "Neu"
+ },
+ "New: automatic emails that bring customers back": {
+  "pl": "Nowość: automatyczne e-maile, które przyprowadzają klientów z powrotem",
+  "de": "Neu: automatische E-Mails, die Kunden zurückholen"
+ },
+ "A customer stopped coming? The app invites them back for you.": {
+  "pl": "Klient przestał przychodzić? Aplikacja zaprosi go z powrotem za Ciebie.",
+  "de": "Ein Kunde kommt nicht mehr? Die App lädt ihn für Sie wieder ein."
+ },
+ "When a customer has not visited for 30 days, Sampios e-Loyalty Card sends them a friendly \"We miss you\" email in your shop's name. It shows the stamps they already have and your offer, so coming back feels worth it. It runs by itself every day.": {
+  "pl": "Gdy klient nie odwiedził Cię od 30 dni, Sampios e-Loyalty Card wysyła mu w imieniu Twojego lokalu przyjazny e-mail „Tęsknimy za Tobą”. Pokazuje zebrane już pieczątki i Twoją ofertę, więc powrót naprawdę się opłaca. Działa samo, codziennie.",
+  "de": "Wenn ein Kunde 30 Tage nicht da war, sendet ihm Sampios e-Loyalty Card im Namen Ihres Geschäfts eine freundliche „Wir vermissen Sie“-E-Mail. Sie zeigt seine bisherigen Stempel und Ihr Angebot, damit sich die Rückkehr lohnt. Das läuft jeden Tag von selbst."
+ },
+ "<b>Their progress, in the email:</b> \"You have 7 of 10 stamps.\" A reward that is close is a strong reason to return.": {
+  "pl": "<b>Postęp klienta w e-mailu:</b> „Masz 7 z 10 pieczątek”. Bliska nagroda to mocny powód, by wrócić.",
+  "de": "<b>Sein Fortschritt in der E-Mail:</b> „Sie haben 7 von 10 Stempeln.“ Eine nahe Prämie ist ein starker Grund zurückzukommen."
+ },
+ "<b>Your own offer:</b> add a short line such as \"Double stamps this week\", and see a preview of the email before you save.": {
+  "pl": "<b>Twoja własna oferta:</b> dodaj krótkie zdanie, np. „W tym tygodniu podwójne pieczątki”, i zobacz podgląd e-maila przed zapisaniem.",
+  "de": "<b>Ihr eigenes Angebot:</b> Fügen Sie eine kurze Zeile hinzu, etwa „Diese Woche doppelte Stempel“, und sehen Sie vor dem Speichern eine Vorschau der E-Mail."
+ },
+ "<b>Never too many emails:</b> at most 2 reminders per absence, 30 days apart. The second one is the last.": {
+  "pl": "<b>Nigdy za dużo e-maili:</b> najwyżej 2 przypomnienia na jedną nieobecność, co 30 dni. Drugie jest ostatnie.",
+  "de": "<b>Nie zu viele E-Mails:</b> höchstens 2 Erinnerungen pro Abwesenheit, im Abstand von 30 Tagen. Die zweite ist die letzte."
+ },
+ "<b>Stops when they come back:</b> any visit, stamp or reward ends the reminders straight away.": {
+  "pl": "<b>Koniec, gdy klient wraca:</b> każda wizyta, pieczątka lub nagroda od razu zatrzymuje przypomnienia.",
+  "de": "<b>Schluss, sobald er zurückkommt:</b> Jeder Besuch, Stempel oder jede Prämie beendet die Erinnerungen sofort."
+ },
+ "<b>Respectful by design:</b> only customers who gave an email and agreed to receive offers get it, and every email has a one-click unsubscribe link.": {
+  "pl": "<b>Z szacunkiem dla klienta:</b> e-mail dostają tylko osoby, które podały adres i zgodziły się na oferty, a w każdej wiadomości jest link do wypisania się jednym kliknięciem.",
+  "de": "<b>Respektvoll von Anfang an:</b> Nur Kunden, die eine E-Mail-Adresse angegeben und Angeboten zugestimmt haben, erhalten sie, und jede E-Mail enthält einen Abmeldelink für einen Klick."
+ },
+ "On by default for new shops. Switch it off or change your offer any time in <b>Settings</b>. Your Customers list shows when each customer was last emailed.": {
+  "pl": "Domyślnie włączone dla nowych lokali. Wyłącz je lub zmień ofertę w każdej chwili w <b>Ustawieniach</b>. Lista klientów pokazuje, kiedy każdy klient dostał ostatni e-mail.",
+  "de": "Für neue Geschäfte standardmäßig an. Schalten Sie es jederzeit in den <b>Einstellungen</b> aus oder ändern Sie Ihr Angebot. Ihre Kundenliste zeigt, wann jeder Kunde zuletzt angeschrieben wurde."
+ },
+ "Coming soon": {
+  "pl": "Wkrótce",
+  "de": "Demnächst"
+ },
+ "Save the card to Google Wallet": {
+  "pl": "Zapisz kartę w Portfelu Google",
+  "de": "Karte in Google Wallet speichern"
+ },
+ "On Android phones, customers tap <b>Add to Google Wallet</b> on their card and keep it in their phone's wallet, next to their bank and boarding cards. New stamps show up there by themselves.": {
+  "pl": "Na telefonach z Androidem klienci stukają <b>Dodaj do Portfela Google</b> na swojej karcie i trzymają ją w portfelu telefonu, obok kart płatniczych i biletów. Nowe pieczątki pojawiają się tam same.",
+  "de": "Auf Android-Handys tippen Kunden auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b> und bewahren sie im Wallet ihres Handys auf, neben Bank- und Bordkarten. Neue Stempel erscheinen dort von selbst."
+ },
+ "<b>New: \"We miss you\" emails</b> invite those customers back automatically, at most 2 per absence.": {
+  "pl": "<b>Nowość: e-maile „Tęsknimy za Tobą”</b> automatycznie zapraszają tych klientów z powrotem, najwyżej 2 na jedną nieobecność.",
+  "de": "<b>Neu: „Wir vermissen Sie“-E-Mails</b> laden diese Kunden automatisch wieder ein, höchstens 2 pro Abwesenheit."
+ },
+ "<b>New: Google Wallet.</b> On Android, customers keep their card in their phone's wallet, and new stamps show up there by themselves.": {
+  "pl": "<b>Nowość: Portfel Google.</b> Na Androidzie klienci trzymają kartę w portfelu telefonu, a nowe pieczątki pojawiają się tam same.",
+  "de": "<b>Neu: Google Wallet.</b> Auf Android bewahren Kunden ihre Karte im Wallet ihres Handys auf, und neue Stempel erscheinen dort von selbst."
+ },
+ "In <b>Settings</b>, keep <b>\"We miss you\" emails</b> on and add a short offer for customers who stop coming.": {
+  "pl": "W <b>Ustawieniach</b> zostaw włączone <b>e-maile „Tęsknimy za Tobą”</b> i dodaj krótką ofertę dla klientów, którzy przestali przychodzić.",
+  "de": "Lassen Sie in den <b>Einstellungen</b> die <b>„Wir vermissen Sie“-E-Mails</b> an und fügen Sie ein kurzes Angebot für Kunden hinzu, die nicht mehr kommen."
+ },
+ "How do the \"We miss you\" emails work?": {
+  "pl": "Jak działają e-maile „Tęsknimy za Tobą”?",
+  "de": "Wie funktionieren die „Wir vermissen Sie“-E-Mails?"
+ },
+ "Every day the app looks for customers who have not visited for 30 days, gave an email address and agreed to receive offers. Each gets a friendly email with their stamps and your offer. If they still do not come, one last reminder follows 30 days later. A visit stops the emails at once, and customers can unsubscribe with one click. Emails stop after 180 days without a visit.": {
+  "pl": "Codziennie aplikacja szuka klientów, którzy nie byli u Ciebie od 30 dni, podali adres e-mail i zgodzili się na oferty. Każdy dostaje przyjazny e-mail ze swoimi pieczątkami i Twoją ofertą. Jeśli nadal nie przyjdzie, 30 dni później wysyłane jest jedno, ostatnie przypomnienie. Wizyta od razu zatrzymuje e-maile, a klient może wypisać się jednym kliknięciem. Po 180 dniach bez wizyty e-maile nie są już wysyłane.",
+  "de": "Jeden Tag sucht die App nach Kunden, die seit 30 Tagen nicht da waren, eine E-Mail-Adresse angegeben und Angeboten zugestimmt haben. Jeder erhält eine freundliche E-Mail mit seinen Stempeln und Ihrem Angebot. Kommt er trotzdem nicht, folgt 30 Tage später eine letzte Erinnerung. Ein Besuch stoppt die E-Mails sofort, und Kunden können sich mit einem Klick abmelden. Nach 180 Tagen ohne Besuch werden keine E-Mails mehr gesendet."
+ },
+ "Can customers save their card to Google Wallet?": {
+  "pl": "Czy klienci mogą zapisać kartę w Portfelu Google?",
+  "de": "Können Kunden ihre Karte in Google Wallet speichern?"
+ },
+ "Yes, on Android phones. Customers tap <b>Add to Google Wallet</b> on their card, and new stamps show up there by themselves. On iPhone, they can add the card to their home screen instead.": {
+  "pl": "Tak, na telefonach z Androidem. Klienci stukają <b>Dodaj do Portfela Google</b> na swojej karcie, a nowe pieczątki pojawiają się tam same. Na iPhonie mogą zamiast tego dodać kartę do ekranu głównego.",
+  "de": "Ja, auf Android-Handys. Kunden tippen auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>, und neue Stempel erscheinen dort von selbst. Auf dem iPhone können sie die Karte stattdessen zum Startbildschirm hinzufügen."
+ },
+ "<b>New:</b> automatic \"We miss you\" emails bring lost customers back": {
+  "pl": "<b>Nowość:</b> automatyczne e-maile „Tęsknimy za Tobą” przyprowadzają utraconych klientów z powrotem",
+  "de": "<b>Neu:</b> automatische „Wir vermissen Sie“-E-Mails holen verlorene Kunden zurück"
+ },
+ "<b>New:</b> one click turns your video into Polish and German versions": {
+  "pl": "<b>Nowość:</b> jedno kliknięcie zamienia Twój film w wersję polską i niemiecką",
+  "de": "<b>Neu:</b> Ein Klick macht aus Ihrem Video eine polnische und eine deutsche Fassung"
  },
  "Something wrong with a purchase? Get your money back in one minute.": {
   "pl": "Coś nie tak z zakupem? Odzyskaj pieniądze w minutę.",
@@ -1855,6 +2135,10 @@
  "Install on Android": {
   "pl": "Zainstaluj na Androidzie",
   "de": "Auf Android installieren"
+ },
+ "Android app (early access)": {
+  "pl": "Aplikacja na Androida (wczesny dostęp)",
+  "de": "Android-App (früher Zugang)"
  },
  "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
   "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
@@ -2236,13 +2520,25 @@
   "pl": "Podczas wpisywania nic nie jest wysyłane. Jeśli poprosisz o e-mail, zapiszemy Twoje imię, e-mail, firmę i liczby na naszej liście kontaktów, aby wysłać zestawienie i najwyżej dwie kolejne wiadomości. Odpowiedz STOP, a nie odezwiemy się więcej.",
   "de": "Während Sie tippen, wird nichts gesendet. Wenn Sie die E-Mail anfordern, speichern wir Ihren Namen, Ihre E-Mail, Ihre Firma und Ihre Zahlen in unserer Kontaktliste, um Ihnen die Aufstellung und höchstens zwei weitere Nachrichten zu senden. Antworten Sie mit STOP, und Sie hören nicht mehr von uns."
  },
- "Want to know what slow replies alone cost you?": {
-  "pl": "Chcesz wiedzieć, ile kosztują Cię same wolne odpowiedzi?",
-  "de": "Möchten Sie wissen, was Sie allein langsame Antworten kosten?"
+ "Want to know what delayed replies alone cost you?": {
+  "pl": "Chcesz wiedzieć, ile kosztują Cię same opóźnione odpowiedzi?",
+  "de": "Möchten Sie wissen, was Sie allein verspätete Antworten kosten?"
  },
- "Try the Revenue Leak Calculator": {
-  "pl": "Wypróbuj Kalkulator wycieku przychodu",
-  "de": "Probieren Sie den Umsatzleck-Rechner aus"
+ "A one-minute check of one leak: how much revenue delayed replies to enquiries cost you each month. For all five leaks, use the Sampios Business Leak Calculator.": {
+  "pl": "Szybki, jednominutowy test jednego wycieku: ile przychodu kosztują Cię miesięcznie opóźnione odpowiedzi na zapytania. Wszystkie pięć wycieków sprawdzisz w Sampios Business Leak Calculator.",
+  "de": "Ein Ein-Minuten-Check für ein Leck: wie viel Umsatz Sie verspätete Antworten auf Anfragen jeden Monat kosten. Alle fünf Lecks prüfen Sie mit dem Sampios Business Leak Calculator."
+ },
+ "The full check: find where your whole business loses money each year across five areas, from missed enquiries and unbilled work to unpaid invoices, admin and rework.": {
+  "pl": "Pełny test: sprawdź, gdzie cała Twoja firma traci pieniądze w ciągu roku w pięciu obszarach – od utraconych zapytań i niezafakturowanej pracy po niezapłacone faktury, administrację i poprawki.",
+  "de": "Der vollständige Check: Finden Sie heraus, wo Ihr ganzes Unternehmen jedes Jahr in fünf Bereichen Geld verliert – von verpassten Anfragen und nicht abgerechneter Arbeit bis zu offenen Rechnungen, Verwaltung und Nacharbeit."
+ },
+ "Monetary Cost of Delayed Responses to your Business": {
+  "pl": "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy",
+  "de": "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen"
+ },
+ "Check the monetary cost of delayed responses": {
+  "pl": "Sprawdź pieniężny koszt opóźnionych odpowiedzi",
+  "de": "Prüfen Sie die finanziellen Kosten verspäteter Antworten"
  },
  "Please enter a valid email address.": {
   "pl": "Wpisz poprawny adres e-mail.",
@@ -2311,10 +2607,6 @@
  "Your biggest leak": {
   "pl": "Twój największy wyciek",
   "de": "Ihr größtes Leck"
- },
- "Lead Recovery set-up": {
-  "pl": "Wdrożenie Lead Recovery",
-  "de": "Lead-Recovery-Einrichtung"
  },
  "Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.": {
   "pl": "Każde zapytanie dostaje natychmiastową, osobistą odpowiedź, a uprzejme przypomnienia wysyłają się same, dopóki klient nie umówi się albo nie odmówi. O najlepszych kontaktach dostajesz powiadomienie na telefon.",
@@ -2395,9 +2687,647 @@
  "<b>Sampios Business Leak Calculator:</b> if you ask for your results by email, we receive your name, email, company, sector, size and the numbers you entered. We use them to send your breakdown and at most two follow-up emails, and to reply if you write back. Reply STOP to any of these emails and we stop. Kept for at most 2 years.": {
   "pl": "<b>Sampios Business Leak Calculator:</b> jeśli poprosisz o wyniki e-mailem, otrzymamy Twoje imię, e-mail, firmę, branżę, wielkość firmy i wpisane liczby. Używamy ich, aby wysłać zestawienie i najwyżej dwa kolejne e-maile oraz odpowiedzieć, jeśli napiszesz. Odpowiedz STOP na dowolny z tych e-maili, a przestaniemy pisać. Przechowujemy je najwyżej 2 lata.",
   "de": "<b>Sampios Business Leak Calculator:</b> Wenn Sie Ihre Ergebnisse per E-Mail anfordern, erhalten wir Ihren Namen, Ihre E-Mail, Ihre Firma, Branche, Unternehmensgröße und die eingegebenen Zahlen. Wir verwenden sie, um Ihnen die Aufstellung und höchstens zwei weitere E-Mails zu senden und zu antworten, wenn Sie uns schreiben. Antworten Sie auf eine dieser E-Mails mit STOP, dann hören wir auf. Aufbewahrung höchstens 2 Jahre."
+ },
+ "Courses": {
+  "pl": "Kursy",
+  "de": "Kurse"
+ },
+ "For companies": {
+  "pl": "Dla firm",
+  "de": "Für Unternehmen"
+ },
+ "Sign up": {
+  "pl": "Zapisz się",
+  "de": "Anmelden"
+ },
+ "Excel": {
+  "pl": "Excel",
+  "de": "Excel"
+ },
+ "Articulate Storyline": {
+  "pl": "Articulate Storyline",
+  "de": "Articulate Storyline"
+ },
+ "All training": {
+  "pl": "Wszystkie szkolenia",
+  "de": "Alle Schulungen"
+ },
+ "Training": {
+  "pl": "Szkolenia",
+  "de": "Schulungen"
+ },
+ "Sampios Studio Training": {
+  "pl": "Szkolenia Sampios Studio",
+  "de": "Sampios Studio Schulungen"
+ },
+ "Practical training in Excel, Storyline, English, Maths and Physics": {
+  "pl": "Praktyczne szkolenia z Excela, Storyline, angielskiego, matematyki i fizyki",
+  "de": "Praxisnahe Schulungen in Excel, Storyline, Englisch, Mathematik und Physik"
+ },
+ "One-to-one lessons, small groups and in-house company training with Dr Samuel Sule. Online or on site in Warsaw, at your level and pace.": {
+  "pl": "Lekcje indywidualne, małe grupy i szkolenia zamknięte dla firm z dr. Samuelem Sule. Online lub stacjonarnie w Warszawie, w Twoim tempie i na Twoim poziomie.",
+  "de": "Einzelunterricht, kleine Gruppen und Inhouse-Schulungen für Unternehmen mit Dr. Samuel Sule. Online oder vor Ort in Warschau, auf Ihrem Niveau und in Ihrem Tempo."
+ },
+ "Sign up for training": {
+  "pl": "Zapisz się na szkolenie",
+  "de": "Zur Schulung anmelden"
+ },
+ "The first call is free, with no commitment. We agree your goals, level and price before the first lesson.": {
+  "pl": "Pierwsza rozmowa jest bezpłatna i do niczego nie zobowiązuje. Cele, poziom i cenę ustalamy przed pierwszą lekcją.",
+  "de": "Das erste Gespräch ist kostenlos und unverbindlich. Ziele, Niveau und Preis vereinbaren wir vor der ersten Stunde."
+ },
+ "Choose your subject": {
+  "pl": "Wybierz przedmiot",
+  "de": "Wählen Sie Ihr Fach"
+ },
+ "Beginner to advanced": {
+  "pl": "Od podstaw do zaawansowanego",
+  "de": "Von Grundlagen bis Fortgeschritten"
+ },
+ "E-learning design": {
+  "pl": "Projektowanie e-learningu",
+  "de": "E-Learning-Gestaltung"
+ },
+ "English": {
+  "pl": "Angielski",
+  "de": "Englisch"
+ },
+ "General and business": {
+  "pl": "Ogólny i biznesowy",
+  "de": "Allgemein und Business"
+ },
+ "Mathematics": {
+  "pl": "Matematyka",
+  "de": "Mathematik"
+ },
+ "School, exams and work": {
+  "pl": "Szkoła, egzaminy i praca",
+  "de": "Schule, Prüfungen und Beruf"
+ },
+ "Physics": {
+  "pl": "Fizyka",
+  "de": "Physik"
+ },
+ "School and exams": {
+  "pl": "Szkoła i egzaminy",
+  "de": "Schule und Prüfungen"
+ },
+ "Online · On site in Warsaw": {
+  "pl": "Online · Stacjonarnie w Warszawie",
+  "de": "Online · Vor Ort in Warschau"
+ },
+ "How it works": {
+  "pl": "Jak to działa",
+  "de": "So funktioniert es"
+ },
+ "<b>Free call.</b> Book 20 minutes and tell us what you want to learn and why.": {
+  "pl": "<b>Bezpłatna rozmowa.</b> Zarezerwuj 20 minut i powiedz, czego chcesz się nauczyć i dlaczego.",
+  "de": "<b>Kostenloses Gespräch.</b> Buchen Sie 20 Minuten und erzählen Sie, was Sie lernen möchten und warum."
+ },
+ "<b>Level check.</b> A short task or chat shows where you are now, so no time is wasted.": {
+  "pl": "<b>Sprawdzenie poziomu.</b> Krótkie zadanie lub rozmowa pokazuje, gdzie jesteś teraz, więc nie tracimy czasu.",
+  "de": "<b>Einstufung.</b> Eine kurze Aufgabe oder ein Gespräch zeigt, wo Sie stehen, damit keine Zeit verloren geht."
+ },
+ "<b>Your plan.</b> You get a written plan: topics, number of lessons, schedule and price.": {
+  "pl": "<b>Twój plan.</b> Dostajesz pisemny plan: tematy, liczbę lekcji, harmonogram i cenę.",
+  "de": "<b>Ihr Plan.</b> Sie erhalten einen schriftlichen Plan: Themen, Anzahl der Stunden, Zeitplan und Preis."
+ },
+ "<b>Learn and practise.</b> Lessons online or on site, with practice files and notes after each session.": {
+  "pl": "<b>Nauka i ćwiczenia.</b> Lekcje online lub stacjonarnie, z plikami do ćwiczeń i notatkami po każdych zajęciach.",
+  "de": "<b>Lernen und üben.</b> Unterricht online oder vor Ort, mit Übungsdateien und Notizen nach jeder Stunde."
+ },
+ "Courses and programmes": {
+  "pl": "Kursy i programy",
+  "de": "Kurse und Programme"
+ },
+ "Every programme is adjusted to your level. These are the typical topics.": {
+  "pl": "Każdy program dopasowujemy do Twojego poziomu. Poniżej typowe tematy.",
+  "de": "Jedes Programm wird an Ihr Niveau angepasst. Das sind die typischen Themen."
+ },
+ "Individuals and teams": {
+  "pl": "Osoby indywidualne i zespoły",
+  "de": "Einzelpersonen und Teams"
+ },
+ "Microsoft Excel: from basics to dashboards": {
+  "pl": "Microsoft Excel: od podstaw do dashboardów",
+  "de": "Microsoft Excel: von den Grundlagen bis zu Dashboards"
+ },
+ "Work faster with your data and build reports people can read.": {
+  "pl": "Pracuj szybciej z danymi i twórz raporty, które łatwo czytać.",
+  "de": "Arbeiten Sie schneller mit Ihren Daten und erstellen Sie gut lesbare Berichte."
+ },
+ "Formulas, cell references and tidy tables": {
+  "pl": "Formuły, odwołania do komórek i uporządkowane tabele",
+  "de": "Formeln, Zellbezüge und saubere Tabellen"
+ },
+ "XLOOKUP, IF, SUMIFS and other everyday functions": {
+  "pl": "X.WYSZUKAJ, JEŻELI, SUMA.WARUNKÓW i inne codzienne funkcje",
+  "de": "XVERWEIS, WENN, SUMMEWENNS und andere Alltagsfunktionen"
+ },
+ "PivotTables (summary tables) and charts": {
+  "pl": "Tabele przestawne i wykresy",
+  "de": "PivotTables (Zusammenfassungstabellen) und Diagramme"
+ },
+ "Conditional formatting and data checks": {
+  "pl": "Formatowanie warunkowe i sprawdzanie danych",
+  "de": "Bedingte Formatierung und Datenprüfung"
+ },
+ "Simple dashboards for reports": {
+  "pl": "Proste dashboardy do raportów",
+  "de": "Einfache Dashboards für Berichte"
+ },
+ "Levels: beginner, intermediate, advanced.": {
+  "pl": "Poziomy: podstawowy, średnio zaawansowany, zaawansowany.",
+  "de": "Niveaus: Anfänger, Mittelstufe, Fortgeschrittene."
+ },
+ "Sign up for this course →": {
+  "pl": "Zapisz się na ten kurs →",
+  "de": "Für diesen Kurs anmelden →"
+ },
+ "Trainers and learning teams": {
+  "pl": "Trenerzy i zespoły szkoleniowe",
+  "de": "Trainer und Lernteams"
+ },
+ "Articulate Storyline: build interactive e-learning": {
+  "pl": "Articulate Storyline: twórz interaktywny e-learning",
+  "de": "Articulate Storyline: interaktives E-Learning erstellen"
+ },
+ "Design courses that learners click through, not just read.": {
+  "pl": "Projektuj kursy, w których uczestnicy działają, a nie tylko czytają.",
+  "de": "Gestalten Sie Kurse, in denen Lernende aktiv klicken, statt nur zu lesen."
+ },
+ "Slides, layers, triggers and states": {
+  "pl": "Slajdy, warstwy, wyzwalacze i stany",
+  "de": "Folien, Ebenen, Trigger und Zustände"
+ },
+ "Variables, quizzes and results slides": {
+  "pl": "Zmienne, quizy i slajdy z wynikami",
+  "de": "Variablen, Quizze und Ergebnisfolien"
+ },
+ "Clear course structure and accessible design": {
+  "pl": "Przejrzysta struktura kursu i dostępny projekt",
+  "de": "Klare Kursstruktur und barrierefreies Design"
+ },
+ "Publishing to SCORM and xAPI (the formats a learning management system, or LMS, reads)": {
+  "pl": "Publikowanie w SCORM i xAPI (formatach, które odczytuje platforma e-learningowa, czyli LMS – system zarządzania nauczaniem)",
+  "de": "Veröffentlichen in SCORM und xAPI (die Formate, die ein Lernmanagementsystem, kurz LMS, liest)"
+ },
+ "Examples from real company projects": {
+  "pl": "Przykłady z prawdziwych projektów firmowych",
+  "de": "Beispiele aus echten Unternehmensprojekten"
+ },
+ "Levels: first course, confident user.": {
+  "pl": "Poziomy: pierwszy kurs, pewny użytkownik.",
+  "de": "Niveaus: erster Kurs, sicherer Anwender."
+ },
+ "Adults and professionals": {
+  "pl": "Dorośli i specjaliści",
+  "de": "Erwachsene und Berufstätige"
+ },
+ "English: general and business": {
+  "pl": "Angielski: ogólny i biznesowy",
+  "de": "Englisch: allgemein und Business"
+ },
+ "Speak with more confidence at work and in daily life.": {
+  "pl": "Mów pewniej w pracy i na co dzień.",
+  "de": "Sprechen Sie sicherer im Beruf und im Alltag."
+ },
+ "Speaking and listening practice": {
+  "pl": "Ćwiczenie mówienia i słuchania",
+  "de": "Sprech- und Hörübungen"
+ },
+ "Emails, reports and presentations": {
+  "pl": "E-maile, raporty i prezentacje",
+  "de": "E-Mails, Berichte und Präsentationen"
+ },
+ "Meetings, calls and small talk": {
+  "pl": "Spotkania, rozmowy telefoniczne i small talk",
+  "de": "Meetings, Telefonate und Small Talk"
+ },
+ "CV and job interview practice": {
+  "pl": "CV i ćwiczenie rozmów kwalifikacyjnych",
+  "de": "Lebenslauf und Übung für Vorstellungsgespräche"
+ },
+ "Grammar and common mistakes": {
+  "pl": "Gramatyka i częste błędy",
+  "de": "Grammatik und häufige Fehler"
+ },
+ "Taught by a native speaker. Levels A2 to C1 (Common European Framework of Reference).": {
+  "pl": "Prowadzi native speaker. Poziomy od A2 do C1 (według Europejskiego Systemu Opisu Kształcenia Językowego).",
+  "de": "Unterricht durch einen Muttersprachler. Niveaus A2 bis C1 (Gemeinsamer Europäischer Referenzrahmen)."
+ },
+ "School students and adults": {
+  "pl": "Uczniowie i dorośli",
+  "de": "Schüler und Erwachsene"
+ },
+ "Clear explanations, step by step, until it makes sense.": {
+  "pl": "Jasne wyjaśnienia krok po kroku, aż wszystko stanie się zrozumiałe.",
+  "de": "Klare Erklärungen, Schritt für Schritt, bis alles verständlich ist."
+ },
+ "Primary and secondary school maths": {
+  "pl": "Matematyka w szkole podstawowej i średniej",
+  "de": "Mathematik für Grund- und weiterführende Schulen"
+ },
+ "Exam preparation, including the Polish matura (school-leaving exam)": {
+  "pl": "Przygotowanie do egzaminów, w tym do matury",
+  "de": "Prüfungsvorbereitung, auch für die polnische Matura (Abiturprüfung)"
+ },
+ "Percentages, ratios and everyday money maths": {
+  "pl": "Procenty, proporcje i codzienna matematyka finansowa",
+  "de": "Prozente, Verhältnisse und Alltagsrechnen mit Geld"
+ },
+ "Basic statistics for work": {
+  "pl": "Podstawy statystyki w pracy",
+  "de": "Grundlagen der Statistik für den Beruf"
+ },
+ "Help with homework and difficult topics": {
+  "pl": "Pomoc w zadaniach domowych i trudnych tematach",
+  "de": "Hilfe bei Hausaufgaben und schwierigen Themen"
+ },
+ "A parent or guardian books lessons for students under 18.": {
+  "pl": "Lekcje dla uczniów poniżej 18 lat rezerwuje rodzic lub opiekun.",
+  "de": "Für Schüler unter 18 Jahren bucht ein Elternteil oder Erziehungsberechtigter."
+ },
+ "School students": {
+  "pl": "Uczniowie",
+  "de": "Schüler"
+ },
+ "Understand the ideas behind the formulas, then solve the problems.": {
+  "pl": "Zrozum idee stojące za wzorami, a potem rozwiązuj zadania.",
+  "de": "Verstehen Sie die Ideen hinter den Formeln und lösen Sie dann die Aufgaben."
+ },
+ "Motion, forces and energy": {
+  "pl": "Ruch, siły i energia",
+  "de": "Bewegung, Kräfte und Energie"
+ },
+ "Electricity and circuits": {
+  "pl": "Elektryczność i obwody",
+  "de": "Elektrizität und Stromkreise"
+ },
+ "Waves, light and sound": {
+  "pl": "Fale, światło i dźwięk",
+  "de": "Wellen, Licht und Schall"
+ },
+ "Units, graphs and data from experiments": {
+  "pl": "Jednostki, wykresy i dane z doświadczeń",
+  "de": "Einheiten, Diagramme und Messdaten aus Experimenten"
+ },
+ "Exam problems, step by step": {
+  "pl": "Zadania egzaminacyjne krok po kroku",
+  "de": "Prüfungsaufgaben Schritt für Schritt"
+ },
+ "Not sure where to start?": {
+  "pl": "Nie wiesz, od czego zacząć?",
+  "de": "Nicht sicher, wo Sie anfangen sollen?"
+ },
+ "Talk to us first": {
+  "pl": "Najpierw porozmawiajmy",
+  "de": "Sprechen Sie zuerst mit uns"
+ },
+ "Tell us what you need in a free 20-minute call. We will suggest the right subject, level and number of lessons.": {
+  "pl": "Powiedz nam, czego potrzebujesz, w bezpłatnej 20-minutowej rozmowie. Doradzimy odpowiedni przedmiot, poziom i liczbę lekcji.",
+  "de": "Erzählen Sie uns in einem kostenlosen 20-Minuten-Gespräch, was Sie brauchen. Wir empfehlen das passende Fach, Niveau und die Anzahl der Stunden."
+ },
+ "Book a free 20-minute call →": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę →",
+  "de": "Kostenloses 20-Minuten-Gespräch buchen →"
+ },
+ "Upcoming group sessions": {
+  "pl": "Najbliższe zajęcia grupowe",
+  "de": "Kommende Gruppentermine"
+ },
+ "Small groups, online or in Warsaw. Places are limited.": {
+  "pl": "Małe grupy, online lub w Warszawie. Liczba miejsc ograniczona.",
+  "de": "Kleine Gruppen, online oder in Warschau. Die Plätze sind begrenzt."
+ },
+ "<b>New group dates will be posted here soon.</b> One-to-one lessons can start any week.": {
+  "pl": "<b>Nowe terminy zajęć grupowych pojawią się tu wkrótce.</b> Lekcje indywidualne możesz zacząć w dowolnym tygodniu.",
+  "de": "<b>Neue Gruppentermine erscheinen hier bald.</b> Einzelunterricht kann jede Woche beginnen."
+ },
+ "Want to hear first? Tick <b>Tell me when new group dates are set</b> in the sign-up form below.": {
+  "pl": "Chcesz dowiedzieć się pierwszy? Zaznacz <b>Powiadom mnie o nowych terminach grupowych</b> w formularzu poniżej.",
+  "de": "Möchten Sie es als Erstes erfahren? Kreuzen Sie im Formular unten <b>Benachrichtigen Sie mich über neue Gruppentermine</b> an."
+ },
+ "Training for companies": {
+  "pl": "Szkolenia dla firm",
+  "de": "Schulungen für Unternehmen"
+ },
+ "In-house programmes for your team, built around your work.": {
+  "pl": "Szkolenia zamknięte dla Twojego zespołu, zbudowane wokół Waszej pracy.",
+  "de": "Inhouse-Programme für Ihr Team, abgestimmt auf Ihre Arbeit."
+ },
+ "Built around your work": {
+  "pl": "Dopasowane do Waszej pracy",
+  "de": "Abgestimmt auf Ihre Arbeit"
+ },
+ "We start with a short needs check: what your team does, where time is lost and what they need to do better. Exercises use examples from your field.": {
+  "pl": "Zaczynamy od krótkiej analizy potrzeb: czym zajmuje się zespół, gdzie traci czas i co musi robić lepiej. Ćwiczenia opieramy na przykładach z Waszej branży.",
+  "de": "Wir beginnen mit einer kurzen Bedarfsanalyse: was Ihr Team macht, wo Zeit verloren geht und was besser werden soll. Die Übungen nutzen Beispiele aus Ihrer Branche."
+ },
+ "Online, on site or both": {
+  "pl": "Online, stacjonarnie lub łącznie",
+  "de": "Online, vor Ort oder beides"
+ },
+ "Sessions at your office in the Warsaw area, online for teams in other cities, or a mix of both.": {
+  "pl": "Zajęcia w Waszym biurze w okolicach Warszawy, online dla zespołów z innych miast albo w formie mieszanej.",
+  "de": "Termine in Ihrem Büro im Raum Warschau, online für Teams in anderen Städten oder eine Mischung aus beidem."
+ },
+ "Progress you can see": {
+  "pl": "Widoczne postępy",
+  "de": "Sichtbare Fortschritte"
+ },
+ "Attendance, quiz results and skills can be tracked in <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a>, so you can report on the training.": {
+  "pl": "Obecność, wyniki quizów i umiejętności można śledzić w <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a>, dzięki czemu łatwo raportować wyniki szkolenia.",
+  "de": "Anwesenheit, Quizergebnisse und Kompetenzen lassen sich in <a href=\"https://learn.sampios.com/\">Sampios MiniLearning Suite</a> verfolgen, sodass Sie über die Schulung berichten können."
+ },
+ "Excel for reporting and analysis": {
+  "pl": "Excel do raportowania i analiz",
+  "de": "Excel für Berichte und Analysen"
+ },
+ "Articulate Storyline for in-house trainers": {
+  "pl": "Articulate Storyline dla trenerów wewnętrznych",
+  "de": "Articulate Storyline für interne Trainer"
+ },
+ "Business English for meetings and email": {
+  "pl": "Angielski biznesowy na spotkania i do korespondencji",
+  "de": "Business-Englisch für Meetings und E-Mails"
+ },
+ "Advice on e-learning and learning management systems (LMS)": {
+  "pl": "Doradztwo w zakresie e-learningu i platform LMS (systemów zarządzania nauczaniem)",
+  "de": "Beratung zu E-Learning und Lernmanagementsystemen (LMS)"
+ },
+ "Request a company offer": {
+  "pl": "Poproś o ofertę dla firmy",
+  "de": "Firmenangebot anfordern"
+ },
+ "Your trainer": {
+  "pl": "Twój trener",
+  "de": "Ihr Trainer"
+ },
+ "Dr Samuel Sule, founder of Sampios Studio": {
+  "pl": "Dr Samuel Sule, założyciel Sampios Studio",
+  "de": "Dr. Samuel Sule, Gründer von Sampios Studio"
+ },
+ "Samuel has a long background in learning and development, across corporate training, higher education, international development and English language teaching.": {
+  "pl": "Samuel ma wieloletnie doświadczenie w szkoleniach i rozwoju: w szkoleniach korporacyjnych, szkolnictwie wyższym, rozwoju międzynarodowym i nauczaniu języka angielskiego.",
+  "de": "Samuel hat langjährige Erfahrung in Aus- und Weiterbildung: in Unternehmensschulungen, Hochschulbildung, internationaler Entwicklungsarbeit und im Englischunterricht."
+ },
+ "PhD in Production Engineering": {
+  "pl": "Doktor nauk w dziedzinie inżynierii produkcji",
+  "de": "Promotion (PhD) in Produktionstechnik"
+ },
+ "PGCE (Postgraduate Certificate in Education), University of Warwick": {
+  "pl": "PGCE (podyplomowe kwalifikacje pedagogiczne), University of Warwick",
+  "de": "PGCE (pädagogisches Aufbaustudium), University of Warwick"
+ },
+ "Experienced in managing enterprise LMS ecosystems supporting 50,000+ learners": {
+  "pl": "Doświadczenie w zarządzaniu korporacyjnymi ekosystemami LMS obsługującymi ponad 50 000 uczestników",
+  "de": "Erfahren in der Verwaltung von Unternehmens-LMS-Ökosystemen mit über 50.000 Lernenden"
+ },
+ "Builds interactive e-learning with Articulate Storyline and learning dashboards with Power BI": {
+  "pl": "Tworzy interaktywne kursy w Articulate Storyline i dashboardy szkoleniowe w Power BI",
+  "de": "Erstellt interaktives E-Learning mit Articulate Storyline und Lern-Dashboards mit Power BI"
+ },
+ "Former Director of Academic Planning": {
+  "pl": "Były dyrektor ds. planowania dydaktycznego",
+  "de": "Ehemaliger Direktor für akademische Planung"
+ },
+ "Native English speaker, also speaks Polish (advanced, C1)": {
+  "pl": "Rodzimy użytkownik angielskiego, mówi też po polsku (poziom zaawansowany, C1)",
+  "de": "Englisch als Muttersprache, spricht auch Polnisch (fortgeschritten, C1)"
+ },
+ "Tell us what you need and we will reply by email.": {
+  "pl": "Napisz, czego potrzebujesz, a odpowiemy e-mailem.",
+  "de": "Schreiben Sie uns, was Sie brauchen, und wir antworten per E-Mail."
+ },
+ "Phone (optional)": {
+  "pl": "Telefon (opcjonalnie)",
+  "de": "Telefon (optional)"
+ },
+ "I am": {
+  "pl": "Jestem",
+  "de": "Ich bin"
+ },
+ "An individual learner": {
+  "pl": "Osobą uczącą się indywidualnie",
+  "de": "Einzelne/r Lernende/r"
+ },
+ "A parent or guardian booking for a student": {
+  "pl": "Rodzicem lub opiekunem zapisującym ucznia",
+  "de": "Elternteil oder Erziehungsberechtigte/r, der/die für einen Schüler bucht"
+ },
+ "A company or organisation": {
+  "pl": "Firmą lub organizacją",
+  "de": "Ein Unternehmen oder eine Organisation"
+ },
+ "Course": {
+  "pl": "Kurs",
+  "de": "Kurs"
+ },
+ "Not sure yet": {
+  "pl": "Jeszcze nie wiem",
+  "de": "Noch nicht sicher"
+ },
+ "Your level": {
+  "pl": "Twój poziom",
+  "de": "Ihr Niveau"
+ },
+ "Beginner": {
+  "pl": "Początkujący",
+  "de": "Anfänger"
+ },
+ "Intermediate": {
+  "pl": "Średnio zaawansowany",
+  "de": "Mittelstufe"
+ },
+ "Advanced": {
+  "pl": "Zaawansowany",
+  "de": "Fortgeschritten"
+ },
+ "Not sure": {
+  "pl": "Nie wiem",
+  "de": "Nicht sicher"
+ },
+ "Where": {
+  "pl": "Gdzie",
+  "de": "Wo"
+ },
+ "Online": {
+  "pl": "Online",
+  "de": "Online"
+ },
+ "On site in Warsaw": {
+  "pl": "Stacjonarnie w Warszawie",
+  "de": "Vor Ort in Warschau"
+ },
+ "Either is fine": {
+  "pl": "Obojętnie",
+  "de": "Beides ist möglich"
+ },
+ "What would you like to achieve?": {
+  "pl": "Co chcesz osiągnąć?",
+  "de": "Was möchten Sie erreichen?"
+ },
+ "Tell me when new group dates are set": {
+  "pl": "Powiadom mnie o nowych terminach grupowych",
+  "de": "Benachrichtigen Sie mich über neue Gruppentermine"
+ },
+ "I agree that Sampios uses these details to reply to me about training. See <a href=\"/website-privacy.html\">Website privacy</a>.": {
+  "pl": "Zgadzam się, aby Sampios wykorzystał te dane do odpowiedzi w sprawie szkolenia. Zobacz <a href=\"/website-privacy.html\">Prywatność strony</a>.",
+  "de": "Ich bin einverstanden, dass Sampios diese Angaben nutzt, um mir zur Schulung zu antworten. Siehe <a href=\"/website-privacy.html\">Datenschutz der Website</a>."
+ },
+ "Send sign-up": {
+  "pl": "Wyślij zgłoszenie",
+  "de": "Anmeldung senden"
+ },
+ "Prefer to talk first? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Book a free 20-minute call</a> or email <a href=\"mailto:support@sampios.com\">support@sampios.com</a>.": {
+  "pl": "Wolisz najpierw porozmawiać? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Umów bezpłatną 20-minutową rozmowę</a> albo napisz na <a href=\"mailto:support@sampios.com\">support@sampios.com</a>.",
+  "de": "Lieber erst sprechen? <a href=\"https://cal.com/sampios/intro\" target=\"_blank\" rel=\"noopener\">Buchen Sie ein kostenloses 20-Minuten-Gespräch</a> oder schreiben Sie an <a href=\"mailto:support@sampios.com\">support@sampios.com</a>."
+ },
+ "Free learning materials": {
+  "pl": "Bezpłatne materiały edukacyjne",
+  "de": "Kostenlose Lernmaterialien"
+ },
+ "Start now with our free step-by-step guides.": {
+  "pl": "Zacznij już teraz z naszymi bezpłatnymi poradnikami krok po kroku.",
+  "de": "Starten Sie jetzt mit unseren kostenlosen Schritt-für-Schritt-Ratgebern."
+ },
+ "Sampios tools for trainers and tutors": {
+  "pl": "Narzędzia Sampios dla trenerów i korepetytorów",
+  "de": "Sampios-Werkzeuge für Trainer und Nachhilfelehrkräfte"
+ },
+ "The tools we build and use ourselves.": {
+  "pl": "Narzędzia, które sami tworzymy i których używamy.",
+  "de": "Die Werkzeuge, die wir selbst entwickeln und nutzen."
+ },
+ "Assign courses, run quizzes and track the skills of your team.": {
+  "pl": "Przypisuj kursy, prowadź quizy i śledź umiejętności zespołu.",
+  "de": "Kurse zuweisen, Quizze durchführen und die Kompetenzen Ihres Teams verfolgen."
+ },
+ "Open MiniLearning Suite": {
+  "pl": "Otwórz MiniLearning Suite",
+  "de": "MiniLearning Suite öffnen"
+ },
+ "Keep students, lessons and payments in one place if you teach privately.": {
+  "pl": "Uczniowie, lekcje i płatności w jednym miejscu, jeśli uczysz prywatnie.",
+  "de": "Schüler, Stunden und Zahlungen an einem Ort, wenn Sie privat unterrichten."
+ },
+ "How much do lessons cost?": {
+  "pl": "Ile kosztują lekcje?",
+  "de": "Was kosten die Stunden?"
+ },
+ "The price depends on the subject, level, number of lessons and whether lessons are online or on site. After the free call you get the price in writing, before you pay anything.": {
+  "pl": "Cena zależy od przedmiotu, poziomu, liczby lekcji i tego, czy zajęcia są online, czy stacjonarne. Po bezpłatnej rozmowie dostajesz cenę na piśmie, zanim cokolwiek zapłacisz.",
+  "de": "Der Preis hängt von Fach, Niveau, Anzahl der Stunden und davon ab, ob der Unterricht online oder vor Ort stattfindet. Nach dem kostenlosen Gespräch erhalten Sie den Preis schriftlich, bevor Sie etwas bezahlen."
+ },
+ "Where do online lessons take place?": {
+  "pl": "Gdzie odbywają się lekcje online?",
+  "de": "Wo findet der Online-Unterricht statt?"
+ },
+ "On Google Meet, Zoom or Microsoft Teams, whichever suits you. You only need a computer with a camera and a microphone.": {
+  "pl": "W Google Meet, Zoom lub Microsoft Teams – jak Ci wygodniej. Potrzebujesz tylko komputera z kamerą i mikrofonem.",
+  "de": "Über Google Meet, Zoom oder Microsoft Teams, wie es Ihnen passt. Sie brauchen nur einen Computer mit Kamera und Mikrofon."
+ },
+ "Do I need my own Excel or Storyline?": {
+  "pl": "Czy potrzebuję własnego Excela lub Storyline?",
+  "de": "Brauche ich ein eigenes Excel oder Storyline?"
+ },
+ "Yes. For Excel lessons you need Microsoft Excel on your computer. For Storyline lessons you need Articulate Storyline. If you do not have it yet, ask us in the free call how to start.": {
+  "pl": "Tak. Na lekcje Excela potrzebujesz programu Microsoft Excel na komputerze. Na lekcje Storyline potrzebujesz Articulate Storyline. Jeśli jeszcze go nie masz, zapytaj podczas bezpłatnej rozmowy, jak zacząć.",
+  "de": "Ja. Für den Excel-Unterricht brauchen Sie Microsoft Excel auf Ihrem Computer. Für den Storyline-Unterricht brauchen Sie Articulate Storyline. Wenn Sie es noch nicht haben, fragen Sie uns im kostenlosen Gespräch, wie Sie anfangen."
+ },
+ "Do you teach children?": {
+  "pl": "Czy uczycie dzieci?",
+  "de": "Unterrichten Sie Kinder?"
+ },
+ "We teach Mathematics and Physics to school students. A parent or guardian books the lessons and is the contact for anyone under 18.": {
+  "pl": "Uczymy matematyki i fizyki uczniów. W przypadku osób poniżej 18 lat lekcje rezerwuje rodzic lub opiekun i to on jest osobą kontaktową.",
+  "de": "Wir unterrichten Mathematik und Physik für Schüler. Bei Personen unter 18 Jahren bucht ein Elternteil oder Erziehungsberechtigter und ist unser Ansprechpartner."
+ },
+ "What language are lessons in?": {
+  "pl": "W jakim języku są lekcje?",
+  "de": "In welcher Sprache ist der Unterricht?"
+ },
+ "English. Explanations in Polish can be added when that helps.": {
+  "pl": "Po angielsku. Gdy to pomaga, możliwe są też wyjaśnienia po polsku.",
+  "de": "Auf Englisch. Erklärungen auf Polnisch sind möglich, wenn das hilft."
+ },
+ "Can you train a whole team?": {
+  "pl": "Czy możecie przeszkolić cały zespół?",
+  "de": "Können Sie ein ganzes Team schulen?"
+ },
+ "Yes. Use the form above and choose <b>A company or organisation</b>. We will arrange a short call about your team, then send a written offer.": {
+  "pl": "Tak. Wypełnij formularz powyżej i wybierz <b>Firmą lub organizacją</b>. Umówimy krótką rozmowę o Twoim zespole, a potem wyślemy pisemną ofertę.",
+  "de": "Ja. Nutzen Sie das Formular oben und wählen Sie <b>Ein Unternehmen oder eine Organisation</b>. Wir vereinbaren ein kurzes Gespräch über Ihr Team und senden dann ein schriftliches Angebot."
+ },
+ "Ready to start?": {
+  "pl": "Gotowy, żeby zacząć?",
+  "de": "Bereit zu starten?"
+ },
+ "Book a free 20-minute call, or send the sign-up form. We will agree a plan that fits your goals.": {
+  "pl": "Umów bezpłatną 20-minutową rozmowę albo wyślij formularz zgłoszeniowy. Ustalimy plan dopasowany do Twoich celów.",
+  "de": "Buchen Sie ein kostenloses 20-Minuten-Gespräch oder senden Sie das Anmeldeformular. Wir vereinbaren einen Plan, der zu Ihren Zielen passt."
+ },
+ "Length": {
+  "pl": "Czas trwania",
+  "de": "Dauer"
+ },
+ "Places left": {
+  "pl": "Wolne miejsca",
+  "de": "Freie Plätze"
+ },
+ "Full": {
+  "pl": "Brak miejsc",
+  "de": "Ausgebucht"
+ },
+ "Chosen session": {
+  "pl": "Wybrany termin",
+  "de": "Gewählter Termin"
+ },
+ "See training and courses →": {
+  "pl": "Zobacz szkolenia i kursy →",
+  "de": "Schulungen und Kurse ansehen →"
+ },
+ "What you will learn": {
+  "pl": "Czego się nauczysz",
+  "de": "Was Sie lernen werden"
+ },
+ "Other subjects": {
+  "pl": "Inne przedmioty",
+  "de": "Andere Fächer"
  }
 };
   var META = {
+ "/training.html": {
+  "en": ["Sampios Studio Training – Excel, Storyline, English, Maths and Physics", "One-to-one lessons, small groups and in-house company training with Dr Samuel Sule: Excel, Articulate Storyline, English, Mathematics and Physics. Online or on site in Warsaw. Book a free 20-minute call."],
+  "pl": ["Szkolenia Sampios Studio – Excel, Storyline, angielski, matematyka i fizyka", "Lekcje indywidualne, małe grupy i szkolenia dla firm z dr. Samuelem Sule: Excel, Articulate Storyline, angielski, matematyka i fizyka. Online lub stacjonarnie w Warszawie. Umów bezpłatną 20-minutową rozmowę."],
+  "de": ["Sampios Studio Schulungen – Excel, Storyline, Englisch, Mathematik und Physik", "Einzelunterricht, kleine Gruppen und Inhouse-Schulungen mit Dr. Samuel Sule: Excel, Articulate Storyline, Englisch, Mathematik und Physik. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch buchen."]
+ },
+ "/training-excel.html": {
+  "en": ["Excel Training in Warsaw and Online – Sampios Studio", "Learn Microsoft Excel from basics to dashboards: formulas, XLOOKUP, PivotTables and charts. One-to-one or small groups with Dr Samuel Sule, online or in Warsaw. Free 20-minute call."],
+  "pl": ["Szkolenia z Excela w Warszawie i online – Sampios Studio", "Naucz się Microsoft Excela od podstaw do dashboardów: formuły, XLOOKUP, tabele przestawne i wykresy. Lekcje indywidualne lub w małych grupach z dr. Samuelem Sule, online lub w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Excel-Schulung in Warschau und online – Sampios Studio", "Lernen Sie Microsoft Excel von den Grundlagen bis zu Dashboards: Formeln, XLOOKUP, PivotTables und Diagramme. Einzelunterricht oder Kleingruppen mit Dr. Samuel Sule, online oder in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-storyline.html": {
+  "en": ["Articulate Storyline Training – Build Interactive E-learning – Sampios Studio", "Learn Articulate Storyline: slides, layers, triggers, states, variables, quizzes and publishing to SCORM and xAPI. Lessons with Dr Samuel Sule, online or in Warsaw. Free 20-minute call."],
+  "pl": ["Szkolenia z Articulate Storyline – interaktywny e-learning – Sampios Studio", "Naucz się Articulate Storyline: slajdy, warstwy, wyzwalacze, stany, zmienne, quizy i publikowanie do SCORM i xAPI. Lekcje z dr. Samuelem Sule, online lub w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Articulate-Storyline-Schulung – interaktives E-Learning – Sampios Studio", "Lernen Sie Articulate Storyline: Folien, Ebenen, Trigger, Zustände, Variablen, Quizze und Veröffentlichung als SCORM und xAPI. Unterricht mit Dr. Samuel Sule, online oder in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-english.html": {
+  "en": ["English Lessons – General and Business English – Sampios Studio", "English lessons with a native speaker: speaking, emails, meetings, presentations and job interviews, levels A2 to C1. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje angielskiego – ogólny i biznesowy – Sampios Studio", "Lekcje angielskiego z native speakerem: mówienie, e-maile, spotkania, prezentacje i rozmowy kwalifikacyjne, poziomy A2–C1. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Englischunterricht – Allgemein- und Business-Englisch – Sampios Studio", "Englischunterricht mit Muttersprachler: Sprechen, E-Mails, Meetings, Präsentationen und Vorstellungsgespräche, Niveau A2 bis C1. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-maths.html": {
+  "en": ["Mathematics Lessons – School, Matura and Everyday Maths – Sampios Studio", "Mathematics lessons explained step by step: school maths, matura exam preparation and everyday maths for work. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje matematyki – szkoła, matura i matematyka na co dzień – Sampios Studio", "Lekcje matematyki wyjaśniane krok po kroku: matematyka szkolna, przygotowanie do matury i matematyka w pracy. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Mathematikunterricht – Schule, Matura und Alltagsmathe – Sampios Studio", "Mathematikunterricht Schritt für Schritt: Schulmathematik, Vorbereitung auf die Matura und Alltagsmathe für den Beruf. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
+ "/training-physics.html": {
+  "en": ["Physics Lessons for School Students – Sampios Studio", "Physics lessons that explain the ideas behind the formulas: motion, forces, energy, electricity, waves and exam problems. Online or on site in Warsaw. Free 20-minute call."],
+  "pl": ["Lekcje fizyki dla uczniów – Sampios Studio", "Lekcje fizyki, które tłumaczą idee stojące za wzorami: ruch, siły, energia, elektryczność, fale i zadania egzaminacyjne. Online lub stacjonarnie w Warszawie. Bezpłatna rozmowa 20 minut."],
+  "de": ["Physikunterricht für Schüler – Sampios Studio", "Physikunterricht, der die Ideen hinter den Formeln erklärt: Bewegung, Kräfte, Energie, Elektrizität, Wellen und Prüfungsaufgaben. Online oder vor Ort in Warschau. Kostenloses 20-Minuten-Gespräch."]
+ },
  "/": {
   "en": [
    "Sampios – practical AI tools for creators, trainers and learning teams",
@@ -2440,6 +3370,20 @@
    "Ersetzen Sie Papier-Stempelkarten. Kunden scannen einen QR-Code und erhalten eine Treuekarte auf dem Handy, das Personal stempelt mit einer PIN, und Sie sehen Ihre Stammkunden in einem einfachen Dashboard. Keine App zum Herunterladen."
   ]
  },
+ "/business-assistant.html": {
+  "en": [
+   "Sampios Business Assistant – every enquiry answered in under a minute",
+   "A done-for-you service for small businesses: every new enquiry gets a personal reply in about a minute, polite follow-ups go out by themselves, and you get an alert when a lead is worth a call."
+  ],
+  "pl": [
+   "Sampios Business Assistant – odpowiedź na każde zapytanie w niecałą minutę",
+   "Usługa dla małych firm: każde nowe zapytanie dostaje osobistą odpowiedź w około minutę, uprzejme przypomnienia wychodzą same, a Ty dostajesz powiadomienie, gdy warto zadzwonić."
+  ],
+  "de": [
+   "Sampios Business Assistant – jede Anfrage in unter einer Minute beantwortet",
+   "Ein Rundum-Service für kleine Unternehmen: Jede neue Anfrage erhält in etwa einer Minute eine persönliche Antwort, Nachfassen läuft von selbst, und Sie erhalten eine Meldung, wenn sich ein Anruf lohnt."
+  ]
+ },
  "/business-leak-check.html": {
   "en": [
    "Sampios Business Leak Calculator – where is your business losing money?",
@@ -2456,16 +3400,16 @@
  },
  "/revenue-leak-check.html": {
   "en": [
-   "Revenue Leak Calculator – how much do slow replies cost your business? | Sampios",
-   "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue slow replies cost you each month and each year."
+   "Monetary Cost of Delayed Responses to your Business – free calculator | Sampios",
+   "Free calculator for local service businesses. Enter your monthly enquiries, the value of one customer and how fast you reply, and see how much revenue delayed replies cost you each month and each year."
   ],
   "pl": [
-   "Kalkulator wycieku przychodu – ile kosztują Twoją firmę wolne odpowiedzi? | Sampios",
-   "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez wolne odpowiedzi co miesiąc i co rok."
+   "Pieniężny koszt opóźnionych odpowiedzi dla Twojej firmy – darmowy kalkulator | Sampios",
+   "Darmowy kalkulator dla lokalnych firm usługowych. Wpisz miesięczną liczbę zapytań, wartość jednego klienta i szybkość odpowiedzi, a zobaczysz, ile przychodu tracisz przez opóźnione odpowiedzi co miesiąc i co rok."
   ],
   "de": [
-   "Umsatzleck-Rechner – was kosten langsame Antworten Ihr Unternehmen? | Sampios",
-   "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch langsame Antworten pro Monat und Jahr verlieren."
+   "Finanzielle Kosten verspäteter Antworten für Ihr Unternehmen – kostenloser Rechner | Sampios",
+   "Kostenloser Rechner für lokale Dienstleister. Geben Sie Ihre monatlichen Anfragen, den Wert eines Kunden und Ihre Antwortgeschwindigkeit ein und sehen Sie, wie viel Umsatz Sie durch verspätete Antworten pro Monat und Jahr verlieren."
   ]
  },
  "/thanks.html": {

@@ -71,3 +71,21 @@ html[data-theme="light"] .fixes .n{background:#fff3e0}
 header .theme-dd{order:1}
 header .lang-dd{order:2}
 @media (max-width:600px){header .theme-dd{order:0;margin-left:auto}header .lang-dd{order:1;margin-left:8px}header nav{order:2}}
+/* Home link: first item in the header menu on every page */
+.home-link{font-weight:700;color:var(--text)!important;white-space:nowrap}
+.home-link::before{content:"⌂ ";font-weight:400}
+nav>.home-link:first-child{margin-left:0}
+
+/* Dropdown menus used in the header (Products, Training) */
+.prod-dd { position:relative; display:inline-block; margin-left:22px; }
+.prod-dd summary { list-style:none; display:inline-flex; align-items:center; gap:4px; color:var(--muted); font-size:15px; cursor:pointer; min-height:44px; }
+.prod-dd summary::-webkit-details-marker { display:none; }
+.prod-dd summary:hover, .prod-dd[open] summary { color:var(--text); }
+.prod-dd summary:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; border-radius:6px; }
+.prod-dd .caret { font-size:11px; opacity:.7; }
+.prod-panel { position:absolute; left:0; top:calc(100% + 4px); min-width:250px; padding:6px; background:var(--panel); border:1px solid var(--line); border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.35); z-index:60; display:flex; flex-direction:column; }
+.prod-panel a { margin:0; padding:10px 12px; border-radius:7px; color:var(--text); white-space:nowrap; font-size:15px; }
+.prod-panel a:hover, .prod-panel a:focus-visible { background:var(--panel-2); }
+.prod-panel a.all { color:var(--accent-2); border-top:1px solid var(--line); margin-top:4px; border-radius:0 0 7px 7px; }
+/* Phones: the panel spans the screen and long names wrap, so nothing is cut off. */
+@media (max-width:600px){nav .prod-dd{position:static;margin-left:12px}nav .prod-dd .prod-panel{left:16px;right:16px;top:100%;min-width:0;max-height:70vh;overflow-y:auto}nav .prod-dd .prod-panel a{white-space:normal}}

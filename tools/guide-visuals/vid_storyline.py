@@ -27,7 +27,7 @@ def make(lang, out):
     def slide1(sel=False, pressed=False):
         return f'''<div style="position:absolute;left:44px;top:44px;font:800 38px Inter">{t_("Welcome to the course","Witaj w kursie")}</div>
           <div style="position:absolute;left:44px;top:110px;width:520px;font:500 22px/1.5 Inter;color:#4b5263">{t_("In this lesson you will learn three safety rules.","W tej lekcji poznasz trzy zasady bezpieczeństwa.")}</div>
-          <div style="position:absolute;right:44px;bottom:40px;padding:14px 34px;border-radius:9px;background:{"#d9582a" if pressed else "#ff7a45"};color:#fff;font:700 24px Inter;{"outline:3px dashed #2563eb;outline-offset:6px" if sel else ""}">Next ›</div>'''
+          <div style="position:absolute;right:44px;bottom:40px;padding:14px 34px;border-radius:9px;background:{"#d9582a" if pressed else "#ff7a45"};color:#fff;font:700 24px Inter;{"outline:3px dashed #2563eb;outline-offset:6px" if sel else ""}">{"Weiter ›" if lang == "de" else "Next ›"}</div>'''
     # Next button centre in page coords: window(40,44)+slide(30,70)+ (740-44-~70, 416-40-~28)
     NEXT = (40 + 30 + 740 - 44 - 72, 44 + 70 + 416 - 40 - 28)
 

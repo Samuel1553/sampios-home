@@ -74,7 +74,7 @@ def make(lang, out):
 
     # --- Ctrl+T
     def table(t):
-        data = [[t_("Employee","Pracownik"), t_("Team","Zespół"), t_("Course","Kurs")], ["Anna K.", t_("Sales","Sprzedaż"), t_("Safety","BHP")], ["Tom B.", "IT", "GDPR"], ["Maria S.", "HR", t_("Safety","BHP")], ["Jan N.", "IT", t_("Onboarding","Wdrożenie")]]
+        data = [[t_("Employee","Pracownik"), t_("Team","Zespół"), t_("Course","Kurs")], ["Anna K.", L("Sales","Sprzedaż","Vertrieb"), t_("Safety","BHP")], ["Tom B.", "IT", L("GDPR","RODO","DSGVO")], ["Maria S.", "HR", t_("Safety","BHP")], ["Jan N.", "IT", t_("Onboarding","Wdrożenie")]]
         made = t >= 4.3
         def st(c, r):
             if made:

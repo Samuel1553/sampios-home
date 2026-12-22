@@ -225,6 +225,31 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.equal(els["r-cust"].textContent, "17.6");
   assert.equal(els["h-leak"].value, "8820 USD a month");
 }
+// 12a. Ask Sampi knows the Lead Recovery service and its pilot, without prices
+{
+  const { readFileSync } = await import("node:fs");
+  const kn = readFileSync(new URL("../netlify/lib/knowledge.mjs", import.meta.url), "utf8");
+  assert.ok(kn.includes("Service: Sampios Business Assistant") && kn.includes("business-assistant.html") && kn.includes("3 businesses") && kn.includes("Do not quote prices"), "Sampi knows Lead Recovery and the pilot");
+  assert.ok(!/989|2,?499|289\.99|449\.99/.test(kn), "Sampi notes carry no pilot prices");
+  const lr = readFileSync(new URL("../business-assistant.html", import.meta.url), "utf8");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  assert.ok(lr.includes('<link rel="canonical" href="https://sampios.com/business-assistant.html">') && map.includes("<loc>https://sampios.com/business-assistant.html</loc>"), "Lead Recovery page canonical and in sitemap");
+  assert.ok(/^\/lead-recovery\.html\s+\/business-assistant\.html\s+301$/m.test(readFileSync(new URL("../_redirects", import.meta.url), "utf8")), "old Lead Recovery address redirects");
+  assert.ok(!/Lead Recovery/.test(home + lr), "old name gone from home and service page");
+  assert.ok(home.includes('href="/business-assistant.html"') && home.includes("<h3>Sampios Business Assistant</h3>"), "home card for Business Assistant");
+  assert.ok(!/<script>(?!\s*$)/.test(lr) && !/n8n|openai|brevo|zapier/i.test(lr) && !/989|2,?499|449\.99/.test(lr), "page: no inline script, no tool names, no prices");
+  const ld = lr.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "Lead Recovery structured data");
+  const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));
+  const norm = (s) => s.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const m of lr.matchAll(/<(\w+)[^>]*\sdata-t[\s>]([^]*?)(?=<\/\1>)/g)) {
+    const k = norm(m[2].replace(/^[^>]*>/, ""));
+    assert.ok(text[k] && text[k].pl && text[k].de, "Lead Recovery text translated: " + k);
+  }
+  assert.ok(i18n.includes('"/business-assistant.html": {'), "Lead Recovery page title translated");
+}
+
 // 12. Sampios Business Leak Calculator: page, translations, sums, and /api/lead passing leads to n8n
 {
   const { readFileSync } = await import("node:fs");
@@ -237,16 +262,26 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(home.includes('href="/business-leak-check.html"'), "home links to the operational calculator");
   assert.ok(!/<script>(?!\s*$)/.test(page), "no inline scripts (the security policy blocks them)");
   assert.ok(!page.includes("n8n"), "the n8n address is never in the page");
-  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("<h3>Sampios Business Leak Calculator</h3>"), "named Sampios Business Leak Calculator");
+  assert.ok(page.includes("<p class=\"eyebrow\">Sampios Business Leak Calculator</p>") && home.includes("Sampios Business Leak Calculator shows where") && !home.includes("<h3>Sampios Business Leak Calculator</h3>"), "calculator is the free first step on the Business Assistant card, not a separate card");
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
   const cards = home.split(/<div class="product"(?: id="[^"]+")?>/).slice(1);
   assert.ok(cards.length >= 7, "product cards found");
   const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
-  const menuLinks = [...menu.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
-  assert.ok(menuLinks.length >= 8, "Products menu lists every product");
-  for (const id of menuLinks) assert.ok(home.includes(`id="${id}"`), "Products menu link has a target: " + id);
+  const menuLinks = [...menu.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(menuLinks.length >= 8 && menuLinks.at(-1) === "#products", "Products menu lists every product, then All products");
+  for (const u of menuLinks.slice(0, -1)) {
+    assert.ok(cards.some((c) => c.includes(`href="${u}"`)), "Products menu opens the product itself, like the button on its card: " + u);
+    if (u.startsWith("/")) assert.ok(existsSync(new URL(".." + u, import.meta.url)), "Products menu page exists: " + u);
+  }
+  const { readdirSync } = await import("node:fs");
+  for (const dir of ["", "guides/", "pl/poradniki/", "de/ratgeber/"]) for (const n of readdirSync(new URL("../" + dir, import.meta.url)).filter((x) => x.endsWith(".html"))) {
+    const h = (readFileSync(new URL("../" + dir + n, import.meta.url), "utf8").match(/<header[\s\S]*?<\/header>/) || [""])[0];
+    if (!h.includes("#products")) continue;
+    for (const u of menuLinks.slice(0, -1)) assert.ok(h.includes(`href="${u}"`), dir + n + " has the full Products menu: " + u);
+    for (const a of h.match(/<a [^>]*href="https:\/\/[a-z]+\.sampios\.com[^>]*>/g) || []) assert.ok(a.includes('target="_blank" rel="noopener"'), dir + n + " opens apps in a new tab: " + a);
+  }
   const guidesMenu = (home.match(/<details class="prod-dd guides-dd">([\s\S]*?)<\/details>/) || [])[1] || "";
   const guideLinks = [...guidesMenu.matchAll(/(?:href|data-href-pl|data-href-de)="(\/[^"]+\.html)"/g)].map((m) => m[1]);
   assert.ok(guideLinks.length >= 30, "Free Guides menu lists every guide in three languages");
@@ -302,6 +337,9 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   r = await lead(post("/api/lead", { ...body, website: "http://spam" }), { ip: "9.9.9.2" });
   assert.equal(r.status, 200); assert.equal(calls.length, 0, "spam trap: nothing sent to n8n");
   r = await lead(post("/api/lead", { ...body, email: "nope" }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
+  for (const bad of ["sam+test9@gmail.com.", "sam@gmail..com", "sam.@gmail.com", "sam@gmail", "sa m@gmail.com"]) {
+    r = await lead(post("/api/lead", { ...body, email: bad }), { ip: "9.9.9.3" }); assert.equal(r.status, 400, "rejects " + bad);
+  }
   r = await lead(post("/api/lead", { ...body, consent: false }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
   r = await lead(post("/api/lead", { ...body, leak_value_annual: 0 }), { ip: "9.9.9.3" }); assert.equal(r.status, 400);
   r = await lead(post("/api/lead", body, { origin: "https://evil.example" }), { ip: "9.9.9.4" }); assert.equal(r.status, 403);
@@ -314,4 +352,35 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   r = await lead(post("/api/lead", body), { ip: "9.9.9.7" }); assert.equal(r.status, 502, "n8n down is reported");
   process.env.N8N_LEAD_WEBHOOK_URL = "https://n8n.example/webhook/sampios-lead";
 }
+
+// Every public page has a Home link as the first item of the header menu
+{
+  const { execSync } = await import("node:child_process");
+  const { readFileSync: rf } = await import("node:fs");
+  const root = new URL("../", import.meta.url).pathname;
+  const pages = execSync("git ls-files '*.html'", { cwd: root, encoding: "utf8" }).split("\n").filter(Boolean);
+  assert.ok(pages.length > 40, "found the site pages");
+  for (const f of pages) {
+    const h = rf(root + f, "utf8");
+    assert.ok(/<header[\s\S]*?<nav><a class="home-link" href="\/"/.test(h), f + " has a Home link first in the menu");
+    assert.ok(/<header[\s\S]*?href="\/training\.html"[\s\S]*?<\/header>/.test(h), f + " links to the Training page in the header");
+  }
+}
+// Training course pages: each has canonical, sitemap entry, a link from the home dropdown, translated title.
+{
+  const { readFileSync } = await import("node:fs");
+  const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const map = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
+  const i18n = readFileSync(new URL("../i18n.js", import.meta.url), "utf8");
+  for (const f of ["excel", "storyline", "english", "maths", "physics"]) {
+    const page = readFileSync(new URL(`../training-${f}.html`, import.meta.url), "utf8");
+    assert.ok(page.includes(`<link rel="canonical" href="https://sampios.com/training-${f}.html">`), f + " canonical");
+    assert.ok(map.includes(`<loc>https://sampios.com/training-${f}.html</loc>`), f + " in sitemap");
+    assert.ok(home.includes(`href="/training-${f}.html"`), f + " linked from home dropdown");
+    assert.ok(i18n.includes(`"/training-${f}.html": {`), f + " title translated");
+    assert.ok(page.includes('class="home-link"'), f + " has Home link");
+    assert.ok(!/We are the Sampions/i.test(page), f + " no banned phrase");
+  }
+}
+
 console.log("All checks passed.");

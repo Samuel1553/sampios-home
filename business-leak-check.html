@@ -105,11 +105,12 @@
   </style>
   <link rel="stylesheet" href="/theme.css">
   <script src="/theme.js"></script>
+  <script src="/dropdown.js" defer></script>
 </head>
 <body>
   <header>
     <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
-    <nav><a href="/#products" data-t>Products</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="/?topic=Business%20Leak%20Calculator#contact" data-t>Contact</a></nav>
+    <nav><a class="home-link" href="/" data-t>Home</a><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html" data-t>Monetary Cost of Delayed Responses to your Business</a><a class="all" href="/#products" data-t>All products</a></div></details><a href="/training.html" data-t>Training</a><a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Free Guides</a><a href="/?topic=Business%20Leak%20Calculator#contact" data-t>Contact</a></nav>
   </header>
   <main>
     <div class="hero">
@@ -185,8 +186,9 @@
       <div class="fix-list" id="fix-list">
         <div class="card fix" data-fix="missed enquiries">
           <p class="fix-top"><span class="fix-leak" data-t>Missed enquiries</span> <span class="fix-badge" hidden data-t>Your biggest leak</span></p>
-          <h3 data-t>Lead Recovery set-up</h3>
+          <h3 data-t>Business Assistant set-up</h3>
           <p data-t>Every enquiry gets an instant, personal reply, and polite follow-ups go out by themselves until the person books or says no. You get a phone alert for your best leads.</p>
+          <p><a href="/business-assistant.html" data-t>See how the Business Assistant works</a></p>
           <p class="fix-val" hidden><span data-t>Yearly leak:</span> <b data-out-fix="missed enquiries">–</b></p>
         </div>
         <div class="card fix" data-fix="unbilled work">
@@ -245,7 +247,7 @@
       <details><summary data-t>How accurate is the result?</summary><p data-t>It is an estimate built on your own estimates. Use it to find your biggest leak, then check that area with real records for a month.</p></details>
       <details><summary data-t>What happens to my details?</summary><p data-t>Nothing is sent while you type. If you ask for the email, we keep your name, email, company and numbers in our lead list to send your breakdown and up to two follow-ups. Reply STOP and you will not hear from us again.</p></details>
     </section>
-    <p class="muted small"><span data-t>Want to know what slow replies alone cost you?</span> <a href="/revenue-leak-check.html" data-t>Try the Revenue Leak Calculator</a></p>
+    <p class="muted small"><span data-t>Want to know what delayed replies alone cost you?</span> <a href="/revenue-leak-check.html" data-t>Check the monetary cost of delayed responses</a></p>
   </main>
   <footer>
     <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>

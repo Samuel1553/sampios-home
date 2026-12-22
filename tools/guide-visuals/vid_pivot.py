@@ -27,10 +27,11 @@ def make(lang, out):
         sel = t >= 1.0
         tab = lambda x, name, on: f'<div style="position:absolute;left:{x}px;top:14px;padding:6px 16px;border-radius:8px 8px 0 0;font:700 19px Inter;background:{"#2a303c" if on else "transparent"};color:{"#ffb020" if on else "#9aa2b2"}">{name}</div>'
         ins = t >= 2.5
+        dx = 75 if lang == "pl" else 0  # the first Polish tab name is longer
         ribbon = f'''<div style="position:absolute;left:60px;top:20px;width:700px;height:112px;background:#1b1f27;border:1px solid #333a47;border-radius:12px">
-          {tab(10, L("Home","Narzędzia główne","Start"), False)}{tab(150, L("Insert","Wstawianie","Einfügen"), ins)}{tab(280, L("Data","Dane","Daten"), False)}
+          {tab(10, L("Home","Narzędzia główne","Start"), False)}{tab(150 + dx, L("Insert","Wstawianie","Einfügen"), ins)}{tab(280 + dx, L("Data","Dane","Daten"), False)}
           <div style="position:absolute;left:0;right:0;top:54px;height:1px;background:#333a47"></div>
-          {f'<div style="position:absolute;left:150px;top:64px;padding:8px 18px;border-radius:9px;background:{ORANGE if t>=3.6 else "#2a303c"};color:{"#111" if t>=3.6 else "#eef0f4"};font:800 19px Inter">▦ {L("PivotTable","Tabela przestawna","PivotTable")}</div>' if ins else ""}</div>'''
+          {f'<div style="position:absolute;left:{150 + dx}px;top:64px;padding:8px 18px;border-radius:9px;background:{ORANGE if t>=3.6 else "#2a303c"};color:{"#111" if t>=3.6 else "#eef0f4"};font:800 19px Inter">▦ {L("PivotTable","Tabela przestawna","PivotTable")}</div>' if ins else ""}</div>'''
         sheet = f'<div style="position:absolute;left:60px;top:158px;{"outline:3px solid "+ORANGE+";outline-offset:3px;" if sel else ""}">{pv_list(lang, small=True)}</div>'
         dlg = ""
         if t >= 3.7:
@@ -41,7 +42,7 @@ def make(lang, out):
                 <div style="margin-top:14px"><span style="color:{ORANGE}">◉</span> {L("New Worksheet","Nowy arkusz","Neues Arbeitsblatt")}</div>
                 <div style="color:#9aa2b2"><span>○</span> {L("Existing Worksheet","Istniejący arkusz","Vorhandenes Arbeitsblatt")}</div>
                 <div style="position:absolute;right:28px;bottom:22px;padding:10px 34px;border-radius:9px;background:{ORANGE};color:#111;font:800 21px Inter;{'box-shadow:0 0 0 4px rgba(255,176,32,.5)' if ok else ''}">OK</div></div></div>'''
-        cx, cy = path(t, [(0, 980, 560), (0.8, 160, 290), (1.8, 160, 290), (2.4, 210, 36), (3.0, 210, 36), (3.5, 240, 98), (4.2, 240, 98), (5.8, 1060, 440), (6.3, 1060, 440)])
+        cx, cy = path(t, [(0, 980, 560), (0.8, 160, 290), (1.8, 160, 290), (2.4, 210 + dx, 36), (3.0, 210 + dx, 36), (3.5, 240 + dx, 98), (4.2, 240 + dx, 98), (5.8, 1060, 440), (6.3, 1060, 440)])
         body = ribbon + sheet + dlg + cursor(cx, cy, clicking(t, [0.9, 2.4, 3.5, 6.2]))
         if t >= 6.4: body += f'<div style="position:absolute;inset:0;background:rgba(15,17,21,.86);display:flex;align-items:center;justify-content:center;font:700 32px/1.4 Inter;text-align:center;padding:0 120px">{L("Excel opens a new worksheet with an empty PivotTable and a field list.","Excel otwiera nowy arkusz z pustą tabelą przestawną i listą pól.","Excel öffnet ein neues Arbeitsblatt mit einer leeren PivotTable und einer Feldliste.")}</div>'
         return chrome(body, L("1. Click in the list, then Insert › PivotTable › OK", "1. Kliknij w listę, potem Wstawianie › Tabela przestawna › OK", "1. In die Liste klicken, dann Einfügen › PivotTable › OK"), 0, TOTAL, LABEL)
