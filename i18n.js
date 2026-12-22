@@ -1800,33 +1800,33 @@
   "pl": "Excel",
   "de": "Excel-Coaching"
  },
- "7 Excel features that save time every day, with the steps": {
-  "pl": "7 funkcji Excela, które codziennie oszczędzają czas, krok po kroku",
-  "de": "7 Excel-Funktionen, die jeden Tag Zeit sparen, mit den Schritten"
+ "7 Excel tricks that save you time every day": {
+  "pl": "7 trików w Excelu, które codziennie oszczędzają czas",
+  "de": "7 Excel-Tricks, die Ihnen jeden Tag Zeit sparen"
  },
  "English coaching": {
   "pl": "Angielski",
   "de": "Englisch-Coaching"
  },
- "5 common English mistakes and how to fix them": {
-  "pl": "5 częstych błędów w angielskim i jak ich unikać",
-  "de": "5 häufige Englischfehler und wie Sie sie vermeiden"
+ "5 common English mistakes even good speakers make": {
+  "pl": "5 częstych błędów w angielskim, które łatwo poprawić",
+  "de": "5 häufige Englischfehler, die Sie leicht vermeiden"
  },
  "Maths coaching": {
   "pl": "Matematyka",
   "de": "Mathe-Coaching"
  },
- "Percentages made simple: discounts, increases and how to check a price": {
-  "pl": "Procenty w prostych krokach: rabaty, podwyżki i sprawdzanie ceny",
-  "de": "Prozente einfach erklärt: Rabatte, Erhöhungen und wie Sie einen Preis prüfen"
+ "Percentages made simple: is that discount a good deal?": {
+  "pl": "Procenty w prostych krokach: czy ten rabat się opłaca?",
+  "de": "Prozente einfach erklärt: Lohnt sich der Rabatt wirklich?"
  },
  "Storyline coaching": {
   "pl": "Storyline",
   "de": "Storyline-Coaching"
  },
- "Articulate Storyline basics: triggers, states and publishing to SCORM": {
-  "pl": "Articulate Storyline od podstaw: wyzwalacze, stany i publikacja do SCORM",
-  "de": "Articulate Storyline Grundlagen: Trigger, Zustände und Veröffentlichung als SCORM"
+ "Articulate Storyline: your first course in 5 steps": {
+  "pl": "Articulate Storyline: Twój pierwszy kurs w 5 krokach",
+  "de": "Articulate Storyline: Ihr erster Kurs in 5 Schritten"
  },
  "Free guides": {
   "pl": "Darmowe poradniki",
