@@ -269,9 +269,18 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   const cards = home.split(/<div class="product"(?: id="[^"]+")?>/).slice(1);
   assert.ok(cards.length >= 7, "product cards found");
   const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
-  const menuLinks = [...menu.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
-  assert.ok(menuLinks.length >= 7, "Products menu lists every product");
-  for (const id of menuLinks) assert.ok(home.includes(`id="${id}"`), "Products menu link has a target: " + id);
+  const menuLinks = [...menu.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(menuLinks.length >= 8 && menuLinks.at(-1) === "#products", "Products menu lists every product, then All products");
+  for (const u of menuLinks.slice(0, -1)) {
+    assert.ok(cards.some((c) => c.includes(`href="${u}"`)), "Products menu opens the product itself, like the button on its card: " + u);
+    if (u.startsWith("/")) assert.ok(existsSync(new URL(".." + u, import.meta.url)), "Products menu page exists: " + u);
+  }
+  const { readdirSync } = await import("node:fs");
+  for (const dir of ["", "guides/", "pl/poradniki/", "de/ratgeber/"]) for (const n of readdirSync(new URL("../" + dir, import.meta.url)).filter((x) => x.endsWith(".html"))) {
+    const h = (readFileSync(new URL("../" + dir + n, import.meta.url), "utf8").match(/<header[\s\S]*?<\/header>/) || [""])[0];
+    if (!h.includes("#products")) continue;
+    for (const u of menuLinks.slice(0, -1)) assert.ok(h.includes(`href="${u}"`), dir + n + " has the full Products menu: " + u);
+  }
   const guidesMenu = (home.match(/<details class="prod-dd guides-dd">([\s\S]*?)<\/details>/) || [])[1] || "";
   const guideLinks = [...guidesMenu.matchAll(/(?:href|data-href-pl|data-href-de)="(\/[^"]+\.html)"/g)].map((m) => m[1]);
   assert.ok(guideLinks.length >= 30, "Free Guides menu lists every guide in three languages");
