@@ -280,6 +280,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     const h = (readFileSync(new URL("../" + dir + n, import.meta.url), "utf8").match(/<header[\s\S]*?<\/header>/) || [""])[0];
     if (!h.includes("#products")) continue;
     for (const u of menuLinks.slice(0, -1)) assert.ok(h.includes(`href="${u}"`), dir + n + " has the full Products menu: " + u);
+    for (const a of h.match(/<a [^>]*href="https:\/\/[a-z]+\.sampios\.com[^>]*>/g) || []) assert.ok(a.includes('target="_blank" rel="noopener"'), dir + n + " opens apps in a new tab: " + a);
   }
   const guidesMenu = (home.match(/<details class="prod-dd guides-dd">([\s\S]*?)<\/details>/) || [])[1] || "";
   const guideLinks = [...guidesMenu.matchAll(/(?:href|data-href-pl|data-href-de)="(\/[^"]+\.html)"/g)].map((m) => m[1]);
