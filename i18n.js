@@ -1460,6 +1460,10 @@
   "pl": "Pokazuj kartę przy każdej wizycie, aby obsługa mogła dodać pieczątkę.",
   "de": "Zeigen Sie Ihre Karte bei jedem Besuch, damit das Personal einen Stempel setzen kann."
  },
+ "Android: tap <b>Add to Google Wallet</b> on your card to keep it in your phone's wallet.": {
+  "pl": "Android: stuknij <b>Dodaj do Portfela Google</b> na swojej karcie, aby trzymać ją w portfelu telefonu.",
+  "de": "Android: Tippen Sie auf Ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>, um sie im Wallet Ihres Handys aufzubewahren."
+ },
  "Android (Chrome): tap <b>⋮</b> then <b>Add to home screen</b>.": {
   "pl": "Android (Chrome): stuknij <b>⋮</b>, a potem <b>Dodaj do ekranu głównego</b>.",
   "de": "Android (Chrome): Tippen Sie auf <b>⋮</b> und dann auf <b>Zum Startbildschirm hinzufügen</b>."
@@ -1940,17 +1944,17 @@
   "pl": "Zapisz kartę w Portfelu Google",
   "de": "Karte in Google Wallet speichern"
  },
- "Customers will be able to tap <b>Add to Google Wallet</b> and keep their stamp card in their phone's wallet, next to their bank and boarding cards, so it is always one tap away.": {
-  "pl": "Klienci będą mogli stuknąć <b>Dodaj do Portfela Google</b> i trzymać kartę z pieczątkami w portfelu telefonu, obok kart płatniczych i biletów, zawsze pod ręką.",
-  "de": "Kunden können dann auf <b>Zu Google Wallet hinzufügen</b> tippen und ihre Stempelkarte im Wallet ihres Handys aufbewahren, neben Bank- und Bordkarten, immer nur einen Tipp entfernt."
+ "On Android phones, customers tap <b>Add to Google Wallet</b> on their card and keep it in their phone's wallet, next to their bank and boarding cards. New stamps show up there by themselves.": {
+  "pl": "Na telefonach z Androidem klienci stukają <b>Dodaj do Portfela Google</b> na swojej karcie i trzymają ją w portfelu telefonu, obok kart płatniczych i biletów. Nowe pieczątki pojawiają się tam same.",
+  "de": "Auf Android-Handys tippen Kunden auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b> und bewahren sie im Wallet ihres Handys auf, neben Bank- und Bordkarten. Neue Stempel erscheinen dort von selbst."
  },
  "<b>New: \"We miss you\" emails</b> invite those customers back automatically, at most 2 per absence.": {
   "pl": "<b>Nowość: e-maile „Tęsknimy za Tobą”</b> automatycznie zapraszają tych klientów z powrotem, najwyżej 2 na jedną nieobecność.",
   "de": "<b>Neu: „Wir vermissen Sie“-E-Mails</b> laden diese Kunden automatisch wieder ein, höchstens 2 pro Abwesenheit."
  },
- "<b>Coming soon: Google Wallet.</b> Customers keep their card in their phone's wallet.": {
-  "pl": "<b>Wkrótce: Portfel Google.</b> Klienci trzymają kartę w portfelu telefonu.",
-  "de": "<b>Demnächst: Google Wallet.</b> Kunden bewahren ihre Karte im Wallet ihres Handys auf."
+ "<b>New: Google Wallet.</b> On Android, customers keep their card in their phone's wallet, and new stamps show up there by themselves.": {
+  "pl": "<b>Nowość: Portfel Google.</b> Na Androidzie klienci trzymają kartę w portfelu telefonu, a nowe pieczątki pojawiają się tam same.",
+  "de": "<b>Neu: Google Wallet.</b> Auf Android bewahren Kunden ihre Karte im Wallet ihres Handys auf, und neue Stempel erscheinen dort von selbst."
  },
  "In <b>Settings</b>, keep <b>\"We miss you\" emails</b> on and add a short offer for customers who stop coming.": {
   "pl": "W <b>Ustawieniach</b> zostaw włączone <b>e-maile „Tęsknimy za Tobą”</b> i dodaj krótką ofertę dla klientów, którzy przestali przychodzić.",
@@ -1968,9 +1972,9 @@
   "pl": "Czy klienci mogą zapisać kartę w Portfelu Google?",
   "de": "Können Kunden ihre Karte in Google Wallet speichern?"
  },
- "This is coming soon. Customers will tap <b>Add to Google Wallet</b> on their card. Until then, they can add the card to their phone's home screen.": {
-  "pl": "Ta funkcja pojawi się wkrótce. Klienci stukną <b>Dodaj do Portfela Google</b> na swojej karcie. Do tego czasu mogą dodać kartę do ekranu głównego telefonu.",
-  "de": "Das kommt demnächst. Kunden tippen dann auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>. Bis dahin können sie die Karte zum Startbildschirm ihres Handys hinzufügen."
+ "Yes, on Android phones. Customers tap <b>Add to Google Wallet</b> on their card, and new stamps show up there by themselves. On iPhone, they can add the card to their home screen instead.": {
+  "pl": "Tak, na telefonach z Androidem. Klienci stukają <b>Dodaj do Portfela Google</b> na swojej karcie, a nowe pieczątki pojawiają się tam same. Na iPhonie mogą zamiast tego dodać kartę do ekranu głównego.",
+  "de": "Ja, auf Android-Handys. Kunden tippen auf ihrer Karte auf <b>Zu Google Wallet hinzufügen</b>, und neue Stempel erscheinen dort von selbst. Auf dem iPhone können sie die Karte stattdessen zum Startbildschirm hinzufügen."
  },
  "<b>New:</b> automatic \"We miss you\" emails bring lost customers back": {
   "pl": "<b>Nowość:</b> automatyczne e-maile „Tęsknimy za Tobą” przyprowadzają utraconych klientów z powrotem",
