@@ -79,8 +79,8 @@ def motif(kind):
 GUIDES = {  # slug -> (motif, tag)
   "articulate-storyline-basics": ("storyline", "Storyline"),
   "excel-time-saving-features": ("excel", "Excel"),
-  "percentages-discounts-made-simple": ("percent", ("Maths", "Matematyka")),
-  "common-english-mistakes": ("english", ("English", "Angielski")),
+  "percentages-discounts-made-simple": ("percent", ("Maths", "Matematyka", "Mathe")),
+  "common-english-mistakes": ("english", ("English", "Angielski", "Englisch")),
   "faceless-youtube-shorts": ("faceless", "Faceless Video"),
   "health-tip-shorts-responsibly": ("health", "Faceless Video"),
   "simple-lms-small-team": ("lms", "MiniLearning Suite"),
