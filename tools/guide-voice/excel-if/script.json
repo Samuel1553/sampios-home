@@ -1,0 +1,44 @@
+{
+  "en": [
+    {"at": 0, "text": "Here is Excel's IF function, in three steps."},
+    {"at": 3, "text": "Step one. Click cell D2, and type the IF formula."},
+    {"at": 4.4, "text": "First comes the test: is the score 50 or more? Then the result for yes, and the result for no."},
+    {"at": 6.93, "text": "Press Enter. Anna has 82 points, so she gets a Pass."},
+    {"at": 8.03, "text": "Now drag the corner of the cell down, and Excel checks the whole list."},
+    {"at": 13, "text": "Step two. For three results, put a second IF inside the first one."},
+    {"at": 14.4, "text": "Excel checks the higher limit first, which is 75. Only then does it check for 50."},
+    {"at": 19.53, "text": "Now the list shows three results: Merit, Pass and Fail."},
+    {"at": 24, "text": "Step three. When two things must both be true, add the AND function."},
+    {"at": 25.4, "text": "Here, a certificate needs at least 50 points, and at least 8 lessons."},
+    {"at": 30.6, "text": "Ben has 10 lessons, but only 45 points. So his result is: Not yet."},
+    {"at": 34, "text": "You'll find more examples in the free guide, at sampios.com/guides."}
+  ],
+  "pl": [
+    {"at": 0, "text": "Funkcja JEŻELI w Excelu, w trzech krokach.", "say": "Funkcja Jeżeli w Excelu, w trzech krokach."},
+    {"at": 3, "text": "Krok pierwszy. Kliknij komórkę D2 i wpisz formułę JEŻELI.", "say": "Krok pierwszy. Kliknij komórkę D2 i wpisz formułę Jeżeli."},
+    {"at": 4.4, "text": "Najpierw warunek: czy jest co najmniej 50 punktów? Potem wynik, gdy tak, i wynik, gdy nie."},
+    {"at": 8.14, "text": "Naciśnij Enter. Anna ma 82 punkty, więc ma zaliczone."},
+    {"at": 9.24, "text": "Teraz przeciągnij róg komórki w dół, a Excel sprawdzi całą listę."},
+    {"at": 13, "text": "Krok drugi. Aby mieć trzy wyniki, wstaw drugą funkcję JEŻELI do pierwszej.", "say": "Krok drugi. Aby mieć trzy wyniki, wstaw drugą funkcję Jeżeli do pierwszej."},
+    {"at": 14.4, "text": "Excel najpierw sprawdza wyższy próg, czyli 75 punktów. Dopiero potem 50."},
+    {"at": 21.6, "text": "Teraz lista pokazuje trzy wyniki: bardzo dobrze, zaliczone i niezaliczone."},
+    {"at": 24, "text": "Krok trzeci. Gdy oba warunki muszą być spełnione, dodaj funkcję ORAZ.", "say": "Krok trzeci. Gdy oba warunki muszą być spełnione, dodaj funkcję Oraz."},
+    {"at": 25.4, "text": "Tutaj certyfikat wymaga co najmniej 50 punktów i co najmniej 8 lekcji."},
+    {"at": 31.17, "text": "Bartek ma 10 lekcji, ale tylko 45 punktów. Dlatego widzi: Jeszcze nie."},
+    {"at": 34, "text": "Więcej przykładów znajdziesz w darmowym poradniku na stronie sampios.com."}
+  ],
+  "de": [
+    {"at": 0, "text": "Die WENN-Funktion in Excel, in drei Schritten.", "say": "Die Wenn-Funktion in Excel, in drei Schritten."},
+    {"at": 3, "text": "Schritt eins. Klicken Sie auf die Zelle D2 und tippen Sie die WENN-Formel ein.", "say": "Schritt eins. Klicken Sie auf die Zelle D2 und tippen Sie die Wenn-Formel ein."},
+    {"at": 4.4, "text": "Zuerst die Prüfung: Sind es mindestens 50 Punkte? Dann das Ergebnis für ja und das Ergebnis für nein."},
+    {"at": 8.21, "text": "Drücken Sie die Eingabetaste. Anna hat 82 Punkte, also hat sie bestanden."},
+    {"at": 9.31, "text": "Ziehen Sie jetzt die Ecke der Zelle nach unten, und Excel prüft die ganze Liste."},
+    {"at": 13, "text": "Schritt zwei. Für drei Ergebnisse setzen Sie eine zweite WENN-Funktion in die erste.", "say": "Schritt zwei. Für drei Ergebnisse setzen Sie eine zweite Wenn-Funktion in die erste."},
+    {"at": 14.4, "text": "Excel prüft zuerst die höhere Grenze, also 75 Punkte. Erst danach 50."},
+    {"at": 21.17, "text": "Jetzt zeigt die Liste drei Ergebnisse: sehr gut, bestanden und nicht bestanden."},
+    {"at": 24, "text": "Schritt drei. Wenn beides stimmen muss, ergänzen Sie die Funktion UND.", "say": "Schritt drei. Wenn beides stimmen muss, ergänzen Sie die Funktion Und."},
+    {"at": 25.4, "text": "Für das Zertifikat braucht man hier mindestens 50 Punkte und mindestens 8 Stunden."},
+    {"at": 30.89, "text": "Ben hat 10 Stunden, aber nur 45 Punkte. Deshalb steht dort: Noch nicht."},
+    {"at": 34, "text": "Mehr Beispiele finden Sie im kostenlosen Ratgeber auf sampios.com."}
+  ]
+}

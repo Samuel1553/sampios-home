@@ -1,37 +1,37 @@
 WEBVTT
 
-00:00:00.120 --> 00:00:03.231
+00:00:00.120 --> 00:00:03.078
 Die WENN-Funktion in Excel, in drei Schritten.
 
-00:00:03.620 --> 00:00:09.058
+00:00:03.453 --> 00:00:08.768
 Schritt eins. Klicken Sie auf die Zelle D2 und tippen Sie die WENN-Formel ein.
 
-00:00:09.412 --> 00:00:17.373
+00:00:09.120 --> 00:00:16.663
 Zuerst die Prüfung: Sind es mindestens 50 Punkte? Dann das Ergebnis für ja und das Ergebnis für nein.
 
-00:00:17.745 --> 00:00:23.944
+00:00:17.037 --> 00:00:23.349
 Drücken Sie die Eingabetaste. Anna hat 82 Punkte, also hat sie bestanden.
 
-00:00:24.328 --> 00:00:28.994
+00:00:23.703 --> 00:00:28.438
 Ziehen Sie jetzt die Ecke der Zelle nach unten, und Excel prüft die ganze Liste.
 
-00:00:29.370 --> 00:00:35.444
+00:00:28.828 --> 00:00:34.449
 Schritt zwei. Für drei Ergebnisse setzen Sie eine zweite WENN-Funktion in die erste.
 
-00:00:35.828 --> 00:00:42.658
+00:00:34.828 --> 00:00:41.341
 Excel prüft zuerst die höhere Grenze, also 75 Punkte. Erst danach 50.
 
-00:00:43.037 --> 00:00:48.512
+00:00:41.703 --> 00:00:46.964
 Jetzt zeigt die Liste drei Ergebnisse: sehr gut, bestanden und nicht bestanden.
 
-00:00:48.870 --> 00:00:54.149
+00:00:47.328 --> 00:00:52.429
 Schritt drei. Wenn beides stimmen muss, ergänzen Sie die Funktion UND.
 
-00:00:54.537 --> 00:01:00.380
+00:00:52.787 --> 00:00:58.433
 Für das Zertifikat braucht man hier mindestens 50 Punkte und mindestens 8 Stunden.
 
-00:01:00.745 --> 00:01:07.459
+00:00:58.787 --> 00:01:05.108
 Ben hat 10 Stunden, aber nur 45 Punkte. Deshalb steht dort: Noch nicht.
 
-00:01:07.828 --> 00:01:12.093
+00:01:05.495 --> 00:01:10.398
 Mehr Beispiele finden Sie im kostenlosen Ratgeber auf sampios.com.
