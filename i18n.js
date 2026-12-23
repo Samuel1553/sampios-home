@@ -3523,7 +3523,7 @@
   }
   window.sampiosApply = apply;
 
-  var FLAGS = { en: "/flags/gb.svg", pl: "/flags/pl.svg", de: "/flags/de.svg" };
+  var FLAGS = { en: "/flags/us.svg", pl: "/flags/pl.svg", de: "/flags/de.svg" };
   function flagImg(code) {
     var i = document.createElement("img");
     i.src = FLAGS[code]; i.alt = ""; i.width = 22; i.height = 15; i.className = "lang-flag";
