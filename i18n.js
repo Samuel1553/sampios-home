@@ -2160,10 +2160,6 @@
   "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
   "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
  },
- "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
-  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
-  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
- },
  "Open it in your browser, or install it on your phone in one tap. The first 14 days are free.": {
   "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Pierwsze 14 dni jest bezpłatnych.",
   "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Die ersten 14 Tage sind kostenlos."
