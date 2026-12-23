@@ -8,7 +8,17 @@
 /training     /training.html             301!
 /szkolenia    /training.html?lang=pl     301
 /schulungen   /training.html?lang=de     301
-/tools/*  /404  404
+
+# Internal files: not part of the website. The ! is needed, because without it
+# Netlify still serves a file that exists.
+/tools/*            /404  404!
+/scripts/*          /404  404!
+/netlify/*          /404  404!
+/README.md          /404  404!
+/CLAUDE.md          /404  404!
+/package.json       /404  404!
+/package-lock.json  /404  404!
+/netlify.toml       /404  404!
 
 # Business Lead Recovery was renamed Sampios Business Assistant (21 Dec 2026).
 /lead-recovery.html  /business-assistant.html  301
