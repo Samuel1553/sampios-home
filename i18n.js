@@ -8,6 +8,14 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "All": { "pl": "Wszystkie", "de": "Alle" },
+ "Creators": { "pl": "Twórcy", "de": "Creator" },
+ "Training and teaching": { "pl": "Szkolenia i nauczanie", "de": "Schulung und Unterricht" },
+ "Local businesses": { "pl": "Lokalne firmy", "de": "Lokale Unternehmen" },
+ "Free tools": { "pl": "Darmowe narzędzia", "de": "Kostenlose Tools" },
+ "Show products for": { "pl": "Pokaż produkty dla", "de": "Produkte anzeigen für" },
+ "7 tools, one studio": { "pl": "7 narzędzi, jedno studio", "de": "7 Tools, ein Studio" },
+ "English, Polski, Deutsch": { "pl": "English, Polski, Deutsch", "de": "English, Polski, Deutsch" },
  "Free first step: the Sampios Business Leak Calculator shows where your business loses money each year and which leak to fix first.": {
   "pl": "Darmowy pierwszy krok: Sampios Business Leak Calculator pokazuje, gdzie Twoja firma traci pieniądze w ciągu roku i który wyciek naprawić najpierw.",
   "de": "Kostenloser erster Schritt: Der Sampios Business Leak Calculator zeigt, wo Ihr Unternehmen jedes Jahr Geld verliert und welches Leck Sie zuerst beheben sollten."
