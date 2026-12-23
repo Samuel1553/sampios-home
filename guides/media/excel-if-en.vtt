@@ -3,7 +3,7 @@ WEBVTT
 00:00:00.120 --> 00:00:03.049
 Here is Excel's IF function, in three steps.
 
-00:00:03.412 --> 00:00:07.065
+00:00:03.412 --> 00:00:07.067
 Step one. Click cell D2, and type the IF formula.
 
 00:00:07.453 --> 00:00:13.287
@@ -15,7 +15,7 @@ Press Enter. Anna has 82 points, so she gets a Pass.
 00:00:17.495 --> 00:00:21.335
 Now drag the corner of the cell down, and Excel checks the whole list.
 
-00:00:22.453 --> 00:00:26.434
+00:00:22.453 --> 00:00:26.431
 Step two. For three results, put a second IF inside the first one.
 
 00:00:26.787 --> 00:00:32.295
@@ -33,5 +33,5 @@ Here, a certificate needs at least 50 points, and at least 8 lessons.
 00:00:46.662 --> 00:00:51.928
 Ben has 10 lessons, but only 45 points. So his result is: Not yet.
 
-00:00:52.287 --> 00:00:57.212
+00:00:52.287 --> 00:00:57.213
 You'll find more examples in the free guide, at sampios.com/guides.
