@@ -238,7 +238,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(lr.includes('<link rel="canonical" href="https://sampios.com/business-assistant.html">') && map.includes("<loc>https://sampios.com/business-assistant.html</loc>"), "Lead Recovery page canonical and in sitemap");
   assert.ok(/^\/lead-recovery\.html\s+\/business-assistant\.html\s+301$/m.test(readFileSync(new URL("../_redirects", import.meta.url), "utf8")), "old Lead Recovery address redirects");
   assert.ok(!/Lead Recovery/.test(home + lr), "old name gone from home and service page");
-  assert.ok(home.includes('href="/business-assistant.html"') && home.includes("<h3>Sampios Business Assistant</h3>"), "home card for Business Assistant");
+  assert.ok(home.includes('href="/business-assistant.html"') && /<h3[^>]*>(<img[^>]*>)?Sampios Business Assistant<\/h3>/.test(home), "home card for Business Assistant");
   assert.ok(!/<script>(?!\s*$)/.test(lr) && !/n8n|openai|brevo|zapier/i.test(lr) && !/989|2,?499|449\.99/.test(lr), "page: no inline script, no tool names, no prices");
   const ld = lr.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); assert.ok(ld && JSON.parse(ld[1]), "Lead Recovery structured data");
   const text = JSON.parse(i18n.slice(i18n.indexOf("var TEXT = ") + 11, i18n.indexOf("\n};", i18n.indexOf("var TEXT = ")) + 2));

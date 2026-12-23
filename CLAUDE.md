@@ -18,6 +18,7 @@ The Sampios company website: static pages plus a few server functions. **Read RE
 ## Rules that are easy to break
 - **Three languages.** Every visible text needs English, Polish and German. The translations in `i18n.js` are keyed by the English sentence, so a changed sentence needs a changed key.
 - **English uses the US flag**, never the British one.
+- **Look:** one Sampios style in every product. Near-black #0f1115, orange #ff5a36 for main buttons with dark #0f1115 text on it, amber #ffb020 for highlights, links #a85d00 on light and #ffb020 on dark, Inter font (self-hosted). Green means success only, red means error only. Icon: the near-black tile with the orange ring, white symbol and amber dot. The artifact "Sampios brand" is the source; never add a product colour of its own.
 - **Brand:** "Sampios". Never write "Sampions" or "We are the Sampions". The sale codes SAMPIONS80 and SAMPIONS50 are the only exception.
 - **Never tell visitors how products are made:** no names of AI services, databases, hosting or tools. Stripe may be named.
 - **No invented facts:** no made-up numbers, reviews, results or customer names.

@@ -5,7 +5,7 @@ from PIL import Image
 from base import page
 
 def motif(kind):
-    o = "#ff7a45"; a = "#ffb020"
+    o = "#ff5a36"; a = "#ffb020"
     if kind == "storyline":
         return f'''<div style="position:relative;width:420px;height:270px">
         <div style="position:absolute;inset:0;background:#f6f7f9;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45)"></div>
@@ -110,7 +110,7 @@ def og_html(kind, tag, title, lang):
       <div style="flex:1.1">
         <div style="font:800 22px Inter;letter-spacing:.14em;text-transform:uppercase;color:#ffb020">{tag} · {lab}</div>
         <div style="font:800 {48 if len(title) < 70 else 40}px/1.12 Inter;margin-top:16px;letter-spacing:-.01em">{title}</div>
-        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff7a45">sampios</b> · {foot}</div>
+        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff5a36">sampios</b> · {foot}</div>
       </div>
       <div style="flex:none;width:470px;display:flex;justify-content:center">{motif(kind)}</div></div>'''
 

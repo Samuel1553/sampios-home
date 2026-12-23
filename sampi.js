@@ -11,7 +11,7 @@
   btn.type = "button";
   btn.setAttribute("aria-expanded", "false");
   btn.setAttribute("aria-controls", "sampi-panel");
-  btn.appendChild(el("span", "sampi-face", "S"));
+  btn.appendChild(el("span", "sampi-face"));
   btn.appendChild(tr(el("span", "t", "Ask Sampi")));
 
   var panel = el("div", "sampi-panel");
@@ -19,7 +19,7 @@
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "Sampi, the Sampios assistant"); ta(panel, "aria-label");
   var head = el("div", "sampi-head");
-  head.appendChild(el("span", "sampi-face", "S"));
+  head.appendChild(el("span", "sampi-face"));
   var title = el("div"); title.appendChild(el("b", null, "Sampi")); title.appendChild(tr(el("small", null, "Sampios assistant · usually answers in seconds")));
   head.appendChild(title);
   var close = el("button", "x", "×"); close.type = "button"; close.setAttribute("aria-label", "Close chat"); ta(close, "aria-label");
