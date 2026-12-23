@@ -225,6 +225,20 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.equal(els["r-cust"].textContent, "17.6");
   assert.equal(els["h-leak"].value, "8820 USD a month");
 }
+// 8b. Sampi knows the Year-End Sale exactly as the banner states it, and drops the codes when the banner hides
+{
+  const { readFileSync } = await import("node:fs");
+  const { systemPrompt, SALE_ENDS } = await import("../netlify/lib/knowledge.mjs");
+  const end = Date.parse(SALE_ENDS), during = systemPrompt(end - 1), after = systemPrompt(end);
+  for (const f of ["index.html", "advertise.html"]) {
+    const banner = readFileSync(new URL("../" + f, import.meta.url), "utf8").match(/<aside class="offer"[\s\S]*?<\/aside>/)[0];
+    assert.equal(banner.match(/data-ends="([^"]+)"/)[1], SALE_ENDS, f + " banner and Sampi end the sale together");
+    assert.ok(banner.includes("until 3 January") && banner.includes("80% off advertising with code <b>SAMPIONS80</b>") && banner.includes("50% off your first Faceless Video App payment with code <b>SAMPIONS50</b>"), f + " banner terms");
+  }
+  assert.ok(during.includes("until 3 January 2027") && during.includes("SAMPIONS80: 80% off advertising") && during.includes("SAMPIONS50: 50% off the first Sampios Faceless Video payment"), "Sampi knows the sale");
+  assert.ok(!/SAMPIONS|80%|50% off/.test(after) && after.includes("it ended on 3 January 2027"), "Sampi has no codes after the sale");
+  assert.ok(after.includes("ABOUT SAMPIOS") && after.includes("RULES:"), "the other facts stay");
+}
 // 12a. Ask Sampi knows the Lead Recovery service and its pilot, without prices
 {
   const { readFileSync } = await import("node:fs");

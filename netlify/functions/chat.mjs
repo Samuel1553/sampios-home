@@ -1,7 +1,7 @@
 // Sampi, the sampios.com assistant. POST /api/chat {messages:[{role, content}]}
 import { handle, json, readJson, sameOrigin, env, visitorKey, today, HttpError, cleanText } from "../lib/util.mjs";
 import { bump } from "../lib/store.mjs";
-import { SYSTEM_PROMPT } from "../lib/knowledge.mjs";
+import { systemPrompt } from "../lib/knowledge.mjs";
 
 export const config = { path: "/api/chat", method: ["POST"] };
 
@@ -33,7 +33,7 @@ export default handle(async (req, context) => {
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
     headers: { "x-api-key": env("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01", "content-type": "application/json" },
-    body: JSON.stringify({ model: env("CLAUDE_MODEL", "claude-haiku-5-5"), max_tokens: 450, system: SYSTEM_PROMPT, messages }),
+    body: JSON.stringify({ model: env("CLAUDE_MODEL", "claude-haiku-5-5"), max_tokens: 450, system: systemPrompt(), messages }),
   });
   const data = await res.json().catch(() => null);
   if (!res.ok) {
