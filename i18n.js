@@ -1908,6 +1908,14 @@
   "pl": "Nowość",
   "de": "Neu"
  },
+ "Already invited? Install from Google Play": {
+  "pl": "Masz już zaproszenie? Zainstaluj z Google Play",
+  "de": "Schon eingeladen? Aus Google Play installieren"
+ },
+ "Join the Android test": {
+  "pl": "Dołącz do testu na Androida",
+  "de": "Am Android-Test teilnehmen"
+ },
  "New: automatic emails that bring customers back": {
   "pl": "Nowość: automatyczne e-maile, które przyprowadzają klientów z powrotem",
   "de": "Neu: automatische E-Mails, die Kunden zurückholen"
@@ -2160,9 +2168,9 @@
   "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
   "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
  },
- "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
-  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
-  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
+ "Want the full Android app with the fingerprint lock and reminders? It is now being tested on Google Play. Email us the Gmail address your phone uses for Google Play, and we will add you to the test.": {
+  "pl": "Chcesz pełną aplikację na Androida z blokadą odciskiem palca i przypomnieniami? Jest teraz testowana w Google Play. Wyślij nam adres Gmail, którego Twój telefon używa w Google Play, a dodamy Cię do testu.",
+  "de": "Sie möchten die vollständige Android-App mit Fingerabdrucksperre und Erinnerungen? Sie wird gerade bei Google Play getestet. Schicken Sie uns die Gmail-Adresse, die Ihr Handy für Google Play nutzt, und wir nehmen Sie in den Test auf."
  },
  "Open it in your browser, or install it on your phone in one tap. The first 14 days are free.": {
   "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Pierwsze 14 dni jest bezpłatnych.",
@@ -2248,9 +2256,9 @@
   "pl": "Wersja w App Store jest planowana.",
   "de": "Eine Version für den App Store ist geplant."
  },
- "Some features are only in the Android app for now: the fingerprint or face lock and reminder notifications.": {
-  "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
-  "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
+ "Some features are only in the Android app for now: the fingerprint or face lock and reminder notifications. The Android app is in testing on Google Play, so if you installed an earlier Android download, uninstall it before installing from Google Play. Your receipts stay in your account.": {
+  "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami. Aplikacja na Androida jest testowana w Google Play, więc jeśli wcześniej zainstalowałeś ją z pobranego pliku, odinstaluj ją przed instalacją z Google Play. Twoje paragony zostają na Twoim koncie.",
+  "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungs-Benachrichtigungen. Die Android-App wird bei Google Play getestet. Wenn Sie früher eine heruntergeladene Android-Version installiert haben, deinstallieren Sie diese vor der Installation aus Google Play. Ihre Belege bleiben in Ihrem Konto."
  },
  "The first 14 days are free, with no card needed. After that you unlock it for good with a one-time payment of 9.99 zł. There is no subscription. Without buying it you can still open and download every receipt you saved.": {
   "pl": "Pierwsze 14 dni jest bezpłatnych i nie trzeba podawać karty. Potem odblokujesz aplikację na zawsze jednorazową płatnością 9,99 zł. Nie ma subskrypcji. Bez zakupu nadal możesz otworzyć i pobrać każdy zapisany paragon.",
