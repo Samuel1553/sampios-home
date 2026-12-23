@@ -2,7 +2,7 @@
 
 Static pages published by Netlify, plus a few small server functions.
 
-- `index.html` – home page (products, sponsored ads, contact form, early-access form)
+- `index.html` – home page (products, sponsored ads, contact form, early-access form). Products are wide cards, picture on the left and text on the right (stacked on phones), with filter buttons above them (All, Creators, Training and teaching, Local businesses, Free tools). Each card's `data-cat` attribute (`creators`, `training`, `business`, `free`) decides which button shows it; give every new product card one. The filter code is in `site.js`
 - `stamps.html` – product page for Sampios e-Loyalty Card (the loyalty card app at stamps.sampios.com; its code lives in a separate project): menu, how it works, who it is for, features, user guide, price and questions. Translations are in `i18n.js`
 - `receipt-vault.html` – product page for Sampios Receipt Vault (the receipt app at vault.sampios.com, with the Android download at vault.sampios.com/receipt-vault.apk; its code lives in a separate project): how it works, features, how to install on the web, Android and iPhone, and questions. Translations are in `i18n.js`
 - `revenue-leak-check.html` / `revenue-leak-check.js` – the free "Monetary Cost of Delayed Responses to your Business" calculator (formerly Revenue Leak Calculator) (how much revenue slow replies cost a local business). The conversion rates are at the top of the .js file; if you change them, change the FAQ answer on the page, its translations in `i18n.js` and `netlify/lib/knowledge.mjs` too. Its optional email form arrives in Netlify Forms as "revenue-leak", with the visitor's numbers

@@ -266,7 +266,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const c of ["missed enquiries", "unbilled work", "unpaid invoices", "manual admin", "errors and rework"]) assert.ok(page.includes(`data-fix="${c}"`), "fix card for " + c);
   assert.ok(page.includes('href="https://cal.com/sampios/intro"'), "booking link on the page");
   const { existsSync } = await import("node:fs");
-  const cards = home.split(/<div class="product"(?: id="[^"]+")?>/).slice(1);
+  const cards = home.split(/<div class="product"(?: id="[^"]+")?(?: data-cat="[^"]+")?>/).slice(1);
   assert.ok(cards.length >= 7, "product cards found");
   const menu = (home.match(/<div class="prod-panel">([\s\S]*?)<\/div>/) || [])[1] || "";
   const menuLinks = [...menu.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
