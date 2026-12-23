@@ -8,6 +8,7 @@ on:
   push:
     branches-ignore: [main]
     paths: ["tools/guide-voice/**", ".github/workflows/guide-voice.yml"]
+  workflow_dispatch: # the "Run workflow" button: choose the guide's branch, not main
 
 permissions:
   contents: write
@@ -17,6 +18,7 @@ concurrency:
 
 jobs:
   voice:
+    if: github.ref_name != 'main'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
