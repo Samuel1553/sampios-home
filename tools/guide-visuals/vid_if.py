@@ -47,7 +47,7 @@ def make(lang, out):
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">EXCEL · {L("FREE GUIDE","DARMOWY PORADNIK","KOSTENLOSER RATGEBER")}</div>
           <div style="font:800 62px/1.1 Inter;margin-top:18px">{L("The IF function in 3 steps","Funkcja JEŻELI w 3 krokach","Die WENN-Funktion in 3 Schritten")}</div>
           <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("Pass or fail · Three results · Two conditions","Zaliczone czy nie · Trzy wyniki · Dwa warunki","Bestanden oder nicht · Drei Ergebnisse · Zwei Bedingungen")}</div>
-          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
+          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff5a36">sampios</b> · sampios.com</div></div>'''
 
     def scene(kind, keys, tinted, step, caption, done_note):
         full = if_f(lang, kind)
