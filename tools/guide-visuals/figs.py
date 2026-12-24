@@ -747,6 +747,59 @@ def em_template(lang):
     inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:12px">{leg}</div></div>'
     return frame(em_kicker(lang), L(lang, "Template: a friendly reminder", "Wzór: uprzejme przypomnienie", "Vorlage: eine freundliche Erinnerung"), inner, lang)
 
+# ---------------- Present simple vs present continuous ----------------
+def pt_kicker(lang):
+    return L(lang, "English · Grammar", "Angielski · gramatyka", "Englisch · Grammatik")
+
+def pt_hl(txt):
+    return f'<span style="color:#ffb020;font-weight:800">{txt}</span>'
+
+def pt_ex(sentence, tag, color="#ff7a45"):
+    return (f'<div class="card" style="padding:13px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center">'
+            f'<span style="font:600 25px/1.3 Inter">{sentence}</span><span class="pill" style="color:{color};border-color:{color};flex:none">{tag}</span></div>')
+
+def pt_words(lang, words):
+    return (f'<div class="card" style="padding:13px 18px"><div class="tag">{L(lang, "Typical time words", "Typowe słowa wskazujące czas", "Typische Zeitangaben")}</div>'
+            f'<div style="font:700 22px/1.4 Inter;margin-top:6px;color:#ffb020">{words}</div></div>')
+
+def pt_form(lang, title, lines, extra):
+    body = "".join(f'<div style="font:800 25px/1.35 Inter;margin-top:10px">{a}<br><span class="or">{b}</span></div>' for a, b in lines)
+    return (f'<div class="card" style="width:400px;flex:none;padding:20px 24px"><div class="tag">{title}</div>{body}'
+            f'<div style="border-top:1px solid #2c313c;margin-top:14px;padding-top:12px;font:500 20px/1.5 Inter;color:#b8bfcc">{extra}</div></div>')
+
+def pt_simple(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I / you / we / they", "+ work"), ("he / she / it", '+ work<span class="ok">s</span>')],
+                   "She doesn&#39;t work on Sundays.<br>Does he work here?")
+    ex = (pt_ex(f"Anna goes to work by bus {pt_hl('every day')}.", L(lang, "habit", "nawyk", "Gewohnheit")) +
+          pt_ex(f"We have a meeting {pt_hl('on Mondays')}.", L(lang, "routine", "rutyna", "Routine")) +
+          pt_ex("The sun rises in the east.", L(lang, "fact", "fakt", "Tatsache")) +
+          pt_words(lang, "always · usually · often · never · every day"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present simple: habits, routines and facts", "Present simple: nawyki, rutyna i fakty", "Present Simple: Gewohnheiten, Routine und Tatsachen"), inner, lang)
+
+def pt_cont(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I", "am work<span class='ok'>ing</span>"), ("he / she / it", "is work<span class='ok'>ing</span>"), ("you / we / they", "are work<span class='ok'>ing</span>")],
+                   "I am not working.<br>Are you working?")
+    ex = (pt_ex(f"Tom is writing an email {pt_hl('now')}.", L(lang, "now", "teraz", "jetzt"), "#4ade80") +
+          pt_ex(f"I am working from home {pt_hl('this week')}.", L(lang, "temporary", "tymczasowo", "vorübergehend"), "#4ade80") +
+          pt_ex(f"We are meeting the client {pt_hl('on Friday')}.", L(lang, "plan", "plan", "Plan"), "#4ade80") +
+          pt_words(lang, "now · at the moment · today · this week"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present continuous: now, around now and plans", "Present continuous: teraz, w tym okresie i plany", "Present Continuous: jetzt, zurzeit und Pläne"), inner, lang)
+
+def pt_choose(lang):
+    inner = steps([
+        (L(lang, "Habit, routine or fact?", "Nawyk, rutyna lub fakt?", "Gewohnheit, Routine oder Tatsache?"),
+         L(lang, "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present Simple</b><br>I work. She works.")),
+        (L(lang, "Happening now, around now, or an arranged plan?", "Dzieje się teraz, w tym okresie albo to ustalony plan?", "Passiert jetzt, zurzeit oder ist es ein fester Plan?"),
+         L(lang, "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present Continuous</b><br>I am working.")),
+        (L(lang, "Is the verb know, like, want or need?", "Czy to czasownik know, like, want lub need?", "Ist das Verb know, like, want oder need?"),
+         L(lang, "<b class='or'>Usually present simple</b><br>I know. I like it.", "<b class='or'>Zwykle present simple</b><br>I know. I like it.", "<b class='or'>Meist Present Simple</b><br>I know. I like it.")),
+    ])
+    return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -762,4 +815,5 @@ FIGS = {
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
   "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
   "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
+  "present-simple-vs-present-continuous": [("present-simple", pt_simple), ("present-continuous", pt_cont), ("which-one", pt_choose)],
 }
