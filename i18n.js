@@ -2144,10 +2144,6 @@
   "pl": "Zainstaluj na Androidzie",
   "de": "Auf Android installieren"
  },
- "Android app (early access)": {
-  "pl": "Aplikacja na Androida (wczesny dostęp)",
-  "de": "Android-App (früher Zugang)"
- },
  "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
   "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
   "de": "Öffnen Sie <b>vault.sampios.com</b> in Chrome auf Ihrem Handy."
