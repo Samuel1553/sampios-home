@@ -7,7 +7,7 @@ export const SALE_ENDS = "2027-01-03T22:59:00Z";
 
 const SALE_ON = `CURRENT OFFER: Year-End Sale, until 3 January 2027, 23:59 Warsaw time. Always give the end date when you mention a code.
 - SAMPIONS80: 80% off advertising on sampios.com. Book at https://sampios.com/advertise.html#book and choose "Year-End Sale: 80% off" in the Discount list; the discount is then applied at payment.
-- SAMPIONS50: 50% off the first Sampios Faceless Video payment. Sign in at https://video.sampios.com, open Billing, keep the Year-End Sale chosen in the Discount list and pick a plan. The list is not shown to people who already have a plan. It works on monthly and yearly plans only, not on one-time top-ups. Later payments are at the normal price.
+- SAMPIONS50: 50% off the first Sampios Faceless Video payment. Sign in at https://video.sampios.com, open Billing, keep the Year-End Sale chosen in the Discount list and pick a plan (monthly or yearly) or a one-time top-up. The list is not shown to people who have already paid. Later payments are at the normal price.
 - Both codes are for first-time customers only.
 - The codes can be used a limited number of times, so one may run out before the end date. The sale covers only these two products.`;
 
