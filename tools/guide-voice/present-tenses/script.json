@@ -1,0 +1,41 @@
+{
+  "en": [
+    {"at": 0, "text": "Present simple or continuous? Three steps."},
+    {"at": 2.5, "text": "Step one: habits and facts use the present simple."},
+    {"at": 5.6, "text": "Anna goes to work by bus every day. A habit, so: goes."},
+    {"at": 9.1, "text": "The sun rises in the east. A fact, so: rises."},
+    {"at": 13.5, "text": "Step two: things happening now use the present continuous."},
+    {"at": 17.1, "text": "Right now, Tom is writing an email. Use am, is or are, plus ing.", "say": "Right now, Tom is writing an email. Use am, is or are, plus i n g."},
+    {"at": 21.2, "text": "We are meeting the client on Friday. A fixed plan also uses the present continuous."},
+    {"at": 25.5, "text": "Step three: some verbs usually stay in the present simple."},
+    {"at": 28.5, "text": "With know, we do not say: I am knowing."},
+    {"at": 31.5, "text": "We say: I know the answer. Like, want and need work the same way."},
+    {"at": 35.5, "text": "More examples and a short practice are in the free guide at sampios.com/guides."}
+  ],
+  "pl": [
+    {"at": 0, "text": "Present simple czy continuous? Trzy kroki.", "say": "Prezent simpl czy kontynjuas? Trzy kroki."},
+    {"at": 2.5, "text": "Krok pierwszy: nawyki i fakty to present simple.", "say": "Krok pierwszy: nawyki i fakty to prezent simpl."},
+    {"at": 5.6, "text": "Anna codziennie jeździ do pracy autobusem. Nawyk, więc: goes.", "say": "Anna codziennie jeździ do pracy autobusem. Nawyk, więc: gołz."},
+    {"at": 9.1, "text": "Słońce wschodzi na wschodzie. Fakt, więc: rises.", "say": "Słońce wschodzi na wschodzie. Fakt, więc: rajzyz."},
+    {"at": 13.5, "text": "Krok drugi: to, co dzieje się teraz, to present continuous.", "say": "Krok drugi: to, co dzieje się teraz, to prezent kontynjuas."},
+    {"at": 17.1, "text": "Tom pisze teraz maila: is writing. Wzór: am, is lub are plus ing.", "say": "Tom pisze teraz maila: iz rajting. Wzór: em, iz lub ar plus i, en, gie."},
+    {"at": 21.2, "text": "W piątek spotykamy się z klientem: are meeting. Ustalony plan też jest w present continuous.", "say": "W piątek spotykamy się z klientem: ar miting. Ustalony plan też jest w prezent kontynjuas."},
+    {"at": 25.5, "text": "Krok trzeci: niektóre czasowniki zwykle zostają w present simple.", "say": "Krok trzeci: niektóre czasowniki zwykle zostają w prezent simpl."},
+    {"at": 28.5, "text": "Z czasownikiem know nie mówimy: I am knowing.", "say": "Z czasownikiem noł nie mówimy: aj em noing."},
+    {"at": 31.5, "text": "Mówimy: I know. Z like, want i need jest tak samo.", "say": "Mówimy: aj noł. Z lajk, łont i nid jest tak samo."},
+    {"at": 35.5, "text": "Przykłady i krótkie ćwiczenie znajdziesz w darmowym poradniku na sampios.com."}
+  ],
+  "de": [
+    {"at": 0, "text": "Present Simple oder Continuous? Drei Schritte.", "say": "Prässent Simpel oder Kontinjuss? Drei Schritte."},
+    {"at": 2.5, "text": "Schritt eins: Gewohnheiten und Tatsachen stehen im Present Simple.", "say": "Schritt eins: Gewohnheiten und Tatsachen stehen im Prässent Simpel."},
+    {"at": 5.6, "text": "Anna fährt jeden Tag mit dem Bus zur Arbeit. Gewohnheit, also: goes.", "say": "Anna fährt jeden Tag mit dem Bus zur Arbeit. Gewohnheit, also: Gous."},
+    {"at": 9.1, "text": "Die Sonne geht im Osten auf. Tatsache, also: rises.", "say": "Die Sonne geht im Osten auf. Tatsache, also: Raisis."},
+    {"at": 13.5, "text": "Schritt zwei: Was gerade passiert, steht im Present Continuous.", "say": "Schritt zwei: Was gerade passiert, steht im Prässent Kontinjuss."},
+    {"at": 17.1, "text": "Tom schreibt gerade eine E-Mail: is writing. Bildung: am, is oder are plus ing.", "say": "Tom schreibt gerade eine E-Mail: is Raiting. Bildung: äm, is oder ar plus i, en, ge."},
+    {"at": 21.2, "text": "Am Freitag treffen wir den Kunden: are meeting. Ein fester Plan steht auch im Present Continuous.", "say": "Am Freitag treffen wir den Kunden: ar Miting. Ein fester Plan steht auch im Prässent Kontinjuss."},
+    {"at": 25.5, "text": "Schritt drei: Manche Verben bleiben meist im Present Simple.", "say": "Schritt drei: Manche Verben bleiben meist im Prässent Simpel."},
+    {"at": 28.5, "text": "Mit know sagt man nicht: I am knowing.", "say": "Mit Nou sagt man nicht: Ei äm Nouing."},
+    {"at": 31.5, "text": "Man sagt: I know. Mit like, want und need ist es genauso.", "say": "Man sagt: Ei Nou. Mit Laik, Wont und Nied ist es genauso."},
+    {"at": 35.5, "text": "Beispiele und eine kurze Übung finden Sie im kostenlosen Ratgeber auf sampios.com."}
+  ]
+}

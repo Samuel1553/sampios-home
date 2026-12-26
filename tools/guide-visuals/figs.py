@@ -23,7 +23,7 @@ def s_trigger(lang):
     t = T(lang)
     box = lambda lab, val, col: f'<div class="card" style="flex:1;padding:40px 26px;min-height:190px;border-color:{col};border-width:2px"><div class="tag" style="color:{col};font-size:16px">{lab}</div><div style="font:800 36px/1.2 Inter;margin-top:14px">{val}</div></div>'
     inner = f'''<div class="row" style="align-items:center;margin-top:10px">
-      {box(t("Do this action","Wykonaj akcję"), t("Jump to slide","Jump to slide<br><span class='muted' style='font-size:20px'>(przejdź do slajdu)</span>"), "#ff7a45")}
+      {box(t("Do this action","Wykonaj akcję"), t("Jump to slide","Jump to slide<br><span class='muted' style='font-size:20px'>(przejdź do slajdu)</span>"), "#ff5a36")}
       <div class="arrow">+</div>
       {box(t("To this object","Na obiekcie"), t("Next button","Przycisk Next"), "#ffb020")}
       <div class="arrow">+</div>
@@ -48,12 +48,12 @@ def slide_basic(lang, sel=True, extra=""):
     t = T(lang)
     return f'''<div style="position:absolute;left:7%;top:12%;font:800 30px Inter">{t("Welcome to the course","Witaj w kursie")}</div>
       <div style="position:absolute;left:7%;top:30%;width:60%;font:500 18px/1.5 Inter;color:#4b5263">{t("In this lesson you will learn three safety rules.","W tej lekcji poznasz trzy zasady bezpieczeństwa.")}</div>
-      <div style="position:absolute;right:7%;bottom:12%;padding:12px 30px;border-radius:8px;background:#ff7a45;color:#fff;font:700 20px Inter;{'outline:3px dashed #2563eb;outline-offset:5px' if sel else ''}">Next ›</div>{extra}'''
+      <div style="position:absolute;right:7%;bottom:12%;padding:12px 30px;border-radius:8px;background:#ff5a36;color:#fff;font:700 20px Inter;{'outline:3px dashed #2563eb;outline-offset:5px' if sel else ''}">Next ›</div>{extra}'''
 
 def s_panel(lang):
     t = T(lang)
     trig = f'''<div style="font:800 16px Inter">Triggers</div>
-      <div style="padding:10px 12px;border-radius:9px;background:#ff7a45;color:#111;font:700 14px Inter;display:inline-block;align-self:flex-start">＋ {t("Create a new trigger","Create a new trigger")}</div>
+      <div style="padding:10px 12px;border-radius:9px;background:#ff5a36;color:#111;font:700 14px Inter;display:inline-block;align-self:flex-start">＋ {t("Create a new trigger","Create a new trigger")}</div>
       <div class="card" style="padding:12px 14px;border-color:#ffb020">
         <div class="tag" style="font-size:11px">{t("Next button","Przycisk Next")}</div>
         <div style="font:600 15px/1.5 Inter;margin-top:6px"><b class="or">Jump to slide</b> 1.2<br><span class="muted">When</span> <b class="acc">the user clicks</b><br><span class="muted">Object</span> Next ›</div></div>
@@ -64,8 +64,8 @@ def s_panel(lang):
 
 def s_states(lang):
     t = T(lang)
-    st = [("Normal", "background:#ff7a45;color:#fff", t("Default look","Wygląd domyślny")),
-          ("Hover", "background:#ff9a6b;color:#fff;box-shadow:0 0 0 4px rgba(255,122,69,.35)", t("Mouse over it","Kursor nad przyciskiem")),
+    st = [("Normal", "background:#ff5a36;color:#fff", t("Default look","Wygląd domyślny")),
+          ("Hover", "background:#ff9a6b;color:#fff;box-shadow:0 0 0 4px rgba(255,90,54,.35)", t("Mouse over it","Kursor nad przyciskiem")),
           ("Down", "background:#d9582a;color:#fff;transform:translateY(3px)", t("Being clicked","W trakcie kliknięcia")),
           ("Visited", "background:#4b5563;color:#e5e7eb", t("Already seen","Już odwiedzony") + " ✓"),
           ("Disabled", "background:#2a2f3a;color:#6b7280;border:1px dashed #4b5563", t("Not clickable yet","Jeszcze nieaktywny"))]
@@ -87,7 +87,7 @@ def s_layers(lang):
           <div class="tag" style="color:#6b7280">{t("Base slide","Slajd bazowy")}</div>
           <div style="font:800 22px Inter;margin:12px 0">{t("Which exit is closest?","Które wyjście jest najbliżej?")}</div>
           <div style="font:500 16px/2 Inter">◯ A &nbsp; ◉ B &nbsp; ◯ C</div>
-          <div style="position:absolute;left:22px;bottom:20px;padding:9px 18px;border-radius:8px;background:#ff7a45;color:#fff;font:700 15px Inter">{t("Check answer","Sprawdź")}</div>
+          <div style="position:absolute;left:22px;bottom:20px;padding:9px 18px;border-radius:8px;background:#ff5a36;color:#fff;font:700 15px Inter">{t("Check answer","Sprawdź")}</div>
         </div>
         <div style="position:absolute;left:210px;top:190px;width:390px;height:200px;background:#fff;border:3px solid #22c55e;border-radius:12px;color:#1f2430;padding:20px;box-shadow:0 24px 50px rgba(0,0,0,.5)">
           <div class="tag" style="color:#16a34a">{t("Layer: Correct","Warstwa: Dobrze")}</div>
@@ -190,7 +190,7 @@ def p_multiplier(lang):
     t = T(lang)
     inner = f'''<div class="col" style="gap:22px;margin-top:6px">
       <div style="display:flex;height:70px;border-radius:12px;overflow:hidden;font:800 24px/70px Inter;text-align:center">
-        <div style="flex:80;background:linear-gradient(90deg,#ff7a45,#ffb020);color:#111">{t("You pay 80%","Płacisz 80%")}</div>
+        <div style="flex:80;background:linear-gradient(90deg,#ff5a36,#ffb020);color:#111">{t("You pay 80%","Płacisz 80%")}</div>
         <div style="flex:20;background:#2a2f3a;color:#9aa2b2">20% {t("off","rabatu")}</div></div>
       <div class="row">
         <div class="card" style="flex:1;padding:22px"><div class="tag">{t("Discount","Rabat")}</div><div style="font:800 34px Inter;margin-top:8px">× (1 − d)</div><div class="muted" style="font:600 18px Inter;margin-top:6px">20% {t("off","rabatu")} → × 0.8</div></div>
@@ -216,7 +216,7 @@ def p_trap(lang):
     bar = lambda v, lab, c: f'<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font:800 30px Inter">{v}</div><div style="width:120px;height:{v*1.6}px;border-radius:10px 10px 0 0;background:{c}"></div><div style="font:600 17px Inter;color:#9aa2b2;text-align:center">{lab}</div></div>'
     inner = f'''<div class="row" style="flex:1;align-items:stretch;gap:30px">
       <div class="row card" style="flex:1.3;padding:20px 26px 18px;align-items:flex-end">
-        {bar(100, t("Start","Start"), "#4b5563")}{bar(150, "+50%", "linear-gradient(#ffb020,#ff7a45)")}{bar(75, "−50%", "#f87171")}
+        {bar(100, t("Start","Start"), "#4b5563")}{bar(150, "+50%", "linear-gradient(#ffb020,#ff5a36)")}{bar(75, "−50%", "#f87171")}
       </div>
       <div class="col" style="flex:1;justify-content:center">
         <div style="font:800 26px/1.3 Inter">{t("+50% then −50% is not 100","+50%, a potem −50% to nie 100")}</div>
@@ -242,7 +242,7 @@ def g_fewer(lang):
       <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="acc">fewer</div><div class="tag" style="margin:6px 0 14px">{t("things you can count","rzeczy policzalne")}</div>
         <div>{dots}</div><div style="font:600 24px/1.6 Inter;margin-top:12px">fewer cars · fewer mistakes</div></div>
       <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="or">less</div><div class="tag" style="margin:6px 0 14px">{t("things you cannot count","rzeczy niepoliczalne")}</div>
-        <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff7a45,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
+        <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff5a36,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
     return frame(t("English","Angielski"), L(lang, "Fewer or less?", "Fewer czy less?", "Fewer oder less?"), inner, lang)
 
 def g_forsince(lang):
@@ -250,7 +250,7 @@ def g_forsince(lang):
     inner = f'''<div class="card" style="padding:34px 40px;margin-top:8px;position:relative">
       <div style="position:relative;height:120px">
         <div style="position:absolute;left:0;right:0;top:60px;height:4px;background:#3a4150"></div>
-        <div style="position:absolute;left:12%;top:44px;width:36px;height:36px;border-radius:50%;background:#ff7a45"></div>
+        <div style="position:absolute;left:12%;top:44px;width:36px;height:36px;border-radius:50%;background:#ff5a36"></div>
         <div style="position:absolute;left:8%;top:0;font:800 24px Inter" class="or">since 2024</div>
         <div style="position:absolute;right:6%;top:44px;width:36px;height:36px;border-radius:50%;background:#4ade80"></div>
         <div style="position:absolute;right:4%;top:0;font:800 24px Inter" class="ok">{t("now","teraz")}</div>
@@ -272,7 +272,7 @@ def f_steps(lang):
              (t("Rhythm","Rytm"), t("Post on a schedule","Publikuj regularnie")),
              (t("Numbers","Liczby"), t("Learn and adjust","Ucz się i poprawiaj"))]
     cards = "".join(f'<div class="card step" style="padding:18px;min-height:190px"><div class="num">{i+1}</div><h4 style="font-size:23px">{h}</h4><p style="font-size:18px">{p}</p></div>' for i, (h, p) in enumerate(items))
-    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}<div class="card" style="padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 20px/1.3 Inter;background:linear-gradient(135deg,rgba(255,122,69,.25),rgba(255,176,32,.12))">{t("Publish ✓","Publikuj ✓")}</div></div>'
+    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}<div class="card" style="padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 20px/1.3 Inter;background:linear-gradient(135deg,rgba(255,90,54,.25),rgba(255,176,32,.12))">{t("Publish ✓","Publikuj ✓")}</div></div>'
     return frame("Faceless Video", t("7 steps to a faceless Short","7 kroków do filmu bez twarzy"), inner, lang)
 
 def f_anatomy(lang):
@@ -418,11 +418,11 @@ def xl_tint(color):
 
 def x_parts(lang):
     rows = xl_rows(lang, [[L(lang,"Search code","Szukany kod","Gesuchter Code"), L(lang,"Price","Cena","Preis")], ["P103", "<b>" + L(lang,"2.80","2,80","2,80") + "</b>"], ["",""], ["",""], ["",""]])
-    css = {(r,0): xl_tint(XL_BLUE) for r in range(2,6)} | {(r,2): xl_tint(XL_GREEN) for r in range(2,6)} | {(2,4): xl_tint("#ff7a45"), (4,0): xl_tint(XL_BLUE) + "font-weight:800;", (4,2): xl_tint(XL_GREEN) + "font-weight:800;"}
+    css = {(r,0): xl_tint(XL_BLUE) for r in range(2,6)} | {(r,2): xl_tint(XL_GREEN) for r in range(2,6)} | {(2,4): xl_tint("#ff5a36"), (4,0): xl_tint(XL_BLUE) + "font-weight:800;", (4,2): xl_tint(XL_GREEN) + "font-weight:800;"}
     cells = {(1,i):"hd" for i in (0,1,2,4,5)}
     fbar = xl_fx(lang, '<b style="color:#ea580c">E2</b>', f'<b style="color:{XL_BLUE}">A2:A5</b>', f'<b style="color:{XL_GREEN}">C2:C5</b>')
     part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
-    cards = (part(1, "#ff7a45", L(lang,"What to find","Czego szukasz","Was Sie suchen"), L(lang,"E2: the code P103","E2: kod P103","E2: der Code P103"))
+    cards = (part(1, "#ff5a36", L(lang,"What to find","Czego szukasz","Was Sie suchen"), L(lang,"E2: the code P103","E2: kod P103","E2: der Code P103"))
            + part(2, "#60a5fa", L(lang,"Where to look","Gdzie szukać","Wo gesucht wird"), L(lang,"A2:A5: the codes","A2:A5: kody","A2:A5: die Codes"))
            + part(3, "#4ade80", L(lang,"What to return","Co zwrócić","Was zurückkommt"), L(lang,"C2:C5: the prices","C2:C5: ceny","C2:C5: die Preise")))
     inner = xl_win(lang, rows, 6, cells, fbar, css) + f'<div class="row" style="margin-top:20px">{cards}</div>'
@@ -457,7 +457,7 @@ def x_bands(lang):
     pc = L(lang, ["0%", "5%", "10%"], ["0%", "5%", "10%"], ["0 %", "5 %", "10 %"])
     rows = [head + ["", L(lang,"Quantity","Ilość","Menge"), head[1]], ["1", pc[0], "", "25", f"<b>{pc[1]}</b>"], ["10", pc[1], "", "", ""], ["50", pc[2], "", "", ""]]
     cells = {(1,i):"hd" for i in (0,1,3,4)} | {(2,4):"sel"}
-    css = {(3,0): xl_tint(XL_BLUE) + "font-weight:800;", (3,1): xl_tint(XL_GREEN) + "font-weight:800;", (2,3): xl_tint("#ff7a45")}
+    css = {(3,0): xl_tint(XL_BLUE) + "font-weight:800;", (3,1): xl_tint(XL_GREEN) + "font-weight:800;", (2,3): xl_tint("#ff5a36")}
     fbar = xl_fx(lang, "D2", "A2:A4", "B2:B4", "", '<b style="color:#ea580c">-1</b>')
     inner = xl_win(lang, rows, 5, cells, fbar, css) + xl_note(L(lang,
         "25 is not in column A, so −1 takes the next smaller value: 10.",
@@ -508,7 +508,7 @@ def c_row(lang):
     head, data = cf_data(lang)
     css = {(r, c): CF_RED for r in (3, 5) for c in (0, 1, 2)}
     part = lambda k, c, text: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 28px Inter;color:{c}">{k}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{text}</div></div>'
-    cards = (part("$B", "#ff7a45", L(lang, "Always look in column B", "Zawsze patrz w kolumnę B", "Immer in Spalte B schauen"))
+    cards = (part("$B", "#ff5a36", L(lang, "Always look in column B", "Zawsze patrz w kolumnę B", "Immer in Spalte B schauen"))
              + part("2", "#60a5fa", L(lang, "No $: the row number moves down", "Bez $: numer wiersza się przesuwa", "Ohne $: Die Zeile wandert mit"))
              + part("&lt;50", "#4ade80", L(lang, "The condition: below 50", "Warunek: poniżej 50", "Die Bedingung: unter 50")))
     inner = cf_win(lang, [head] + data, css, f'<b style="color:#ea580c">{cf_formula(lang)}</b>' + L(lang, "&nbsp; (rule for A2:C6)", "&nbsp; (reguła dla A2:C6)", "&nbsp; (Regel für A2:C6)")) + f'<div class="row" style="margin-top:20px">{cards}</div>'
@@ -588,10 +588,10 @@ def pv_table(lang, mode, extra=0):
 
 def pv_pane(lang, rows=(), cols=(), vals=()):
     w = pv_words(lang); fields = w["head"]
-    chip = lambda t: f'<div style="padding:7px 12px;border-radius:7px;background:#ff7a45;color:#111;font:700 17px Inter;margin-bottom:6px">{t}</div>'
+    chip = lambda t: f'<div style="padding:7px 12px;border-radius:7px;background:#ff5a36;color:#111;font:700 17px Inter;margin-bottom:6px">{t}</div>'
     area = lambda lab, items: f'<div style="flex:1;background:#232834;border-radius:9px;padding:9px 10px;min-height:92px"><div style="font:700 13px Inter;color:#9aa2b2;text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px">{lab}</div>{"".join(chip(i) for i in items)}</div>'
     used = rows + cols + vals
-    flist = "".join(f'<div style="display:flex;gap:10px;align-items:center;padding:6px 4px;font:600 18px Inter;color:#eef0f4"><span style="width:16px;height:16px;border-radius:4px;border:2px solid #6b7385;background:{"#ff7a45" if f in used else "transparent"}"></span>{f}</div>' for f in fields)
+    flist = "".join(f'<div style="display:flex;gap:10px;align-items:center;padding:6px 4px;font:600 18px Inter;color:#eef0f4"><span style="width:16px;height:16px;border-radius:4px;border:2px solid #6b7385;background:{"#ff5a36" if f in used else "transparent"}"></span>{f}</div>' for f in fields)
     return f'''<div class="win" style="width:330px;flex:none"><div class="bar"><span style="margin-left:0">{w["fields"]}</span></div>
       <div style="padding:12px 16px">{flist}</div>
       <div style="display:flex;gap:8px;padding:0 12px 6px">{area(w["filt"], ())}{area(w["cols"], cols)}</div>
@@ -671,7 +671,7 @@ def i_parts(lang):
     f = if_f(lang, "pass"); w = if_words(lang)
     part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
     show = lambda k: {"en": f"Show “{w[k]}”", "pl": f"Pokaż „{w[k]}”", "de": f"Zeige „{w[k]}“"}[lang]
-    cards = (part(1, "#ff7a45", L(lang,"The test","Warunek","Die Prüfung"), L(lang,"Is B2 50 or more?","Czy B2 to co najmniej 50?","Ist B2 mindestens 50?"))
+    cards = (part(1, "#ff5a36", L(lang,"The test","Warunek","Die Prüfung"), L(lang,"Is B2 50 or more?","Czy B2 to co najmniej 50?","Ist B2 mindestens 50?"))
            + part(2, "#4ade80", L(lang,"If it is true","Gdy prawda","Wenn wahr"), show("pass"))
            + part(3, "#f87171", L(lang,"If it is false","Gdy fałsz","Wenn falsch"), show("fail")))
     inner = if_win(lang, ["pass", "fail", "pass", "fail"], f)
@@ -703,7 +703,7 @@ def em_kicker(lang):
     return L(lang, "English · Email", "Angielski · e-mail", "Englisch · E-Mail")
 
 def em_badge(n):
-    return f'<span style="display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ff7a45,#ffb020);color:#111;font:800 16px/30px Inter;text-align:center">{n}</span>'
+    return f'<span style="display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ff5a36,#ffb020);color:#111;font:800 16px/30px Inter;text-align:center">{n}</span>'
 
 def em_win(lang, rows, width=700):
     """rows: [(badge or '', html)]. A simplified mail window (illustration, not a real program)."""
@@ -747,6 +747,59 @@ def em_template(lang):
     inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:12px">{leg}</div></div>'
     return frame(em_kicker(lang), L(lang, "Template: a friendly reminder", "Wzór: uprzejme przypomnienie", "Vorlage: eine freundliche Erinnerung"), inner, lang)
 
+# ---------------- Present simple vs present continuous ----------------
+def pt_kicker(lang):
+    return L(lang, "English · Grammar", "Angielski · gramatyka", "Englisch · Grammatik")
+
+def pt_hl(txt):
+    return f'<span style="color:#ffb020;font-weight:800">{txt}</span>'
+
+def pt_ex(sentence, tag, color="#ff7a45"):
+    return (f'<div class="card" style="padding:13px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center">'
+            f'<span style="font:600 25px/1.3 Inter">{sentence}</span><span class="pill" style="color:{color};border-color:{color};flex:none">{tag}</span></div>')
+
+def pt_words(lang, words):
+    return (f'<div class="card" style="padding:13px 18px"><div class="tag">{L(lang, "Typical time words", "Typowe słowa wskazujące czas", "Typische Zeitangaben")}</div>'
+            f'<div style="font:700 22px/1.4 Inter;margin-top:6px;color:#ffb020">{words}</div></div>')
+
+def pt_form(lang, title, lines, extra):
+    body = "".join(f'<div style="font:800 25px/1.35 Inter;margin-top:10px">{a}<br><span class="or">{b}</span></div>' for a, b in lines)
+    return (f'<div class="card" style="width:400px;flex:none;padding:20px 24px"><div class="tag">{title}</div>{body}'
+            f'<div style="border-top:1px solid #2c313c;margin-top:14px;padding-top:12px;font:500 20px/1.5 Inter;color:#b8bfcc">{extra}</div></div>')
+
+def pt_simple(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I / you / we / they", "+ work"), ("he / she / it", '+ work<span class="ok">s</span>')],
+                   "She doesn&#39;t work on Sundays.<br>Does he work here?")
+    ex = (pt_ex(f"Anna goes to work by bus {pt_hl('every day')}.", L(lang, "habit", "nawyk", "Gewohnheit")) +
+          pt_ex(f"We have a meeting {pt_hl('on Mondays')}.", L(lang, "routine", "rutyna", "Routine")) +
+          pt_ex("The sun rises in the east.", L(lang, "fact", "fakt", "Tatsache")) +
+          pt_words(lang, "always · usually · often · never · every day"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present simple: habits, routines and facts", "Present simple: nawyki, rutyna i fakty", "Present Simple: Gewohnheiten, Routine und Tatsachen"), inner, lang)
+
+def pt_cont(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I", "am work<span class='ok'>ing</span>"), ("he / she / it", "is work<span class='ok'>ing</span>"), ("you / we / they", "are work<span class='ok'>ing</span>")],
+                   "I am not working.<br>Are you working?")
+    ex = (pt_ex(f"Tom is writing an email {pt_hl('now')}.", L(lang, "now", "teraz", "jetzt"), "#4ade80") +
+          pt_ex(f"I am working from home {pt_hl('this week')}.", L(lang, "temporary", "tymczasowo", "vorübergehend"), "#4ade80") +
+          pt_ex(f"We are meeting the client {pt_hl('on Friday')}.", L(lang, "plan", "plan", "Plan"), "#4ade80") +
+          pt_words(lang, "now · at the moment · today · this week"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present continuous: now, around now and plans", "Present continuous: teraz, w tym okresie i plany", "Present Continuous: jetzt, zurzeit und Pläne"), inner, lang)
+
+def pt_choose(lang):
+    inner = steps([
+        (L(lang, "Habit, routine or fact?", "Nawyk, rutyna lub fakt?", "Gewohnheit, Routine oder Tatsache?"),
+         L(lang, "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present Simple</b><br>I work. She works.")),
+        (L(lang, "Happening now, around now, or an arranged plan?", "Dzieje się teraz, w tym okresie albo to ustalony plan?", "Passiert jetzt, zurzeit oder ist es ein fester Plan?"),
+         L(lang, "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present Continuous</b><br>I am working.")),
+        (L(lang, "Is the verb know, like, want or need?", "Czy to czasownik know, like, want lub need?", "Ist das Verb know, like, want oder need?"),
+         L(lang, "<b class='or'>Usually present simple</b><br>I know. I like it.", "<b class='or'>Zwykle present simple</b><br>I know. I like it.", "<b class='or'>Meist Present Simple</b><br>I know. I like it.")),
+    ])
+    return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -762,4 +815,5 @@ FIGS = {
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
   "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
   "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
+  "present-simple-vs-present-continuous": [("present-simple", pt_simple), ("present-continuous", pt_cont), ("which-one", pt_choose)],
 }

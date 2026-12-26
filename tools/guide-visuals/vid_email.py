@@ -17,7 +17,7 @@ def make(lang, out):
     THANKS, KIND, NAME = "Thank you for your help.", "Kind regards,", "Anna"
 
     def caret(txt, active):
-        return txt + ('<span style="color:#ff7a45">▌</span>' if active else "")
+        return txt + ('<span style="color:#ff5a36">▌</span>' if active else "")
 
     def line(txt, t0, cps, t, style=""):
         if t < t0: return ""
@@ -35,7 +35,7 @@ def make(lang, out):
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">{L("ENGLISH · FREE GUIDE","ANGIELSKI · DARMOWY PORADNIK","ENGLISCH · KOSTENLOSER RATGEBER")}</div>
           <div style="font:800 60px/1.1 Inter;margin-top:18px">{L("A polite email in 3 steps","Grzeczny mail w 3 krokach","Eine höfliche E-Mail in 3 Schritten")}</div>
           <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("Subject and greeting · A polite request · Thanks and closing","Temat i powitanie · Grzeczna prośba · Podziękowanie i zakończenie","Betreff und Anrede · Höfliche Bitte · Dank und Schluss")}</div>
-          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
+          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff5a36">sampios</b> · sampios.com</div></div>'''
 
     def compose(t):
         step = 0 if t < 5.0 else 1 if t < 16.5 else 2
@@ -58,7 +58,7 @@ def make(lang, out):
                 line(THANKS, 16.8, 17, t) + line(KIND, 18.4, 13, t) + line(NAME, 19.6, 8, t) + '</div>')
         send_on = t >= 21.6
         btn = (f'<div style="position:absolute;left:26px;bottom:20px;padding:12px 38px;border-radius:9px;font:800 22px Inter;'
-               f'{"background:#16a34a;color:#fff" if send_on else "background:#ff7a45;color:#111"}">{"✓ " + L("Sent","Wysłano","Gesendet") if send_on else L("Send","Wyślij","Senden")}</div>')
+               f'{"background:#16a34a;color:#fff" if send_on else "background:#ff5a36;color:#111"}">{"✓ " + L("Sent","Wysłano","Gesendet") if send_on else L("Send","Wyślij","Senden")}</div>')
         win = f'''<div class="win" style="position:absolute;left:{WX}px;top:{WY}px;width:{WW}px;height:560px">
             <div class="bar"><i></i><i></i><i></i><span>{L("New message","Nowa wiadomość","Neue Nachricht")}</span></div>
             <div style="background:#fff;position:absolute;left:0;right:0;top:34px;bottom:0;padding:6px 30px">{body}{btn}</div></div>'''

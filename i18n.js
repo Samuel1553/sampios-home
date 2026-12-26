@@ -2076,9 +2076,9 @@
   "pl": "Sklep, data i kwota wypełniają się same. Adres, VAT (podatek od towarów i usług), pozycje i gwarancję też można zapisać, jeśli są na paragonie.",
   "de": "Geschäft, Datum und Summe werden für Sie ausgefüllt. Adresse, MwSt. (Mehrwertsteuer), Positionen und Garantie lassen sich ebenfalls speichern, wenn sie auf dem Beleg stehen."
  },
- "Private and locked": {
-  "pl": "Prywatne i zablokowane",
-  "de": "Privat und gesperrt"
+ "Private to you": {
+  "pl": "Tylko dla Ciebie",
+  "de": "Nur für Sie"
  },
  "Receipts by email": {
   "pl": "Paragony e-mailem",
@@ -2144,10 +2144,6 @@
   "pl": "Zainstaluj na Androidzie",
   "de": "Auf Android installieren"
  },
- "Android app (early access)": {
-  "pl": "Aplikacja na Androida (wczesny dostęp)",
-  "de": "Android-App (früher Zugang)"
- },
  "Open <b>vault.sampios.com</b> in Chrome on your phone.": {
   "pl": "Otwórz <b>vault.sampios.com</b> w Chrome na telefonie.",
   "de": "Öffnen Sie <b>vault.sampios.com</b> in Chrome auf Ihrem Handy."
@@ -2160,10 +2156,6 @@
   "pl": "Otwórz Receipt Vault z nowej ikony i zaloguj się.",
   "de": "Öffnen Sie Receipt Vault über das neue Symbol und melden Sie sich an."
  },
- "Want the fingerprint lock and reminders? The full Android app is also available on vault.sampios.com until it arrives on Google Play.": {
-  "pl": "Chcesz blokady odciskiem palca i przypomnień? Pełna aplikacja na Androida jest też dostępna na vault.sampios.com, dopóki nie trafi do Google Play.",
-  "de": "Sie möchten die Fingerabdrucksperre und Erinnerungen? Die vollständige Android-App gibt es auch auf vault.sampios.com, bis sie bei Google Play erscheint."
- },
  "Open it in your browser, or install it on your phone in one tap. The first 14 days are free.": {
   "pl": "Otwórz ją w przeglądarce albo zainstaluj na telefonie jednym dotknięciem. Pierwsze 14 dni jest bezpłatnych.",
   "de": "Öffnen Sie sie im Browser oder installieren Sie sie mit einem Tippen auf dem Handy. Die ersten 14 Tage sind kostenlos."
@@ -2172,13 +2164,13 @@
   "pl": "Otwórz Receipt Vault",
   "de": "Receipt Vault öffnen"
  },
- "14 days free, then a one-time payment of 9.99 zł. No subscription. Use it in any web browser, or install the Android app.": {
-  "pl": "14 dni za darmo, potem jednorazowo 9,99 zł. Bez subskrypcji. Korzystaj w dowolnej przeglądarce albo zainstaluj aplikację na Androida.",
-  "de": "14 Tage kostenlos, danach einmalig 9,99 zł. Kein Abo. Nutzen Sie sie in jedem Webbrowser oder installieren Sie die Android-App."
+ "14 days free, then a one-time payment of 9.99 zł. No subscription. Use it in any web browser, or install it on your Android phone from Chrome.": {
+  "pl": "14 dni za darmo, potem jednorazowo 9,99 zł. Bez subskrypcji. Korzystaj w dowolnej przeglądarce albo zainstaluj ją na telefonie z Androidem z przeglądarki Chrome.",
+  "de": "14 Tage kostenlos, danach einmalig 9,99 zł. Kein Abo. Nutzen Sie sie in jedem Webbrowser oder installieren Sie sie über Chrome auf Ihrem Android-Handy."
  },
- "Sign in with your email, and only you can see your receipts. The Android app also locks with fingerprint, face or phone PIN, and locks again after 2 minutes away.": {
-  "pl": "Logujesz się adresem e-mail i tylko Ty widzisz swoje paragony. Aplikacja na Androida dodatkowo blokuje się odciskiem palca, twarzą lub PIN-em telefonu i blokuje się ponownie po 2 minutach nieobecności.",
-  "de": "Sie melden sich mit Ihrer E-Mail an, und nur Sie sehen Ihre Belege. Die Android-App sperrt sich zusätzlich mit Fingerabdruck, Gesicht oder Handy-PIN und nach 2 Minuten Abwesenheit erneut."
+ "Sign in with your email and password, and only you can see your receipts.": {
+  "pl": "Logujesz się adresem e-mail i hasłem i tylko Ty widzisz swoje paragony.",
+  "de": "Sie melden sich mit E-Mail und Passwort an, und nur Sie sehen Ihre Belege."
  },
  "KSeF invoices and bank checks": {
   "pl": "Faktury z KSeF i kontrola wyciągów",
@@ -2188,9 +2180,9 @@
   "pl": "Firmy w Polsce mogą połączyć KSeF (Krajowy System e-Faktur), aby faktury zakupowe trafiały do aplikacji same. Zaimportuj wyciąg bankowy (plik CSV), aby zobaczyć płatności kartą, do których brakuje paragonu.",
   "de": "Polnische Unternehmen können KSeF (Krajowy System e-Faktur, das polnische E-Rechnungssystem) verbinden, damit Einkaufsrechnungen von selbst ankommen. Importieren Sie einen Kontoauszug (CSV-Datei), um Kartenzahlungen ohne Beleg zu sehen."
  },
- "The app suggests warranty and return periods that you can change, and shows what is due soon. The Android app also sends reminders. Always check the rules that apply to your purchase.": {
-  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić, i pokazuje, co wkrótce mija. Aplikacja na Androida wysyła też przypomnienia. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
-  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können, und zeigt, was bald fällig ist. Die Android-App sendet zusätzlich Erinnerungen. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
+ "The app suggests warranty and return periods that you can change, and shows what is due soon. Always check the rules that apply to your purchase.": {
+  "pl": "Aplikacja podpowiada okresy gwarancji i zwrotu, które możesz zmienić, i pokazuje, co wkrótce mija. Zawsze sprawdź przepisy dotyczące Twojego zakupu.",
+  "de": "Die App schlägt Garantie- und Rückgabefristen vor, die Sie ändern können, und zeigt, was bald fällig ist. Prüfen Sie immer die Regeln, die für Ihren Kauf gelten."
  },
  "The first 14 days are free. Choose the way that suits your device. One account works everywhere.": {
   "pl": "Pierwsze 14 dni jest bezpłatnych. Wybierz sposób dopasowany do Twojego urządzenia. Jedno konto działa wszędzie.",
@@ -2248,9 +2240,9 @@
   "pl": "Wersja w App Store jest planowana.",
   "de": "Eine Version für den App Store ist geplant."
  },
- "Some features are only in the Android app for now: the fingerprint or face lock and reminder notifications.": {
-  "pl": "Niektóre funkcje są na razie tylko w aplikacji na Androida: blokada odciskiem palca lub twarzą oraz powiadomienia z przypomnieniami.",
-  "de": "Einige Funktionen gibt es vorerst nur in der Android-App: die Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen."
+ "The full Android app, with a fingerprint or face lock and reminder notifications, is not available to download yet.": {
+  "pl": "Pełnej aplikacji na Androida, z blokadą odciskiem palca lub twarzą i powiadomieniami z przypomnieniami, nie można jeszcze pobrać.",
+  "de": "Die vollständige Android-App mit Sperre per Fingerabdruck oder Gesicht und Erinnerungsbenachrichtigungen kann noch nicht heruntergeladen werden."
  },
  "The first 14 days are free, with no card needed. After that you unlock it for good with a one-time payment of 9.99 zł. There is no subscription. Without buying it you can still open and download every receipt you saved.": {
   "pl": "Pierwsze 14 dni jest bezpłatnych i nie trzeba podawać karty. Potem odblokujesz aplikację na zawsze jednorazową płatnością 9,99 zł. Nie ma subskrypcji. Bez zakupu nadal możesz otworzyć i pobrać każdy zapisany paragon.",
@@ -2260,9 +2252,9 @@
   "pl": "Na jakich urządzeniach działa?",
   "de": "Auf welchen Geräten funktioniert sie?"
  },
- "Any phone, tablet or computer with a web browser, at vault.sampios.com. There is also an Android app. On iPhone, add the web app to your Home Screen.": {
-  "pl": "Na każdym telefonie, tablecie lub komputerze z przeglądarką, pod adresem vault.sampios.com. Jest też aplikacja na Androida. Na iPhonie dodaj aplikację internetową do ekranu początkowego.",
-  "de": "Auf jedem Handy, Tablet oder Computer mit Webbrowser unter vault.sampios.com. Außerdem gibt es eine Android-App. Auf dem iPhone fügen Sie die Web-App zum Home-Bildschirm hinzu."
+ "Any phone, tablet or computer with a web browser, at vault.sampios.com. On Android, open it in Chrome and tap Install app. On iPhone, add the web app to your Home Screen.": {
+  "pl": "Na każdym telefonie, tablecie lub komputerze z przeglądarką, pod adresem vault.sampios.com. Na Androidzie otwórz ją w Chrome i dotknij Install app. Na iPhonie dodaj aplikację internetową do ekranu początkowego.",
+  "de": "Auf jedem Handy, Tablet oder Computer mit Webbrowser unter vault.sampios.com. Auf Android öffnen Sie sie in Chrome und tippen Sie auf Install app. Auf dem iPhone fügen Sie die Web-App zum Home-Bildschirm hinzu."
  },
  "Online, in your own private account, so they are the same on the web and on your phone. You sign in with your email.": {
   "pl": "Online, na Twoim prywatnym koncie, więc są takie same w przeglądarce i w telefonie. Logujesz się adresem e-mail.",

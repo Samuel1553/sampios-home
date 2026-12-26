@@ -5,7 +5,7 @@ from PIL import Image
 from base import page
 
 def motif(kind):
-    o = "#ff7a45"; a = "#ffb020"
+    o = "#ff5a36"; a = "#ffb020"
     if kind == "storyline":
         return f'''<div style="position:relative;width:420px;height:270px">
         <div style="position:absolute;inset:0;background:#f6f7f9;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45)"></div>
@@ -56,6 +56,10 @@ def motif(kind):
         <div style="position:absolute;left:28px;top:174px;padding:8px 14px;border-radius:9px;background:#dcfce7;font:800 20px Inter;color:#15803d">Could you please…?</div>
         <div style="position:absolute;left:28px;bottom:24px;font:700 20px Inter;color:#5b6272">Kind regards,</div>
         <div style="position:absolute;right:-28px;bottom:-26px;padding:12px 26px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">Thank you ✓</div></div>'''
+    if kind == "tenses":
+        card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:330px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 34px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">{card("She works", "every day", o, "left:0;top:0")}{card("She is working", "now", "#4ade80", "right:0;bottom:0")}
+        <div style="position:absolute;left:178px;top:112px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,{o},{a});color:#111;font:800 34px/64px Inter;text-align:center">⇄</div></div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -98,6 +102,7 @@ GUIDES = {  # slug -> (motif, tag)
   "pivot-table-excel-step-by-step": ("pivot", "Excel"),
   "excel-if-function-explained": ("if", "Excel"),
   "polite-email-english-templates": ("email", ("English", "Angielski", "Englisch")),
+  "present-simple-vs-present-continuous": ("tenses", ("English", "Angielski", "Englisch")),
 }
 
 def thumb_html(kind):
@@ -110,7 +115,7 @@ def og_html(kind, tag, title, lang):
       <div style="flex:1.1">
         <div style="font:800 22px Inter;letter-spacing:.14em;text-transform:uppercase;color:#ffb020">{tag} · {lab}</div>
         <div style="font:800 {48 if len(title) < 70 else 40}px/1.12 Inter;margin-top:16px;letter-spacing:-.01em">{title}</div>
-        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff7a45">sampios</b> · {foot}</div>
+        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff5a36">sampios</b> · {foot}</div>
       </div>
       <div style="flex:none;width:470px;display:flex;justify-content:center">{motif(kind)}</div></div>'''
 

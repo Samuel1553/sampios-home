@@ -8,7 +8,7 @@ W, H = 1200, 750
 
 EXTRA = r"""
 .lab{position:absolute;right:26px;bottom:18px;font:600 15px Inter;color:#7d8596}
-.lab b{color:#ff7a45}
+.lab b{color:#ff5a36}
 .dk{position:absolute;left:54px;top:40px;right:54px}
 .dk .kicker{margin:0 0 6px}
 .dk .h{font-size:42px;margin:0}
@@ -25,9 +25,9 @@ EXTRA = r"""
 .box h5{margin:0 0 10px;font:800 16px Inter;letter-spacing:.1em;text-transform:uppercase;color:#ffb020}
 .big{font:800 30px/1.25 Inter}
 .line{font:500 21px/1.45 Inter;color:#cfd4dd;margin:0 0 8px}
-.arr{color:#ff7a45;font:900 44px Inter;flex:none}
+.arr{color:#ff5a36;font:900 44px Inter;flex:none}
 .bar2{height:14px;border-radius:7px;background:#2a2f3a;overflow:hidden}
-.bar2 i{display:block;height:100%;background:linear-gradient(90deg,#ff7a45,#ffb020)}
+.bar2 i{display:block;height:100%;background:linear-gradient(90deg,#ff5a36,#ffb020)}
 .pl{display:inline-block;padding:5px 12px;border-radius:999px;font:700 17px Inter}
 .p-ok{background:#123524;color:#4ade80}.p-bad{background:#3a1717;color:#f87171}.p-open{background:#2a2f3a;color:#cfd4dd}
 .side{width:200px;background:#151820;border-right:1px solid #2c313c;padding:22px 16px;display:flex;flex-direction:column;gap:12px;font:600 18px Inter;color:#9aa2b2}
@@ -39,7 +39,7 @@ EXTRA = r"""
 .qr{display:grid;grid-template-columns:repeat(11,1fr);gap:0;width:220px;height:220px;background:#fff;padding:14px;border-radius:10px}
 .qr i{background:#111}.qr s{background:#fff}
 .stamp{width:36px;height:36px;border-radius:50%;border:3px dashed #4a5262;display:grid;place-items:center;font:900 17px Inter;color:#111}
-.stamp.on{background:linear-gradient(135deg,#ff7a45,#ffb020);border:3px solid #ffb020}
+.stamp.on{background:linear-gradient(135deg,#ff5a36,#ffb020);border:3px solid #ffb020}
 .key2{width:70px;height:58px;border-radius:12px;background:#262b35;display:grid;place-items:center;font:800 26px Inter}
 """
 
@@ -95,7 +95,7 @@ def fv_d1(lang):
     s = L(lang, [("Hook", "Your cat's purr can do something no medicine can…"), ("1", "Purring starts in the voice box…"), ("2", "Scientists think it helps bones heal…")],
                 [("Hak", "Mruczenie kota potrafi coś, czego nie umie żaden lek…"), ("1", "Mruczenie zaczyna się w krtani…"), ("2", "Naukowcy sądzą, że pomaga zrastać się kościom…")],
                 [("Hook", "Das Schnurren deiner Katze kann etwas, das kein Medikament kann…"), ("1", "Schnurren beginnt im Kehlkopf…"), ("2", "Forscher glauben, es hilft Knochen heilen…")])
-    lines = "".join(f'<p class="line"><b style="color:#ff7a45">{a}</b> · {b}</p>' for a, b in s)
+    lines = "".join(f'<p class="line"><b style="color:#ff5a36">{a}</b> · {b}</p>' for a, b in s)
     cap = L(lang, "Your cat's purr can <em>heal</em>", "Mruczenie kota może <em>leczyć</em>", "Schnurren kann <em>heilen</em>")
     cat = "background:radial-gradient(90px 70px at 50% 42%,#e2a868,transparent 72%),radial-gradient(160px 120px at 50% 60%,#7b5a3a,transparent 75%),linear-gradient(180deg,#3a2b22,#1a1410)"
     inner = f"""<div class="box" style="width:250px"><h5>{L(lang,'1 · Topic','1 · Temat','1 · Thema')}</h5><div class="big">{topic}</div>
@@ -126,7 +126,7 @@ def ml_over(lang):
     cs = L(lang, [("Fire safety", 92), ("GDPR basics", 74), ("Customer service", 58)],
                  [("BHP i ppoż.", 92), ("Podstawy RODO", 74), ("Obsługa klienta", 58)],
                  [("Brandschutz", 92), ("DSGVO-Grundlagen", 74), ("Kundenservice", 58)])
-    cols = ["#ff7a45", "#ffb020", "#4ade80"]
+    cols = ["#ff5a36", "#ffb020", "#4ade80"]
     cards = "".join(f'<div class="box" style="padding:18px"><div style="height:70px;border-radius:10px;background:linear-gradient(135deg,{c},#20242d);margin-bottom:14px"></div><div style="font:800 20px Inter;margin-bottom:10px">{n}</div><div class="bar2"><i style="width:{p}%"></i></div><div class="muted" style="font:600 16px Inter;margin-top:8px">{p}% {L(lang,"complete","ukończone","abgeschlossen")}</div></div>' for (n, p), c in zip(cs, cols))
     stats = L(lang, [("48", "Learners"), ("12", "Courses"), ("86%", "Quiz pass rate")], [("48", "Uczestników"), ("12", "Kursów"), ("86%", "Zdawalność quizów")], [("48", "Lernende"), ("12", "Kurse"), ("86%", "Quiz-Bestehensquote")])
     st = "".join(f'<div class="box" style="flex:1;padding:16px 20px"><div style="font:900 34px Inter;color:#ffb020">{a}</div><div class="muted" style="font:600 17px Inter">{b}</div></div>' for a, b in stats)
@@ -168,8 +168,8 @@ def ml_d2(lang):
 def tc_over(lang):
     days = L(lang, ["Mon", "Tue", "Wed", "Thu", "Fri"], ["Pon", "Wt", "Śr", "Czw", "Pt"], ["Mo", "Di", "Mi", "Do", "Fr"])
     m, e, x = L(lang, "Maths", "Matematyka", "Mathe"), L(lang, "English", "Angielski", "Englisch"), "Excel"
-    les = {0: [(1, "Ola", m, "#ff7a45"), (3, "Tom", e, "#ffb020")], 1: [(0, "Kuba", x, "#4ade80"), (2, "Ola", m, "#ff7a45")],
-           2: [(1, "Lena", e, "#ffb020"), (3, "Piotr", m, "#ff7a45")], 3: [(0, "Tom", e, "#ffb020"), (2, "Kuba", x, "#4ade80")], 4: [(1, "Lena", e, "#ffb020")]}
+    les = {0: [(1, "Ola", m, "#ff5a36"), (3, "Tom", e, "#ffb020")], 1: [(0, "Kuba", x, "#4ade80"), (2, "Ola", m, "#ff5a36")],
+           2: [(1, "Lena", e, "#ffb020"), (3, "Piotr", m, "#ff5a36")], 3: [(0, "Tom", e, "#ffb020"), (2, "Kuba", x, "#4ade80")], 4: [(1, "Lena", e, "#ffb020")]}
     hours = ["15:00", "16:00", "17:00", "18:00"]
     cols = ""
     for d in range(5):
@@ -258,7 +258,7 @@ def rl_over(lang):
     body = f"""<div class="box" style="width:900px;padding:40px 46px;background:linear-gradient(135deg,#2a1d12,#181b22)">
       <div class="kicker" style="margin-bottom:12px">{L(lang,'Your revenue leak','Twój wyciek przychodów','Ihr Umsatzleck')}</div>
       <div style="display:flex;gap:46px;align-items:flex-end;flex-wrap:wrap">
-        <div><div style="font:900 96px/1 Inter;color:#ff7a45">{L(lang,'$8,820','8 820 $','8.820 $')}</div><div class="muted" style="font:600 24px Inter;margin-top:8px">{L(lang,'a month','miesięcznie','pro Monat')}</div></div>
+        <div><div style="font:900 96px/1 Inter;color:#ff5a36">{L(lang,'$8,820','8 820 $','8.820 $')}</div><div class="muted" style="font:600 24px Inter;margin-top:8px">{L(lang,'a month','miesięcznie','pro Monat')}</div></div>
         <div><div style="font:900 56px/1 Inter;color:#ffb020">{L(lang,'$105,840','105 840 $','105.840 $')}</div><div class="muted" style="font:600 22px Inter;margin-top:8px">{L(lang,'a year','rocznie','pro Jahr')}</div></div></div>
       <div style="margin-top:34px;display:flex;gap:16px;flex-wrap:wrap">
         <span class="pill">{L(lang,'60 enquiries a month','60 zapytań miesięcznie','60 Anfragen pro Monat')}</span><span class="pill">{L(lang,'$500 per customer','500 $ na klienta','500 $ pro Kunde')}</span><span class="pill">{L(lang,'Reply: next day','Odpowiedź: następnego dnia','Antwort: nächster Tag')}</span></div>
@@ -272,7 +272,7 @@ def rl_d1(lang):
                 [("Anfragen pro Monat", "60"), ("Wert eines Kunden", "500 $"), ("Wie schnell Sie antworten", "Nächster Tag ▾")])
     fields = "".join(f'<div style="margin-bottom:16px"><div class="muted" style="font:700 17px Inter">{a}</div><div style="margin-top:6px;padding:12px 14px;border-radius:9px;background:#20242d;border:1px solid #353c4a;font:700 23px Inter">{b}</div></div>' for a, b in f)
     res = f"""<div class="box" style="width:380px;background:linear-gradient(135deg,#2a1d12,#181b22)"><h5>{L(lang,'Result','Wynik','Ergebnis')}</h5>
-      <div style="font:900 60px Inter;color:#ff7a45">{L(lang,'$8,820','8 820 $','8.820 $')}</div><div class="muted" style="font:600 20px Inter">{L(lang,'lost each month','tracone co miesiąc','jeden Monat verloren')}</div>
+      <div style="font:900 60px Inter;color:#ff5a36">{L(lang,'$8,820','8 820 $','8.820 $')}</div><div class="muted" style="font:600 20px Inter">{L(lang,'lost each month','tracone co miesiąc','jeden Monat verloren')}</div>
       <div style="margin-top:16px;font:600 20px Inter">{L(lang,'Replying within 5 minutes wins about 6× more of these customers.','Odpowiedź w ciągu 5 minut daje około 6× więcej takich klientów.','Eine Antwort in 5 Minuten gewinnt etwa 6× mehr dieser Kunden.')}</div></div>"""
     return demo(D(lang, 1), t, f'<div class="box" style="width:420px">{fields}</div><div class="arr">→</div>{res}', lang)
 

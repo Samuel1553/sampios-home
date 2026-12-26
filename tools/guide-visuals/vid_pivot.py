@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from anim import *
 from figs import pv_words, pv_list, pv_table, pv_pane, PV_ORD
 
-ORANGE = "#ff7a45"
+ORANGE = "#ff5a36"
 
 def make(lang, out):
     L = lambda en, pl, de: {"en": en, "pl": pl, "de": de}[lang]
@@ -21,7 +21,7 @@ def make(lang, out):
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">EXCEL · {L("FREE GUIDE","DARMOWY PORADNIK","KOSTENLOSER RATGEBER")}</div>
           <div style="font:800 62px/1.1 Inter;margin-top:18px">{L("Your first PivotTable in 3 steps","Pierwsza tabela przestawna w 3 krokach","Ihre erste PivotTable in 3 Schritten")}</div>
           <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("Pick the list · Rows and values · Add columns","Wybierz listę · Wiersze i wartości · Dodaj kolumny","Liste wählen · Zeilen und Werte · Spalten ergänzen")}</div>
-          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
+          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff5a36">sampios</b> · sampios.com</div></div>'''
 
     def s1(t):
         sel = t >= 1.0
