@@ -236,6 +236,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
     assert.ok(banner.includes("until 3 January") && banner.includes("80% off advertising with code <b>SAMPIONS80</b>") && banner.includes("50% off your first Faceless Video App payment with code <b>SAMPIONS50</b>"), f + " banner terms");
   }
   assert.ok(during.includes("until 3 January 2027") && during.includes("SAMPIONS80: 80% off advertising") && during.includes("SAMPIONS50: 50% off the first Sampios Faceless Video payment"), "Sampi knows the sale");
+  assert.ok(during.includes("first-time customers only") && !after.includes("first-time customers only"), "Sampi knows who can use the codes");
   assert.ok(!/SAMPIONS|80%|50% off/.test(after) && after.includes("it ended on 3 January 2027"), "Sampi has no codes after the sale");
   assert.ok(after.includes("ABOUT SAMPIOS") && after.includes("RULES:"), "the other facts stay");
 }
