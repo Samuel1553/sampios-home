@@ -800,6 +800,48 @@ def pt_choose(lang):
     ])
     return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
 
+# ---------------- Present perfect vs past simple ----------------
+# Amber is used for the present perfect, orange for the past simple (green and red are kept for right and wrong).
+def pp_form(lang, title, lines, extra, col):
+    body = "".join(f'<div style="font:800 25px/1.35 Inter;margin-top:10px">{a}<br><span style="color:{col}">{b}</span></div>' for a, b in lines)
+    return (f'<div class="card" style="width:400px;flex:none;padding:20px 24px"><div class="tag">{title}</div>{body}'
+            f'<div style="border-top:1px solid #2c313c;margin-top:14px;padding-top:12px;font:500 20px/1.5 Inter;color:#b8bfcc">{extra}</div></div>')
+
+def pp_past(lang):
+    form = pp_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("work", "→ worked"), ("go", "→ went")],
+                   L(lang, "I didn&#39;t go. Did you go?", "I didn&#39;t go. Did you go?", "I didn&#39;t go. Did you go?"), "#ff5a36")
+    ex = (pt_ex(f"We saw Tom {pt_hl('yesterday')}.", L(lang, "a day", "dzień", "Tag")) +
+          pt_ex(f"We moved to Warsaw {pt_hl('in 2022')}.", L(lang, "a year", "rok", "Jahr")) +
+          pt_ex(f"She called {pt_hl('two days ago')}.", L(lang, "ago", "temu", "vor …")) +
+          pt_words(lang, "yesterday · last week · in 2022 · two days ago · when"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Past simple: a finished time", "Past simple: zakończony czas", "Past Simple: eine abgeschlossene Zeit"), inner, lang)
+
+def pp_perfect(lang):
+    form = pp_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I / you / we / they", "have + past participle"), ("he / she / it", "has + past participle")],
+                   "She has written an email.<br>Have you finished?", "#ffb020")
+    ex = (pt_ex(f"Anna has {pt_hl('never')} visited Berlin.", L(lang, "experience", "doświadczenie", "Erfahrung"), "#ffb020") +
+          pt_ex(f"Tom has lost his keys.", L(lang, "result now", "skutek teraz", "Ergebnis jetzt"), "#ffb020") +
+          pt_ex(f"I have lived here {pt_hl('for five years')}.", L(lang, "until now", "do teraz", "bis jetzt"), "#ffb020") +
+          pt_words(lang, "ever · never · already · yet · just · for · since · so far"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present perfect: experience, results and until now", "Present perfect: doświadczenie, skutki i „do teraz”", "Present Perfect: Erfahrung, Ergebnis und „bis jetzt“"), inner, lang)
+
+def pp_choose(lang):
+    inner = steps([
+        (L(lang, "Do you say when it happened, and is that time finished?", "Czy podajesz, kiedy to było, i czy ten czas się skończył?", "Nennen Sie, wann es war, und ist diese Zeit vorbei?"),
+         L(lang, "<b class='or'>Past simple</b>", "<b class='or'>Past simple</b>", "<b class='or'>Past Simple</b>") + "<br>We saw Tom yesterday."),
+        (L(lang, "Does it last until now, or does it matter now?", "Czy trwa do teraz albo ma znaczenie teraz?", "Dauert es bis jetzt an oder zählt es jetzt?"),
+         L(lang, "<b class='acc'>Present perfect</b>", "<b class='acc'>Present perfect</b>", "<b class='acc'>Present Perfect</b>") + "<br>I have lived here for five years."),
+        (L(lang, "Is it an experience, with no time mentioned?", "Czy to doświadczenie, bez podanego czasu?", "Ist es eine Erfahrung, ohne Zeitangabe?"),
+         L(lang, "<b class='acc'>Present perfect</b><br>Has Anna ever been to Berlin? Add a time and switch: She went there in 2019.",
+                 "<b class='acc'>Present perfect</b><br>Has Anna ever been to Berlin? Gdy podasz czas, użyj past simple: She went there in 2019.",
+                 "<b class='acc'>Present Perfect</b><br>Has Anna ever been to Berlin? Mit Zeitangabe nutzen Sie Past Simple: She went there in 2019.")),
+    ])
+    return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -816,4 +858,5 @@ FIGS = {
   "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
   "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
   "present-simple-vs-present-continuous": [("present-simple", pt_simple), ("present-continuous", pt_cont), ("which-one", pt_choose)],
+  "present-perfect-vs-past-simple": [("past-simple", pp_past), ("present-perfect", pp_perfect), ("which-one", pp_choose)],
 }

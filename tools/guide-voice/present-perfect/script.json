@@ -1,0 +1,41 @@
+{
+  "en": [
+    {"at": 0, "text": "Present perfect or past simple? Three steps."},
+    {"at": 2.5, "text": "Step one: a finished time uses the past simple."},
+    {"at": 4.8, "text": "We moved to Warsaw in 2022. The year is over, so: moved."},
+    {"at": 9.2, "text": "We saw Tom yesterday. The day is over, so: saw. See becomes saw."},
+    {"at": 13.5, "text": "Step two: if it lasts until now, use the present perfect."},
+    {"at": 16.0, "text": "I have lived here for five years, and I still live here. So: have lived."},
+    {"at": 21.2, "text": "Tom has lost his keys. The result still matters now, so: has lost."},
+    {"at": 25.5, "text": "Step three: a finished time does not go with the present perfect."},
+    {"at": 28.5, "text": "She has finished the report yesterday. That is a mistake."},
+    {"at": 31.2, "text": "Yesterday is a finished time, so we say: she finished the report yesterday."},
+    {"at": 35.5, "text": "More examples and a short practice are in the free guide at sampios.com/guides."}
+  ],
+  "pl": [
+    {"at": 0, "text": "Present perfect czy past simple? Trzy kroki.", "say": "Prezent perfekt czy past simpl? Trzy kroki."},
+    {"at": 2.5, "text": "Krok pierwszy: zakończony czas to past simple.", "say": "Krok pierwszy: zakończony czas to past simpl."},
+    {"at": 4.8, "text": "W 2022 roku przeprowadziliśmy się do Warszawy. Ten rok już minął, więc: moved.", "say": "W 2022 roku przeprowadziliśmy się do Warszawy. Ten rok już minął, więc: mułwd."},
+    {"at": 9.2, "text": "Wczoraj widzieliśmy Toma. Ten dzień już minął, więc: saw. Czasownik see zmienia się w saw.", "say": "Wczoraj widzieliśmy Toma. Ten dzień już minął, więc: so. Czasownik si zmienia się w so."},
+    {"at": 13.5, "text": "Krok drugi: jeśli coś trwa do teraz, użyj present perfect.", "say": "Krok drugi: jeśli coś trwa do teraz, użyj prezent perfekt."},
+    {"at": 16.0, "text": "Mieszkam tu od pięciu lat i nadal tu mieszkam, więc: have lived.", "say": "Mieszkam tu od pięciu lat i nadal tu mieszkam, więc: hew liwd."},
+    {"at": 21.2, "text": "Tom zgubił klucze. Skutek jest ważny teraz, więc: has lost.", "say": "Tom zgubił klucze. Skutek jest ważny teraz, więc: haz lost."},
+    {"at": 25.5, "text": "Krok trzeci: zakończony czas nie pasuje do present perfect.", "say": "Krok trzeci: zakończony czas nie pasuje do prezent perfekt."},
+    {"at": 28.5, "text": "Zdanie z has finished i yesterday to błąd.", "say": "Zdanie z haz finiszt i jesterdej to błąd."},
+    {"at": 31.2, "text": "Yesterday to zakończony czas, więc mówimy: finished.", "say": "Jesterdej to zakończony czas, więc mówimy: finiszt."},
+    {"at": 35.5, "text": "Przykłady i krótkie ćwiczenie znajdziesz w darmowym poradniku na sampios.com."}
+  ],
+  "de": [
+    {"at": 0, "text": "Present Perfect oder Past Simple? Drei Schritte.", "say": "Prässent Perfekt oder Pahst Simpel? Drei Schritte."},
+    {"at": 2.5, "text": "Schritt eins: Eine abgeschlossene Zeit steht im Past Simple.", "say": "Schritt eins: Eine abgeschlossene Zeit steht im Pahst Simpel."},
+    {"at": 4.8, "text": "Wir sind 2022 nach Warschau gezogen. Das Jahr ist vorbei, also: moved.", "say": "Wir sind 2022 nach Warschau gezogen. Das Jahr ist vorbei, also: Muwd."},
+    {"at": 9.2, "text": "Wir haben Tom gestern gesehen. Der Tag ist vorbei, also: saw. See wird zu saw.", "say": "Wir haben Tom gestern gesehen. Der Tag ist vorbei, also: Soh. Sie wird zu Soh."},
+    {"at": 13.5, "text": "Schritt zwei: Was bis jetzt andauert, steht im Present Perfect.", "say": "Schritt zwei: Was bis jetzt andauert, steht im Prässent Perfekt."},
+    {"at": 16.0, "text": "Ich wohne seit fünf Jahren hier und wohne noch immer hier, also: have lived.", "say": "Ich wohne seit fünf Jahren hier und wohne noch immer hier, also: Häw liwd."},
+    {"at": 21.2, "text": "Tom hat seine Schlüssel verloren. Das Ergebnis zählt jetzt noch, also: has lost.", "say": "Tom hat seine Schlüssel verloren. Das Ergebnis zählt jetzt noch, also: Häs lost."},
+    {"at": 25.5, "text": "Schritt drei: Eine abgeschlossene Zeit passt nicht zum Present Perfect.", "say": "Schritt drei: Eine abgeschlossene Zeit passt nicht zum Prässent Perfekt."},
+    {"at": 28.5, "text": "Der Satz mit has finished und yesterday ist falsch.", "say": "Der Satz mit Häs finischt und Jesterdäi ist falsch."},
+    {"at": 31.2, "text": "Yesterday ist eine abgeschlossene Zeit, also sagen wir: finished.", "say": "Jesterdäi ist eine abgeschlossene Zeit, also sagen wir: finischt."},
+    {"at": 35.5, "text": "Beispiele und eine kurze Übung finden Sie im kostenlosen Ratgeber auf sampios.com."}
+  ]
+}
