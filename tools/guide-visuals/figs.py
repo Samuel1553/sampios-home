@@ -800,6 +800,61 @@ def pt_choose(lang):
     ])
     return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
 
+# ---------------- Phrasal verbs for work ----------------
+def pv_kicker(lang):
+    return L(lang, "English · Vocabulary", "Angielski · słownictwo", "Englisch · Wortschatz")
+
+def pv_new_meaning(lang):
+    def card(verb, mean, ex, col):
+        return (f'<div class="card" style="flex:1;padding:26px 28px;border-color:{col}"><div style="font:800 54px/1.1 Inter;color:{col}">{verb}</div>'
+                f'<div style="font:700 26px/1.3 Inter;margin-top:14px">{mean}</div>'
+                f'<div style="font:500 24px/1.4 Inter;color:#b8bfcc;margin-top:14px;font-style:italic">{ex}</div></div>')
+    a = card("look", L(lang, "use your eyes", "patrzeć", "schauen"), "Look at the screen.", "#9aa2b2")
+    b = card("look into", L(lang, "investigate", "zbadać, sprawdzić", "prüfen, untersuchen"), "I will look into the problem.", "#ffb020")
+    mid = '<div class="arrow" style="font-size:44px">+ into →</div>'
+    cap = L(lang, "A small word after the verb can give it a new meaning. Learn the whole phrase, not the parts.",
+            "Małe słowo po czasowniku może nadać mu nowe znaczenie. Ucz się całego zwrotu, nie osobnych części.",
+            "Ein kleines Wort nach dem Verb kann die Bedeutung ändern. Lernen Sie die ganze Wendung, nicht die Einzelteile.")
+    inner = (f'<div class="row" style="align-items:center;gap:22px">{a}{mid}{b}</div>'
+             f'<div style="font:600 24px/1.4 Inter;color:#9aa2b2;margin-top:30px;max-width:980px">{cap}</div>')
+    return frame(pv_kicker(lang), L(lang, "A phrasal verb is a verb plus a small word", "Czasownik frazowy to czasownik plus małe słowo", "Ein Phrasal Verb ist ein Verb plus ein kleines Wort"), inner, lang)
+
+def pv_ten(lang):
+    groups = [
+        (L(lang, "Plan", "Planowanie", "Planen"), "#ff7a45", [
+            ("set up", L(lang, "arrange", "zorganizować", "organisieren")),
+            ("call off", L(lang, "cancel", "odwołać", "absagen")),
+            ("put off", L(lang, "postpone", "przełożyć na później", "verschieben"))]),
+        (L(lang, "Talk", "Rozmowa", "Besprechen"), "#ffb020", [
+            ("bring up", L(lang, "mention", "poruszyć temat", "ansprechen")),
+            ("point out", L(lang, "draw attention to", "zwrócić uwagę", "hinweisen auf")),
+            ("go over", L(lang, "review", "przejrzeć, omówić", "durchgehen"))]),
+        (L(lang, "Do", "Działanie", "Erledigen"), "#4ade80", [
+            ("look into", L(lang, "investigate", "zbadać, sprawdzić", "prüfen"))
+            , ("carry out", L(lang, "do, perform", "przeprowadzić", "durchführen")),
+            ("follow up", L(lang, "contact again later", "wrócić do sprawy", "nachfassen")),
+            ("fill in", L(lang, "complete a form", "wypełnić formularz", "ein Formular ausfüllen"))]),
+    ]
+    cols = ""
+    for title, col, items in groups:
+        rows = "".join(f'<div style="padding:10px 0;border-top:1px solid #2c313c"><div style="font:800 28px/1.2 Inter">{v}</div><div style="font:500 20px/1.3 Inter;color:#b8bfcc;margin-top:3px">{m}</div></div>' for v, m in items)
+        cols += f'<div class="card" style="flex:1;padding:18px 22px;border-top:4px solid {col}"><div class="tag" style="color:{col};margin-bottom:6px">{title}</div>{rows}</div>'
+    inner = f'<div class="row" style="align-items:flex-start;gap:18px">{cols}</div>'
+    return frame(pv_kicker(lang), L(lang, "10 phrasal verbs for work", "10 czasowników frazowych do pracy", "10 Phrasal Verbs für den Job"), inner, lang)
+
+def pv_it(lang):
+    def line(txt, ok):
+        c, m = ("#4ade80", "✓") if ok else ("#f87171", "✕")
+        return (f'<div style="display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #2c313c"><span style="font:800 30px Inter;color:{c}">{m}</span>'
+                f'<span style="font:700 27px/1.3 Inter">{txt}</span></div>')
+    left = (f'<div class="card" style="flex:1;padding:22px 26px"><div class="tag">{L(lang, "Most verbs: it goes in the middle", "Większość czasowników: „it” idzie w środek", "Die meisten Verben: „it“ steht in der Mitte")}</div>'
+            f'<div style="font:500 23px/1.4 Inter;color:#b8bfcc;margin:10px 0 8px">call off the meeting<br>call the meeting off</div>'
+            + line("call <span class='acc'>it</span> off", True) + line("call off <span class='acc'>it</span>", False) + '</div>')
+    right = (f'<div class="card" style="flex:1;padding:22px 26px"><div class="tag">{L(lang, "A few verbs never split", "Kilka czasowników nigdy się nie dzieli", "Einige Verben trennt man nie")}</div>'
+             f'<div style="font:500 23px/1.4 Inter;color:#b8bfcc;margin:10px 0 8px">look into the problem<br>go over the plan</div>'
+             + line("look into <span class='acc'>it</span>", True) + line("look <span class='acc'>it</span> into", False) + '</div>')
+    inner = f'<div class="row" style="align-items:stretch;gap:22px">{left}{right}</div>'
+    return frame(pv_kicker(lang), L(lang, "Where does “it” go?", "Gdzie wstawić „it”?", "Wohin gehört „it“?"), inner, lang)
 # ---------------- Present perfect vs past simple ----------------
 # Amber is used for the present perfect, orange for the past simple (green and red are kept for right and wrong).
 def pp_form(lang, title, lines, extra, col):
@@ -858,5 +913,6 @@ FIGS = {
   "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
   "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
   "present-simple-vs-present-continuous": [("present-simple", pt_simple), ("present-continuous", pt_cont), ("which-one", pt_choose)],
+  "phrasal-verbs-for-work": [("new-meaning", pv_new_meaning), ("ten-verbs", pv_ten), ("where-it-goes", pv_it)],
   "present-perfect-vs-past-simple": [("past-simple", pp_past), ("present-perfect", pp_perfect), ("which-one", pp_choose)],
 }
