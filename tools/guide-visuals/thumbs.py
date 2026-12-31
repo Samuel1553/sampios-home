@@ -60,6 +60,9 @@ def motif(kind):
         card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:330px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 34px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
         return f'''<div style="position:relative;width:420px;height:290px">{card("She works", "every day", o, "left:0;top:0")}{card("She is working", "now", "#4ade80", "right:0;bottom:0")}
         <div style="position:absolute;left:178px;top:112px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,{o},{a});color:#111;font:800 34px/64px Inter;text-align:center">⇄</div></div>'''
+    if kind == "phrasal":
+        card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:300px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 38px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">{card("call off", "= cancel", o, "left:0;top:0")}{card("set up", "= arrange", "#4ade80", "right:0;top:100px")}{card("look into", "= investigate", a, "left:20px;bottom:0")}</div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -103,6 +106,7 @@ GUIDES = {  # slug -> (motif, tag)
   "excel-if-function-explained": ("if", "Excel"),
   "polite-email-english-templates": ("email", ("English", "Angielski", "Englisch")),
   "present-simple-vs-present-continuous": ("tenses", ("English", "Angielski", "Englisch")),
+  "phrasal-verbs-for-work": ("phrasal", ("English", "Angielski", "Englisch")),
 }
 
 def thumb_html(kind):
