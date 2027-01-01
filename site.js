@@ -103,3 +103,15 @@
     dds.forEach(function (dd) { if (dd.open) { dd.open = false; dd.querySelector("summary").focus(); } });
   });
 })();
+
+// Home page: product filter chips (All / Creators / Training and teaching / Local businesses / Free tools).
+(function () {
+  var bar = document.querySelector(".pfilter");
+  if (!bar) return;
+  var btns = bar.querySelectorAll("button"), cards = document.querySelectorAll(".products .product");
+  for (var i = 0; i < btns.length; i++) btns[i].addEventListener("click", function () {
+    var f = this.getAttribute("data-f");
+    for (var j = 0; j < btns.length; j++) btns[j].setAttribute("aria-pressed", btns[j] === this ? "true" : "false");
+    for (var k = 0; k < cards.length; k++) cards[k].hidden = !(f === "all" || cards[k].getAttribute("data-cat") === f);
+  });
+})();

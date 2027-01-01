@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.320
+Here is Excel's XLOOKUP, in three short examples.
+
+00:00:03.703 --> 00:00:06.901
+One. Find a price. Type the code you are looking for.
+
+00:00:07.287 --> 00:00:12.044
+Then write the formula. Tell Excel what to find, where to look, and what to return.
+
+00:00:12.412 --> 00:00:17.745
+Press Enter. Excel finds the code in column A, and gives you the price from the same row.
+
+00:00:18.120 --> 00:00:21.078
+Two. If a code is missing, Excel shows an error.
+
+00:00:21.453 --> 00:00:24.363
+Add your own message as the fourth part of the formula.
+
+00:00:24.745 --> 00:00:27.925
+Now the cell says: Not found, instead of showing an error.
+
+00:00:28.287 --> 00:00:33.974
+Three. Get two columns at once. Choose a wider return range, from B2 to C5.
+
+00:00:34.328 --> 00:00:36.424
+One formula now fills two cells.
+
+00:00:36.787 --> 00:00:41.700
+You'll find more examples in the free guide, at sampios.com/guides.

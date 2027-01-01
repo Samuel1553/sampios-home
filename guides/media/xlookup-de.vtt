@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:04.330
+Hier ist die Excel-Funktion XVERWEIS, in drei kurzen Beispielen.
+
+00:00:04.703 --> 00:00:09.673
+Erstens: einen Preis finden. Tippen Sie den gesuchten Code ein.
+
+00:00:10.037 --> 00:00:16.937
+Schreiben Sie dann die Formel. Geben Sie an, was gesucht wird, wo gesucht wird und was zurückkommen soll.
+
+00:00:17.328 --> 00:00:24.597
+Drücken Sie die Eingabetaste. Excel findet den Code in Spalte A und zeigt den Preis aus derselben Zeile.
+
+00:00:24.953 --> 00:00:28.677
+Zweitens: Fehlt ein Code, zeigt Excel einen Fehler.
+
+00:00:29.037 --> 00:00:32.603
+Ergänzen Sie Ihre eigene Meldung als vierten Teil der Formel.
+
+00:00:32.995 --> 00:00:37.282
+Jetzt steht in der Zelle: Nicht gefunden, statt einer Fehlermeldung.
+
+00:00:37.662 --> 00:00:44.717
+Drittens: zwei Spalten auf einmal. Wählen Sie einen breiteren Bereich, von B2 bis C5.
+
+00:00:45.078 --> 00:00:47.388
+Eine Formel füllt jetzt zwei Zellen.
+
+00:00:47.745 --> 00:00:52.219
+Mehr Beispiele finden Sie im kostenlosen Ratgeber auf sampios.com.

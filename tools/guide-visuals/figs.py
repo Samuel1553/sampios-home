@@ -23,7 +23,7 @@ def s_trigger(lang):
     t = T(lang)
     box = lambda lab, val, col: f'<div class="card" style="flex:1;padding:40px 26px;min-height:190px;border-color:{col};border-width:2px"><div class="tag" style="color:{col};font-size:16px">{lab}</div><div style="font:800 36px/1.2 Inter;margin-top:14px">{val}</div></div>'
     inner = f'''<div class="row" style="align-items:center;margin-top:10px">
-      {box(t("Do this action","Wykonaj akcję"), t("Jump to slide","Jump to slide<br><span class='muted' style='font-size:20px'>(przejdź do slajdu)</span>"), "#ff7a45")}
+      {box(t("Do this action","Wykonaj akcję"), t("Jump to slide","Jump to slide<br><span class='muted' style='font-size:20px'>(przejdź do slajdu)</span>"), "#ff5a36")}
       <div class="arrow">+</div>
       {box(t("To this object","Na obiekcie"), t("Next button","Przycisk Next"), "#ffb020")}
       <div class="arrow">+</div>
@@ -48,12 +48,12 @@ def slide_basic(lang, sel=True, extra=""):
     t = T(lang)
     return f'''<div style="position:absolute;left:7%;top:12%;font:800 30px Inter">{t("Welcome to the course","Witaj w kursie")}</div>
       <div style="position:absolute;left:7%;top:30%;width:60%;font:500 18px/1.5 Inter;color:#4b5263">{t("In this lesson you will learn three safety rules.","W tej lekcji poznasz trzy zasady bezpieczeństwa.")}</div>
-      <div style="position:absolute;right:7%;bottom:12%;padding:12px 30px;border-radius:8px;background:#ff7a45;color:#fff;font:700 20px Inter;{'outline:3px dashed #2563eb;outline-offset:5px' if sel else ''}">Next ›</div>{extra}'''
+      <div style="position:absolute;right:7%;bottom:12%;padding:12px 30px;border-radius:8px;background:#ff5a36;color:#fff;font:700 20px Inter;{'outline:3px dashed #2563eb;outline-offset:5px' if sel else ''}">Next ›</div>{extra}'''
 
 def s_panel(lang):
     t = T(lang)
     trig = f'''<div style="font:800 16px Inter">Triggers</div>
-      <div style="padding:10px 12px;border-radius:9px;background:#ff7a45;color:#111;font:700 14px Inter;display:inline-block;align-self:flex-start">＋ {t("Create a new trigger","Create a new trigger")}</div>
+      <div style="padding:10px 12px;border-radius:9px;background:#ff5a36;color:#111;font:700 14px Inter;display:inline-block;align-self:flex-start">＋ {t("Create a new trigger","Create a new trigger")}</div>
       <div class="card" style="padding:12px 14px;border-color:#ffb020">
         <div class="tag" style="font-size:11px">{t("Next button","Przycisk Next")}</div>
         <div style="font:600 15px/1.5 Inter;margin-top:6px"><b class="or">Jump to slide</b> 1.2<br><span class="muted">When</span> <b class="acc">the user clicks</b><br><span class="muted">Object</span> Next ›</div></div>
@@ -64,8 +64,8 @@ def s_panel(lang):
 
 def s_states(lang):
     t = T(lang)
-    st = [("Normal", "background:#ff7a45;color:#fff", t("Default look","Wygląd domyślny")),
-          ("Hover", "background:#ff9a6b;color:#fff;box-shadow:0 0 0 4px rgba(255,122,69,.35)", t("Mouse over it","Kursor nad przyciskiem")),
+    st = [("Normal", "background:#ff5a36;color:#fff", t("Default look","Wygląd domyślny")),
+          ("Hover", "background:#ff9a6b;color:#fff;box-shadow:0 0 0 4px rgba(255,90,54,.35)", t("Mouse over it","Kursor nad przyciskiem")),
           ("Down", "background:#d9582a;color:#fff;transform:translateY(3px)", t("Being clicked","W trakcie kliknięcia")),
           ("Visited", "background:#4b5563;color:#e5e7eb", t("Already seen","Już odwiedzony") + " ✓"),
           ("Disabled", "background:#2a2f3a;color:#6b7280;border:1px dashed #4b5563", t("Not clickable yet","Jeszcze nieaktywny"))]
@@ -87,7 +87,7 @@ def s_layers(lang):
           <div class="tag" style="color:#6b7280">{t("Base slide","Slajd bazowy")}</div>
           <div style="font:800 22px Inter;margin:12px 0">{t("Which exit is closest?","Które wyjście jest najbliżej?")}</div>
           <div style="font:500 16px/2 Inter">◯ A &nbsp; ◉ B &nbsp; ◯ C</div>
-          <div style="position:absolute;left:22px;bottom:20px;padding:9px 18px;border-radius:8px;background:#ff7a45;color:#fff;font:700 15px Inter">{t("Check answer","Sprawdź")}</div>
+          <div style="position:absolute;left:22px;bottom:20px;padding:9px 18px;border-radius:8px;background:#ff5a36;color:#fff;font:700 15px Inter">{t("Check answer","Sprawdź")}</div>
         </div>
         <div style="position:absolute;left:210px;top:190px;width:390px;height:200px;background:#fff;border:3px solid #22c55e;border-radius:12px;color:#1f2430;padding:20px;box-shadow:0 24px 50px rgba(0,0,0,.5)">
           <div class="tag" style="color:#16a34a">{t("Layer: Correct","Warstwa: Dobrze")}</div>
@@ -190,7 +190,7 @@ def p_multiplier(lang):
     t = T(lang)
     inner = f'''<div class="col" style="gap:22px;margin-top:6px">
       <div style="display:flex;height:70px;border-radius:12px;overflow:hidden;font:800 24px/70px Inter;text-align:center">
-        <div style="flex:80;background:linear-gradient(90deg,#ff7a45,#ffb020);color:#111">{t("You pay 80%","Płacisz 80%")}</div>
+        <div style="flex:80;background:linear-gradient(90deg,#ff5a36,#ffb020);color:#111">{t("You pay 80%","Płacisz 80%")}</div>
         <div style="flex:20;background:#2a2f3a;color:#9aa2b2">20% {t("off","rabatu")}</div></div>
       <div class="row">
         <div class="card" style="flex:1;padding:22px"><div class="tag">{t("Discount","Rabat")}</div><div style="font:800 34px Inter;margin-top:8px">× (1 − d)</div><div class="muted" style="font:600 18px Inter;margin-top:6px">20% {t("off","rabatu")} → × 0.8</div></div>
@@ -216,7 +216,7 @@ def p_trap(lang):
     bar = lambda v, lab, c: f'<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font:800 30px Inter">{v}</div><div style="width:120px;height:{v*1.6}px;border-radius:10px 10px 0 0;background:{c}"></div><div style="font:600 17px Inter;color:#9aa2b2;text-align:center">{lab}</div></div>'
     inner = f'''<div class="row" style="flex:1;align-items:stretch;gap:30px">
       <div class="row card" style="flex:1.3;padding:20px 26px 18px;align-items:flex-end">
-        {bar(100, t("Start","Start"), "#4b5563")}{bar(150, "+50%", "linear-gradient(#ffb020,#ff7a45)")}{bar(75, "−50%", "#f87171")}
+        {bar(100, t("Start","Start"), "#4b5563")}{bar(150, "+50%", "linear-gradient(#ffb020,#ff5a36)")}{bar(75, "−50%", "#f87171")}
       </div>
       <div class="col" style="flex:1;justify-content:center">
         <div style="font:800 26px/1.3 Inter">{t("+50% then −50% is not 100","+50%, a potem −50% to nie 100")}</div>
@@ -242,7 +242,7 @@ def g_fewer(lang):
       <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="acc">fewer</div><div class="tag" style="margin:6px 0 14px">{t("things you can count","rzeczy policzalne")}</div>
         <div>{dots}</div><div style="font:600 24px/1.6 Inter;margin-top:12px">fewer cars · fewer mistakes</div></div>
       <div class="card" style="flex:1;padding:28px"><div style="font:800 46px Inter" class="or">less</div><div class="tag" style="margin:6px 0 14px">{t("things you cannot count","rzeczy niepoliczalne")}</div>
-        <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff7a45,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
+        <div style="height:72px;border-radius:12px;background:linear-gradient(90deg,#ff5a36,transparent)"></div><div style="font:600 24px/1.6 Inter;margin-top:12px">less traffic · less stress</div></div></div>'''
     return frame(t("English","Angielski"), L(lang, "Fewer or less?", "Fewer czy less?", "Fewer oder less?"), inner, lang)
 
 def g_forsince(lang):
@@ -250,7 +250,7 @@ def g_forsince(lang):
     inner = f'''<div class="card" style="padding:34px 40px;margin-top:8px;position:relative">
       <div style="position:relative;height:120px">
         <div style="position:absolute;left:0;right:0;top:60px;height:4px;background:#3a4150"></div>
-        <div style="position:absolute;left:12%;top:44px;width:36px;height:36px;border-radius:50%;background:#ff7a45"></div>
+        <div style="position:absolute;left:12%;top:44px;width:36px;height:36px;border-radius:50%;background:#ff5a36"></div>
         <div style="position:absolute;left:8%;top:0;font:800 24px Inter" class="or">since 2024</div>
         <div style="position:absolute;right:6%;top:44px;width:36px;height:36px;border-radius:50%;background:#4ade80"></div>
         <div style="position:absolute;right:4%;top:0;font:800 24px Inter" class="ok">{t("now","teraz")}</div>
@@ -272,7 +272,7 @@ def f_steps(lang):
              (t("Rhythm","Rytm"), t("Post on a schedule","Publikuj regularnie")),
              (t("Numbers","Liczby"), t("Learn and adjust","Ucz się i poprawiaj"))]
     cards = "".join(f'<div class="card step" style="padding:18px;min-height:190px"><div class="num">{i+1}</div><h4 style="font-size:23px">{h}</h4><p style="font-size:18px">{p}</p></div>' for i, (h, p) in enumerate(items))
-    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}<div class="card" style="padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 20px/1.3 Inter;background:linear-gradient(135deg,rgba(255,122,69,.25),rgba(255,176,32,.12))">{t("Publish ✓","Publikuj ✓")}</div></div>'
+    inner = f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">{cards}<div class="card" style="padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 20px/1.3 Inter;background:linear-gradient(135deg,rgba(255,90,54,.25),rgba(255,176,32,.12))">{t("Publish ✓","Publikuj ✓")}</div></div>'
     return frame("Faceless Video", t("7 steps to a faceless Short","7 kroków do filmu bez twarzy"), inner, lang)
 
 def f_anatomy(lang):
@@ -418,11 +418,11 @@ def xl_tint(color):
 
 def x_parts(lang):
     rows = xl_rows(lang, [[L(lang,"Search code","Szukany kod","Gesuchter Code"), L(lang,"Price","Cena","Preis")], ["P103", "<b>" + L(lang,"2.80","2,80","2,80") + "</b>"], ["",""], ["",""], ["",""]])
-    css = {(r,0): xl_tint(XL_BLUE) for r in range(2,6)} | {(r,2): xl_tint(XL_GREEN) for r in range(2,6)} | {(2,4): xl_tint("#ff7a45"), (4,0): xl_tint(XL_BLUE) + "font-weight:800;", (4,2): xl_tint(XL_GREEN) + "font-weight:800;"}
+    css = {(r,0): xl_tint(XL_BLUE) for r in range(2,6)} | {(r,2): xl_tint(XL_GREEN) for r in range(2,6)} | {(2,4): xl_tint("#ff5a36"), (4,0): xl_tint(XL_BLUE) + "font-weight:800;", (4,2): xl_tint(XL_GREEN) + "font-weight:800;"}
     cells = {(1,i):"hd" for i in (0,1,2,4,5)}
     fbar = xl_fx(lang, '<b style="color:#ea580c">E2</b>', f'<b style="color:{XL_BLUE}">A2:A5</b>', f'<b style="color:{XL_GREEN}">C2:C5</b>')
     part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
-    cards = (part(1, "#ff7a45", L(lang,"What to find","Czego szukasz","Was Sie suchen"), L(lang,"E2: the code P103","E2: kod P103","E2: der Code P103"))
+    cards = (part(1, "#ff5a36", L(lang,"What to find","Czego szukasz","Was Sie suchen"), L(lang,"E2: the code P103","E2: kod P103","E2: der Code P103"))
            + part(2, "#60a5fa", L(lang,"Where to look","Gdzie szukać","Wo gesucht wird"), L(lang,"A2:A5: the codes","A2:A5: kody","A2:A5: die Codes"))
            + part(3, "#4ade80", L(lang,"What to return","Co zwrócić","Was zurückkommt"), L(lang,"C2:C5: the prices","C2:C5: ceny","C2:C5: die Preise")))
     inner = xl_win(lang, rows, 6, cells, fbar, css) + f'<div class="row" style="margin-top:20px">{cards}</div>'
@@ -457,7 +457,7 @@ def x_bands(lang):
     pc = L(lang, ["0%", "5%", "10%"], ["0%", "5%", "10%"], ["0 %", "5 %", "10 %"])
     rows = [head + ["", L(lang,"Quantity","Ilość","Menge"), head[1]], ["1", pc[0], "", "25", f"<b>{pc[1]}</b>"], ["10", pc[1], "", "", ""], ["50", pc[2], "", "", ""]]
     cells = {(1,i):"hd" for i in (0,1,3,4)} | {(2,4):"sel"}
-    css = {(3,0): xl_tint(XL_BLUE) + "font-weight:800;", (3,1): xl_tint(XL_GREEN) + "font-weight:800;", (2,3): xl_tint("#ff7a45")}
+    css = {(3,0): xl_tint(XL_BLUE) + "font-weight:800;", (3,1): xl_tint(XL_GREEN) + "font-weight:800;", (2,3): xl_tint("#ff5a36")}
     fbar = xl_fx(lang, "D2", "A2:A4", "B2:B4", "", '<b style="color:#ea580c">-1</b>')
     inner = xl_win(lang, rows, 5, cells, fbar, css) + xl_note(L(lang,
         "25 is not in column A, so −1 takes the next smaller value: 10.",
@@ -508,7 +508,7 @@ def c_row(lang):
     head, data = cf_data(lang)
     css = {(r, c): CF_RED for r in (3, 5) for c in (0, 1, 2)}
     part = lambda k, c, text: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 28px Inter;color:{c}">{k}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{text}</div></div>'
-    cards = (part("$B", "#ff7a45", L(lang, "Always look in column B", "Zawsze patrz w kolumnę B", "Immer in Spalte B schauen"))
+    cards = (part("$B", "#ff5a36", L(lang, "Always look in column B", "Zawsze patrz w kolumnę B", "Immer in Spalte B schauen"))
              + part("2", "#60a5fa", L(lang, "No $: the row number moves down", "Bez $: numer wiersza się przesuwa", "Ohne $: Die Zeile wandert mit"))
              + part("&lt;50", "#4ade80", L(lang, "The condition: below 50", "Warunek: poniżej 50", "Die Bedingung: unter 50")))
     inner = cf_win(lang, [head] + data, css, f'<b style="color:#ea580c">{cf_formula(lang)}</b>' + L(lang, "&nbsp; (rule for A2:C6)", "&nbsp; (reguła dla A2:C6)", "&nbsp; (Regel für A2:C6)")) + f'<div class="row" style="margin-top:20px">{cards}</div>'
@@ -588,10 +588,10 @@ def pv_table(lang, mode, extra=0):
 
 def pv_pane(lang, rows=(), cols=(), vals=()):
     w = pv_words(lang); fields = w["head"]
-    chip = lambda t: f'<div style="padding:7px 12px;border-radius:7px;background:#ff7a45;color:#111;font:700 17px Inter;margin-bottom:6px">{t}</div>'
+    chip = lambda t: f'<div style="padding:7px 12px;border-radius:7px;background:#ff5a36;color:#111;font:700 17px Inter;margin-bottom:6px">{t}</div>'
     area = lambda lab, items: f'<div style="flex:1;background:#232834;border-radius:9px;padding:9px 10px;min-height:92px"><div style="font:700 13px Inter;color:#9aa2b2;text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px">{lab}</div>{"".join(chip(i) for i in items)}</div>'
     used = rows + cols + vals
-    flist = "".join(f'<div style="display:flex;gap:10px;align-items:center;padding:6px 4px;font:600 18px Inter;color:#eef0f4"><span style="width:16px;height:16px;border-radius:4px;border:2px solid #6b7385;background:{"#ff7a45" if f in used else "transparent"}"></span>{f}</div>' for f in fields)
+    flist = "".join(f'<div style="display:flex;gap:10px;align-items:center;padding:6px 4px;font:600 18px Inter;color:#eef0f4"><span style="width:16px;height:16px;border-radius:4px;border:2px solid #6b7385;background:{"#ff5a36" if f in used else "transparent"}"></span>{f}</div>' for f in fields)
     return f'''<div class="win" style="width:330px;flex:none"><div class="bar"><span style="margin-left:0">{w["fields"]}</span></div>
       <div style="padding:12px 16px">{flist}</div>
       <div style="display:flex;gap:8px;padding:0 12px 6px">{area(w["filt"], ())}{area(w["cols"], cols)}</div>
@@ -631,6 +631,272 @@ def pv_refresh(lang):
     return frame("Excel", L(lang, "Step 4: refresh after you change the list", "Krok 4: odśwież po zmianie listy", "Schritt 4: nach Änderungen aktualisieren"), inner, lang)
 
 # guide slug -> list of (figure id, function, after-heading-index or keyword)
+# ---------------- IF function ----------------
+IF_NAME = {"en": "IF", "pl": "JEŻELI", "de": "WENN"}
+IF_AND = {"en": "AND", "pl": "ORAZ", "de": "UND"}
+
+def if_data(lang):
+    head = L(lang, ["Name", "Score", "Lessons", "Result"], ["Imię", "Punkty", "Lekcje", "Wynik"], ["Name", "Punkte", "Stunden", "Ergebnis"])
+    names = L(lang, ["Anna", "Ben", "Carla", "David"], ["Anna", "Bartek", "Celina", "Dawid"], ["Anna", "Ben", "Clara", "David"])
+    return head, [[n, s, l] for n, s, l in zip(names, ["82", "45", "50", "38"], ["9", "10", "8", "6"])]
+
+def if_words(lang):
+    return {"pass": L(lang, "Pass", "Zaliczone", "Bestanden"), "fail": L(lang, "Fail", "Niezaliczone", "Nicht bestanden"),
+            "merit": L(lang, "Merit", "Bardzo dobrze", "Sehr gut"), "cert": L(lang, "Certificate", "Certyfikat", "Zertifikat"),
+            "wait": L(lang, "Not yet", "Jeszcze nie", "Noch nicht")}
+
+def if_f(lang, kind):
+    """The formula for row 2, as typed in that language."""
+    sep = ", " if lang == "en" else "; "
+    w = if_words(lang); q = lambda k: f'"{w[k]}"'
+    fn = lambda *a: f'{IF_NAME[lang]}({sep.join(a)})'
+    if kind == "pass": return "=" + fn("B2>=50", q("pass"), q("fail"))
+    if kind == "merit": return "=" + fn("B2>=75", q("merit"), fn("B2>=50", q("pass"), q("fail")))
+    return "=" + fn(f'{IF_AND[lang]}(B2>=50{sep}C2>=8)', q("cert"), q("wait"))
+
+def if_table(lang, keys, ncols=4, tinted=()):
+    head, data = if_data(lang); w = if_words(lang)
+    rows = [head[:ncols-1] + [head[3]]] + [r[:ncols-1] + [f"<b>{w[k]}</b>"] for r, k in zip(data, keys)]
+    cells = {(1, i): "hd" for i in range(ncols)} | {(2, ncols-1): "sel"}
+    css = {(r, c): xl_tint(XL_BLUE) for r in range(2, 6) for c in tinted}
+    for r, k in enumerate(keys, 2):
+        css[(r, ncols-1)] = "color:#15803d;background:#dcfce7;" if k in ("pass", "merit", "cert") else "color:#b91c1c;background:#fee2e2;"
+    return rows, cells, css
+
+def if_win(lang, keys, fbar, ncols=4, tinted=(), css_extra=None):
+    rows, cells, css = if_table(lang, keys, ncols, tinted)
+    return xl_win(lang, rows, ncols, cells, fbar, css, L(lang, "Results.xlsx", "Wyniki.xlsx", "Ergebnisse.xlsx"))
+
+def i_parts(lang):
+    f = if_f(lang, "pass"); w = if_words(lang)
+    part = lambda n, c, h, p: f'<div class="card" style="flex:1;padding:14px 18px;border:2px solid {c}"><div style="font:800 21px Inter;color:{c}">{n}. {h}</div><div style="font:500 17px/1.4 Inter;color:#b8bfcc;margin-top:6px">{p}</div></div>'
+    show = lambda k: {"en": f"Show “{w[k]}”", "pl": f"Pokaż „{w[k]}”", "de": f"Zeige „{w[k]}“"}[lang]
+    cards = (part(1, "#ff5a36", L(lang,"The test","Warunek","Die Prüfung"), L(lang,"Is B2 50 or more?","Czy B2 to co najmniej 50?","Ist B2 mindestens 50?"))
+           + part(2, "#4ade80", L(lang,"If it is true","Gdy prawda","Wenn wahr"), show("pass"))
+           + part(3, "#f87171", L(lang,"If it is false","Gdy fałsz","Wenn falsch"), show("fail")))
+    inner = if_win(lang, ["pass", "fail", "pass", "fail"], f)
+    return frame("Excel", L(lang,"IF has three parts","JEŻELI ma trzy części","WENN hat drei Teile"), inner + f'<div class="row" style="margin-top:20px">{cards}</div>', lang)
+
+def i_copy(lang):
+    inner = if_win(lang, ["pass", "fail", "pass", "fail"], if_f(lang, "pass"), tinted=(1,)) + xl_note(L(lang,
+        "Write the formula once in D2, then drag it down to D5.",
+        "Wpisz formułę raz w D2, potem przeciągnij ją w dół do D5.",
+        "Formel einmal in D2 eingeben und dann bis D5 nach unten ziehen."))
+    return frame("Excel", L(lang,"One formula for the whole list","Jedna formuła dla całej listy","Eine Formel für die ganze Liste"), inner, lang)
+
+def i_three(lang):
+    inner = if_win(lang, ["merit", "fail", "pass", "fail"], if_f(lang, "merit"), tinted=(1,)) + xl_note(L(lang,
+        "Excel checks 75 first. Only if that is false does it check 50.",
+        "Excel najpierw sprawdza 75. Dopiero gdy to fałsz, sprawdza 50.",
+        "Excel prüft zuerst 75. Nur wenn das falsch ist, prüft es 50."))
+    return frame("Excel", L(lang,"Three results: an IF inside an IF","Trzy wyniki: JEŻELI w JEŻELI","Drei Ergebnisse: WENN in WENN"), inner, lang)
+
+def i_and(lang):
+    inner = if_win(lang, ["cert", "wait", "cert", "wait"], if_f(lang, "and"), tinted=(1, 2)) + xl_note(L(lang,
+        "Both must be true: a score of 50 or more and at least 8 lessons.",
+        "Oba warunki muszą być spełnione: minimum 50 punktów i 8 lekcji.",
+        "Beides muss stimmen: mindestens 50 Punkte und mindestens 8 Stunden."))
+    return frame("Excel", L(lang,"Two conditions with " + IF_AND[lang],"Dwa warunki z ORAZ","Zwei Bedingungen mit UND"), inner, lang)
+
+# ---------------- Polite email in English ----------------
+def em_kicker(lang):
+    return L(lang, "English · Email", "Angielski · e-mail", "Englisch · E-Mail")
+
+def em_badge(n):
+    return f'<span style="display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ff5a36,#ffb020);color:#111;font:800 16px/30px Inter;text-align:center">{n}</span>'
+
+def em_win(lang, rows, width=700):
+    """rows: [(badge or '', html)]. A simplified mail window (illustration, not a real program)."""
+    r = "".join(f'<div style="display:flex;gap:14px;align-items:flex-start;padding:7px 0;font:500 22px/1.4 Inter;color:#1f2430"><div style="width:30px;flex:none">{em_badge(b) if b else ""}</div><div style="flex:1">{h}</div></div>' for b, h in rows)
+    bar = L(lang, "New message", "Nowa wiadomość", "Neue Nachricht")
+    return f'<div class="win" style="width:{width}px"><div class="bar"><i></i><i></i><i></i><span>{bar}</span></div><div style="background:#fff;padding:16px 22px 14px">{r}</div></div>'
+
+def em_parts(lang):
+    legend = [L(lang, "Subject line", "Temat", "Betreff"), L(lang, "Greeting", "Powitanie", "Anrede"), L(lang, "Reason for writing", "Powód pisania", "Anlass"),
+              L(lang, "Request", "Prośba", "Bitte"), L(lang, "Closing", "Zakończenie", "Schluss")]
+    sub = L(lang, "Subject", "Temat", "Betreff")
+    win = em_win(lang, [(1, f'<span style="color:#7d8596">{sub}:</span> <b>Question about Friday&#39;s meeting</b>'), (2, "Dear Ms Brown,"),
+        (3, "I am writing about the training on Friday."), (4, "Could you please send me the agenda by Thursday?"),
+        (5, "Thank you for your help.<br>Kind regards,<br>Anna")], 720)
+    leg = "".join(f'<div class="card" style="padding:11px 16px;display:flex;gap:12px;align-items:center;font:700 21px Inter">{em_badge(i+1)}{x}</div>' for i, x in enumerate(legend))
+    inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:10px">{leg}</div></div>'
+    return frame(em_kicker(lang), L(lang, "The five parts of a polite email", "Pięć części grzecznego maila", "Die fünf Teile einer höflichen E-Mail"), inner, lang)
+
+def em_polite(lang):
+    pairs = [("Send me the file.", "Could you send me the file, please?"),
+             ("I need the report today.", "Would it be possible to get the report today?"),
+             ("Answer by Friday.", "I would be grateful for a reply by Friday."),
+             ("You made a mistake.", "I think there may be a small mistake here. Could you check it?")]
+    head = lambda txt, c: f'<div class="tag" style="color:{c};font-size:16px">{txt}</div>'
+    rows = "".join(f'<div class="row" style="align-items:stretch;gap:14px"><div class="card" style="flex:1;padding:14px 20px;border-color:#5b2a2a;font:600 22px/1.35 Inter"><span class="bad">✕</span> {a}</div><div class="arrow" style="font-size:26px">→</div><div class="card" style="flex:1.25;padding:14px 20px;border-color:#245a3a;font:600 22px/1.35 Inter"><span class="ok">✓</span> {b}</div></div>' for a, b in pairs)
+    labels = f'<div class="row" style="gap:14px"><div style="flex:1">{head(L(lang, "Too direct", "Zbyt bezpośrednio", "Zu direkt"), "#f87171")}</div><div style="width:34px"></div><div style="flex:1.25">{head(L(lang, "More polite", "Grzeczniej", "Höflicher"), "#4ade80")}</div></div>'
+    inner = f'<div class="col" style="gap:12px">{labels}{rows}</div>'
+    return frame(em_kicker(lang), L(lang, "Make a request sound polite", "Grzeczniejsza prośba", "Eine Bitte höflicher formulieren"), inner, lang)
+
+def em_template(lang):
+    ph = lambda x: f'<span style="color:#d9480f;font-weight:700">[{x}]</span>'
+    win = em_win(lang, [("", f'<span style="color:#7d8596">{L(lang, "Subject", "Temat", "Betreff")}:</span> <b>Reminder: {ph("topic")}</b>'),
+        ("", f"Hello {ph('Name')},"),
+        ("", f"I hope you are well. I am following up on my email from {ph('day')}. Could you let me know {ph('what you need')} by {ph('date')}?"),
+        ("", "If you have already sent it, please ignore this message."),
+        ("", f"Thank you.<br>Kind regards,<br>{ph('Your name')}")], 720)
+    tips = [L(lang, "Replace every [bracket] with your own words.", "Zastąp każdy [nawias] własnymi słowami.", "Ersetzen Sie jede [Klammer] durch Ihre Worte."),
+            L(lang, "One clear request, with a date.", "Jedna jasna prośba, z terminem.", "Eine klare Bitte, mit Datum."),
+            L(lang, "Give an easy way out: “please ignore this message”.", "Zostaw wygodne wyjście: „please ignore this message”.", "Lassen Sie einen Ausweg: „please ignore this message“.")]
+    leg = "".join(f'<div class="card" style="padding:14px 18px;font:600 20px/1.4 Inter">{x}</div>' for x in tips)
+    inner = f'<div class="row" style="align-items:center;gap:30px">{win}<div class="col" style="flex:1;gap:12px">{leg}</div></div>'
+    return frame(em_kicker(lang), L(lang, "Template: a friendly reminder", "Wzór: uprzejme przypomnienie", "Vorlage: eine freundliche Erinnerung"), inner, lang)
+
+# ---------------- Present simple vs present continuous ----------------
+def pt_kicker(lang):
+    return L(lang, "English · Grammar", "Angielski · gramatyka", "Englisch · Grammatik")
+
+def pt_hl(txt):
+    return f'<span style="color:#ffb020;font-weight:800">{txt}</span>'
+
+def pt_ex(sentence, tag, color="#ff7a45"):
+    return (f'<div class="card" style="padding:13px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center">'
+            f'<span style="font:600 25px/1.3 Inter">{sentence}</span><span class="pill" style="color:{color};border-color:{color};flex:none">{tag}</span></div>')
+
+def pt_words(lang, words):
+    return (f'<div class="card" style="padding:13px 18px"><div class="tag">{L(lang, "Typical time words", "Typowe słowa wskazujące czas", "Typische Zeitangaben")}</div>'
+            f'<div style="font:700 22px/1.4 Inter;margin-top:6px;color:#ffb020">{words}</div></div>')
+
+def pt_form(lang, title, lines, extra):
+    body = "".join(f'<div style="font:800 25px/1.35 Inter;margin-top:10px">{a}<br><span class="or">{b}</span></div>' for a, b in lines)
+    return (f'<div class="card" style="width:400px;flex:none;padding:20px 24px"><div class="tag">{title}</div>{body}'
+            f'<div style="border-top:1px solid #2c313c;margin-top:14px;padding-top:12px;font:500 20px/1.5 Inter;color:#b8bfcc">{extra}</div></div>')
+
+def pt_simple(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I / you / we / they", "+ work"), ("he / she / it", '+ work<span class="ok">s</span>')],
+                   "She doesn&#39;t work on Sundays.<br>Does he work here?")
+    ex = (pt_ex(f"Anna goes to work by bus {pt_hl('every day')}.", L(lang, "habit", "nawyk", "Gewohnheit")) +
+          pt_ex(f"We have a meeting {pt_hl('on Mondays')}.", L(lang, "routine", "rutyna", "Routine")) +
+          pt_ex("The sun rises in the east.", L(lang, "fact", "fakt", "Tatsache")) +
+          pt_words(lang, "always · usually · often · never · every day"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present simple: habits, routines and facts", "Present simple: nawyki, rutyna i fakty", "Present Simple: Gewohnheiten, Routine und Tatsachen"), inner, lang)
+
+def pt_cont(lang):
+    form = pt_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I", "am work<span class='ok'>ing</span>"), ("he / she / it", "is work<span class='ok'>ing</span>"), ("you / we / they", "are work<span class='ok'>ing</span>")],
+                   "I am not working.<br>Are you working?")
+    ex = (pt_ex(f"Tom is writing an email {pt_hl('now')}.", L(lang, "now", "teraz", "jetzt"), "#4ade80") +
+          pt_ex(f"I am working from home {pt_hl('this week')}.", L(lang, "temporary", "tymczasowo", "vorübergehend"), "#4ade80") +
+          pt_ex(f"We are meeting the client {pt_hl('on Friday')}.", L(lang, "plan", "plan", "Plan"), "#4ade80") +
+          pt_words(lang, "now · at the moment · today · this week"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present continuous: now, around now and plans", "Present continuous: teraz, w tym okresie i plany", "Present Continuous: jetzt, zurzeit und Pläne"), inner, lang)
+
+def pt_choose(lang):
+    inner = steps([
+        (L(lang, "Habit, routine or fact?", "Nawyk, rutyna lub fakt?", "Gewohnheit, Routine oder Tatsache?"),
+         L(lang, "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present simple</b><br>I work. She works.", "<b class='or'>Present Simple</b><br>I work. She works.")),
+        (L(lang, "Happening now, around now, or an arranged plan?", "Dzieje się teraz, w tym okresie albo to ustalony plan?", "Passiert jetzt, zurzeit oder ist es ein fester Plan?"),
+         L(lang, "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present continuous</b><br>I am working.", "<b class='ok'>Present Continuous</b><br>I am working.")),
+        (L(lang, "Is the verb know, like, want or need?", "Czy to czasownik know, like, want lub need?", "Ist das Verb know, like, want oder need?"),
+         L(lang, "<b class='or'>Usually present simple</b><br>I know. I like it.", "<b class='or'>Zwykle present simple</b><br>I know. I like it.", "<b class='or'>Meist Present Simple</b><br>I know. I like it.")),
+    ])
+    return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
+
+# ---------------- Phrasal verbs for work ----------------
+def pv_kicker(lang):
+    return L(lang, "English · Vocabulary", "Angielski · słownictwo", "Englisch · Wortschatz")
+
+def pv_new_meaning(lang):
+    def card(verb, mean, ex, col):
+        return (f'<div class="card" style="flex:1;padding:26px 28px;border-color:{col}"><div style="font:800 54px/1.1 Inter;color:{col}">{verb}</div>'
+                f'<div style="font:700 26px/1.3 Inter;margin-top:14px">{mean}</div>'
+                f'<div style="font:500 24px/1.4 Inter;color:#b8bfcc;margin-top:14px;font-style:italic">{ex}</div></div>')
+    a = card("look", L(lang, "use your eyes", "patrzeć", "schauen"), "Look at the screen.", "#9aa2b2")
+    b = card("look into", L(lang, "investigate", "zbadać, sprawdzić", "prüfen, untersuchen"), "I will look into the problem.", "#ffb020")
+    mid = '<div class="arrow" style="font-size:44px">+ into →</div>'
+    cap = L(lang, "A small word after the verb can give it a new meaning. Learn the whole phrase, not the parts.",
+            "Małe słowo po czasowniku może nadać mu nowe znaczenie. Ucz się całego zwrotu, nie osobnych części.",
+            "Ein kleines Wort nach dem Verb kann die Bedeutung ändern. Lernen Sie die ganze Wendung, nicht die Einzelteile.")
+    inner = (f'<div class="row" style="align-items:center;gap:22px">{a}{mid}{b}</div>'
+             f'<div style="font:600 24px/1.4 Inter;color:#9aa2b2;margin-top:30px;max-width:980px">{cap}</div>')
+    return frame(pv_kicker(lang), L(lang, "A phrasal verb is a verb plus a small word", "Czasownik frazowy to czasownik plus małe słowo", "Ein Phrasal Verb ist ein Verb plus ein kleines Wort"), inner, lang)
+
+def pv_ten(lang):
+    groups = [
+        (L(lang, "Plan", "Planowanie", "Planen"), "#ff7a45", [
+            ("set up", L(lang, "arrange", "zorganizować", "organisieren")),
+            ("call off", L(lang, "cancel", "odwołać", "absagen")),
+            ("put off", L(lang, "postpone", "przełożyć na później", "verschieben"))]),
+        (L(lang, "Talk", "Rozmowa", "Besprechen"), "#ffb020", [
+            ("bring up", L(lang, "mention", "poruszyć temat", "ansprechen")),
+            ("point out", L(lang, "draw attention to", "zwrócić uwagę", "hinweisen auf")),
+            ("go over", L(lang, "review", "przejrzeć, omówić", "durchgehen"))]),
+        (L(lang, "Do", "Działanie", "Erledigen"), "#4ade80", [
+            ("look into", L(lang, "investigate", "zbadać, sprawdzić", "prüfen"))
+            , ("carry out", L(lang, "do, perform", "przeprowadzić", "durchführen")),
+            ("follow up", L(lang, "contact again later", "wrócić do sprawy", "nachfassen")),
+            ("fill in", L(lang, "complete a form", "wypełnić formularz", "ein Formular ausfüllen"))]),
+    ]
+    cols = ""
+    for title, col, items in groups:
+        rows = "".join(f'<div style="padding:10px 0;border-top:1px solid #2c313c"><div style="font:800 28px/1.2 Inter">{v}</div><div style="font:500 20px/1.3 Inter;color:#b8bfcc;margin-top:3px">{m}</div></div>' for v, m in items)
+        cols += f'<div class="card" style="flex:1;padding:18px 22px;border-top:4px solid {col}"><div class="tag" style="color:{col};margin-bottom:6px">{title}</div>{rows}</div>'
+    inner = f'<div class="row" style="align-items:flex-start;gap:18px">{cols}</div>'
+    return frame(pv_kicker(lang), L(lang, "10 phrasal verbs for work", "10 czasowników frazowych do pracy", "10 Phrasal Verbs für den Job"), inner, lang)
+
+def pv_it(lang):
+    def line(txt, ok):
+        c, m = ("#4ade80", "✓") if ok else ("#f87171", "✕")
+        return (f'<div style="display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #2c313c"><span style="font:800 30px Inter;color:{c}">{m}</span>'
+                f'<span style="font:700 27px/1.3 Inter">{txt}</span></div>')
+    left = (f'<div class="card" style="flex:1;padding:22px 26px"><div class="tag">{L(lang, "Most verbs: it goes in the middle", "Większość czasowników: „it” idzie w środek", "Die meisten Verben: „it“ steht in der Mitte")}</div>'
+            f'<div style="font:500 23px/1.4 Inter;color:#b8bfcc;margin:10px 0 8px">call off the meeting<br>call the meeting off</div>'
+            + line("call <span class='acc'>it</span> off", True) + line("call off <span class='acc'>it</span>", False) + '</div>')
+    right = (f'<div class="card" style="flex:1;padding:22px 26px"><div class="tag">{L(lang, "A few verbs never split", "Kilka czasowników nigdy się nie dzieli", "Einige Verben trennt man nie")}</div>'
+             f'<div style="font:500 23px/1.4 Inter;color:#b8bfcc;margin:10px 0 8px">look into the problem<br>go over the plan</div>'
+             + line("look into <span class='acc'>it</span>", True) + line("look <span class='acc'>it</span> into", False) + '</div>')
+    inner = f'<div class="row" style="align-items:stretch;gap:22px">{left}{right}</div>'
+    return frame(pv_kicker(lang), L(lang, "Where does “it” go?", "Gdzie wstawić „it”?", "Wohin gehört „it“?"), inner, lang)
+# ---------------- Present perfect vs past simple ----------------
+# Amber is used for the present perfect, orange for the past simple (green and red are kept for right and wrong).
+def pp_form(lang, title, lines, extra, col):
+    body = "".join(f'<div style="font:800 25px/1.35 Inter;margin-top:10px">{a}<br><span style="color:{col}">{b}</span></div>' for a, b in lines)
+    return (f'<div class="card" style="width:400px;flex:none;padding:20px 24px"><div class="tag">{title}</div>{body}'
+            f'<div style="border-top:1px solid #2c313c;margin-top:14px;padding-top:12px;font:500 20px/1.5 Inter;color:#b8bfcc">{extra}</div></div>')
+
+def pp_past(lang):
+    form = pp_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("work", "→ worked"), ("go", "→ went")],
+                   L(lang, "I didn&#39;t go. Did you go?", "I didn&#39;t go. Did you go?", "I didn&#39;t go. Did you go?"), "#ff5a36")
+    ex = (pt_ex(f"We saw Tom {pt_hl('yesterday')}.", L(lang, "a day", "dzień", "Tag")) +
+          pt_ex(f"We moved to Warsaw {pt_hl('in 2022')}.", L(lang, "a year", "rok", "Jahr")) +
+          pt_ex(f"She called {pt_hl('two days ago')}.", L(lang, "ago", "temu", "vor …")) +
+          pt_words(lang, "yesterday · last week · in 2022 · two days ago · when"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Past simple: a finished time", "Past simple: zakończony czas", "Past Simple: eine abgeschlossene Zeit"), inner, lang)
+
+def pp_perfect(lang):
+    form = pp_form(lang, L(lang, "Form", "Budowa", "Bildung"),
+                   [("I / you / we / they", "have + past participle"), ("he / she / it", "has + past participle")],
+                   "She has written an email.<br>Have you finished?", "#ffb020")
+    ex = (pt_ex(f"Anna has {pt_hl('never')} visited Berlin.", L(lang, "experience", "doświadczenie", "Erfahrung"), "#ffb020") +
+          pt_ex(f"Tom has lost his keys.", L(lang, "result now", "skutek teraz", "Ergebnis jetzt"), "#ffb020") +
+          pt_ex(f"I have lived here {pt_hl('for five years')}.", L(lang, "until now", "do teraz", "bis jetzt"), "#ffb020") +
+          pt_words(lang, "ever · never · already · yet · just · for · since · so far"))
+    inner = f'<div class="row" style="align-items:center;gap:26px">{form}<div class="col" style="flex:1;gap:12px">{ex}</div></div>'
+    return frame(pt_kicker(lang), L(lang, "Present perfect: experience, results and until now", "Present perfect: doświadczenie, skutki i „do teraz”", "Present Perfect: Erfahrung, Ergebnis und „bis jetzt“"), inner, lang)
+
+def pp_choose(lang):
+    inner = steps([
+        (L(lang, "Do you say when it happened, and is that time finished?", "Czy podajesz, kiedy to było, i czy ten czas się skończył?", "Nennen Sie, wann es war, und ist diese Zeit vorbei?"),
+         L(lang, "<b class='or'>Past simple</b>", "<b class='or'>Past simple</b>", "<b class='or'>Past Simple</b>") + "<br>We saw Tom yesterday."),
+        (L(lang, "Does it last until now, or does it matter now?", "Czy trwa do teraz albo ma znaczenie teraz?", "Dauert es bis jetzt an oder zählt es jetzt?"),
+         L(lang, "<b class='acc'>Present perfect</b>", "<b class='acc'>Present perfect</b>", "<b class='acc'>Present Perfect</b>") + "<br>I have lived here for five years."),
+        (L(lang, "Is it an experience, with no time mentioned?", "Czy to doświadczenie, bez podanego czasu?", "Ist es eine Erfahrung, ohne Zeitangabe?"),
+         L(lang, "<b class='acc'>Present perfect</b><br>Has Anna ever been to Berlin? Add a time and switch: She went there in 2019.",
+                 "<b class='acc'>Present perfect</b><br>Has Anna ever been to Berlin? Gdy podasz czas, użyj past simple: She went there in 2019.",
+                 "<b class='acc'>Present Perfect</b><br>Has Anna ever been to Berlin? Mit Zeitangabe nutzen Sie Past Simple: She went there in 2019.")),
+    ])
+    return frame(pt_kicker(lang), L(lang, "Which one? Ask three questions", "Który czas? Zadaj trzy pytania", "Welche Form? Drei Fragen genügen"), inner, lang)
+
 FIGS = {
   "articulate-storyline-basics": [("trigger-rule", s_trigger), ("triggers-panel", s_panel), ("states", s_states), ("layers", s_layers), ("publish-scorm", s_publish)],
   "excel-time-saving-features": [("autosum", e_autosum), ("flash-fill", e_flash), ("drop-down", e_dropdown), ("cheat-sheet", e_shortcuts)],
@@ -644,4 +910,9 @@ FIGS = {
   "excel-conditional-formatting-beginners": [("low-scores", c_low), ("bars-and-scales", c_visuals), ("whole-row", c_row), ("blank-cells", c_blank)],
   "pivot-table-excel-step-by-step": [("tidy-list", pv_prepare), ("rows-values", pv_build), ("columns", pv_columns), ("refresh", pv_refresh)],
   "xlookup-excel-examples": [("three-parts", x_parts), ("not-found", x_notfound), ("two-columns", x_columns), ("discount-bands", x_bands)],
+  "excel-if-function-explained": [("three-parts", i_parts), ("fill-down", i_copy), ("three-results", i_three), ("two-conditions", i_and)],
+  "polite-email-english-templates": [("five-parts", em_parts), ("direct-or-polite", em_polite), ("reminder-template", em_template)],
+  "present-simple-vs-present-continuous": [("present-simple", pt_simple), ("present-continuous", pt_cont), ("which-one", pt_choose)],
+  "phrasal-verbs-for-work": [("new-meaning", pv_new_meaning), ("ten-verbs", pv_ten), ("where-it-goes", pv_it)],
+  "present-perfect-vs-past-simple": [("past-simple", pp_past), ("present-perfect", pp_perfect), ("which-one", pp_choose)],
 }

@@ -5,7 +5,7 @@ from PIL import Image
 from base import page
 
 def motif(kind):
-    o = "#ff7a45"; a = "#ffb020"
+    o = "#ff5a36"; a = "#ffb020"
     if kind == "storyline":
         return f'''<div style="position:relative;width:420px;height:270px">
         <div style="position:absolute;inset:0;background:#f6f7f9;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45)"></div>
@@ -39,6 +39,34 @@ def motif(kind):
         return f'''<div style="position:relative;width:440px"><div style="display:grid;grid-template-columns:1fr 1.3fr 1.5fr 1.1fr;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)">{g}</div>
         <div style="position:absolute;left:-26px;top:-56px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">PivotTable</div>
         <div style="position:absolute;right:-30px;bottom:-34px;width:78px;height:78px;border-radius:50%;background:#181b22;border:3px solid {a};color:{a};font:800 44px/72px Inter;text-align:center">Σ</div></div>'''
+    if kind == "if":
+        box = lambda txt, c, st: f'<div style="position:absolute;{st};padding:16px 24px;border-radius:16px;background:#181b22;border:3px solid {c};font:800 30px Inter;color:{c};box-shadow:0 14px 30px rgba(0,0,0,.4)">{txt}</div>'
+        line = lambda st: f'<div style="position:absolute;{st};width:4px;height:74px;background:#5b6272;border-radius:2px"></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">
+        <div style="position:absolute;left:110px;top:0;padding:18px 0;width:200px;text-align:center;border-radius:18px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 40px Inter">B2≥50?</div>
+        {line("left:130px;top:96px;transform:rotate(32deg)")}{line("left:286px;top:96px;transform:rotate(-32deg)")}
+        {box("✓ Pass", "#4ade80", "left:20px;top:186px")}{box("✕ Fail", "#f87171", "right:20px;top:186px")}</div>'''
+    if kind == "email":
+        return f'''<div style="position:relative;width:420px;height:280px">
+        <div style="position:absolute;inset:0;background:#fff;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45)"></div>
+        <div style="position:absolute;left:0;right:0;top:0;height:34px;border-radius:14px 14px 0 0;background:#232834"></div>
+        <div style="position:absolute;left:28px;top:60px;font:800 26px Inter;color:#1f2430">Dear Ms Brown,</div>
+        <div style="position:absolute;left:28px;top:112px;width:330px;height:12px;border-radius:6px;background:#c7ccd6"></div>
+        <div style="position:absolute;left:28px;top:136px;width:260px;height:12px;border-radius:6px;background:#c7ccd6"></div>
+        <div style="position:absolute;left:28px;top:174px;padding:8px 14px;border-radius:9px;background:#dcfce7;font:800 20px Inter;color:#15803d">Could you please…?</div>
+        <div style="position:absolute;left:28px;bottom:24px;font:700 20px Inter;color:#5b6272">Kind regards,</div>
+        <div style="position:absolute;right:-28px;bottom:-26px;padding:12px 26px;border-radius:12px;background:linear-gradient(135deg,{o},{a});color:#111;font:800 24px Inter">Thank you ✓</div></div>'''
+    if kind == "tenses":
+        card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:330px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 34px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">{card("She works", "every day", o, "left:0;top:0")}{card("She is working", "now", "#4ade80", "right:0;bottom:0")}
+        <div style="position:absolute;left:178px;top:112px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,{o},{a});color:#111;font:800 34px/64px Inter;text-align:center">⇄</div></div>'''
+    if kind == "phrasal":
+        card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:300px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 38px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">{card("call off", "= cancel", o, "left:0;top:0")}{card("set up", "= arrange", "#4ade80", "right:0;top:100px")}{card("look into", "= investigate", a, "left:20px;bottom:0")}</div>'''
+    if kind == "perfect":
+        card = lambda txt, tag, c, st: f'<div style="position:absolute;{st};width:340px;padding:18px 24px;border-radius:18px;background:#181b22;border:3px solid {c};box-shadow:0 14px 30px rgba(0,0,0,.4);white-space:nowrap"><div style="font:800 32px Inter;color:#eef0f4">{txt}</div><div style="font:800 18px Inter;letter-spacing:.08em;text-transform:uppercase;color:{c};margin-top:8px">{tag}</div></div>'
+        return f'''<div style="position:relative;width:420px;height:290px">{card("I went", "in 2019", o, "left:0;top:0")}{card("I have been", "so far", a, "right:0;bottom:0")}
+        <div style="position:absolute;left:178px;top:112px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,{o},{a});color:#111;font:800 34px/64px Inter;text-align:center">⇄</div></div>'''
     if kind == "percent":
         return f'''<div style="position:relative;width:420px;height:280px;display:flex;align-items:flex-end;gap:22px;padding-left:20px">
         <div style="width:80px;height:140px;border-radius:10px 10px 0 0;background:#4b5563"></div><div style="width:80px;height:210px;border-radius:10px 10px 0 0;background:linear-gradient({a},{o})"></div><div style="width:80px;height:105px;border-radius:10px 10px 0 0;background:#f87171"></div>
@@ -69,8 +97,8 @@ def motif(kind):
 GUIDES = {  # slug -> (motif, tag)
   "articulate-storyline-basics": ("storyline", "Storyline"),
   "excel-time-saving-features": ("excel", "Excel"),
-  "percentages-discounts-made-simple": ("percent", ("Maths", "Matematyka")),
-  "common-english-mistakes": ("english", ("English", "Angielski")),
+  "percentages-discounts-made-simple": ("percent", ("Maths", "Matematyka", "Mathe")),
+  "common-english-mistakes": ("english", ("English", "Angielski", "Englisch")),
   "faceless-youtube-shorts": ("faceless", "Faceless Video"),
   "health-tip-shorts-responsibly": ("health", "Faceless Video"),
   "simple-lms-small-team": ("lms", "MiniLearning Suite"),
@@ -79,6 +107,11 @@ GUIDES = {  # slug -> (motif, tag)
   "xlookup-excel-examples": ("xlookup", "Excel"),
   "excel-conditional-formatting-beginners": ("conditional", "Excel"),
   "pivot-table-excel-step-by-step": ("pivot", "Excel"),
+  "excel-if-function-explained": ("if", "Excel"),
+  "polite-email-english-templates": ("email", ("English", "Angielski", "Englisch")),
+  "present-simple-vs-present-continuous": ("tenses", ("English", "Angielski", "Englisch")),
+  "phrasal-verbs-for-work": ("phrasal", ("English", "Angielski", "Englisch")),
+  "present-perfect-vs-past-simple": ("perfect", ("English", "Angielski", "Englisch")),
 }
 
 def thumb_html(kind):
@@ -91,7 +124,7 @@ def og_html(kind, tag, title, lang):
       <div style="flex:1.1">
         <div style="font:800 22px Inter;letter-spacing:.14em;text-transform:uppercase;color:#ffb020">{tag} · {lab}</div>
         <div style="font:800 {48 if len(title) < 70 else 40}px/1.12 Inter;margin-top:16px;letter-spacing:-.01em">{title}</div>
-        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff7a45">sampios</b> · {foot}</div>
+        <div style="font:700 22px Inter;color:#7d8596;margin-top:26px"><b style="color:#ff5a36">sampios</b> · {foot}</div>
       </div>
       <div style="flex:none;width:470px;display:flex;justify-content:center">{motif(kind)}</div></div>'''
 
@@ -124,7 +157,7 @@ if __name__ == "__main__":
             Image.open(io.BytesIO(pg.screenshot())).convert("RGB").save(f"{out}/{slug}--thumb.webp", "WEBP", quality=84, method=6)
             for lang in ("en", "pl", "de"):
                 if (slug, lang) not in ttl: continue
-                tg = tag if isinstance(tag, str) else (tag[0] if lang == "en" else tag[1])
+                tg = tag if isinstance(tag, str) else (tag[1] if lang == "pl" else tag[2] if lang == "de" and len(tag) > 2 else tag[0])
                 pg.set_viewport_size({"width": 1200, "height": 630})
                 pg.set_content(page(og_html(kind, tg, html.escape(ttl[(slug, lang)]), lang), 1200, 630))
                 pg.evaluate("document.fonts.ready")

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.030
+Conditional formatting in Excel, in three steps.
+
+00:00:03.412 --> 00:00:05.385
+Step one. Select your scores.
+
+00:00:05.745 --> 00:00:09.949
+Open Conditional Formatting, then Highlight Cells Rules, then Less Than.
+
+00:00:10.328 --> 00:00:12.225
+Type 50, and click OK.
+
+00:00:12.662 --> 00:00:14.729
+Every score below 50 turns red.
+
+00:00:15.120 --> 00:00:18.689
+Step two. With the same cells selected, choose Data Bars.
+
+00:00:19.078 --> 00:00:21.044
+A longer bar means a higher score.
+
+00:00:22.912 --> 00:00:27.283
+Step three. To colour whole rows, select all the data, without the headings.
+
+00:00:27.662 --> 00:00:28.903
+Then choose New Rule.
+
+00:00:29.287 --> 00:00:34.542
+Pick the option to use a formula. The dollar sign keeps the rule fixed on column B.
+
+00:00:34.912 --> 00:00:38.024
+The whole row turns red when the score is below 50.
+
+00:00:38.412 --> 00:00:42.541
+Change the score to 72, and the colour disappears by itself.
+
+00:00:42.912 --> 00:00:47.353
+All the steps are in the free guide, at sampios.com/guides.

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.448
+Bedingte Formatierung in Excel, in drei Schritten.
+
+00:00:03.828 --> 00:00:07.158
+Schritt eins. Markieren Sie die Punkte.
+
+00:00:07.537 --> 00:00:13.356
+Öffnen Sie Bedingte Formatierung, dann Regeln zum Hervorheben von Zellen, dann Kleiner als.
+
+00:00:13.745 --> 00:00:16.628
+Tippen Sie 50 ein und klicken Sie auf OK.
+
+00:00:16.995 --> 00:00:19.657
+Alle Werte unter 50 sind jetzt rot.
+
+00:00:20.037 --> 00:00:25.435
+Schritt zwei. Lassen Sie dieselben Zellen markiert und wählen Sie Datenbalken.
+
+00:00:25.787 --> 00:00:28.550
+Je länger der Balken, desto mehr Punkte.
+
+00:00:29.620 --> 00:00:36.163
+Schritt drei. Um ganze Zeilen zu färben, markieren Sie alle Daten, ohne die Überschriften.
+
+00:00:36.537 --> 00:00:38.160
+Wählen Sie dann Neue Regel.
+
+00:00:38.537 --> 00:00:44.782
+Wählen Sie die Option mit einer Formel. Durch das Dollarzeichen prüft die Regel immer Spalte B.
+
+00:00:45.162 --> 00:00:49.010
+Die ganze Zeile wird rot, wenn der Wert unter 50 liegt.
+
+00:00:49.370 --> 00:00:54.193
+Ändern Sie den Wert auf 72, und die Farbe verschwindet von selbst.
+
+00:00:54.578 --> 00:00:58.839
+Alle Schritte finden Sie im kostenlosen Ratgeber auf sampios.com.

@@ -127,7 +127,7 @@
     ev.preventDefault();
     var msg = $("op-msg"), btn = $("op-button"), s = render();
     msg.className = "msg error";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.i.email.trim())) { msg.textContent = t("Please enter a valid email address."); return; }
+    if (!/^[^\s@.]+(\.[^\s@.]+)*@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i.test(s.i.email.trim())) { msg.textContent = t("Please enter a valid email address."); return; }
     if (!s.i.consent) { msg.textContent = t("Please tick the box so we can email your results."); return; }
     if (s.r.total <= 0) { msg.textContent = t("Enter at least one leak above zero first."); return; }
     btn.disabled = true; msg.className = "msg"; msg.textContent = t("Sending…");

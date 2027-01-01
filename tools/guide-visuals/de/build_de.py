@@ -45,7 +45,7 @@ def pl_url(en):
     s = open(f"{R}/guides/{en}.html").read()
     return re.search(r'<link rel="alternate" hreflang="pl" href="([^"]+)">', s).group(1)
 
-GB = '<img class="flag" src="/flags/gb.svg" alt="" width="20" height="14">'
+GB = '<img class="flag" src="/flags/us.svg" alt="" width="20" height="14">'
 PLF = '<img class="flag" src="/flags/pl.svg" alt="" width="20" height="14">'
 DEF = '<img class="flag" src="/flags/de.svg" alt="" width="20" height="14">'
 

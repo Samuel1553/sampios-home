@@ -30,7 +30,7 @@ def clicking(t, times, dur=0.25):
     return any(c <= t <= c + dur for c in times)
 
 def chrome(inner, caption, step, total, label):
-    dots = "".join(f'<span style="display:inline-block;width:{26 if i==step else 10}px;height:10px;border-radius:5px;margin-left:6px;background:{"#ff7a45" if i==step else "#3a4150"}"></span>' for i in range(total))
+    dots = "".join(f'<span style="display:inline-block;width:{26 if i==step else 10}px;height:10px;border-radius:5px;margin-left:6px;background:{"#ff5a36" if i==step else "#3a4150"}"></span>' for i in range(total))
     cap = f'''<div style="position:absolute;left:0;right:0;bottom:0;height:92px;background:rgba(10,12,16,.92);border-top:1px solid #2c313c;display:flex;align-items:center;padding:0 44px;gap:24px">
       <div style="flex:1;font:700 27px/1.3 Inter;color:#eef0f4">{caption}</div><div>{dots}</div></div>''' if caption else ""
     tag = f'<div style="position:absolute;right:20px;top:14px;font:600 14px Inter;color:#7d8596">{label}</div>'

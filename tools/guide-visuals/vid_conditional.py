@@ -36,14 +36,14 @@ def make(lang, out):
           <div style="position:absolute;left:{GX}px;top:{GY}px;width:{w}px;background:#fff;overflow:hidden">{top}{body}</div>'''
 
     def menu(items, on):
-        li = "".join(f'<div style="padding:13px 18px;border-radius:9px;font:700 20px/1.3 Inter;margin-top:8px;{"background:#ff7a45;color:#111" if i == on else "background:#262b35;color:#eef0f4"}">{x}</div>' for i, x in enumerate(items))
+        li = "".join(f'<div style="padding:13px 18px;border-radius:9px;font:700 20px/1.3 Inter;margin-top:8px;{"background:#ff5a36;color:#111" if i == on else "background:#262b35;color:#eef0f4"}">{x}</div>' for i, x in enumerate(items))
         return f'<div class="card" style="position:absolute;left:800px;top:70px;width:420px;padding:14px 18px 18px">{li}</div>'
 
     def dialog(title, value, ok_on):
         return f'''<div class="win" style="position:absolute;left:800px;top:150px;width:420px"><div class="bar"><span>{title}</span></div><div style="padding:20px">
           <div style="height:56px;border-radius:8px;background:#fff;color:#1f2430;font:700 26px/56px 'DejaVu Sans Mono',monospace;padding:0 16px;white-space:pre">{value}</div>
           <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:center"><span style="display:inline-block;width:150px;height:36px;border-radius:7px;background:#ffc7ce"></span>
-          <span style="padding:10px 34px;border-radius:8px;font:800 19px Inter;{"background:#ff7a45;color:#111" if ok_on else "background:#333a47;color:#eef0f4"}">OK</span></div></div></div>'''
+          <span style="padding:10px 34px;border-radius:8px;font:800 19px Inter;{"background:#ff5a36;color:#111" if ok_on else "background:#333a47;color:#eef0f4"}">OK</span></div></div></div>'''
 
     def note(text):
         return f'<div style="position:absolute;left:800px;width:420px;top:420px;font:600 24px/1.45 Inter;color:#d6dae2">{text}</div>'
@@ -54,7 +54,7 @@ def make(lang, out):
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">EXCEL · {L("FREE GUIDE","DARMOWY PORADNIK","KOSTENLOSER RATGEBER")}</div>
           <div style="font:800 60px/1.1 Inter;margin-top:18px">{L("Conditional formatting in 3 steps","Formatowanie warunkowe w 3 krokach","Bedingte Formatierung in 3 Schritten")}</div>
           <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("Mark low scores · Add data bars · Colour whole rows","Zaznacz niskie wyniki · Dodaj paski · Pokoloruj wiersze","Niedrige Werte markieren · Datenbalken · Zeilen färben")}</div>
-          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
+          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff5a36">sampios</b> · sampios.com</div></div>'''
 
     def low(t):
         sel_to = 0 if t < 0.8 else min(6, 2 + int((t - 0.8) / 0.25))

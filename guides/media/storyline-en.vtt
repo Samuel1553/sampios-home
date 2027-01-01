@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:05.017
+Let's build your first interaction in Articulate Storyline, in five simple steps.
+
+00:00:05.370 --> 00:00:10.846
+Step one. Plan before you build. Give each slide one idea, and one action for the learner.
+
+00:00:11.203 --> 00:00:15.617
+Step two. Add a trigger. Select your button, then click: Create a new trigger.
+
+00:00:15.995 --> 00:00:23.363
+Choose the action: Jump to slide. Pick the slide you want. Then set when it happens: when the user clicks the Next button.
+
+00:00:23.745 --> 00:00:25.902
+Click OK, and the trigger is ready.
+
+00:00:26.287 --> 00:00:30.249
+Now test it in Preview. Click Next, and you move to the next slide.
+
+00:00:30.620 --> 00:00:33.447
+Step three. States change how an object looks.
+
+00:00:33.828 --> 00:00:35.653
+Hover, when the mouse is over it.
+
+00:00:36.037 --> 00:00:37.838
+Down, while it is being clicked.
+
+00:00:38.203 --> 00:00:40.500
+And Visited, once the learner has used it.
+
+00:00:40.870 --> 00:00:43.094
+Step four. Use layers for feedback.
+
+00:00:43.453 --> 00:00:47.094
+When the learner checks the answer, a layer appears on top of the slide.
+
+00:00:47.453 --> 00:00:49.747
+Add a close button, so they can carry on.
+
+00:00:50.120 --> 00:00:55.851
+Step five. Publish. Open the LMS tab. That's short for learning management system.
+
+00:00:56.203 --> 00:01:01.296
+Choose the SCORM version. If you're not sure which one, ask your LMS administrator.
+
+00:01:01.662 --> 00:01:08.513
+Storyline creates a ZIP file. Upload it to your LMS, and test it as a learner before anyone else sees it.
+
+00:01:08.870 --> 00:01:12.596
+Read the full free guide at sampios.com/guides.

@@ -1,0 +1,41 @@
+{
+  "en": [
+    {"at": 0, "text": "Phrasal verbs for work. Three quick steps."},
+    {"at": 3.0, "text": "Step one: a small word can give a verb a new meaning. Look means to use your eyes."},
+    {"at": 7.0, "text": "Add into, and look into means to investigate."},
+    {"at": 9.5, "text": "Learn the whole phrase, not the parts."},
+    {"at": 12.0, "text": "Step two: useful verbs for work. Set up means to arrange."},
+    {"at": 16.0, "text": "Call off means to cancel."},
+    {"at": 19.5, "text": "Follow up means to contact someone again later."},
+    {"at": 23.0, "text": "Step three: where does it go? Please call off the meeting. Or: please call the meeting off."},
+    {"at": 26.5, "text": "With the word it, put it in the middle: please call it off."},
+    {"at": 29.0, "text": "Not: please call off it. That is a common mistake."},
+    {"at": 32.0, "text": "All ten verbs and a short practice are in the free guide at sampios.com/guides."}
+  ],
+  "pl": [
+    {"at": 0, "text": "Czasowniki frazowe w pracy. Trzy szybkie kroki."},
+    {"at": 3.0, "text": "Krok pierwszy: małe słowo może zmienić znaczenie czasownika. Look znaczy patrzeć.", "say": "Krok pierwszy: małe słowo może zmienić znaczenie czasownika. Luk znaczy patrzeć."},
+    {"at": 7.0, "text": "Dodaj into, a look into znaczy zbadać, sprawdzić.", "say": "Dodaj inta, a luk inta znaczy zbadać, sprawdzić."},
+    {"at": 9.5, "text": "Ucz się całego zwrotu, nie osobnych części."},
+    {"at": 12.0, "text": "Krok drugi: przydatne czasowniki do pracy. Set up znaczy zorganizować.", "say": "Krok drugi: przydatne czasowniki do pracy. Set ap znaczy zorganizować."},
+    {"at": 16.0, "text": "Call off znaczy odwołać.", "say": "Kol of znaczy odwołać."},
+    {"at": 19.5, "text": "Follow up znaczy wrócić do sprawy.", "say": "Folo ap znaczy wrócić do sprawy."},
+    {"at": 23.0, "text": "Krok trzeci: gdzie wstawić „it”? Please call off the meeting. Albo: please call the meeting off.", "say": "Krok trzeci: gdzie wstawić it? Plis kol of de miting. Albo: plis kol de miting of."},
+    {"at": 26.5, "text": "Gdy dopełnieniem jest it, wstaw je w środek: please call it off.", "say": "Gdy dopełnieniem jest it, wstaw je w środek: plis kol it of."},
+    {"at": 29.0, "text": "Nie mówimy: please call off it. To częsty błąd.", "say": "Nie mówimy: plis kol of it. To częsty błąd."},
+    {"at": 32.0, "text": "Wszystkie dziesięć czasowników i krótkie ćwiczenie znajdziesz w darmowym poradniku na sampios.com."}
+  ],
+  "de": [
+    {"at": 0, "text": "Phrasal Verbs im Job. Drei kurze Schritte.", "say": "Fräisel Wörbs im Dschob. Drei kurze Schritte."},
+    {"at": 3.0, "text": "Schritt eins: Ein kleines Wort kann die Bedeutung eines Verbs ändern. Look heißt schauen.", "say": "Schritt eins: Ein kleines Wort kann die Bedeutung eines Verbs ändern. Luck heißt schauen."},
+    {"at": 7.0, "text": "Mit into wird daraus look into: prüfen, untersuchen.", "say": "Mit Inntu wird daraus Luck Inntu: prüfen, untersuchen."},
+    {"at": 9.5, "text": "Lernen Sie die ganze Wendung, nicht die Einzelteile."},
+    {"at": 12.0, "text": "Schritt zwei: nützliche Verben für den Job. Set up heißt organisieren.", "say": "Schritt zwei: nützliche Verben für den Job. Sett app heißt organisieren."},
+    {"at": 16.0, "text": "Call off heißt absagen.", "say": "Kohl off heißt absagen."},
+    {"at": 19.5, "text": "Follow up heißt nachfassen.", "say": "Follo app heißt nachfassen."},
+    {"at": 23.0, "text": "Schritt drei: Wohin gehört „it“? Please call off the meeting. Oder: please call the meeting off.", "say": "Schritt drei: Wohin gehört itt? Pliehs kohl off se Mieting. Oder: pliehs kohl se Mieting off."},
+    {"at": 26.5, "text": "Ist das Objekt it, steht es in der Mitte: please call it off.", "say": "Ist das Objekt itt, steht es in der Mitte: pliehs kohl itt off."},
+    {"at": 29.0, "text": "Nicht: please call off it. Das ist ein häufiger Fehler.", "say": "Nicht: pliehs kohl off itt. Das ist ein häufiger Fehler."},
+    {"at": 32.0, "text": "Alle zehn Verben und eine kurze Übung finden Sie im kostenlosen Ratgeber auf sampios.com."}
+  ]
+}

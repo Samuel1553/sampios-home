@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.820
+Oto funkcja X.WYSZUKAJ w Excelu, w trzech krótkich przykładach.
+
+00:00:04.203 --> 00:00:08.576
+Po pierwsze: znajdź cenę. Wpisz kod, którego szukasz.
+
+00:00:08.953 --> 00:00:14.245
+Potem wpisz formułę. Podaj, czego szukać, gdzie szukać i co zwrócić.
+
+00:00:14.620 --> 00:00:20.558
+Naciśnij Enter. Excel znajduje kod w kolumnie A i podaje cenę z tego samego wiersza.
+
+00:00:20.912 --> 00:00:24.560
+Po drugie: gdy kodu nie ma na liście, Excel pokazuje błąd.
+
+00:00:24.912 --> 00:00:28.048
+Dodaj własny komunikat jako czwartą część formuły.
+
+00:00:28.412 --> 00:00:31.940
+Teraz w komórce jest napis: Brak kodu, a nie błąd.
+
+00:00:32.328 --> 00:00:38.547
+Po trzecie: pobierz dwie kolumny naraz. Wybierz szerszy zakres, od B2 do C5.
+
+00:00:38.912 --> 00:00:41.672
+Jedna formuła wypełnia teraz dwie komórki.
+
+00:00:42.037 --> 00:00:46.380
+Więcej przykładów znajdziesz w darmowym poradniku na stronie sampios.com.

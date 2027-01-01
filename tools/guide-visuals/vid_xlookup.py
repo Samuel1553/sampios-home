@@ -5,7 +5,7 @@ from figs import xl_fx, xl_prices
 
 COLW = [56, 110, 180, 100, 40, 210, 200, 110]  # row header + A..G
 GX, GY, RH = (W - sum(COLW)) // 2, 170, 52
-BLUE, GREEN, ORANGE = "#2563eb", "#16a34a", "#ff7a45"
+BLUE, GREEN, ORANGE = "#2563eb", "#16a34a", "#ff5a36"
 
 def cell_xy(col, row):  # col 1=A ; row 1..n -> centre
     return GX + sum(COLW[:col]) + COLW[col] / 2, GY + 40 + (row - 1) * RH + RH / 2
@@ -46,7 +46,7 @@ def make(lang, out):
           <div style="font:800 24px Inter;letter-spacing:.14em;color:#ffb020">EXCEL · {L("FREE GUIDE","DARMOWY PORADNIK","KOSTENLOSER RATGEBER")}</div>
           <div style="font:800 62px/1.1 Inter;margin-top:18px">{L("XLOOKUP in 3 short examples","X.WYSZUKAJ w 3 krótkich przykładach","XVERWEIS in 3 kurzen Beispielen")}</div>
           <div style="font:600 28px Inter;color:#9aa2b2;margin-top:20px">{L("Find a price · Show a message · Get two columns","Znajdź cenę · Pokaż komunikat · Pobierz dwie kolumny","Preis finden · Meldung anzeigen · Zwei Spalten holen")}</div>
-          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff7a45">sampios</b> · sampios.com</div></div>'''
+          <div style="font:700 22px Inter;color:#7d8596;margin-top:40px"><b style="color:#ff5a36">sampios</b> · sampios.com</div></div>'''
 
     def basic(t):
         full = xl_fx(lang, "E2", "A2:A5", "C2:C5")

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:04.792
+Zbudujmy pierwszą interakcję w Articulate Storyline, w pięciu prostych krokach.
+
+00:00:05.162 --> 00:00:12.117
+Krok pierwszy. Najpierw plan. Jeden slajd to jedna myśl i jedna akcja dla uczestnika.
+
+00:00:12.495 --> 00:00:19.526
+Krok drugi. Dodaj wyzwalacz. Zaznacz przycisk i kliknij: Create a new trigger.
+
+00:00:19.912 --> 00:00:28.971
+Wybierz akcję: Jump to slide. Wskaż slajd. Potem ustaw, kiedy ma się to stać: gdy użytkownik kliknie przycisk Next.
+
+00:00:29.328 --> 00:00:31.711
+Kliknij OK i wyzwalacz jest gotowy.
+
+00:00:32.078 --> 00:00:37.637
+Teraz sprawdź go w podglądzie. Kliknij Next, a przejdziesz do następnego slajdu.
+
+00:00:37.995 --> 00:00:41.945
+Krok trzeci. Stany zmieniają wygląd obiektu.
+
+00:00:42.328 --> 00:00:44.937
+Hover, gdy kursor jest nad przyciskiem.
+
+00:00:45.328 --> 00:00:47.240
+Down, w chwili kliknięcia.
+
+00:00:47.620 --> 00:00:50.166
+I Visited, gdy uczestnik już go użył.
+
+00:00:50.537 --> 00:00:55.307
+Krok czwarty. Użyj warstw, aby pokazać informację zwrotną.
+
+00:00:55.662 --> 00:00:59.571
+Gdy uczestnik sprawdzi odpowiedź, nad slajdem pojawi się warstwa.
+
+00:00:59.953 --> 00:01:03.291
+Dodaj przycisk zamykania, aby można było przejść dalej.
+
+00:01:03.662 --> 00:01:12.596
+Krok piąty. Publikacja. Otwórz kartę LMS. To skrót oznaczający system zarządzania nauczaniem.
+
+00:01:12.953 --> 00:01:18.621
+Wybierz wersję SCORM. Jeśli nie wiesz którą, zapytaj administratora LMS.
+
+00:01:18.995 --> 00:01:26.308
+Storyline utworzy plik ZIP. Wgraj go do LMS i przetestuj jako uczestnik, zanim zobaczą go inni.
+
+00:01:26.662 --> 00:01:30.274
+Cały darmowy poradnik znajdziesz na stronie sampios.com.
