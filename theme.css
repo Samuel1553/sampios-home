@@ -89,3 +89,6 @@ nav>.home-link:first-child{margin-left:0}
 .prod-panel a.all { color:var(--accent-2); border-top:1px solid var(--line); margin-top:4px; border-radius:0 0 7px 7px; }
 /* Phones: the panel spans the screen and long names wrap, so nothing is cut off. */
 @media (max-width:600px){nav .prod-dd{position:static;margin-left:12px}nav .prod-dd .prod-panel{left:16px;right:16px;top:100%;min-width:0;max-height:70vh;overflow-y:auto}nav .prod-dd .prod-panel a{white-space:normal}}
+
+/* Phones: the menu takes about a quarter of the screen, so it scrolls away with the page */
+@media(max-width:600px){header{position:static}}

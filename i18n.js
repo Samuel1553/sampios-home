@@ -632,9 +632,13 @@
   "pl": "<b>Usprawnij wdrażanie i rozwój pracowników</b> dzięki przydziałom, terminom i gotowym e-mailom z przypomnieniami",
   "de": "<b>Einarbeitung und Weiterentwicklung vereinfachen</b> mit Zuweisungen, Fristen und versandfertigen Erinnerungs-E-Mails"
  },
- "The app runs in your browser and keeps your records on your own device, with backups you control. Studio-quality video voices use your own Microsoft Azure Speech key. Not sure it fits? Ask me for a short demo.": {
-  "pl": "Aplikacja działa w przeglądarce i przechowuje Twoje dane na Twoim urządzeniu, z kopiami zapasowymi pod Twoją kontrolą. Głosy wideo w jakości studyjnej korzystają z Twojego własnego klucza Microsoft Azure Speech. Nie masz pewności, czy pasuje? Poproś o krótkie demo.",
-  "de": "Die App läuft in Ihrem Browser und speichert Ihre Daten auf Ihrem eigenen Gerät, mit Sicherungen unter Ihrer Kontrolle. Videostimmen in Studioqualität nutzen Ihren eigenen Microsoft-Azure-Speech-Schlüssel. Nicht sicher, ob es passt? Fragen Sie mich nach einer kurzen Demo."
+ "14 days free with no card needed, then 99 zł a month per organisation. Studio-quality video voices need your own key from a speech service. Not sure it fits? Ask me for a short demo.": {
+  "pl": "14 dni za darmo i bez karty, potem 99 zł miesięcznie za organizację. Głosy wideo w jakości studyjnej wymagają własnego klucza do usługi mowy. Nie masz pewności, czy pasuje? Poproś o krótkie demo.",
+  "de": "14 Tage kostenlos und ohne Karte, danach 99 zł im Monat pro Organisation. Für Videostimmen in Studioqualität brauchen Sie einen eigenen Schlüssel für einen Sprachdienst. Nicht sicher, ob es passt? Fragen Sie mich nach einer kurzen Demo."
+ },
+ "14 days free, then 99 zł a month per organisation.": {
+  "pl": "14 dni za darmo, potem 99 zł miesięcznie za organizację.",
+  "de": "14 Tage kostenlos, danach 99 zł im Monat pro Organisation."
  },
  "Great tutors teach. Admin should not eat the evening.": {
   "pl": "Dobrzy korepetytorzy uczą. Papierologia nie powinna zabierać wieczorów.",
