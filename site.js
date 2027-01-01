@@ -114,4 +114,7 @@
     for (var j = 0; j < btns.length; j++) btns[j].setAttribute("aria-pressed", btns[j] === this ? "true" : "false");
     for (var k = 0; k < cards.length; k++) cards[k].hidden = !(f === "all" || cards[k].getAttribute("data-cat") === f);
   });
+  // A link such as /?show=free#products opens the page with that button already pressed.
+  var show = new URLSearchParams(location.search).get("show");
+  for (var n = 0; n < btns.length; n++) if (show && btns[n].getAttribute("data-f") === show) btns[n].click();
 })();

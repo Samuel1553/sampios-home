@@ -8,6 +8,10 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Downloads": { "pl": "Do pobrania", "de": "Downloads" },
+ "Free CV and cover letter prompt": { "pl": "Darmowy prompt do CV i listu motywacyjnego", "de": "Kostenloser Prompt für Lebenslauf und Anschreiben" },
+ "All free tools": { "pl": "Wszystkie darmowe narzędzia", "de": "Alle kostenlosen Tools" },
+ "New: download my free CV and cover letter prompt →": { "pl": "Nowość: pobierz mój darmowy prompt do CV i listu motywacyjnego →", "de": "Neu: mein kostenloser Prompt für Lebenslauf und Anschreiben zum Herunterladen →" },
  "Download": { "pl": "Pobierz", "de": "Herunterladen" },
  "One job advert and your CV become a tailored CV, a cover letter and private notes": { "pl": "Ogłoszenie i Twoje CV zamieniają się w dopasowane CV, list motywacyjny i prywatne notatki", "de": "Aus Stellenanzeige und Lebenslauf werden ein passender Lebenslauf, ein Anschreiben und private Notizen" },
  "Free download": { "pl": "Do pobrania za darmo", "de": "Kostenloser Download" },

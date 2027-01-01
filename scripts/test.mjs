@@ -417,4 +417,18 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   assert.ok(read("netlify/lib/knowledge.mjs").includes("99 zł a month per organisation"), "Sampi knows the price");
 }
 
+// Downloads menu: on every public page, right after Products; the files it leads to exist in three languages.
+{
+  const { execSync } = await import("node:child_process");
+  const { readFileSync: rf, existsSync } = await import("node:fs");
+  const root = new URL("../", import.meta.url).pathname;
+  for (const f of execSync("git ls-files '*.html'", { cwd: root, encoding: "utf8" }).split("\n").filter((n) => n && !["admin.html", "ad-status.html"].includes(n))) {
+    const h = rf(root + f, "utf8"), head = h.match(/<header[\s\S]*?<\/header>/)[0];
+    assert.equal((head.match(/href="\/cv-prompt\.html/g) || []).length, 1, f + " has the Downloads menu once");
+    assert.ok(/\/(dropdown|site)\.js"/.test(h), f + " can close its menus");
+  }
+  const files = [...rf(root + "cv-prompt.html", "utf8").matchAll(/"\/(downloads\/[^"]+\.docx)"/g)].map((m) => m[1]);
+  assert.equal(files.length, 3, "a download for each language"); for (const x of files) assert.ok(existsSync(root + x), x);
+}
+
 console.log("All checks passed.");
