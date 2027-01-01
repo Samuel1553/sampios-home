@@ -8,6 +8,44 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Download": { "pl": "Pobierz", "de": "Herunterladen" },
+ "One job advert and your CV become a tailored CV, a cover letter and private notes": { "pl": "Ogłoszenie i Twoje CV zamieniają się w dopasowane CV, list motywacyjny i prywatne notatki", "de": "Aus Stellenanzeige und Lebenslauf werden ein passender Lebenslauf, ein Anschreiben und private Notizen" },
+ "Free download": { "pl": "Do pobrania za darmo", "de": "Kostenloser Download" },
+ "Turn one job advert into a tailored CV and cover letter": { "pl": "Z ogłoszenia o pracę do dopasowanego CV i listu motywacyjnego", "de": "Von der Stellenanzeige zu Lebenslauf und Anschreiben, die passen" },
+ "Your experience may be right for the job. Your CV may not be showing it.": { "pl": "Twoje doświadczenie może idealnie pasować do tej pracy. Tylko CV może tego nie pokazywać.", "de": "Ihre Erfahrung passt vielleicht genau zur Stelle. Nur Ihr Lebenslauf zeigt es womöglich nicht." },
+ "This is the prompt (a ready-made instruction for an AI assistant) that I wrote for my own job search. It brought me at least four interview invitations in one week. Now it is yours, free.": { "pl": "To prompt (gotowe polecenie dla asystenta AI), który napisałem, gdy sam szukałem pracy. W ciągu jednego tygodnia przyniósł mi co najmniej cztery zaproszenia na rozmowy. Teraz jest Twój, za darmo.", "de": "Diesen Prompt (eine fertige Anweisung für einen KI-Assistenten) habe ich für meine eigene Jobsuche geschrieben. Er brachte mir in einer Woche mindestens vier Einladungen zu Vorstellungsgesprächen. Jetzt gehört er Ihnen, kostenlos." },
+ "Get the free prompt": { "pl": "Odbierz darmowy prompt", "de": "Kostenlosen Prompt holen" },
+ "My own result, Samuel Sule. Yours will depend on your experience and the job.": { "pl": "To mój własny wynik, Samuel Sule. Twój będzie zależał od doświadczenia i stanowiska.", "de": "Mein eigenes Ergebnis, Samuel Sule. Ihres hängt von Ihrer Erfahrung und der Stelle ab." },
+ "A CV tailored to the job": { "pl": "CV dopasowane do stanowiska", "de": "Ein Lebenslauf, der zur Stelle passt" },
+ "It uses the words recruiters search for, and only facts from your own CV.": { "pl": "Zawiera słowa, których szukają rekruterzy, i tylko fakty z Twojego CV.", "de": "Mit den Wörtern, nach denen Recruiter suchen, und nur mit Fakten aus Ihrem Lebenslauf." },
+ "A cover letter that tells your story": { "pl": "List motywacyjny, który opowiada Twoją historię", "de": "Ein Anschreiben, das Ihre Geschichte erzählt" },
+ "Under 300 words, built around what this employer needs.": { "pl": "Poniżej 300 słów, napisany pod potrzeby tego pracodawcy.", "de": "Unter 300 Wörter, ausgerichtet auf den Bedarf dieses Arbeitgebers." },
+ "Private notes for you": { "pl": "Prywatne notatki dla Ciebie", "de": "Private Notizen für Sie" },
+ "Missing numbers, gaps and a final checklist, kept apart from your documents.": { "pl": "Brakujące liczby, luki i lista kontrolna, oddzielnie od dokumentów.", "de": "Fehlende Zahlen, Lücken und eine Checkliste, getrennt von Ihren Unterlagen." },
+ "Get it in two steps": { "pl": "Odbierz w dwóch krokach", "de": "In zwei Schritten zum Prompt" },
+ "First, leave a like or a comment": { "pl": "Najpierw zostaw polubienie lub komentarz", "de": "Zuerst ein Like oder einen Kommentar hinterlassen" },
+ "The prompt is free. In return, please like my post or tell me: what is the hardest part of applying for jobs right now? It helps other job seekers find it.": { "pl": "Prompt jest darmowy. W zamian proszę o polubienie mojego posta lub odpowiedź: co jest dziś najtrudniejsze w szukaniu pracy? Dzięki temu znajdą go też inni.", "de": "Der Prompt ist kostenlos. Dafür bitte ich Sie um ein Like oder eine Antwort unter meinem Beitrag: Was ist für Sie bei Bewerbungen gerade am schwierigsten? So finden ihn auch andere." },
+ "Open LinkedIn": { "pl": "Otwórz LinkedIn", "de": "LinkedIn öffnen" },
+ "Open Facebook": { "pl": "Otwórz Facebook", "de": "Facebook öffnen" },
+ "Then download your prompt": { "pl": "Potem pobierz swój prompt", "de": "Dann den Prompt herunterladen" },
+ "A Word file with the full prompt, short instructions and a check before you apply. No sign-up, no email address.": { "pl": "Plik Word z pełnym promptem, krótką instrukcją i listą rzeczy do sprawdzenia przed wysłaniem. Bez rejestracji i bez podawania e-maila.", "de": "Eine Word-Datei mit dem ganzen Prompt, einer kurzen Anleitung und einer Prüfliste für die Bewerbung. Ohne Anmeldung, ohne E-Mail-Adresse." },
+ "Download the free prompt": { "pl": "Pobierz darmowy prompt", "de": "Kostenlosen Prompt herunterladen" },
+ "How to use the prompt": { "pl": "Jak korzystać z promptu", "de": "So nutzen Sie den Prompt" },
+ "<b>Copy.</b> Paste the prompt into the AI assistant you normally use.": { "pl": "<b>Skopiuj.</b> Wklej prompt do asystenta AI, z którego zwykle korzystasz.", "de": "<b>Kopieren.</b> Fügen Sie den Prompt in Ihren gewohnten KI-Assistenten ein." },
+ "<b>Add.</b> Put in the job title, your CV and the job advert.": { "pl": "<b>Uzupełnij.</b> Wpisz nazwę stanowiska, wklej swoje CV i ogłoszenie.", "de": "<b>Ergänzen.</b> Tragen Sie Stellentitel, Lebenslauf und Stellenanzeige ein." },
+ "<b>Check.</b> Read every line and add your real numbers.": { "pl": "<b>Sprawdź.</b> Przeczytaj każde zdanie i dopisz swoje prawdziwe liczby.", "de": "<b>Prüfen.</b> Lesen Sie jede Zeile und ergänzen Sie Ihre echten Zahlen." },
+ "<b>Apply.</b> Save both files and send them.": { "pl": "<b>Aplikuj.</b> Zapisz oba pliki i wyślij.", "de": "<b>Bewerben.</b> Speichern Sie beide Dateien und schicken Sie sie ab." },
+ "Will it get me an interview?": { "pl": "Czy dzięki niemu dostanę zaproszenie na rozmowę?", "de": "Bekomme ich damit ein Vorstellungsgespräch?" },
+ "Nobody can promise that. It helps you show your real experience in the way each employer is looking for.": { "pl": "Tego nikt nie może obiecać. Prompt pomaga pokazać Twoje prawdziwe doświadczenie tak, jak szuka go dany pracodawca.", "de": "Das kann niemand versprechen. Er hilft Ihnen, Ihre echte Erfahrung so zu zeigen, wie der jeweilige Arbeitgeber sie sucht." },
+ "Will it invent things about me?": { "pl": "Czy wymyśli coś na mój temat?", "de": "Erfindet er etwas über mich?" },
+ "The prompt tells the assistant to use only your facts and to mark missing numbers. AI can still make mistakes, so check every line before you send it.": { "pl": "Prompt każe asystentowi korzystać tylko z Twoich faktów i oznaczać brakujące liczby. AI może się jednak mylić, więc sprawdź każde zdanie przed wysłaniem.", "de": "Der Prompt weist den Assistenten an, nur Ihre Fakten zu verwenden und fehlende Zahlen zu markieren. KI kann trotzdem Fehler machen, prüfen Sie also jede Zeile." },
+ "Which jobs does it work for?": { "pl": "Do jakich zawodów się nadaje?", "de": "Für welche Berufe eignet er sich?" },
+ "Any job with a written advert. It adapts to your field, because it works from your CV and that advert.": { "pl": "Do każdej pracy z opisem w ogłoszeniu. Dopasowuje się do branży, bo korzysta z Twojego CV i tego ogłoszenia.", "de": "Für jede Stelle mit schriftlicher Anzeige. Er passt sich Ihrem Fachgebiet an, weil er mit Ihrem Lebenslauf und dieser Anzeige arbeitet." },
+ "CV and Cover Letter Prompt": { "pl": "Prompt do CV i listu motywacyjnego", "de": "Prompt für Lebenslauf und Anschreiben" },
+ "Turn your CV and one job advert into a tailored CV and a matching cover letter, with your real experience.": { "pl": "Zamień swoje CV i ogłoszenie o pracę w dopasowane CV i list motywacyjny, oparte na Twoim prawdziwym doświadczeniu.", "de": "Machen Sie aus Ihrem Lebenslauf und einer Stellenanzeige einen passenden Lebenslauf und ein Anschreiben, mit Ihrer echten Erfahrung." },
+ "For any job with a written advert": { "pl": "Do każdej pracy z opisem w ogłoszeniu", "de": "Für jede Stelle mit schriftlicher Anzeige" },
+ "In English, Polish and German": { "pl": "Po polsku, angielsku i niemiecku", "de": "Auf Deutsch, Englisch und Polnisch" },
+ "No sign-up needed": { "pl": "Bez rejestracji", "de": "Ohne Anmeldung" },
  "All": { "pl": "Wszystkie", "de": "Alle" },
  "Creators": { "pl": "Twórcy", "de": "Creator" },
  "Training and teaching": { "pl": "Szkolenia i nauczanie", "de": "Schulung und Unterricht" },
@@ -3400,6 +3438,20 @@
   "de": [
    "Sampios Business Leak Calculator – wo verliert Ihr Unternehmen Geld?",
    "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein, sehen Sie, was sie Sie jedes Jahr kosten, und finden Sie die Lösung für Ihr größtes Leck."
+  ]
+ },
+ "/cv-prompt.html": {
+  "en": [
+   "Free CV and Cover Letter Prompt: one job advert, one tailored CV | Sampios",
+   "Download the free prompt that turns your CV and a job advert into a tailored CV, a matching cover letter and private notes on what to fix before you apply."
+  ],
+  "pl": [
+   "Darmowy prompt do CV i listu motywacyjnego: pod każde ogłoszenie | Sampios",
+   "Pobierz darmowy prompt, który z Twojego CV i ogłoszenia o pracę tworzy dopasowane CV, list motywacyjny i prywatne notatki, co poprawić przed wysłaniem."
+  ],
+  "de": [
+   "Kostenloser Prompt für Lebenslauf und Anschreiben: passend zur Stelle | Sampios",
+   "Laden Sie den kostenlosen Prompt herunter, der aus Ihrem Lebenslauf und einer Stellenanzeige einen passenden Lebenslauf, ein Anschreiben und private Notizen macht."
   ]
  },
  "/revenue-leak-check.html": {
