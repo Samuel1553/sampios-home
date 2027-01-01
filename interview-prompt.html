@@ -87,7 +87,7 @@
         <p class="lead" data-t>“Tell me about yourself.” You know the answer. Then the words disappear.</p>
         <p data-t>This free prompt (a ready-made instruction for an AI assistant) reads your CV and the job advert, finds 10 likely questions and lets you practise the answers, one at a time.</p>
         <div class="row"><a class="button" id="download" href="/downloads/Sampios_Interview_Practice_Prompt.docx" data-href-pl="/downloads/Sampios_Prompt_Rozmowa_kwalifikacyjna.docx" data-href-de="/downloads/Sampios_Prompt_Vorstellungsgespraech.docx" download data-t>Download the interview prompt</a></div>
-        <p class="small" data-t>No sign-up, no email address.</p>
+        <p class="small" data-t>No sign-up, email optional.</p>
       </div>
       <img src="/img/products/interview-prompt--overview--en.webp" data-lsrc="/img/products/interview-prompt--overview--{l}.webp" alt="A practice interview: one question, your answer and short feedback" data-ta="alt" width="1200" height="750">
     </div>
@@ -123,23 +123,27 @@
       <details><summary data-t>Will these be the real questions?</summary><p data-t>Nobody can know that in advance. They are likely questions for the advert you paste in, so you will be ready for the main topics.</p></details>
       <details><summary data-t>Can I use it during the interview?</summary><p data-t>No, please use it only to prepare. Reading answers from a screen is easy to notice, and it breaks trust.</p></details>
     </section>
-    <div class="after-dl" id="after-download" hidden>
-      <div>
-        <h2 data-t>Thank you for downloading</h2>
-        <p data-t>Did this help? A comment on one of my posts helps other people find it.</p>
-        <div class="row"><a class="button ghost" href="https://www.linkedin.com/in/samuel-sule-9854906a/recent-activity/all/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262" target="_blank" rel="noopener" data-t>Open Facebook</a></div>
-      </div>
-      <div>
+    <div class="dl-box" id="before-download" hidden>
+      <div class="dl-ask">
+        <h2 tabindex="-1" data-t>One question before your download</h2>
+        <p data-t>Would you like an email when the next free tool is ready? You can also download without it.</p>
         <form name="free-tools" method="POST" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="free-tools">
           <input type="hidden" name="page" value="interview-prompt">
           <input type="hidden" name="language" value="en">
           <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-          <label for="dl-email" data-t>Email me when the next free tool is ready (optional)</label>
-          <div class="field-row"><input id="dl-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"><button type="submit" class="button" data-t>Email me</button></div>
+          <label for="dl-email" data-t>Your email</label>
+          <div class="field-row"><input id="dl-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"><button type="submit" class="button" data-t>Email me and download</button></div>
           <p class="small"><span data-t>Only news about new free tools. Reply STOP to any email and we stop.</span> <a href="/website-privacy.html" data-t>Website privacy</a></p>
+          <p class="msg" role="status"></p>
+          <button type="button" class="button ghost dl-skip" data-t>Download without email</button>
         </form>
+      </div>
+      <div class="dl-done" hidden>
+        <h2 tabindex="-1" data-t>Thank you for downloading</h2>
         <p class="msg" role="status"></p>
+        <p data-t>Did this help? A comment on one of my posts helps other people find it.</p>
+        <div class="row"><a class="button ghost" href="https://www.linkedin.com/in/samuel-sule-9854906a/recent-activity/all/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262" target="_blank" rel="noopener" data-t>Open Facebook</a></div>
       </div>
     </div>
   </main>

@@ -106,7 +106,7 @@
       <div class="get">
         <div class="card"><span class="num-dot" aria-hidden="true">1</span><h3 data-t>First, leave a like or a comment</h3><p data-t>The prompt is free. In return, please like my post or tell me: what is the hardest part of applying for jobs right now? It helps other job seekers find it.</p>
           <div class="row"><a class="button ghost" href="https://www.linkedin.com/feed/update/urn:li:share:7544853797429481472/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262/posts/122124056973540103" target="_blank" rel="noopener" data-t>Open Facebook</a></div></div>
-        <div class="card"><span class="num-dot" aria-hidden="true">2</span><h3 data-t>Then download your prompt</h3><p data-t>A Word file with the full prompt, short instructions and a check before you apply. No sign-up, no email address.</p>
+        <div class="card"><span class="num-dot" aria-hidden="true">2</span><h3 data-t>Then download your prompt</h3><p data-t>A Word file with the full prompt, short instructions and a check before you apply. No sign-up, email optional.</p>
           <div class="row"><a class="button" href="/downloads/Sampios_CV_and_Cover_Letter_Prompt.docx" data-href-pl="/downloads/Sampios_Prompt_CV_i_list_motywacyjny.docx" data-href-de="/downloads/Sampios_Prompt_Lebenslauf_und_Anschreiben.docx" download data-t>Download the free prompt</a></div></div>
       </div>
     </section>
@@ -133,23 +133,27 @@
       <details><summary data-t>Will it invent things about me?</summary><p data-t>The prompt tells the assistant to use only your facts and to mark missing numbers. AI can still make mistakes, so check every line before you send it.</p></details>
       <details><summary data-t>Which jobs does it work for?</summary><p data-t>Any job with a written advert. It adapts to your field, because it works from your CV and that advert.</p></details>
     </section>
-    <div class="after-dl" id="after-download" hidden>
-      <div>
-        <h2 data-t>Thank you for downloading</h2>
-        <p data-t>When you have tried the prompt, a comment on my post helps other job seekers find it.</p>
-        <div class="row"><a class="button ghost" href="https://www.linkedin.com/feed/update/urn:li:share:7544853797429481472/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262/posts/122124056973540103" target="_blank" rel="noopener" data-t>Open Facebook</a></div>
-      </div>
-      <div>
+    <div class="dl-box" id="before-download" hidden>
+      <div class="dl-ask">
+        <h2 tabindex="-1" data-t>One question before your download</h2>
+        <p data-t>Would you like an email when the next free tool is ready? You can also download without it.</p>
         <form name="free-tools" method="POST" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="free-tools">
           <input type="hidden" name="page" value="cv-prompt">
           <input type="hidden" name="language" value="en">
           <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-          <label for="dl-email" data-t>Email me when the next free tool is ready (optional)</label>
-          <div class="field-row"><input id="dl-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"><button type="submit" class="button" data-t>Email me</button></div>
+          <label for="dl-email" data-t>Your email</label>
+          <div class="field-row"><input id="dl-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"><button type="submit" class="button" data-t>Email me and download</button></div>
           <p class="small"><span data-t>Only news about new free tools. Reply STOP to any email and we stop.</span> <a href="/website-privacy.html" data-t>Website privacy</a></p>
+          <p class="msg" role="status"></p>
+          <button type="button" class="button ghost dl-skip" data-t>Download without email</button>
         </form>
+      </div>
+      <div class="dl-done" hidden>
+        <h2 tabindex="-1" data-t>Thank you for downloading</h2>
         <p class="msg" role="status"></p>
+        <p data-t>When you have tried the prompt, a comment on my post helps other job seekers find it.</p>
+        <div class="row"><a class="button ghost" href="https://www.linkedin.com/feed/update/urn:li:share:7544853797429481472/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262/posts/122124056973540103" target="_blank" rel="noopener" data-t>Open Facebook</a></div>
       </div>
     </div>
   </main>

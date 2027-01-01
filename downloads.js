@@ -1,29 +1,47 @@
-// Free download pages: after a click on a download button, show the hidden thank-you box
-// (#after-download) below it. The optional email form goes to Netlify Forms ("free-tools").
+// Free download pages: a click on a download button opens the box #before-download below it.
+// The file starts only after the visitor sends their email or presses "Download without email".
+// The email is optional and goes to Netlify Forms ("free-tools").
 (function () {
-  var box = document.getElementById("after-download");
+  var box = document.getElementById("before-download");
   if (!box) return;
-  var form = box.querySelector("form"), msg = box.querySelector(".msg"), btn = form.querySelector("button");
+  var ask = box.querySelector(".dl-ask"), done = box.querySelector(".dl-done");
+  var form = ask.querySelector("form"), btn = form.querySelector("button[type=submit]"), skip = ask.querySelector(".dl-skip");
+  var error = ask.querySelector(".msg"), sent = done.querySelector(".msg");
+  var wanted = null, answered = false, starting = false;
 
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a[download]");
-    if (!a) return;
-    // Open it under the part of the page that was clicked. The download itself is never held back.
+    if (!a || starting || answered) return; // asked once per visit to the page
+    e.preventDefault();
+    wanted = a;
     (a.closest(".t-hero, .get") || a.closest(".row")).after(box);
     box.hidden = false;
-    setTimeout(function () { box.scrollIntoView({ block: "nearest" }); }, 50);
+    setTimeout(function () {
+      box.scrollIntoView({ block: "nearest" });
+      ask.querySelector("h2").focus({ preventScroll: true });
+    }, 50);
   });
 
   // data-t lets the language menu translate the message, now and after a change of language.
-  function say(text, cls) {
-    msg.textContent = text; msg.className = "msg " + cls;
-    msg.setAttribute("data-t", ""); msg.__en = undefined;
+  function say(el, text, cls) {
+    el.textContent = text; el.className = "msg " + cls;
+    el.setAttribute("data-t", ""); el.__en = undefined;
     if (window.sampiosApply) window.sampiosApply();
   }
 
+  function download() {
+    answered = true;
+    ask.hidden = true; done.hidden = false;
+    box.scrollIntoView({ block: "nearest" });
+    done.querySelector("h2").focus({ preventScroll: true });
+    starting = true; wanted.click(); starting = false;
+  }
+
+  skip.addEventListener("click", download);
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    btn.disabled = true;
+    btn.disabled = skip.disabled = true;
     form.elements.language.value = window.sampiosLang ? window.sampiosLang() : "en";
     fetch(location.pathname, {
       method: "POST",
@@ -31,11 +49,11 @@
       body: new URLSearchParams(new FormData(form)).toString()
     }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
-      form.hidden = true;
-      say("Thank you. We will email you when the next free tool is ready.", "ok");
+      say(sent, "We will email you when the next free tool is ready.", "ok");
+      download();
     }).catch(function () {
-      btn.disabled = false;
-      say("Sorry, that did not send. Please try again or email support@sampios.com.", "error");
+      btn.disabled = skip.disabled = false;
+      say(error, "Sorry, your email did not send. Try again, or download without it.", "error");
     });
   });
 })();
