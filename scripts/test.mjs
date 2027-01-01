@@ -435,7 +435,7 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const u of ["cv-prompt", "job-application-tracker", "interview-prompt", "training-tracker", "downloads"]) {
     const h = rf(root + u + ".html", "utf8");
     assert.ok(h.includes(`<link rel="canonical" href="https://sampios.com/${u}.html">`) && map.includes(`/${u}.html</loc>`) && i18.includes(`"/${u}.html": {`), u + " canonical, sitemap and translated title");
-    if (u !== "downloads") assert.ok(h.includes('id="after-download" hidden') && h.includes('name="free-tools" method="POST" data-netlify="true"') && h.includes(`name="page" value="${u}"`) && h.includes('src="/downloads.js"'), u + " has the thank-you box and optional email form");
+    if (u !== "downloads") assert.ok(h.includes('id="before-download" hidden') && h.includes('name="free-tools" method="POST" data-netlify="true"') && h.includes(`name="page" value="${u}"`) && h.includes('src="/downloads.js"') && h.includes("dl-skip"), u + " has the email question before the download");
     if (u !== "downloads") assert.equal(new Set([...h.matchAll(/"\/(downloads\/[^"]+\.(?:docx|xlsx))"/g)].map((m) => m[1]).filter((x) => { assert.ok(existsSync(root + x), x); return true; })).size, 3, u + " has a file for each language");
     for (const m of h.slice(h.indexOf("<main>")).matchAll(/<(\w+)[^>]*\sdata-t>([^]*?)<\/\1>/g)) assert.ok(text[norm(m[2])]?.pl && text[norm(m[2])]?.de, u + " translated: " + norm(m[2]).slice(0, 60));
   }
@@ -445,7 +445,8 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
 {
   const { readFileSync: rf } = await import("node:fs");
   const js = rf(new URL("../downloads.js", import.meta.url), "utf8"), i18 = rf(new URL("../i18n.js", import.meta.url), "utf8");
-  for (const m of js.matchAll(/say\("([^"]+)"/g)) assert.ok(i18.includes(JSON.stringify(m[1]) + ":"), "download message translated: " + m[1]);
+  assert.equal([...js.matchAll(/say\(\w+, "/g)].length, 2, "found the download messages");
+  for (const m of js.matchAll(/say\(\w+, "([^"]+)"/g)) assert.ok(i18.includes(JSON.stringify(m[1]) + ":"), "download message translated: " + m[1]);
 }
 
 console.log("All checks passed.");

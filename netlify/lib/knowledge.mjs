@@ -78,7 +78,7 @@ Free download: Employee Training Tracker - https://sampios.com/training-tracker.
 - An Excel file (English, Polish or German) for up to 200 employees, 40 courses and 1,000 training lines: status (open, due soon, overdue, done, renew soon, expired), renewal dates, completion rates for each course and team. Free, no sign-up, no macros; the file stays with the visitor. For online lessons, quizzes, reminder emails and certificates, suggest MiniLearning Suite.
 
 All free downloads are listed at https://sampios.com/downloads.html
-- No sign-up is needed for any download. After a download, visitors can leave their email if they want a message when the next free tool is ready; this is optional, and replying STOP ends it.
+- No sign-up is needed for any download. When a visitor presses a download button, the page first asks if they want an email when the next free tool is ready. They can leave their email or press "Download without email"; then the file starts. Replying STOP ends the emails.
 
 Which calculator? The Business Leak Calculator is the full check of five areas of a business. "Monetary Cost of Delayed Responses to your Business" is a quick one-minute check of one leak only: delayed replies to enquiries. Suggest the quick one to someone who only asks about replying to enquiries, and the Business Leak Calculator to someone who wants the full picture.
 
