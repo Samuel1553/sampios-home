@@ -383,4 +383,23 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   }
 }
 
+// MiniLearning Suite pages: one real page per language, linked to each other, with the same price everywhere
+{
+  const { readFileSync, existsSync } = await import("node:fs");
+  const read = (f) => readFileSync(new URL("../" + f, import.meta.url), "utf8");
+  const pages = { en: "simple-lms.html", pl: "pl/proste-lms.html", de: "de/einfaches-lms.html" };
+  const map = read("sitemap.xml"), home = read("index.html");
+  for (const [lang, f] of Object.entries(pages)) {
+    const page = read(f);
+    assert.ok(page.includes(`<html lang="${lang}">`) && page.includes(`<link rel="canonical" href="https://sampios.com/${f}">`), f + " language and canonical");
+    for (const [l, twin] of Object.entries(pages)) assert.ok(page.includes(`hreflang="${l}" href="https://sampios.com/${twin}"`), f + " links to " + l);
+    assert.ok(map.includes(`<loc>https://sampios.com/${f}</loc>`) && home.includes(`"/${f}"`), f + " in sitemap and on the home page");
+    const ld = JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    assert.equal(ld["@graph"][0].offers.price, "99", f + " price for Google");
+    assert.ok(page.includes("99 zł <small>"), f + " price on the page");
+    for (const m of page.matchAll(/(?:src|href)="(\/[^"?#]+\.(?:html|webp|svg|css|js))"/g)) assert.ok(existsSync(new URL(".." + m[1], import.meta.url)), f + " uses " + m[1]);
+  }
+  assert.ok(read("netlify/lib/knowledge.mjs").includes("99 zł a month per organisation"), "Sampi knows the price");
+}
+
 console.log("All checks passed.");

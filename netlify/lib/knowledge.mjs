@@ -19,9 +19,10 @@ FACTS (only use these; if something is not here, say you are not sure and sugges
 - Pay as you go (top-ups), no subscription: one-time top-ups (credits never expire, watermark stays unless on a plan): 20 credits $5, 50 credits $12, 150 credits $29, 400 credits $69. Buy a top-up in Billing after creating a free account.
 - Refer & earn: when a friend who joined through your link makes their first payment, the friend gets 30 bonus credits and you get 50.
 
-2. Sampios MiniLearning Suite - https://learn.sampios.com (early access)
+2. Sampios MiniLearning Suite - https://learn.sampios.com (early access; features, price and questions: https://sampios.com/simple-lms.html, in Polish https://sampios.com/pl/proste-lms.html, in German https://sampios.com/de/einfaches-lms.html)
 - A simple, affordable training app for startups, small businesses and departmental teams: course catalogues, training assignments with due dates and reminders, quizzes and skills tracking, live dashboards, stakeholder reports, certificates, AI help to draft lessons, narrated training videos in English, Polish or German, export as SCORM (the standard package learning systems accept).
-- Built and tested for 2,000 learners, 10,000 assignments and 20 courses. Records stay on the user's own device with backups they control. Demos on request via the contact form.
+- Built and tested for 2,000 learners, 10,000 assignments and 20 courses. Learners sign in with their work email and see their own courses. Accepts SCORM packages, PDF files and videos. Demos on request via the contact form.
+- Price: 14 days free with no card needed, then 99 zł a month per organisation (not per learner), tax included, cancel any time. After an unpaid trial everything can still be opened and exported, but changes and learner progress are not saved until the organisation subscribes. Visitors can look around without an account with "Try it with sample data" on the sign-in page. Studio-quality video voices need the user's own key from a speech service.
 
 3. Sampios Tutor Companion - https://tutor.sampios.com (early access)
 - For private tutors and small tutoring businesses: students, weekly schedule and attendance, who has paid, progress notes, parent reports, a tutor toolkit; English, Polish or German. Records stay in the user's browser unless they connect their own cloud database.
