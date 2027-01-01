@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Job Application Tracker (Excel): know who to follow up with | Sampios</title>
+  <meta name="description" content="A free Excel tracker for your job applications. See what to do today, when to follow up and which job sites bring you interviews. English, Polish and German.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="canonical" href="https://sampios.com/job-application-tracker.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sampios.com/job-application-tracker.html">
+  <meta property="og:site_name" content="Sampios">
+  <meta property="og:title" content="Free Job Application Tracker (Excel): know who to follow up with | Sampios">
+  <meta property="og:description" content="A free Excel tracker for your job applications. See what to do today, when to follow up and which job sites bring you interviews. English, Polish and German.">
+  <meta property="og:image" content="https://sampios.com/img/job-tracker--share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Job Application Tracker (Excel): know who to follow up with | Sampios">
+  <meta name="twitter:description" content="A free Excel tracker for your job applications. See what to do today, when to follow up and which job sites bring you interviews. English, Polish and German.">
+  <meta name="twitter:image" content="https://sampios.com/img/job-tracker--share.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DigitalDocument",
+  "name": "Job Application Tracker",
+  "description": "A free Excel tracker for your job applications. See what to do today, when to follow up and which job sites bring you interviews. English, Polish and German.",
+  "url": "https://sampios.com/job-application-tracker.html",
+  "isAccessibleForFree": true,
+  "inLanguage": [
+    "en",
+    "pl",
+    "de"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Dr Samuel Sule"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Sampios",
+    "url": "https://sampios.com/"
+  }
+}
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/sampi.css">
+  <style>
+    html{scroll-padding-top:120px}
+    @media(max-width:600px){html{scroll-padding-top:20px}}
+    .t-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center;padding:52px 0 36px}
+    .t-hero img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+    .eyebrow{color:var(--accent-2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 10px}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+    .get .card{display:flex;flex-direction:column;align-items:flex-start}
+    .get .card p{margin:0 0 16px;color:var(--muted)}
+    .get .row{margin-top:auto}
+    .num-dot{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(255,176,32,.14);color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .grid3 .card p{margin:0;color:var(--muted)}
+    .steps{list-style:none;counter-reset:s;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px}
+    .steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,176,32,.14);color:var(--accent-2);font-weight:800;margin-bottom:10px}
+    .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+    .faq details p{margin:10px 0 0;color:var(--muted)}
+    @media(max-width:900px){.t-hero,.get{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.steps{grid-template-columns:1fr}}
+  </style>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="Sampios Studio, home"><img src="/logo-stacked-dark.svg" alt="Sampios Studio" width="135" height="68"></a>
+    <nav><a class="home-link" href="/" data-t>Home</a><details class="prod-dd"><summary><span data-t>Products</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="https://video.sampios.com/" target="_blank" rel="noopener">Sampios Faceless Video</a><a href="https://learn.sampios.com/" target="_blank" rel="noopener">Sampios MiniLearning Suite</a><a href="https://tutor.sampios.com/" target="_blank" rel="noopener">Sampios Tutor Companion</a><a href="https://stamps.sampios.com/" target="_blank" rel="noopener">Sampios e-Loyalty Card</a><a href="https://vault.sampios.com/app/" target="_blank" rel="noopener">Sampios Receipt Vault</a><a href="/business-assistant.html">Sampios Business Assistant</a><a href="/revenue-leak-check.html" data-t>Monetary Cost of Delayed Responses to your Business</a><a class="all" href="/#products" data-t>All products</a></div></details><details class="prod-dd"><summary><span data-t>Downloads</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/cv-prompt.html" data-t>Free CV and cover letter prompt</a><a href="/job-application-tracker.html" data-t>Free job application tracker</a><a href="/interview-prompt.html" data-t>Free interview practice prompt</a><a href="/training-tracker.html" data-t>Free employee training tracker</a><a class="all" href="/downloads.html" data-t>All downloads</a></div></details><details class="prod-dd"><summary><span data-t>Training</span> <span class="caret" aria-hidden="true">▾</span></summary><div class="prod-panel"><a href="/training-excel.html" data-t>Excel</a><a href="/training-storyline.html" data-t>Articulate Storyline</a><a href="/training-english.html" data-t>English</a><a href="/training-maths.html" data-t>Mathematics</a><a href="/training-physics.html" data-t>Physics</a><a href="/training.html#companies" data-t>Training for companies</a><a href="/training.html#signup" data-t>Sign up for training</a><a class="all" href="/training.html" data-t>All training</a></div></details></nav>
+  </header>
+
+  <main>
+    <div class="t-hero">
+      <div>
+        <p class="eyebrow" data-t>Free download</p>
+        <h1 data-t>Job application tracker: who do you need to follow up with today?</h1>
+        <p class="lead" data-t>After ten applications, it gets hard to remember who you wrote to, when, and with which CV.</p>
+        <p data-t>This free Excel file keeps every job in one place and tells you the next step: apply, follow up or prepare for the interview.</p>
+        <div class="row"><a class="button" id="download" href="/downloads/Sampios_Job_Application_Tracker.xlsx" data-href-pl="/downloads/Sampios_Arkusz_aplikacji_o_prace.xlsx" data-href-de="/downloads/Sampios_Bewerbungstracker.xlsx" download data-t>Download the free tracker</a></div>
+        <p class="small" data-t>No sign-up, no email address, no macros (small programs inside a file).</p>
+      </div>
+      <img src="/img/products/job-tracker--overview--en.webp" data-lsrc="/img/products/job-tracker--overview--{l}.webp" alt="The tracker: each job with its status and what to do now" data-ta="alt" width="1200" height="750">
+    </div>
+
+    <section>
+      <h2 data-t>What it does for you</h2>
+      <div class="grid3">
+        <div class="card"><h3 data-t>Tells you what to do now</h3><p data-t>A reminder appears 7 days after you apply, and before every interview. You can change the number of days.</p></div>
+        <div class="card"><h3 data-t>Shows what is working</h3><p data-t>See how many applications led to an interview, and which job sites bring you the best results.</p></div>
+        <div class="card"><h3 data-t>Remembers the details</h3><p data-t>The contact person, the advert and the CV you sent, ready when the phone rings.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-t>How to use the tracker</h2>
+      <ol class="steps">
+        <li data-t><b>Download.</b> Open the file in Excel, or upload it to Google Sheets.</li>
+        <li data-t><b>Add a job.</b> One line for each job, even if you have not applied yet.</li>
+        <li data-t><b>Choose the status.</b> The grey columns work by themselves.</li>
+        <li data-t><b>Look once a day.</b> The column “What to do now” shows your next step.</li>
+      </ol>
+      <div class="row" style="margin-top:20px"><a class="button ghost" href="/downloads/Sampios_Job_Application_Tracker.xlsx" data-href-pl="/downloads/Sampios_Arkusz_aplikacji_o_prace.xlsx" data-href-de="/downloads/Sampios_Bewerbungstracker.xlsx" download data-t>Download the free tracker</a></div>
+    </section>
+
+    <section class="get-next">
+      <h2 data-t>Still need a CV that fits the job?</h2>
+      <p class="muted" data-t>My free prompt turns your CV and one job advert into a tailored CV and a cover letter.</p>
+      <div class="row"><a class="button ghost" href="/cv-prompt.html" data-t>Get the free prompt</a></div>
+    </section>
+
+    <section>
+      <h2 data-t>Got an interview?</h2>
+      <p class="muted" data-t>Practise 10 likely questions for your job, with answers from your own experience.</p>
+      <div class="row"><a class="button ghost" href="/interview-prompt.html" data-t>Get the interview prompt</a></div>
+    </section>
+
+    <section class="faq">
+      <h2 data-t>Questions</h2>
+      <details><summary data-t>Does it work without Microsoft Excel?</summary><p data-t>It is made for Excel. It uses only simple formulas, so it should also work in Google Sheets and LibreOffice, but colours and lists may look a little different there.</p></details>
+      <details><summary data-t>Who can see what I write in it?</summary><p data-t>Only you. The file stays on your own computer, and nothing is sent to Sampios.</p></details>
+      <details><summary data-t>When should I follow up?</summary><p data-t>The tracker suggests 7 days. If the advert gives a date for replies, wait until that date has passed.</p></details>
+    </section>
+  </main>
+  <footer>
+    <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
+    <p>© 2027 Sampios</p>
+  </footer>
+  <script src="/i18n.js" defer></script>
+  <script src="/dropdown.js" defer></script>
+  <script src="/sampi.js" defer></script>
+</body>
+</html>

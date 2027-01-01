@@ -8,6 +8,111 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "No sign-up, no email address.": { "pl": "Bez rejestracji i bez podawania e-maila.", "de": "Ohne Anmeldung, ohne E-Mail-Adresse." },
+ "See English training": { "pl": "Zobacz szkolenia z angielskiego", "de": "Englisch-Training ansehen" },
+ "See MiniLearning Suite": { "pl": "Zobacz MiniLearning Suite", "de": "MiniLearning Suite ansehen" },
+ "Read the guide: how it is made": { "pl": "Przeczytaj poradnik: jak to zbudować", "de": "Ratgeber lesen: So wird er gemacht" },
+ "Download the interview prompt": { "pl": "Pobierz prompt do rozmowy", "de": "Gesprächs-Prompt herunterladen" },
+ "Interview questions: practise with the ones you are likely to get": { "pl": "Pytania na rozmowie kwalifikacyjnej: przećwicz te najbardziej prawdopodobne", "de": "Fragen im Vorstellungsgespräch: Üben Sie die wahrscheinlichsten" },
+ "“Tell me about yourself.” You know the answer. Then the words disappear.": { "pl": "„Proszę opowiedzieć coś o sobie”. Znasz odpowiedź, a nagle brakuje słów.", "de": "„Erzählen Sie etwas über sich.“ Sie kennen die Antwort, und plötzlich fehlen die Worte." },
+ "This free prompt (a ready-made instruction for an AI assistant) reads your CV and the job advert, finds 10 likely questions and lets you practise the answers, one at a time.": { "pl": "Ten darmowy prompt (gotowe polecenie dla asystenta AI) czyta Twoje CV i ogłoszenie, wskazuje 10 prawdopodobnych pytań i pozwala przećwiczyć odpowiedzi, jedna po drugiej.", "de": "Dieser kostenlose Prompt (eine fertige Anweisung für einen KI-Assistenten) liest Lebenslauf und Anzeige, findet 10 wahrscheinliche Fragen und lässt Sie die Antworten einzeln üben." },
+ "A practice interview: one question, your answer and short feedback": { "pl": "Próbna rozmowa: pytanie, odpowiedź i krótka wskazówka", "de": "Ein Übungsgespräch: eine Frage, Ihre Antwort und eine kurze Rückmeldung" },
+ "10 likely questions": { "pl": "10 prawdopodobnych pytań", "de": "10 wahrscheinliche Fragen" },
+ "Chosen for this job, with a note on what the interviewer really wants to know.": { "pl": "Dobrane do tego stanowiska, z wyjaśnieniem, czego rozmówca naprawdę chce się dowiedzieć.", "de": "Passend zur Stelle, mit einem Hinweis, was die Gegenseite wirklich wissen möchte." },
+ "Answers from your own experience": { "pl": "Odpowiedzi z Twojego doświadczenia", "de": "Antworten aus Ihrer Erfahrung" },
+ "Written the way people speak, and only with your real facts.": { "pl": "Napisane tak, jak się mówi, i tylko na podstawie prawdziwych faktów.", "de": "So formuliert, wie man spricht, und nur mit Ihren echten Fakten." },
+ "A practice interview": { "pl": "Próbna rozmowa", "de": "Ein Übungsgespräch" },
+ "One question at a time, with one thing that worked and one to improve.": { "pl": "Jedno pytanie naraz, a po nim jedna mocna strona i jedna rzecz do poprawy.", "de": "Immer nur eine Frage, danach ein Pluspunkt und ein Verbesserungsvorschlag." },
+ "How to practise": { "pl": "Jak ćwiczyć", "de": "So üben Sie" },
+ "<b>Copy.</b> Paste the prompt into your AI assistant.": { "pl": "<b>Skopiuj.</b> Wklej prompt do swojego asystenta AI.", "de": "<b>Kopieren.</b> Fügen Sie den Prompt in Ihren KI-Assistenten ein." },
+ "<b>Add.</b> Your CV, the job title and the advert.": { "pl": "<b>Uzupełnij.</b> Dodaj CV, nazwę stanowiska i ogłoszenie.", "de": "<b>Ergänzen.</b> Lebenslauf, Stellentitel und Anzeige." },
+ "<b>Make it yours.</b> Read the answers out loud and change what does not sound like you.": { "pl": "<b>Dopasuj.</b> Przeczytaj odpowiedzi na głos i zmień to, co nie brzmi jak Ty.", "de": "<b>Anpassen.</b> Lesen Sie laut und ändern Sie, was nicht nach Ihnen klingt." },
+ "<b>Practise.</b> Write “Start the practice” and answer.": { "pl": "<b>Ćwicz.</b> Napisz „Zacznij ćwiczenie” i odpowiadaj.", "de": "<b>Üben.</b> Schreiben Sie „Übung starten“ und antworten Sie." },
+ "Is the interview in English?": { "pl": "Rozmowa będzie po angielsku?", "de": "Findet das Gespräch auf Englisch statt?" },
+ "Practise with a real person. I teach English online and in Warsaw, and the first 20-minute call is free.": { "pl": "Poćwicz z prawdziwą osobą. Uczę angielskiego online i w Warszawie, a pierwsza 20-minutowa rozmowa jest bezpłatna.", "de": "Üben Sie mit einem echten Menschen. Ich unterrichte Englisch online und in Warschau, das erste Gespräch von 20 Minuten ist kostenlos." },
+ "Will these be the real questions?": { "pl": "Czy to będą prawdziwe pytania z rozmowy?", "de": "Sind das die echten Fragen?" },
+ "Nobody can know that in advance. They are likely questions for the advert you paste in, so you will be ready for the main topics.": { "pl": "Tego nikt nie wie z góry. To pytania prawdopodobne dla wklejonego ogłoszenia, więc główne tematy Cię nie zaskoczą.", "de": "Das kann vorher niemand wissen. Es sind wahrscheinliche Fragen zur eingefügten Anzeige, damit Sie auf die Hauptthemen vorbereitet sind." },
+ "Can I use it during the interview?": { "pl": "Czy mogę z niego korzystać podczas rozmowy?", "de": "Kann ich ihn während des Gesprächs nutzen?" },
+ "No, please use it only to prepare. Reading answers from a screen is easy to notice, and it breaks trust.": { "pl": "Nie, używaj go tylko do przygotowania. Czytanie odpowiedzi z ekranu łatwo zauważyć i niszczy to zaufanie.", "de": "Nein, bitte nur zur Vorbereitung. Abgelesene Antworten fallen leicht auf und kosten Vertrauen." },
+ "Download the training tracker": { "pl": "Pobierz ewidencję szkoleń", "de": "Schulungsnachweis herunterladen" },
+ "Employee training tracker: who is overdue, and what expires next?": { "pl": "Ewidencja szkoleń pracowników: kto jest po terminie i co wkrótce wygasa?", "de": "Schulungsnachweis: Wer ist überfällig, und was läuft bald ab?" },
+ "An audit is announced. Can you show in one minute who has finished their training?": { "pl": "Zapowiedziano audyt. Czy w minutę pokażesz, kto ukończył szkolenia?", "de": "Ein Audit steht an. Können Sie in einer Minute zeigen, wer seine Schulungen abgeschlossen hat?" },
+ "This free Excel file keeps people, courses and dates in one table, marks late training in red and works out renewal dates for you.": { "pl": "Ten darmowy plik Excel trzyma osoby, kursy i daty w jednej tabeli, zaznacza zaległe szkolenia na czerwono i sam oblicza daty odnowienia.", "de": "Diese kostenlose Excel-Datei führt Personen, Kurse und Termine in einer Tabelle, markiert Überfälliges rot und berechnet, wann ein Kurs erneuert werden muss." },
+ "The tracker: employees, courses and a coloured status for each": { "pl": "Ewidencja: pracownicy, kursy i kolorowy status przy każdym", "de": "Der Schulungsnachweis: Mitarbeitende, Kurse und ein farbiger Status" },
+ "See who is late": { "pl": "Zobacz, kto jest po terminie", "de": "Sehen, wer überfällig ist" },
+ "The status changes by itself: open, due soon, overdue or done.": { "pl": "Status zmienia się sam: otwarte, termin blisko, po terminie lub ukończone.", "de": "Der Status ändert sich von selbst: offen, bald fällig, überfällig oder erledigt." },
+ "Never miss a renewal": { "pl": "Nie przegap odnowienia", "de": "Keine Erneuerung verpassen" },
+ "Write once how long a course is valid. The file warns you 30 days before it expires.": { "pl": "Wpisz raz, jak długo kurs jest ważny. Plik ostrzeże Cię 30 dni przed końcem.", "de": "Tragen Sie einmal ein, wie lange ein Kurs gilt. Die Datei warnt Sie 30 Tage vor Ablauf." },
+ "A report for every meeting": { "pl": "Raport na każde spotkanie", "de": "Ein Bericht für jede Besprechung" },
+ "Completion rates for each course and team, ready on one page.": { "pl": "Odsetek ukończeń dla każdego kursu i zespołu, gotowy na jednej stronie.", "de": "Abschlussquoten für jeden Kurs und jedes Team, fertig auf einer Seite." },
+ "How to use the training tracker": { "pl": "Jak korzystać z ewidencji szkoleń", "de": "So nutzen Sie den Schulungsnachweis" },
+ "<b>List.</b> Write your people, teams and courses once.": { "pl": "<b>Spisz.</b> Wpisz raz osoby, zespoły i kursy.", "de": "<b>Auflisten.</b> Tragen Sie Personen, Teams und Kurse einmal ein." },
+ "<b>Assign.</b> One line for each person and course, with a due date.": { "pl": "<b>Przydziel.</b> Jeden wiersz na osobę i kurs, z terminem.", "de": "<b>Zuweisen.</b> Eine Zeile pro Person und Kurs, mit Termin." },
+ "<b>Record.</b> Add the date when someone finishes.": { "pl": "<b>Zapisz.</b> Dodaj datę, gdy ktoś ukończy kurs.", "de": "<b>Eintragen.</b> Ergänzen Sie das Datum, wenn jemand fertig ist." },
+ "<b>Check.</b> Look for red once a week.": { "pl": "<b>Sprawdź.</b> Raz w tygodniu poszukaj czerwonych pól.", "de": "<b>Prüfen.</b> Achten Sie einmal pro Woche auf Rot." },
+ "When the spreadsheet gets too big": { "pl": "Gdy arkusz zrobi się za duży", "de": "Wenn die Tabelle zu groß wird" },
+ "Sampios MiniLearning Suite keeps the same people, courses and dates, and adds online lessons, quizzes, reminder emails and certificates. 14 days free.": { "pl": "Sampios MiniLearning Suite ma te same osoby, kursy i daty, a do tego lekcje online, quizy, e-maile z przypomnieniami i certyfikaty. 14 dni za darmo.", "de": "Die Sampios MiniLearning Suite führt dieselben Personen, Kurse und Termine und bietet dazu Online-Lektionen, Tests, Erinnerungs-E-Mails und Zertifikate. 14 Tage kostenlos." },
+ "How many people can it hold?": { "pl": "Ile osób się zmieści?", "de": "Für wie viele Personen reicht er?" },
+ "Up to 200 employees, 40 courses and 1,000 training lines.": { "pl": "Do 200 pracowników, 40 kursów i 1000 wierszy szkoleń.", "de": "Bis zu 200 Mitarbeitende, 40 Kurse und 1.000 Schulungszeilen." },
+ "Is staff data safe?": { "pl": "Czy dane pracowników są bezpieczne?", "de": "Sind die Daten der Mitarbeitenden sicher?" },
+ "The file stays with you, and nothing is sent to Sampios. It holds personal data, so keep it where only the right people can open it.": { "pl": "Plik zostaje u Ciebie i nic nie trafia do Sampios. Zawiera dane osobowe, więc trzymaj go tam, gdzie otworzą go tylko uprawnione osoby.", "de": "Die Datei bleibt bei Ihnen, und nichts wird an Sampios gesendet. Sie enthält personenbezogene Daten, bewahren Sie sie daher so auf, dass nur Berechtigte sie öffnen können." },
+ "Is it enough for an audit?": { "pl": "Czy wystarczy na audyt?", "de": "Reicht er für ein Audit?" },
+ "It gives you a clear overview. Keep the certificates or signed lists too, because many audits ask for that proof.": { "pl": "Daje przejrzysty przegląd. Zachowaj też certyfikaty lub podpisane listy, bo na wielu audytach trzeba je pokazać.", "de": "Er gibt Ihnen einen klaren Überblick. Bewahren Sie auch Zertifikate oder unterschriebene Listen auf, denn viele Audits verlangen diese Nachweise." },
+ "Word file": { "pl": "Plik Word", "de": "Word-Datei" },
+ "Excel file": { "pl": "Plik Excel", "de": "Excel-Datei" },
+ "Get it free →": { "pl": "Pobierz za darmo →", "de": "Kostenlos holen →" },
+ "Interview Practice Prompt": { "pl": "Prompt do rozmowy kwalifikacyjnej", "de": "Prompt für das Vorstellungsgespräch" },
+ "Practise 10 likely questions for your job, with answers from your own experience.": { "pl": "Przećwicz 10 prawdopodobnych pytań na Twoje stanowisko, z odpowiedziami z własnego doświadczenia.", "de": "Üben Sie 10 wahrscheinliche Fragen zu Ihrer Stelle, mit Antworten aus Ihrer eigenen Erfahrung." },
+ "Employee Training Tracker": { "pl": "Ewidencja szkoleń pracowników", "de": "Schulungsnachweis für Mitarbeitende" },
+ "See who is overdue, what expires next and the completion rate for each team.": { "pl": "Zobacz, kto jest po terminie, co wkrótce wygasa i jaki jest odsetek ukończeń w zespołach.", "de": "Sehen Sie, wer überfällig ist, was bald abläuft und wie hoch die Abschlussquote jedes Teams ist." },
+ "Free downloads you can use today": { "pl": "Darmowe pliki, z których skorzystasz już dziś", "de": "Kostenlose Downloads, die Sie sofort nutzen können" },
+ "Practical files in English, Polish and German. No sign-up, no email address.": { "pl": "Praktyczne pliki po polsku, angielsku i niemiecku. Bez rejestracji i bez podawania e-maila.", "de": "Praktische Dateien auf Deutsch, Englisch und Polnisch. Ohne Anmeldung, ohne E-Mail-Adresse." },
+ "Looking for a job? Take all three": { "pl": "Szukasz pracy? Weź wszystkie trzy", "de": "Auf Jobsuche? Nehmen Sie alle drei" },
+ "First the CV, then the applications, then the interview.": { "pl": "Najpierw CV, potem aplikacje, na końcu rozmowa.", "de": "Erst der Lebenslauf, dann die Bewerbungen, dann das Gespräch." },
+ "For your business": { "pl": "Dla Twojej firmy", "de": "Für Ihr Unternehmen" },
+ "Online calculator": { "pl": "Kalkulator online", "de": "Online-Rechner" },
+ "Find out where your business loses money each year, with your own numbers.": { "pl": "Sprawdź na własnych liczbach, gdzie Twoja firma co roku traci pieniądze.", "de": "Finden Sie mit eigenen Zahlen heraus, wo Ihr Unternehmen jedes Jahr Geld verliert." },
+ "Open it →": { "pl": "Otwórz →", "de": "Öffnen →" },
+ "See in one minute what late replies to customers cost you.": { "pl": "Zobacz w minutę, ile kosztują Cię spóźnione odpowiedzi.", "de": "Sehen Sie in einer Minute, was späte Antworten kosten." },
+ "Want to learn more?": { "pl": "Chcesz wiedzieć więcej?", "de": "Möchten Sie mehr lernen?" },
+ "Got an interview?": { "pl": "Masz zaproszenie na rozmowę?", "de": "Sie haben ein Vorstellungsgespräch?" },
+ "Get the interview prompt": { "pl": "Odbierz prompt do rozmowy", "de": "Gesprächs-Prompt holen" },
+ "New: free downloads for your job search and your team →": { "pl": "Nowość: darmowe pliki do szukania pracy i dla Twojego zespołu →", "de": "Neu: kostenlose Downloads für Ihre Jobsuche und Ihr Team →" },
+ "Free interview practice prompt": { "pl": "Darmowy prompt do rozmowy kwalifikacyjnej", "de": "Kostenloser Prompt fürs Vorstellungsgespräch" },
+ "Free employee training tracker": { "pl": "Darmowa ewidencja szkoleń pracowników", "de": "Kostenloser Schulungsnachweis" },
+ "All downloads": { "pl": "Wszystkie pliki do pobrania", "de": "Alle Downloads" },
+ "The tracker: each job with its status and what to do now": { "pl": "Arkusz: każda oferta ze statusem i podpowiedzią, co teraz zrobić", "de": "Der Tracker: jede Stelle mit Status und nächstem Schritt" },
+ "Download the free tracker": { "pl": "Pobierz darmowy arkusz", "de": "Kostenlosen Tracker herunterladen" },
+ "Job application tracker: who do you need to follow up with today?": { "pl": "Arkusz aplikacji o pracę: do kogo odezwać się dzisiaj?", "de": "Bewerbungstracker: Bei wem sollten Sie heute nachfragen?" },
+ "After ten applications, it gets hard to remember who you wrote to, when, and with which CV.": { "pl": "Po dziesięciu aplikacjach trudno już pamiętać, do kogo, kiedy i z którym CV się zgłosiliśmy.", "de": "Nach zehn Bewerbungen weiß man kaum noch, wem man wann mit welchem Lebenslauf geschrieben hat." },
+ "This free Excel file keeps every job in one place and tells you the next step: apply, follow up or prepare for the interview.": { "pl": "Ten darmowy plik Excel zbiera wszystkie oferty w jednym miejscu i podpowiada następny krok: wyślij aplikację, odezwij się albo przygotuj się do rozmowy.", "de": "Diese kostenlose Excel-Datei sammelt alle Stellen an einem Ort und nennt Ihnen den nächsten Schritt: bewerben, nachfragen oder auf das Gespräch vorbereiten." },
+ "No sign-up, no email address, no macros (small programs inside a file).": { "pl": "Bez rejestracji, bez podawania e-maila i bez makr (małych programów w pliku).", "de": "Ohne Anmeldung, ohne E-Mail-Adresse, ohne Makros (kleine Programme in der Datei)." },
+ "What it does for you": { "pl": "Co dla Ciebie robi", "de": "Was er für Sie tut" },
+ "Tells you what to do now": { "pl": "Podpowiada, co teraz zrobić", "de": "Sagt Ihnen, was jetzt zu tun ist" },
+ "A reminder appears 7 days after you apply, and before every interview. You can change the number of days.": { "pl": "Przypomnienie pojawia się 7 dni po wysłaniu aplikacji i przed każdą rozmową. Liczbę dni możesz zmienić.", "de": "Eine Erinnerung erscheint 7 Tage nach der Bewerbung und vor jedem Gespräch. Die Zahl der Tage können Sie ändern." },
+ "Shows what is working": { "pl": "Pokazuje, co działa", "de": "Zeigt, was funktioniert" },
+ "See how many applications led to an interview, and which job sites bring you the best results.": { "pl": "Zobacz, ile aplikacji dało rozmowę i które serwisy przynoszą Ci najlepsze wyniki.", "de": "Sehen Sie, wie viele Bewerbungen zu einem Gespräch führten und welche Jobportale am meisten bringen." },
+ "Remembers the details": { "pl": "Pamięta szczegóły", "de": "Merkt sich die Einzelheiten" },
+ "The contact person, the advert and the CV you sent, ready when the phone rings.": { "pl": "Osoba kontaktowa, ogłoszenie i wysłane CV pod ręką, gdy zadzwoni telefon.", "de": "Ansprechperson, Anzeige und der gesendete Lebenslauf sind zur Hand, wenn das Telefon klingelt." },
+ "How to use the tracker": { "pl": "Jak korzystać z arkusza", "de": "So nutzen Sie den Tracker" },
+ "<b>Download.</b> Open the file in Excel, or upload it to Google Sheets.": { "pl": "<b>Pobierz.</b> Otwórz plik w Excelu albo prześlij go do Arkuszy Google.", "de": "<b>Herunterladen.</b> Öffnen Sie die Datei in Excel oder laden Sie sie in Google Tabellen hoch." },
+ "<b>Add a job.</b> One line for each job, even if you have not applied yet.": { "pl": "<b>Dodaj ofertę.</b> Jeden wiersz na ofertę, także gdy aplikacja jeszcze nie jest wysłana.", "de": "<b>Stelle eintragen.</b> Eine Zeile pro Stelle, auch wenn Sie sich noch nicht beworben haben." },
+ "<b>Choose the status.</b> The grey columns work by themselves.": { "pl": "<b>Wybierz status.</b> Szare kolumny liczą się same.", "de": "<b>Status wählen.</b> Die grauen Spalten rechnen von selbst." },
+ "<b>Look once a day.</b> The column “What to do now” shows your next step.": { "pl": "<b>Zaglądaj raz dziennie.</b> Kolumna „Co teraz zrobić” pokaże następny krok.", "de": "<b>Einmal am Tag ansehen.</b> Die Spalte „Jetzt zu tun“ zeigt den nächsten Schritt." },
+ "Still need a CV that fits the job?": { "pl": "Potrzebujesz jeszcze CV dopasowanego do oferty?", "de": "Fehlt noch ein Lebenslauf, der zur Stelle passt?" },
+ "My free prompt turns your CV and one job advert into a tailored CV and a cover letter.": { "pl": "Mój darmowy prompt zamienia Twoje CV i ogłoszenie w dopasowane CV i list motywacyjny.", "de": "Mein kostenloser Prompt macht aus Ihrem Lebenslauf und einer Anzeige einen passenden Lebenslauf und ein Anschreiben." },
+ "Does it work without Microsoft Excel?": { "pl": "Czy działa bez programu Microsoft Excel?", "de": "Funktioniert er ohne Microsoft Excel?" },
+ "It is made for Excel. It uses only simple formulas, so it should also work in Google Sheets and LibreOffice, but colours and lists may look a little different there.": { "pl": "Arkusz powstał z myślą o Excelu. Ma tylko proste formuły, więc powinien działać też w Arkuszach Google i LibreOffice, choć kolory i listy mogą tam wyglądać nieco inaczej.", "de": "Er ist für Excel gemacht. Er nutzt nur einfache Formeln und sollte daher auch in Google Tabellen und LibreOffice funktionieren, Farben und Listen können dort aber etwas anders aussehen." },
+ "Who can see what I write in it?": { "pl": "Kto widzi to, co wpisuję?", "de": "Wer sieht, was ich eintrage?" },
+ "Only you. The file stays on your own computer, and nothing is sent to Sampios.": { "pl": "Tylko Ty. Plik zostaje na Twoim komputerze i nic nie trafia do Sampios.", "de": "Nur Sie. Die Datei bleibt auf Ihrem Computer, und nichts wird an Sampios gesendet." },
+ "When should I follow up?": { "pl": "Kiedy się odezwać?", "de": "Wann sollte ich nachfragen?" },
+ "The tracker suggests 7 days. If the advert gives a date for replies, wait until that date has passed.": { "pl": "Arkusz podpowiada 7 dni. Jeśli w ogłoszeniu podano termin odpowiedzi, poczekaj, aż minie.", "de": "Der Tracker schlägt 7 Tage vor. Nennt die Anzeige einen Termin für Rückmeldungen, warten Sie ihn ab." },
+ "Next: keep track of your applications": { "pl": "Następny krok: uporządkuj swoje aplikacje", "de": "Der nächste Schritt: Behalten Sie Ihre Bewerbungen im Blick" },
+ "A free Excel tracker that tells you when to follow up and which job sites bring you interviews.": { "pl": "Darmowy arkusz Excel, który podpowie, kiedy się odezwać i które serwisy przynoszą Ci rozmowy.", "de": "Ein kostenloser Excel-Tracker, der Ihnen sagt, wann Sie nachfragen sollten und welche Jobportale Gespräche bringen." },
+ "Get the free tracker": { "pl": "Odbierz darmowy arkusz", "de": "Kostenlosen Tracker holen" },
+ "Job Application Tracker": { "pl": "Arkusz aplikacji o pracę", "de": "Bewerbungstracker" },
+ "Shows your next step for every job": { "pl": "Pokazuje następny krok dla każdej oferty", "de": "Zeigt für jede Stelle den nächsten Schritt" },
+ "Free job application tracker": { "pl": "Darmowy arkusz aplikacji o pracę", "de": "Kostenloser Bewerbungstracker" },
  "Downloads": { "pl": "Do pobrania", "de": "Downloads" },
  "Free CV and cover letter prompt": { "pl": "Darmowy prompt do CV i listu motywacyjnego", "de": "Kostenloser Prompt für Lebenslauf und Anschreiben" },
  "All free tools": { "pl": "Wszystkie darmowe narzędzia", "de": "Alle kostenlosen Tools" },
@@ -3454,6 +3559,62 @@
   "de": [
    "Sampios Business Leak Calculator – wo verliert Ihr Unternehmen Geld?",
    "Kostenloser Rechner für kleine und mittlere Unternehmen. Geben Sie Ihre eigenen Zahlen zu verpassten Anfragen, nicht abgerechneter Arbeit, unbezahlten Rechnungen, manueller Verwaltung und Nacharbeit ein, sehen Sie, was sie Sie jedes Jahr kosten, und finden Sie die Lösung für Ihr größtes Leck."
+  ]
+ },
+ "/job-application-tracker.html": {
+  "en": [
+   "Free Job Application Tracker (Excel): know who to follow up with | Sampios",
+   "A free Excel tracker for your job applications. See what to do today, when to follow up and which job sites bring you interviews. English, Polish and German."
+  ],
+  "pl": [
+   "Darmowy arkusz aplikacji o pracę (Excel): do kogo się odezwać? | Sampios",
+   "Darmowy arkusz Excel do śledzenia aplikacji o pracę. Zobacz, co zrobić dzisiaj, kiedy się odezwać i które serwisy przynoszą rozmowy."
+  ],
+  "de": [
+   "Kostenloser Bewerbungstracker (Excel): Wann nachfragen? | Sampios",
+   "Kostenlose Excel-Vorlage für Ihre Bewerbungen: Sehen Sie, was heute zu tun ist, wann Sie nachfragen sollten und welche Jobportale Gespräche bringen."
+  ]
+ },
+ "/interview-prompt.html": {
+  "en": [
+   "Free Interview Prompt: practise 10 likely questions for your job | Sampios",
+   "Paste in your CV and the job advert, get 10 likely interview questions and practise honest answers, one at a time. Free in English, Polish and German."
+  ],
+  "pl": [
+   "Darmowy prompt na rozmowę kwalifikacyjną: 10 pytań do przećwiczenia | Sampios",
+   "Wklej CV i ogłoszenie, a dostaniesz 10 prawdopodobnych pytań i przećwiczysz szczere odpowiedzi, jedna po drugiej. Za darmo."
+  ],
+  "de": [
+   "Kostenloser Prompt fürs Vorstellungsgespräch: 10 Fragen üben | Sampios",
+   "Lebenslauf und Stellenanzeige einfügen, 10 wahrscheinliche Fragen bekommen und ehrliche Antworten einzeln üben. Kostenlos."
+  ]
+ },
+ "/training-tracker.html": {
+  "en": [
+   "Free Employee Training Tracker (Excel): see who is overdue | Sampios",
+   "A free Excel template for staff training records: overdue courses in red, renewal dates worked out for you, and completion rates for each course and team."
+  ],
+  "pl": [
+   "Darmowa ewidencja szkoleń pracowników (Excel): kto po terminie? | Sampios",
+   "Darmowy szablon Excel do ewidencji szkoleń: zaległe kursy na czerwono, obliczone daty odnowienia i odsetek ukończeń dla kursów i zespołów."
+  ],
+  "de": [
+   "Kostenloser Schulungsnachweis (Excel): Wer ist überfällig? | Sampios",
+   "Kostenlose Excel-Vorlage für Schulungsnachweise: Überfälliges in Rot, berechnete Erneuerungstermine und Abschlussquoten pro Kurs und Team."
+  ]
+ },
+ "/downloads.html": {
+  "en": [
+   "Free Downloads: CV prompt, job tracker, training tracker | Sampios",
+   "Free files in English, Polish and German: a CV and cover letter prompt, a job application tracker, interview practice and an employee training tracker."
+  ],
+  "pl": [
+   "Darmowe pliki do pobrania: CV, praca, szkolenia | Sampios",
+   "Darmowe pliki po polsku, angielsku i niemiecku: prompt do CV, arkusz aplikacji o pracę, ćwiczenie rozmowy i ewidencja szkoleń."
+  ],
+  "de": [
+   "Kostenlose Downloads: Lebenslauf, Bewerbung, Schulung | Sampios",
+   "Kostenlose Dateien: Prompt für Lebenslauf und Anschreiben, Bewerbungstracker, Gesprächsübung und Schulungsnachweis."
   ]
  },
  "/cv-prompt.html": {

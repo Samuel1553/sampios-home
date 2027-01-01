@@ -425,10 +425,19 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   for (const f of execSync("git ls-files '*.html'", { cwd: root, encoding: "utf8" }).split("\n").filter((n) => n && !["admin.html", "ad-status.html"].includes(n))) {
     const h = rf(root + f, "utf8"), head = h.match(/<header[\s\S]*?<\/header>/)[0];
     assert.equal((head.match(/href="\/cv-prompt\.html/g) || []).length, 1, f + " has the Downloads menu once");
+    for (const u of ["job-application-tracker", "interview-prompt", "training-tracker", "downloads"]) assert.equal(head.split(`href="/${u}.html`).length, 2, f + " lists once: " + u);
     assert.ok(/\/(dropdown|site)\.js"/.test(h), f + " can close its menus");
   }
   const files = [...rf(root + "cv-prompt.html", "utf8").matchAll(/"\/(downloads\/[^"]+\.docx)"/g)].map((m) => m[1]);
   assert.equal(files.length, 3, "a download for each language"); for (const x of files) assert.ok(existsSync(root + x), x);
+  const i18 = rf(root + "i18n.js", "utf8"), map = rf(root + "sitemap.xml", "utf8");
+  const text = JSON.parse(i18.slice(i18.indexOf("var TEXT = ") + 11, i18.indexOf("\n};", i18.indexOf("var TEXT = ")) + 2)), norm = (x) => x.replace(/=""/g, "").replace(/\s+/g, " ").trim();
+  for (const u of ["cv-prompt", "job-application-tracker", "interview-prompt", "training-tracker", "downloads"]) {
+    const h = rf(root + u + ".html", "utf8");
+    assert.ok(h.includes(`<link rel="canonical" href="https://sampios.com/${u}.html">`) && map.includes(`/${u}.html</loc>`) && i18.includes(`"/${u}.html": {`), u + " canonical, sitemap and translated title");
+    if (u !== "downloads") assert.equal(new Set([...h.matchAll(/"\/(downloads\/[^"]+\.(?:docx|xlsx))"/g)].map((m) => m[1]).filter((x) => { assert.ok(existsSync(root + x), x); return true; })).size, 3, u + " has a file for each language");
+    for (const m of h.slice(h.indexOf("<main>")).matchAll(/<(\w+)[^>]*\sdata-t>([^]*?)<\/\1>/g)) assert.ok(text[norm(m[2])]?.pl && text[norm(m[2])]?.de, u + " translated: " + norm(m[2]).slice(0, 60));
+  }
 }
 
 console.log("All checks passed.");
