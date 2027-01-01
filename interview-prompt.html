@@ -123,6 +123,25 @@
       <details><summary data-t>Will these be the real questions?</summary><p data-t>Nobody can know that in advance. They are likely questions for the advert you paste in, so you will be ready for the main topics.</p></details>
       <details><summary data-t>Can I use it during the interview?</summary><p data-t>No, please use it only to prepare. Reading answers from a screen is easy to notice, and it breaks trust.</p></details>
     </section>
+    <div class="after-dl" id="after-download" hidden>
+      <div>
+        <h2 data-t>Thank you for downloading</h2>
+        <p data-t>Did this help? A comment on one of my posts helps other people find it.</p>
+        <div class="row"><a class="button ghost" href="https://www.linkedin.com/in/samuel-sule-9854906a/recent-activity/all/" target="_blank" rel="noopener" data-t>Open LinkedIn</a><a class="button ghost" href="https://www.facebook.com/1522536054270262" target="_blank" rel="noopener" data-t>Open Facebook</a></div>
+      </div>
+      <div>
+        <form name="free-tools" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="free-tools">
+          <input type="hidden" name="page" value="interview-prompt">
+          <input type="hidden" name="language" value="en">
+          <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label for="dl-email" data-t>Email me when the next free tool is ready (optional)</label>
+          <div class="field-row"><input id="dl-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email"><button type="submit" class="button" data-t>Email me</button></div>
+          <p class="small"><span data-t>Only news about new free tools. Reply STOP to any email and we stop.</span> <a href="/website-privacy.html" data-t>Website privacy</a></p>
+        </form>
+        <p class="msg" role="status"></p>
+      </div>
+    </div>
   </main>
   <footer>
     <p><a href="/" data-t>Home</a> · <a href="/guides/" data-href-pl="/pl/poradniki/" data-href-de="/de/ratgeber/" data-t>Guides</a> · <a href="/advertise.html" data-t>Advertise</a> · <a href="/website-privacy.html" data-t>Website privacy</a></p>
@@ -130,6 +149,7 @@
   </footer>
   <script src="/i18n.js" defer></script>
   <script src="/dropdown.js" defer></script>
+  <script src="/downloads.js" defer></script>
   <script src="/sampi.js" defer></script>
 </body>
 </html>

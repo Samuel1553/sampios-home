@@ -8,6 +8,14 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "Thank you for downloading": { "pl": "Dziękuję za pobranie", "de": "Danke fürs Herunterladen" },
+ "When you have tried the prompt, a comment on my post helps other job seekers find it.": { "pl": "Gdy wypróbujesz prompt, skomentuj mój post. Dzięki temu znajdą go też inni szukający pracy.", "de": "Wenn Sie den Prompt ausprobiert haben, hilft ein Kommentar unter meinem Beitrag anderen Jobsuchenden, ihn zu finden." },
+ "Did this help? A comment on one of my posts helps other people find it.": { "pl": "Czy to pomogło? Komentarz pod jednym z moich postów pomoże innym to znaleźć.", "de": "Hat es geholfen? Ein Kommentar unter einem meiner Beiträge hilft anderen, es zu finden." },
+ "Email me when the next free tool is ready (optional)": { "pl": "Napisz do mnie, gdy pojawi się następne darmowe narzędzie (opcjonalnie)", "de": "Schreiben Sie mir, wenn das nächste kostenlose Tool fertig ist (freiwillig)" },
+ "Email me": { "pl": "Napisz do mnie", "de": "Benachrichtigen" },
+ "Only news about new free tools. Reply STOP to any email and we stop.": { "pl": "Tylko informacje o nowych darmowych narzędziach. Odpowiedz STOP na dowolny e-mail, a przestaniemy pisać.", "de": "Nur Nachrichten über neue kostenlose Tools. Antworten Sie mit STOP auf eine E-Mail, und wir hören auf." },
+ "Thank you. We will email you when the next free tool is ready.": { "pl": "Dziękujemy. Napiszemy, gdy następne darmowe narzędzie będzie gotowe.", "de": "Vielen Dank. Wir schreiben Ihnen, wenn das nächste kostenlose Tool fertig ist." },
+ "<b>News about free tools:</b> if you leave your email after a download, we keep the address, your language and the page you were on, only to email you when a new free tool is ready. You don't need to give an email to download. Reply STOP to any of these emails, or write to us, and we delete your address. Kept until then.": { "pl": "<b>Wiadomości o darmowych narzędziach:</b> jeśli po pobraniu pliku zostawisz swój e-mail, przechowujemy adres, Twój język i nazwę strony, na której go podano, tylko po to, aby napisać, gdy pojawi się nowe darmowe narzędzie. Do pobrania pliku e-mail nie jest potrzebny. Odpowiedz STOP na dowolną z tych wiadomości lub napisz do nas, a usuniemy Twój adres. Do tego czasu go przechowujemy.", "de": "<b>Nachrichten über kostenlose Tools:</b> Wenn Sie nach einem Download Ihre E-Mail-Adresse hinterlassen, speichern wir die Adresse, Ihre Sprache und die Seite, auf der Sie waren, nur um Ihnen zu schreiben, wenn ein neues kostenloses Tool fertig ist. Zum Herunterladen brauchen Sie keine E-Mail-Adresse anzugeben. Antworten Sie mit STOP auf eine dieser E-Mails oder schreiben Sie uns, und wir löschen Ihre Adresse. Bis dahin bleibt sie gespeichert." },
  "No sign-up, no email address.": { "pl": "Bez rejestracji i bez podawania e-maila.", "de": "Ohne Anmeldung, ohne E-Mail-Adresse." },
  "See English training": { "pl": "Zobacz szkolenia z angielskiego", "de": "Englisch-Training ansehen" },
  "See MiniLearning Suite": { "pl": "Zobacz MiniLearning Suite", "de": "MiniLearning Suite ansehen" },
@@ -2751,9 +2759,9 @@
   "pl": "Zestawienie wysłane na Twoją skrzynkę",
   "de": "Aufstellung direkt in Ihr Postfach"
  },
- "Last updated: 8 December 2026. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 8 grudnia 2026. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 8. Dezember 2026. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ "Last updated: 1 January 2027. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 1 stycznia 2027. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 1. Januar 2027. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
  },
  "Free tool for small and medium businesses. No sign-up.": {
   "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
