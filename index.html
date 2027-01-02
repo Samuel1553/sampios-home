@@ -125,6 +125,9 @@
     .prod-dd summary:hover, .prod-dd[open] summary { color:var(--text); }
     .prod-dd summary:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; border-radius:6px; }
     .hero-dl { margin:18px 0 0; font-weight:600; }
+    .dl-links { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+    .dl-links a { display:inline-flex; align-items:center; min-height:44px; padding:0 14px; border:1px solid var(--line); border-radius:9px; background:var(--panel); color:var(--text); font-size:15px; text-decoration:none; }
+    .dl-links a:hover { border-color:var(--accent-2); }
     .prod-dd .caret { font-size:11px; opacity:.7; }
     .prod-panel { position:absolute; left:0; top:calc(100% + 4px); min-width:250px; padding:6px; background:var(--panel); border:1px solid var(--line); border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.35); z-index:60; display:flex; flex-direction:column; }
     .prod-panel a { margin:0; padding:10px 12px; border-radius:7px; color:var(--text); white-space:nowrap; font-size:15px; }
@@ -286,6 +289,12 @@
         <a class="button ghost" href="#contact" data-t>Get in touch</a>
       </div>
       <p class="hero-dl"><a href="/downloads.html" data-t>New: free downloads for your job search and your team →</a></p>
+      <ul class="dl-links">
+        <li><a href="/get/cv" data-t>CV and Cover Letter Prompt</a></li>
+        <li><a href="/get/job-tracker" data-t>Job Application Tracker</a></li>
+        <li><a href="/get/interview" data-t>Interview Practice Prompt</a></li>
+        <li><a href="/get/training-tracker" data-t>Employee Training Tracker</a></li>
+      </ul>
       <ul class="trust">
         <li data-t>7 tools, one studio</li>
         <li data-t>English, Polski, Deutsch</li>

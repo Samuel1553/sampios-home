@@ -11,7 +11,8 @@
 
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a[download]");
-    if (!a || starting || answered) return; // asked once per visit to the page
+    if (!a || starting) return;
+    if (answered) { count(false); return; } // asked once per visit to the page
     e.preventDefault();
     wanted = a;
     (a.closest(".t-hero, .get") || a.closest(".row")).after(box);
@@ -29,15 +30,26 @@
     if (window.sampiosApply) window.sampiosApply();
   }
 
-  function download() {
+  // A plain count for the daily report: which file, which language, with or without an email.
+  function count(email) {
+    try {
+      fetch("/api/download-count", {
+        method: "POST", keepalive: true, headers: { "content-type": "application/json" },
+        body: JSON.stringify({ page: form.elements.page.value, lang: window.sampiosLang ? window.sampiosLang() : "en", email: email })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  function download(email) {
     answered = true;
+    count(email);
     ask.hidden = true; done.hidden = false;
     box.scrollIntoView({ block: "nearest" });
     done.querySelector("h2").focus({ preventScroll: true });
     starting = true; wanted.click(); starting = false;
   }
 
-  skip.addEventListener("click", download);
+  skip.addEventListener("click", function () { download(false); });
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -50,10 +62,13 @@
     }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       say(sent, "We will email you when the next free tool is ready.", "ok");
-      download();
+      download(true);
     }).catch(function () {
       btn.disabled = skip.disabled = false;
       say(error, "Sorry, your email did not send. Try again, or download without it.", "error");
     });
   });
+
+  // Short links such as /get/cv end in ?get=1: show the question straight away.
+  if (new URLSearchParams(location.search).get("get")) document.querySelector("main a[download]").click();
 })();
