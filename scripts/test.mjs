@@ -441,6 +441,35 @@ r = await chat(post("/api/chat", { messages: [{ role: "user", content: "hi" }] }
   }
 }
 
+// Download counts and short links
+{
+  const { readFileSync: rf } = await import("node:fs");
+  const read = (f) => rf(new URL("../" + f, import.meta.url), "utf8");
+  const { DOWNLOADS, downloadReport, warsawDay } = await import("../netlify/lib/downloads.mjs");
+  const count = await mod("download-count"), report = await mod("download-report");
+  const redirects = read("_redirects"), home = read("index.html");
+  for (const p of DOWNLOADS) {
+    const short = redirects.match(new RegExp(`^(/get/\\S+)\\s+/${p}\\.html\\?get=1\\s+302$`, "m"));
+    assert.ok(short && home.includes(`href="${short[1]}"`), p + " has a short link, also on the home page");
+    assert.ok(read(p + ".html").includes(`name="page" value="${p}"`), p + " page name matches its count");
+  }
+  assert.equal([...home.matchAll(/href="\/get\//g)].length, DOWNLOADS.length, "every short link on the home page is counted");
+  const hit = (b, ip, h, c = {}) => count(post("/api/download-count", b, h), { ip, ...c });
+  const cv = { page: "cv-prompt", lang: "pl", email: true };
+  assert.equal((await hit(cv, "8.8.8.1")).status, 200);
+  await hit({ ...cv, email: false }, "8.8.8.1");
+  assert.equal((await hit({ ...cv, page: "../x" }, "8.8.8.1")).status, 400);
+  assert.equal((await hit({ ...cv, lang: "fr" }, "8.8.8.1")).status, 400);
+  assert.equal((await hit(cv, "8.8.8.1", { origin: "https://evil.example" })).status, 403);
+  await hit(cv, "8.8.8.2", { "user-agent": "Googlebot" });
+  await hit(cv, "8.8.8.2", {}, { deploy: { context: "deploy-preview" } });
+  const day = warsawDay();
+  assert.deepEqual((await downloadReport())[day], { "cv-prompt": { pl: { email: 1, "no-email": 1 } } }, "robots and test copies are not counted");
+  for (let k = 0; k < 25; k++) await hit({ page: "interview-prompt", lang: "en", email: false }, "8.8.8.3", {}, { deploy: { context: "production" } });
+  assert.equal((await downloadReport())[day]["interview-prompt"].en["no-email"], 20, "limit per visitor");
+  assert.equal((await report(get("/api/download-report"))).status, 401, "report needs its key");
+  assert.equal((await report(get("/api/download-report", { "x-report-key": "x" }))).status, 401);
+}
 // The messages downloads.js shows are translated.
 {
   const { readFileSync: rf } = await import("node:fs");

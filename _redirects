@@ -20,6 +20,12 @@
 /package-lock.json  /404  404!
 /netlify.toml       /404  404!
 
+# Short links to share: they open the download page with the email question already showing.
+/get/cv                /cv-prompt.html?get=1                302
+/get/job-tracker       /job-application-tracker.html?get=1  302
+/get/interview         /interview-prompt.html?get=1         302
+/get/training-tracker  /training-tracker.html?get=1         302
+
 # Business Lead Recovery was renamed Sampios Business Assistant (21 Dec 2026).
 /lead-recovery.html  /business-assistant.html  301
 /lead-recovery       /business-assistant.html  301

@@ -8,6 +8,7 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
+ "<b>Download statistics:</b> we count how many times each free file is downloaded, in which language and whether an email was left. These are plain counts; they don't identify you. To keep the counts honest, we use the same one-way code as for the chat, and delete it after 2 days.": { "pl": "<b>Statystyki pobrań:</b> liczymy, ile razy pobrano każdy darmowy plik, w jakim języku i czy zostawiono e-mail. To zwykłe liczniki; nie identyfikują Ciebie. Aby liczby były rzetelne, używamy tego samego jednokierunkowego kodu co w czacie i usuwamy go po 2 dniach.", "de": "<b>Download-Statistik:</b> Wir zählen, wie oft jede kostenlose Datei heruntergeladen wird, in welcher Sprache und ob eine E-Mail-Adresse hinterlassen wurde. Das sind reine Zähler; sie identifizieren Sie nicht. Damit die Zahlen stimmen, nutzen wir denselben Einweg-Code wie beim Chat und löschen ihn nach 2 Tagen." },
  "One question before your download": { "pl": "Jedno pytanie przed pobraniem", "de": "Eine Frage vor dem Download" },
  "Would you like an email when the next free tool is ready? You can also download without it.": { "pl": "Czy chcesz dostać e-mail, gdy pojawi się następne darmowe narzędzie? Plik możesz pobrać także bez tego.", "de": "Möchten Sie eine E-Mail, wenn das nächste kostenlose Tool fertig ist? Sie können die Datei auch ohne E-Mail herunterladen." },
  "Email me and download": { "pl": "Zapisz e-mail i pobierz", "de": "E-Mail eintragen und herunterladen" },
@@ -2762,9 +2763,9 @@
   "pl": "Zestawienie wysłane na Twoją skrzynkę",
   "de": "Aufstellung direkt in Ihr Postfach"
  },
- "Last updated: 1 January 2027. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
-  "pl": "Ostatnia aktualizacja: 1 stycznia 2027. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
-  "de": "Zuletzt aktualisiert: 1. Januar 2027. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
+ "Last updated: 2 January 2027. This page covers sampios.com. Each app (Faceless Video, MiniLearning Suite, Tutor Companion) has its own privacy notice.": {
+  "pl": "Ostatnia aktualizacja: 2 stycznia 2027. Ta strona dotyczy sampios.com. Każda aplikacja (Faceless Video, MiniLearning Suite, Tutor Companion) ma własną informację o prywatności.",
+  "de": "Zuletzt aktualisiert: 2. Januar 2027. Diese Seite betrifft sampios.com. Jede App (Faceless Video, MiniLearning Suite, Tutor Companion) hat ihre eigene Datenschutzerklärung."
  },
  "Free tool for small and medium businesses. No sign-up.": {
   "pl": "Darmowe narzędzie dla małych i średnich firm. Bez rejestracji.",
