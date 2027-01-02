@@ -8,7 +8,7 @@
   "use strict";
   var LANGS = [["en", "English"], ["pl", "Polski"], ["de", "Deutsch"]];
   var TEXT = {
- "<b>Add.</b> Your CV, the job title, the company name and the advert.": { "pl": "<b>Uzupełnij.</b> Twoje CV, nazwa stanowiska, nazwa firmy i ogłoszenie.", "de": "<b>Ergänzen.</b> Lebenslauf, Stellentitel, Name des Unternehmens und Anzeige." },
+ "<b>Add.</b> Your CV, the job title, the company name, its website address and the advert.": { "pl": "<b>Uzupełnij.</b> Twoje CV, nazwa stanowiska, nazwa firmy, adres jej strony i ogłoszenie.", "de": "<b>Ergänzen.</b> Lebenslauf, Stellentitel, Name und Website des Unternehmens und Anzeige." },
  "A simple order for telling a real example: Situation (what was happening), Task (what you had to do), Action (what you did) and Result (what changed).": { "pl": "To prosta kolejność opowiadania o prawdziwym przykładzie: sytuacja (Situation), zadanie (Task), działanie (Action) i rezultat (Result).", "de": "Eine einfache Reihenfolge für ein echtes Beispiel: Situation, Aufgabe (Task), Handlung (Action) und Ergebnis (Result)." },
  "What is the STAR method?": { "pl": "Co to jest metoda STAR?", "de": "Was ist die STAR-Methode?" },
  "“Tell me about yourself”, the company, your reasons, and 10 questions chosen for this job, all with answers. 5 of them use the STAR method.": { "pl": "„Proszę opowiedzieć o sobie”, firma, Twoje powody i 10 pytań dobranych do stanowiska, wszystkie z odpowiedziami. 5 z nich metodą STAR.", "de": "„Erzählen Sie etwas über sich“, das Unternehmen, Ihre Gründe und 10 Fragen passend zur Stelle, alle mit Antworten. 5 davon mit der STAR-Methode." },
